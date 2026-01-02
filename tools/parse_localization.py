@@ -139,9 +139,9 @@ class LocalizationParser:
         else:
             return 'system'
     
-    def export_by_category(self, chunk_size: int = 150) -> None:
-        """Экспортирует данные по категориям с разбивкой на чанки"""
-        print(f"\n📂 Создание файлов по категориям (чанки по {chunk_size} записей)...")
+    def export_by_category(self) -> None:
+        """Экспортирует данные по категориям (один файл на категорию)"""
+        print(f"\n📂 Создание файлов по категориям...")
         
         grouped = self.group_by_base_guid()
         by_category = defaultdict(list)
@@ -165,28 +165,12 @@ class LocalizationParser:
             
             by_category[category].append(record)
         
-        # Сохраняем каждую категорию с разбивкой на чанки
+        # Сохраняем каждую категорию в один файл
         for category, records in sorted(by_category.items()):
-            total_records = len(records)
-            
-            if total_records <= chunk_size:
-                # Если записей мало, сохраняем в один файл
-                output_path = self.output_dir / f'{category}.json'
-                with open(output_path, 'w', encoding='utf-8') as f:
-                    json.dump(records, f, ensure_ascii=False, indent=2)
-                print(f"   ✅ {category}.json: {total_records} записей")
-            else:
-                # Разбиваем на чанки
-                num_chunks = (total_records + chunk_size - 1) // chunk_size
-                for i in range(0, total_records, chunk_size):
-                    chunk = records[i:i + chunk_size]
-                    chunk_num = i // chunk_size + 1
-                    output_path = self.output_dir / f'{category}_{chunk_num:02d}.json'
-                    
-                    with open(output_path, 'w', encoding='utf-8') as f:
-                        json.dump(chunk, f, ensure_ascii=False, indent=2)
-                    
-                    print(f"   ✅ {category}_{chunk_num:02d}.json: {len(chunk)} записей")
+            output_path = self.output_dir / f'{category}.json'
+            with open(output_path, 'w', encoding='utf-8') as f:
+                json.dump(records, f, ensure_ascii=False, indent=2)
+            print(f"   ✅ {category}.json: {len(records)} записей")
     
     def print_statistics(self) -> None:
         """Выводит статистику"""
@@ -232,16 +216,17 @@ def main():
     # Парсим все файлы
     parser.parse_all()
     
-    # Экспортируем по категориям с разбивкой на чанки
-    parser.export_by_category(chunk_size=150)
+    # Экспортируем по категориям (один файл на категорию)
+    parser.export_by_category()
     
     # Статистика
     parser.print_statistics()
     
     print("\n✅ Готово! Файлы для перевода находятся в папке 'work/'")
     print("📝 Компактный формат готов для OpenAI API")
-    print("💡 Начните с файла 'onboarding.json' (71 запись)")
+    print("💡 Начните с файла 'onboarding.json' (самый маленький)")
     print("💡 Используйте tools/translate_openai.py для автоперевода")
+    print("💡 API автоматически разобьет файлы на батчи")
 
 
 if __name__ == '__main__':
