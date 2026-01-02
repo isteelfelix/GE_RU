@@ -28,7 +28,7 @@ load_dotenv()
 # ============================================================================
 
 API_KEY = os.getenv("OPENAI_API_KEY", "")
-MODEL = "gpt-4o-mini"
+MODEL = "gpt-5-mini"
 
 WORK_DIR = Path("../work")
 OUTPUT_FILE = Path("../translations/ru.json")

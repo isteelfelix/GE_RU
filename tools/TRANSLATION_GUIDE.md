@@ -61,7 +61,7 @@ del progress.json glossary.json
 
 ## Стоимость
 
-**gpt-4o-mini** (~8000 записей):
+**gpt-5-mini** (~8000 записей):
 - Input: ~$0.10
 - Output: ~$0.40
 - **Итого: ~$0.50**
@@ -70,7 +70,7 @@ del progress.json glossary.json
 
 Измените в `auto_translate.py`:
 ```python
-MODEL = "gpt-4o-mini"  # или "gpt-4o" для точности
+MODEL = "gpt-5-mini"   # или "gpt-5" для точности
 BATCH_SIZE = 15        # меньше = точнее, больше = быстрее
 TEMPERATURE = 0.3      # 0-1, меньше = консервативнее
 ```
