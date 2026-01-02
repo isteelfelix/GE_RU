@@ -70,6 +70,9 @@ GenerationExile_Data/
 *.log
 *.cache
 
+# Work files (translation in progress)
+work/
+
 # OS files
 .DS_Store
 Thumbs.db
