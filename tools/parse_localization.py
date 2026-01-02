@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Парсер локализации Generation Exile
-Извлекает все строки из export/*.json с сохранением полной информации
+Парсер локализации Generation Exile - компактный формат для OpenAI API
+Извлекает все строки из export/*.json без пустых полей
 """
 
 import json
@@ -12,20 +12,20 @@ from pathlib import Path
 from typing import Dict, List, Optional
 from collections import defaultdict
 
+
 class LocalizationEntry:
-    """Запись локализации с полной информацией"""
+    """Запись локализации"""
     
     def __init__(self, guid: str, text: str, source_file: str, 
                  display_name: str = "", gender: Optional[str] = None):
-        self.guid = guid  # Основной GUID (без суффикса пола)
-        self.full_guid = guid  # Полный GUID (с суффиксом _M/_F/_N если есть)
+        self.guid = guid
+        self.full_guid = guid
         self.text = text
         self.source_file = source_file
         self.display_name = display_name
-        self.gender = gender  # None, 'M', 'F', или 'N'
+        self.gender = gender
         self.base_guid = self._extract_base_guid(guid)
         self.has_variables = self._detect_variables(text)
-        self.has_formatting = self._detect_formatting(text)
         
     def _extract_base_guid(self, guid: str) -> str:
         """Извлекает базовый GUID без суффикса пола"""
@@ -37,30 +37,6 @@ class LocalizationEntry:
         """Определяет переменные в тексте типа <$NPC1:Fullname>"""
         pattern = r'<\$[^>]+>'
         return re.findall(pattern, text)
-    
-    def _detect_formatting(self, text: str) -> Dict[str, bool]:
-        """Определяет форматирование в тексте"""
-        return {
-            'has_tabs': '\t' in text,
-            'has_newlines': '\n' in text or '\r\n' in text,
-            'has_style_tags': '<style=' in text,
-            'trailing_space': text.endswith(' '),
-            'leading_space': text.startswith(' ')
-        }
-    
-    def to_dict(self) -> Dict:
-        """Преобразует в словарь для JSON"""
-        return {
-            'guid': self.full_guid,
-            'base_guid': self.base_guid,
-            'gender': self.gender,
-            'text': self.text,
-            'source_file': self.source_file,
-            'display_name': self.display_name,
-            'has_variables': self.has_variables,
-            'formatting': self.has_formatting,
-            'translation': ''  # Поле для перевода (заполняется переводчиком)
-        }
 
 
 class LocalizationParser:
@@ -82,9 +58,7 @@ class LocalizationParser:
             with open(filepath, 'r', encoding='utf-8') as f:
                 data = json.load(f)
             
-            source_file = filepath.stem  # Имя файла без расширения
-            table_name = data.get('m_Name', 'Unknown')
-            
+            source_file = filepath.stem
             values_array = data.get('_values', {}).get('Array', [])
             
             for item in values_array:
@@ -95,7 +69,6 @@ class LocalizationParser:
                 if not guid or not text:
                     continue
                 
-                # Определяем пол по суффиксу
                 gender = None
                 if guid.endswith('_M'):
                     gender = 'M'
@@ -143,70 +116,13 @@ class LocalizationParser:
         print(f"\n✅ Всего обработано: {len(self.entries)} записей из {len(json_files)} файлов")
     
     def group_by_base_guid(self) -> Dict[str, List[LocalizationEntry]]:
-        """Группирует записи по базовому GUID (без учета пола)"""
+        """Группирует записи по базовому GUID"""
         grouped = defaultdict(list)
         
         for entry in self.entries:
             grouped[entry.base_guid].append(entry)
         
         return grouped
-    
-    def export_for_translation(self, output_file: str = 'localization_data.json') -> None:
-        """
-        Экспортирует данные в формате для переводчиков
-        Группирует гендерные варианты вместе
-        """
-        print("\n📝 Подготовка данных для перевода...")
-        
-        grouped = self.group_by_base_guid()
-        output_data = []
-        
-        for base_guid, entries in sorted(grouped.items()):
-            # Основная запись (без гендера или первая)
-            main_entry = next((e for e in entries if not e.gender), entries[0])
-            
-            # Гендерные варианты
-            gender_variants = {
-                e.gender: e.text for e in entries if e.gender
-            }
-            
-            record = {
-                'id': len(output_data) + 1,
-                'guid': main_entry.base_guid,
-                'source_file': main_entry.source_file,
-                'category': self._categorize_source(main_entry.source_file),
-                'original_text': main_entry.text,
-                'translation': '',  # Заполняется переводчиком
-                'gender_variants': gender_variants,
-                'gender_translations': {  # Заполняется переводчиком
-                    'M': '' if 'M' in gender_variants else None,
-                    'F': '' if 'F' in gender_variants else None,
-                    'N': '' if 'N' in gender_variants else None
-                },
-                'context': {
-                    'has_variables': main_entry.has_variables,
-                    'variables': main_entry.has_variables,
-                    'formatting': main_entry.has_formatting,
-                    'display_name': main_entry.display_name
-                },
-                'notes': ''  # Для комментариев переводчика
-            }
-            
-            # Удаляем пустые гендерные варианты
-            record['gender_translations'] = {
-                k: v for k, v in record['gender_translations'].items() if v is not None
-            }
-            
-            output_data.append(record)
-        
-        # Сохраняем
-        output_path = self.output_dir / output_file
-        with open(output_path, 'w', encoding='utf-8') as f:
-            json.dump(output_data, f, ensure_ascii=False, indent=2)
-        
-        print(f"✅ Данные сохранены: {output_path}")
-        print(f"   📊 Уникальных записей: {len(output_data)}")
-        print(f"   📊 Всего строк (с гендерами): {len(self.entries)}")
     
     def _categorize_source(self, source_file: str) -> str:
         """Категоризирует файл по типу контента"""
@@ -223,9 +139,9 @@ class LocalizationParser:
         else:
             return 'system'
     
-    def export_by_category(self) -> None:
-        """Экспортирует данные по категориям (отдельные файлы)"""
-        print("\n📂 Создание файлов по категориям...")
+    def export_by_category(self, chunk_size: int = 150) -> None:
+        """Экспортирует данные по категориям с разбивкой на чанки"""
+        print(f"\n📂 Создание файлов по категориям (чанки по {chunk_size} записей)...")
         
         grouped = self.group_by_base_guid()
         by_category = defaultdict(list)
@@ -234,29 +150,43 @@ class LocalizationParser:
             main_entry = next((e for e in entries if not e.gender), entries[0])
             category = self._categorize_source(main_entry.source_file)
             
-            gender_variants = {e.gender: e.text for e in entries if e.gender}
-            
             record = {
                 'guid': main_entry.base_guid,
-                'source_file': main_entry.source_file,
-                'original_text': main_entry.text,
-                'translation': '',
-                'gender_variants': gender_variants,
-                'gender_translations': {
-                    k: '' for k in gender_variants.keys()
-                },
-                'has_variables': main_entry.has_variables,
-                'variables': main_entry.has_variables
+                'text': main_entry.text,
             }
+            
+            # Добавляем только непустые поля
+            gender_variants = {e.gender: e.text for e in entries if e.gender}
+            if gender_variants:
+                record['genders'] = gender_variants
+            
+            if main_entry.has_variables:
+                record['vars'] = main_entry.has_variables
             
             by_category[category].append(record)
         
-        # Сохраняем каждую категорию в отдельный файл
-        for category, records in by_category.items():
-            output_path = self.output_dir / f'{category}_translation.json'
-            with open(output_path, 'w', encoding='utf-8') as f:
-                json.dump(records, f, ensure_ascii=False, indent=2)
-            print(f"   ✅ {category}: {len(records)} записей → {output_path.name}")
+        # Сохраняем каждую категорию с разбивкой на чанки
+        for category, records in sorted(by_category.items()):
+            total_records = len(records)
+            
+            if total_records <= chunk_size:
+                # Если записей мало, сохраняем в один файл
+                output_path = self.output_dir / f'{category}.json'
+                with open(output_path, 'w', encoding='utf-8') as f:
+                    json.dump(records, f, ensure_ascii=False, indent=2)
+                print(f"   ✅ {category}.json: {total_records} записей")
+            else:
+                # Разбиваем на чанки
+                num_chunks = (total_records + chunk_size - 1) // chunk_size
+                for i in range(0, total_records, chunk_size):
+                    chunk = records[i:i + chunk_size]
+                    chunk_num = i // chunk_size + 1
+                    output_path = self.output_dir / f'{category}_{chunk_num:02d}.json'
+                    
+                    with open(output_path, 'w', encoding='utf-8') as f:
+                        json.dump(chunk, f, ensure_ascii=False, indent=2)
+                    
+                    print(f"   ✅ {category}_{chunk_num:02d}.json: {len(chunk)} записей")
     
     def print_statistics(self) -> None:
         """Выводит статистику"""
@@ -294,6 +224,7 @@ def main():
     """Основная функция"""
     print("="*60)
     print("🌍 ПАРСЕР ЛОКАЛИЗАЦИИ GENERATION EXILE")
+    print("   Компактный формат для OpenAI API")
     print("="*60)
     
     parser = LocalizationParser()
@@ -301,17 +232,16 @@ def main():
     # Парсим все файлы
     parser.parse_all()
     
-    # Экспортируем единый файл для перевода
-    parser.export_for_translation('localization_data.json')
-    
-    # Экспортируем по категориям
-    parser.export_by_category()
+    # Экспортируем по категориям с разбивкой на чанки
+    parser.export_by_category(chunk_size=150)
     
     # Статистика
     parser.print_statistics()
     
     print("\n✅ Готово! Файлы для перевода находятся в папке 'work/'")
-    print("📝 Начните перевод с файла 'onboarding_translation.json' (обучение)")
+    print("📝 Компактный формат готов для OpenAI API")
+    print("💡 Начните с файла 'onboarding.json' (71 запись)")
+    print("💡 Используйте tools/translate_openai.py для автоперевода")
 
 
 if __name__ == '__main__':

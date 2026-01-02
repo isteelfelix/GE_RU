@@ -25,7 +25,7 @@ class TranslationBuilder:
         }
     
     def load_translation_file(self, filepath: Path) -> None:
-        """Загружает один файл с переводами"""
+        """Загружает один файл с переводами (компактный формат)"""
         print(f"📄 Загрузка: {filepath.name}")
         
         try:
@@ -39,9 +39,10 @@ class TranslationBuilder:
                 file_total += 1
                 
                 guid = record['guid']
-                translation = record.get('translation', '').strip()
                 
-                # Основной перевод
+                # Русский перевод
+                translation = record.get('ru', '').strip()
+                
                 if translation:
                     self.translations[guid] = translation
                     file_translated += 1
@@ -50,8 +51,8 @@ class TranslationBuilder:
                     self.stats['untranslated'] += 1
                 
                 # Гендерные варианты
-                gender_translations = record.get('gender_translations', {})
-                for gender, gender_text in gender_translations.items():
+                ru_genders = record.get('ru_genders', {})
+                for gender, gender_text in ru_genders.items():
                     if isinstance(gender_text, str) and gender_text.strip():
                         full_guid = f"{guid}_{gender}"
                         self.translations[full_guid] = gender_text.strip()
@@ -69,15 +70,19 @@ class TranslationBuilder:
         """Загружает все файлы переводов из work/"""
         print("\n🔍 Поиск файлов переводов...")
         
-        translation_files = list(self.work_dir.glob('*_translation.json'))
+        # Ищем переведенные файлы (translated_*.json) или обычные (*.json)
+        translated_files = list(self.work_dir.glob('translated_*.json'))
+        if not translated_files:
+            # Если нет переведенных, берем обычные
+            translated_files = list(self.work_dir.glob('*.json'))
         
-        if not translation_files:
+        if not translated_files:
             print("⚠️ Файлы переводов не найдены в папке work/")
             return
         
-        print(f"Найдено файлов: {len(translation_files)}\n")
+        print(f"Найдено файлов: {len(translated_files)}\n")
         
-        for filepath in sorted(translation_files):
+        for filepath in sorted(translated_files):
             self.load_translation_file(filepath)
     
     def load_main_file(self) -> None:
