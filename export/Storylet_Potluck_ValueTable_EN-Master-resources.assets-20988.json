@@ -1,0 +1,577 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_Potluck_ValueTable_EN-Master",
+  "locName": "",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "f1dc3724687c410a9dffef1461749999",
+        "_value": "You're at a potluck. The mood is jovial -- everyone in the Taiga is celebrating another step toward controlling the pine beetles."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c6f367d5752487dbb6e6afca809278a",
+        "_value": "<$TTM1:Fullname> is here, talking to one of the insect specialists. <$TTM2:Fullname> is absolutely inhaling a burger. A cluster of people surrounds the beer kegs. You drift in that direction."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c6f367d5752487dbb6e6afca809278a_MM",
+        "_value": "<$TTM1:Fullname> is here, talking to one of the insect specialists. <$TTM2:Fullname> is absolutely inhaling a burger. A cluster of people surrounds the beer kegs. You drift in that direction."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c6f367d5752487dbb6e6afca809278a_FM",
+        "_value": "<$TTM1:Fullname> is here, talking to one of the insect specialists. <$TTM2:Fullname> is absolutely inhaling a burger. A cluster of people surrounds the beer kegs. You drift in that direction."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c6f367d5752487dbb6e6afca809278a_NM",
+        "_value": "<$TTM1:Fullname> is here, talking to one of the insect specialists. <$TTM2:Fullname> is absolutely inhaling a burger. A cluster of people surrounds the beer kegs. You drift in that direction."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c6f367d5752487dbb6e6afca809278a_MF",
+        "_value": "<$TTM1:Fullname> is here, talking to one of the insect specialists. <$TTM2:Fullname> is absolutely inhaling a burger. A cluster of people surrounds the beer kegs. You drift in that direction."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c6f367d5752487dbb6e6afca809278a_FF",
+        "_value": "<$TTM1:Fullname> is here, talking to one of the insect specialists. <$TTM2:Fullname> is absolutely inhaling a burger. A cluster of people surrounds the beer kegs. You drift in that direction."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c6f367d5752487dbb6e6afca809278a_NF",
+        "_value": "<$TTM1:Fullname> is here, talking to one of the insect specialists. <$TTM2:Fullname> is absolutely inhaling a burger. A cluster of people surrounds the beer kegs. You drift in that direction."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c6f367d5752487dbb6e6afca809278a_MN",
+        "_value": "<$TTM1:Fullname> is here, talking to one of the insect specialists. <$TTM2:Fullname> is absolutely inhaling a burger. A cluster of people surrounds the beer kegs. You drift in that direction."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c6f367d5752487dbb6e6afca809278a_FN",
+        "_value": "<$TTM1:Fullname> is here, talking to one of the insect specialists. <$TTM2:Fullname> is absolutely inhaling a burger. A cluster of people surrounds the beer kegs. You drift in that direction."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c6f367d5752487dbb6e6afca809278a_NN",
+        "_value": "<$TTM1:Fullname> is here, talking to one of the insect specialists. <$TTM2:Fullname> is absolutely inhaling a burger. A cluster of people surrounds the beer kegs. You drift in that direction."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ec3fdc42a5bb4fc98dc8aea6e8ece708",
+        "_value": "You don't make it very far. Someone is <i>looking</i> at you. Their pointed gaze pushes itself into your consciousness. What-- oh, no, it's <$NPCGrudger:Nickname> <$NPCGrudger:Lastname>."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ec3fdc42a5bb4fc98dc8aea6e8ece708_M",
+        "_value": "You don't make it very far. Someone is <i>looking</i> at you. Their pointed gaze pushes itself into your consciousness. What-- oh, no, it's <$NPCGrudger:Nickname> <$NPCGrudger:Lastname>."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ec3fdc42a5bb4fc98dc8aea6e8ece708_F",
+        "_value": "You don't make it very far. Someone is <i>looking</i> at you. Their pointed gaze pushes itself into your consciousness. What-- oh, no, it's <$NPCGrudger:Nickname> <$NPCGrudger:Lastname>."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ec3fdc42a5bb4fc98dc8aea6e8ece708_N",
+        "_value": "You don't make it very far. Someone is <i>looking</i> at you. Their pointed gaze pushes itself into your consciousness. What-- oh, no, it's <$NPCGrudger:Nickname> <$NPCGrudger:Lastname>."
+      },
+      {
+        "_displayName": "",
+        "_guid": "81f15461ddd94c9fbae2ddd7cbb283de",
+        "_value": "<$NPCGrudger:PronounSubjectCap> never forgave you for keeping <$NPCGrudger:PronounObject> from smashing those Earth valuables."
+      },
+      {
+        "_displayName": "",
+        "_guid": "81f15461ddd94c9fbae2ddd7cbb283de_M",
+        "_value": "He never forgave you for keeping him from smashing those Earth valuables."
+      },
+      {
+        "_displayName": "",
+        "_guid": "81f15461ddd94c9fbae2ddd7cbb283de_F",
+        "_value": "She never forgave you for keeping her from smashing those Earth valuables."
+      },
+      {
+        "_displayName": "",
+        "_guid": "81f15461ddd94c9fbae2ddd7cbb283de_N",
+        "_value": "They never forgave you for keeping them from smashing those Earth valuables."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b2aa5ca807624292aa87db5283a317a6",
+        "_value": "<$NPCGrudger:PronounSubjectCap> never forgave you for trying to manipulate <$NPCGrudger:PronounObject> to your side, when that horrible corpse doppelganger showed up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b2aa5ca807624292aa87db5283a317a6_M",
+        "_value": "He never forgave you for trying to manipulate him to your side, when that horrible corpse doppelganger showed up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b2aa5ca807624292aa87db5283a317a6_F",
+        "_value": "She never forgave you for trying to manipulate her to your side, when that horrible corpse doppelganger showed up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b2aa5ca807624292aa87db5283a317a6_N",
+        "_value": "They never forgave you for trying to manipulate them to your side, when that horrible corpse doppelganger showed up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f473e74385e4266980f81ad33b21754",
+        "_value": "<$NPCGrudger:PronounSubjectCap> never forgave you for refusing to allow the capybaras to be butchered."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f473e74385e4266980f81ad33b21754_M",
+        "_value": "He never forgave you for refusing to allow the capybaras to be butchered."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f473e74385e4266980f81ad33b21754_F",
+        "_value": "She never forgave you for refusing to allow the capybaras to be butchered."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f473e74385e4266980f81ad33b21754_N",
+        "_value": "They never forgave you for refusing to allow the capybaras to be butchered."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2f9077c65944384b89d841ef561e1aa",
+        "_value": "<$NPCGrudger:PronounSubjectCap> never forgave you for allowing the dead DJ's music to keep playing at night. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2f9077c65944384b89d841ef561e1aa_M",
+        "_value": "He never forgave you for allowing the dead DJ's music to keep playing at night. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2f9077c65944384b89d841ef561e1aa_F",
+        "_value": "She never forgave you for allowing the dead DJ's music to keep playing at night. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2f9077c65944384b89d841ef561e1aa_N",
+        "_value": "They never forgave you for allowing the dead DJ's music to keep playing at night. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "725693d989b44e858d1b8cfae6aa27a0",
+        "_value": "<$NPCGrudger:PronounSubjectCap> never forgave you for leaving <$NPCGrudger:PronounObject> to live in a cabin haunted by that mirror thing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "725693d989b44e858d1b8cfae6aa27a0_M",
+        "_value": "He never forgave you for leaving him to live in a cabin haunted by that mirror thing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "725693d989b44e858d1b8cfae6aa27a0_F",
+        "_value": "She never forgave you for leaving her to live in a cabin haunted by that mirror thing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "725693d989b44e858d1b8cfae6aa27a0_N",
+        "_value": "They never forgave you for leaving them to live in a cabin haunted by that mirror thing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "efd88207846f41d1bd608e6d0bdeb5fb",
+        "_value": "<$NPCGrudger:PronounSubjectCap> never forgave you for refusing to go along with <$NPCGrudger:PronounPossAdj> plan to reboot the ship. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "efd88207846f41d1bd608e6d0bdeb5fb_M",
+        "_value": "He never forgave you for refusing to go along with his plan to reboot the ship. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "efd88207846f41d1bd608e6d0bdeb5fb_F",
+        "_value": "She never forgave you for refusing to go along with her plan to reboot the ship. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "efd88207846f41d1bd608e6d0bdeb5fb_N",
+        "_value": "They never forgave you for refusing to go along with their plan to reboot the ship. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d34233ade304bf784c4daead49f020c",
+        "_value": "<$NPCGrudger:PronounSubjectCap> never forgave you for your handling of the rover incident."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d34233ade304bf784c4daead49f020c_M",
+        "_value": "He never forgave you for your handling of the rover incident."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d34233ade304bf784c4daead49f020c_F",
+        "_value": "She never forgave you for your handling of the rover incident."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d34233ade304bf784c4daead49f020c_N",
+        "_value": "They never forgave you for your handling of the rover incident."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3391749e55de4b0f8e63080c131a6f04",
+        "_value": "<$NPCGrudger:PronounSubjectCap> never forgave you for trying to make <$NPCGrudger:PronounObject> and <$NPCGrudger:PronounPossAdj> friends clean up the mess they made by skateboarding."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3391749e55de4b0f8e63080c131a6f04_M",
+        "_value": "He never forgave you for trying to make him and his friends clean up the mess they made by skateboarding."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3391749e55de4b0f8e63080c131a6f04_F",
+        "_value": "She never forgave you for trying to make her and her friends clean up the mess they made by skateboarding."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3391749e55de4b0f8e63080c131a6f04_N",
+        "_value": "They never forgave you for trying to make them and their friends clean up the mess they made by skateboarding."
+      },
+      {
+        "_displayName": "",
+        "_guid": "386c35036f1344b49731bad668dd3fd2",
+        "_value": "And you're sure that having <$NPCGrudger:PronounPossAdj> habitat tagged so thoroughly didn't help."
+      },
+      {
+        "_displayName": "",
+        "_guid": "386c35036f1344b49731bad668dd3fd2_M",
+        "_value": "And you're sure that having his habitat tagged so thoroughly didn't help."
+      },
+      {
+        "_displayName": "",
+        "_guid": "386c35036f1344b49731bad668dd3fd2_F",
+        "_value": "And you're sure that having her habitat tagged so thoroughly didn't help."
+      },
+      {
+        "_displayName": "",
+        "_guid": "386c35036f1344b49731bad668dd3fd2_N",
+        "_value": "And you're sure that having their habitat tagged so thoroughly didn't help."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1bf5c6a31f2a419fbfafe8deddde9819",
+        "_value": "<$NPCGrudger:PronounSubjectCap> never forgave you for cancelling <$NPCGrudger:PronounPossAdj> play. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1bf5c6a31f2a419fbfafe8deddde9819_M",
+        "_value": "He never forgave you for cancelling his play. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1bf5c6a31f2a419fbfafe8deddde9819_F",
+        "_value": "She never forgave you for cancelling her play. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1bf5c6a31f2a419fbfafe8deddde9819_N",
+        "_value": "They never forgave you for cancelling their play. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dab693cf40cd421c9a8ca1c73ebe812e",
+        "_value": "<$NPCGrudger:PronounSubjectCap> never forgave you for kicking her off your team. As if <$NPCGrudger:PronounSubject> didn't deserve it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dab693cf40cd421c9a8ca1c73ebe812e_M",
+        "_value": "He never forgave you for kicking her off your team. As if he didn't deserve it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dab693cf40cd421c9a8ca1c73ebe812e_F",
+        "_value": "She never forgave you for kicking her off your team. As if she didn't deserve it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dab693cf40cd421c9a8ca1c73ebe812e_N",
+        "_value": "They never forgave you for kicking her off your team. As if they didn't deserve it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f60ebf55784f4acb95ca8def230b8f3a",
+        "_value": "<$NPCGrudger:PronounSubjectCap> never forgave you for refusing to let <$NPCGrudger:PronounObject> join your team. What a diva."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f60ebf55784f4acb95ca8def230b8f3a_M",
+        "_value": "He never forgave you for refusing to let him join your team. What a diva."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f60ebf55784f4acb95ca8def230b8f3a_F",
+        "_value": "She never forgave you for refusing to let her join your team. What a diva."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f60ebf55784f4acb95ca8def230b8f3a_N",
+        "_value": "They never forgave you for refusing to let them join your team. What a diva."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6888d9f37b23470a82bebfb5a2ae016d",
+        "_value": "You don't know if <$NPCGrudger:PronounSubject>'s even bothered to try to see things your way."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6888d9f37b23470a82bebfb5a2ae016d_M",
+        "_value": "You don't know if he's even bothered to try to see things your way."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6888d9f37b23470a82bebfb5a2ae016d_F",
+        "_value": "You don't know if she's even bothered to try to see things your way."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6888d9f37b23470a82bebfb5a2ae016d_N",
+        "_value": "You don't know if they've even bothered to try to see things your way."
+      },
+      {
+        "_displayName": "",
+        "_guid": "daf395a5b45e48a782966aa320db2390",
+        "_value": "<$NPCGrudger:PronounSubjectCap>'s a little way away from the beer kegs, just... standing there. <$NPCGrudger:PronounSubjectCap> doesn't have a beer in <$NPCGrudger:PronounPossAdj> hand. Is <$NPCGrudger:PronounSubject> just here to creep you out? You think about confronting <$NPCGrudger:PronounObject> directly, but you can't imagine any way that could go well. You decide to be above all this."
+      },
+      {
+        "_displayName": "",
+        "_guid": "daf395a5b45e48a782966aa320db2390_M",
+        "_value": "He's a little way away from the beer kegs, just... standing there. He doesn't have a beer in his hand. Is he just here to creep you out? You think about confronting him directly, but you can't imagine any way that could go well. You decide to be above all this."
+      },
+      {
+        "_displayName": "",
+        "_guid": "daf395a5b45e48a782966aa320db2390_F",
+        "_value": "She's a little way away from the beer kegs, just... standing there. She doesn't have a beer in her hand. Is she just here to creep you out? You think about confronting her directly, but you can't imagine any way that could go well. You decide to be above all this."
+      },
+      {
+        "_displayName": "",
+        "_guid": "daf395a5b45e48a782966aa320db2390_N",
+        "_value": "They're a little way away from the beer kegs, just... standing there. They don't have a beer in their hand. Are they just here to creep you out? You think about confronting them directly, but you can't imagine any way that could go well. You decide to be above all this."
+      },
+      {
+        "_displayName": "",
+        "_guid": "658a8d24501145b7991e1b7fa035d64d",
+        "_value": "<$NPCGrudger:PronounPossAdjCap> glance leaves you in favor of the beer kegs. One in particular, you think. Oh no, has <$NPCGrudger:PronounSubject> <i>done</i> something to that keg? Did <$NPCGrudger:PronounSubject> put something in it? Well. So much for being above it all."
+      },
+      {
+        "_displayName": "",
+        "_guid": "658a8d24501145b7991e1b7fa035d64d_M",
+        "_value": "His glance leaves you in favor of the beer kegs. One in particular, you think. Oh no, has he <i>done</i> something to that keg? Did he put something in it? Well. So much for being above it all."
+      },
+      {
+        "_displayName": "",
+        "_guid": "658a8d24501145b7991e1b7fa035d64d_F",
+        "_value": "Her glance leaves you in favor of the beer kegs. One in particular, you think. Oh no, has she <i>done</i> something to that keg? Did she put something in it? Well. So much for being above it all."
+      },
+      {
+        "_displayName": "",
+        "_guid": "658a8d24501145b7991e1b7fa035d64d_N",
+        "_value": "Their glance leaves you in favor of the beer kegs. One in particular, you think. Oh no, has they <i>done</i> something to that keg? Did they put something in it? Well. So much for being above it all."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b873b2704a8e4047bcc9ad873a1c02df",
+        "_value": "You pour a beer from that keg, and over-twist the tap when you're done, jamming it closed. You appear at the side of <$NPCGrudger:Nickname>, with a full mug. You hand it to <$NPCGrudger:PronounObject>, undeterred by <$NPCGrudger:PronounPossAdj> wary step back. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b873b2704a8e4047bcc9ad873a1c02df_M",
+        "_value": "You pour a beer from that keg, and over-twist the tap when you're done, jamming it closed. You appear at the side of <$NPCGrudger:Nickname>, with a full mug. You hand it to him, undeterred by his wary step back. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b873b2704a8e4047bcc9ad873a1c02df_F",
+        "_value": "You pour a beer from that keg, and over-twist the tap when you're done, jamming it closed. You appear at the side of <$NPCGrudger:Nickname>, with a full mug. You hand it to her, undeterred by her wary step back. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b873b2704a8e4047bcc9ad873a1c02df_N",
+        "_value": "You pour a beer from that keg, and over-twist the tap when you're done, jamming it closed. You appear at the side of <$NPCGrudger:Nickname>, with a full mug. You hand it to them, undeterred by their wary step back. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8f7b404863474ea1bff79376fa37b9e5",
+        "_value": "You press the beer into <$NPCGrudger:PronounPossAdj> hand, and tell <$NPCGrudger:PronounObject> that you hope this gesture will make things better between us. It's been eating at you, you say. You want to repair and move ahead."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8f7b404863474ea1bff79376fa37b9e5_M",
+        "_value": "You press the beer into his hand, and tell him that you hope this gesture will make things better between us. It's been eating at you, you say. You want to repair and move ahead."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8f7b404863474ea1bff79376fa37b9e5_F",
+        "_value": "You press the beer into her hand, and tell her that you hope this gesture will make things better between us. It's been eating at you, you say. You want to repair and move ahead."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8f7b404863474ea1bff79376fa37b9e5_N",
+        "_value": "You press the beer into their hand, and tell them that you hope this gesture will make things better between us. It's been eating at you, you say. You want to repair and move ahead."
+      },
+      {
+        "_displayName": "",
+        "_guid": "649a07063fde4ab6b01b95508e67e7f9",
+        "_value": "<$NPCGrudger:Nickname> is forced to take the beer, and, sweating, takes a sip. There you go! you exclaim, smacking <$NPCGrudger:PronounObject> companionably on the arm, forcing more of it into <$NPCGrudger:PronounPossAdj> mouth. You watch as <$NPCGrudger:PronounSubject> swallows convulsively."
+      },
+      {
+        "_displayName": "",
+        "_guid": "649a07063fde4ab6b01b95508e67e7f9_M",
+        "_value": "<$NPCGrudger:Nickname> is forced to take the beer, and, sweating, takes a sip. There you go! you exclaim, smacking him companionably on the arm, forcing more of it into his mouth. You watch as he swallows convulsively."
+      },
+      {
+        "_displayName": "",
+        "_guid": "649a07063fde4ab6b01b95508e67e7f9_F",
+        "_value": "<$NPCGrudger:Nickname> is forced to take the beer, and, sweating, takes a sip. There you go! you exclaim, smacking her companionably on the arm, forcing more of it into her mouth. You watch as she swallows convulsively."
+      },
+      {
+        "_displayName": "",
+        "_guid": "649a07063fde4ab6b01b95508e67e7f9_N",
+        "_value": "<$NPCGrudger:Nickname> is forced to take the beer, and, sweating, takes a sip. There you go! you exclaim, smacking them companionably on the arm, forcing more of it into their mouth. You watch as they swallow convulsively."
+      },
+      {
+        "_displayName": "",
+        "_guid": "03cc8b633a2045319385f97b8fbb3ad7",
+        "_value": "All at once, <$NPCGrudger:PronounPossAdj> skin changes, like a cuttlefish blending in to a new environment. Your hand goes to your mouth. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "03cc8b633a2045319385f97b8fbb3ad7_M",
+        "_value": "All at once, his skin changes, like a cuttlefish blending in to a new environment. Your hand goes to your mouth. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "03cc8b633a2045319385f97b8fbb3ad7_F",
+        "_value": "All at once, her skin changes, like a cuttlefish blending in to a new environment. Your hand goes to your mouth. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "03cc8b633a2045319385f97b8fbb3ad7_N",
+        "_value": "All at once, their skin changes, like a cuttlefish blending in to a new environment. Your hand goes to your mouth. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e75c7a97f7045e4bb389a11edb519e6",
+        "_value": "<$NPCGrudger:Nickname> turns on <$NPCGrudger:PronounPossAdj> heel and leaves, <$NPCGrudger:PronounPossAdj> spine straight, trying not to show <$NPCGrudger:PronounPossAdj> internal state. <$NPCGrudger:PronounSubjectCap> knew what that beer would do."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e75c7a97f7045e4bb389a11edb519e6_M",
+        "_value": "<$NPCGrudger:Nickname> turns on his heel and leaves, his spine straight, trying not to show his internal state. He knew what that beer would do."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e75c7a97f7045e4bb389a11edb519e6_F",
+        "_value": "<$NPCGrudger:Nickname> turns on her heel and leaves, her spine straight, trying not to show her internal state. She knew what that beer would do."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e75c7a97f7045e4bb389a11edb519e6_N",
+        "_value": "<$NPCGrudger:Nickname> turns on their heel and leaves, their spine straight, trying not to show their internal state. They knew what that beer would do."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f5effb9099ac493b9d61d22cf4f562fb",
+        "_value": "You make sure that keg of beer is poured out. A little mat of some lichenlike matter is found inside it, but it comes apart when fished out, decomposing to nothing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4ab3a946a6774209a60d72a24f822c55",
+        "_value": "You look closely at that keg. Is that... where your beer came from? There's no time."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1187c7f6f6ba42cf9335ea50db61f0aa",
+        "_value": "[Guineapig:Guinea pig yourself -- chug it]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3b5bde95dd9e4e96962a9fe0a5310821",
+        "_value": "[Stepaway:Step away -- people can receive their own consequences]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a8bea8c91d4b42679576bfb89600ac0a",
+        "_value": "You neck your whole mug, trying to finish it before anyone else can start. You look up to see people staring at you, in various attitudes of surprise and alarm. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cb1789a8678541c092b9cba3c12362e5",
+        "_value": "Someone holds up a pocket mirror, and you see yourself -- your skin! What's happened to it! It has a strange, almost metallic sheen."
+      },
+      {
+        "_displayName": "",
+        "_guid": "566cca63119b4ade8bb6b8afc1aa0e4f",
+        "_value": "You entreat the crowd to pour out that keg, pointing to your face as a cautionary example. You successfully prevent anyone else from drinking it, but you yourself are changed."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f1413f9b66d34b238f4522bf5dafd081",
+        "_value": "As you leave, shaking your shining head, you see <$NPCGrudger:Nickname> smirking."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f1413f9b66d34b238f4522bf5dafd081_M",
+        "_value": "As you leave, shaking your shining head, you see <$NPCGrudger:Nickname> smirking."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f1413f9b66d34b238f4522bf5dafd081_F",
+        "_value": "As you leave, shaking your shining head, you see <$NPCGrudger:Nickname> smirking."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f1413f9b66d34b238f4522bf5dafd081_N",
+        "_value": "As you leave, shaking your shining head, you see <$NPCGrudger:Nickname> smirking."
+      },
+      {
+        "_displayName": "",
+        "_guid": "94bfbbf7e76d455dae19c52787f50db5",
+        "_value": "You put your beer down on a table and step back to watch what happens next."
+      },
+      {
+        "_displayName": "",
+        "_guid": "34e80d402ce3407c874de772eeee7887",
+        "_value": "In moments, it's obvious that something is wrong with the crowd -- many of them, so many of them, now have metallic skin. You watch the furor as they discover this, see themselves in hand mirrors, cry and shout. You point out the keg, but it's nearly empty. It's too late."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c6d61b7ea1984f729879b5fc6d973b50",
+        "_value": "<$NPCGrudger:Nickname>, unaffected, smiles serenely at all of this."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c6d61b7ea1984f729879b5fc6d973b50_M",
+        "_value": "<$NPCGrudger:Nickname>, unaffected, smiles serenely at all of this."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c6d61b7ea1984f729879b5fc6d973b50_F",
+        "_value": "<$NPCGrudger:Nickname>, unaffected, smiles serenely at all of this."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c6d61b7ea1984f729879b5fc6d973b50_N",
+        "_value": "<$NPCGrudger:Nickname>, unaffected, smiles serenely at all of this."
+      }
+    ]
+  }
+}

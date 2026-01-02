@@ -1,0 +1,42 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_Chapter3_Preview_Outro_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "e90dfea0a9284db3bcb2c228d958d8bc",
+        "_value": "You lie on the bed in your cabin late at night, trying to comprehend what has happened to you. How did you manage to an entire decade?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8d8e7e6b360f42daa949e122fc0017f8",
+        "_value": "As you lie down, these thoughts continue to swell in your head.  Eventually, you grow tired."
+      },
+      {
+        "_displayName": "",
+        "_guid": "49f0ed4521ab406184c08df33af763dd",
+        "_value": "And then you sense a familiar feeling."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f1a0a2af226c41578a1f7f35b335725c",
+        "_value": "You remember it and it remembers you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "40f4effba5754f059cddba5c0a7d1f4c",
+        "_value": "Warmth. "
+      }
+    ]
+  }
+}

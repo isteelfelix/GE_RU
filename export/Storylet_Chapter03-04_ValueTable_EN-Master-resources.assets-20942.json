@@ -1,0 +1,92 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_Chapter03-04_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "8e210c6963b64a0f855656542e22222b",
+        "_value": "You're journeying through the subterranean transit network heading back to the Grasslands. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "52968910584e43dbabd159170bfa8f58",
+        "_value": "The train car you're standing in is bustling with every-day commuters and recreational travelers."
+      },
+      {
+        "_displayName": "",
+        "_guid": "88959bce60d04cfd80ac4f99c3fd06c4",
+        "_value": "You can't help but notice the sound of ambient chatter around you, and you overhear a couple arguing about which biome is better to live in. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "460f78f879664859a486e9f982f1e1eb",
+        "_value": "The woman argues that the Grasslands is far superior for it's lush greenery and rolling hills. The man, who is clearly an extreme sports enthusiast, argues that the white powder spread across the valleys of the Taiga is the perfect density for cross-country skiing.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09843364b692433da58729b6160fd22a",
+        "_value": "<b>You</b> remember when <i>neither</i> biomes were habitable. It feels like mere weeks ago to you…"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1dd1495310ad4e54b13fb627a5c00c13",
+        "_value": "An abrupt jolt interrupts your reminiscing when the train comes to a sudden halt. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b6018234ed9442a9262df6d9f550920",
+        "_value": "Silence fills the air.  Where did everyone go?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f30c6fc2efcf4c34952c061dbd86ac22",
+        "_value": "The train cabin feels… warmer. It's familiar."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4289b6335d1f45b693fe1216a413d226",
+        "_value": "You hear the loud mechanical sounds of a large gateway opening. Metallic noises bounce around the chamber surrounding you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "54a7cb38ef0843b1b99d40d50c990796",
+        "_value": "The train begins moving again.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f017afbb804460d816f38fad7665558",
+        "_value": "An uncomfortable heat washes over you as the cabin emerges into the daylight. You can feel the humidity from inside the train car."
+      },
+      {
+        "_displayName": "",
+        "_guid": "70147707ef8c449399325a97a4b7bd92",
+        "_value": "The train slows to a stop at the elevated station, you estimate that you must be a few hundred feet in the air."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0fd694cfee204b7d92230b6edfc12063",
+        "_value": "The doors open and you step out into the mysterious environment. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "835067c2908e44a9b741688c70d428a3",
+        "_value": "You peek down over the railing to the terrain below you. Fungal growths spread chaotically across the surface of the biome."
+      },
+      {
+        "_displayName": "",
+        "_guid": "baeef50c5e5540e7a3b3ede109fce8b5",
+        "_value": "Why are you so high up? And why are there <b>so many mushrooms</b>?!"
+      }
+    ]
+  }
+}

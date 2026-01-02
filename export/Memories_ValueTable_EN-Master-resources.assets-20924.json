@@ -1,0 +1,2372 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Memories_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "640c7a5677094c4eba73ef539f869f3f",
+        "_value": "You caught <$Rememberer:PronounObject> trying to prank <$NPC1:Fullname> into believing an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "640c7a5677094c4eba73ef539f869f3f_MM",
+        "_value": "You caught him trying to prank <$NPC1:Fullname> into believing an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "640c7a5677094c4eba73ef539f869f3f_FM",
+        "_value": "You caught her trying to prank <$NPC1:Fullname> into believing an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "640c7a5677094c4eba73ef539f869f3f_NM",
+        "_value": "You caught them trying to prank <$NPC1:Fullname> into believing an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "640c7a5677094c4eba73ef539f869f3f_MF",
+        "_value": "You caught him trying to prank <$NPC1:Fullname> into believing an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "640c7a5677094c4eba73ef539f869f3f_FF",
+        "_value": "You caught her trying to prank <$NPC1:Fullname> into believing an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "640c7a5677094c4eba73ef539f869f3f_NF",
+        "_value": "You caught them trying to prank <$NPC1:Fullname> into believing an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "640c7a5677094c4eba73ef539f869f3f_MN",
+        "_value": "You caught him trying to prank <$NPC1:Fullname> into believing an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "640c7a5677094c4eba73ef539f869f3f_FN",
+        "_value": "You caught her trying to prank <$NPC1:Fullname> into believing an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "640c7a5677094c4eba73ef539f869f3f_NN",
+        "_value": "You caught them trying to prank <$NPC1:Fullname> into believing an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c2fa1fbbea614daba7d239265e4b1513",
+        "_value": "Tried to use materials you gave <$Rememberer:PronounObject> to make an alien comms device — but made a mess instead"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c2fa1fbbea614daba7d239265e4b1513_M",
+        "_value": "Tried to use materials you gave him to make an alien comms device — but made a mess instead"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c2fa1fbbea614daba7d239265e4b1513_F",
+        "_value": "Tried to use materials you gave her to make an alien comms device — but made a mess instead"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c2fa1fbbea614daba7d239265e4b1513_N",
+        "_value": "Tried to use materials you gave them to make an alien comms device — but made a mess instead"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d79cd7311773466da5f191ddf741baad",
+        "_value": "Used materials you gave <$Rememberer:PronounObject> to make an alien comms device — which, as soon as an alien comes into range, will work perfectly"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d79cd7311773466da5f191ddf741baad_M",
+        "_value": "Used materials you gave him to make an alien comms device — which, as soon as an alien comes into range, will work perfectly"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d79cd7311773466da5f191ddf741baad_F",
+        "_value": "Used materials you gave her to make an alien comms device — which, as soon as an alien comes into range, will work perfectly"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d79cd7311773466da5f191ddf741baad_N",
+        "_value": "Used materials you gave them to make an alien comms device — which, as soon as an alien comes into range, will work perfectly"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f46d9d878e2944e2ab0edd983de98989",
+        "_value": "You removed <$Rememberer:PronounObject> from your team after <$Rememberer:PronounSubject> tricked <$NPC1:Fullname> into thinking an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f46d9d878e2944e2ab0edd983de98989_MM",
+        "_value": "You removed him from your team after he tricked <$NPC1:Fullname> into thinking an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f46d9d878e2944e2ab0edd983de98989_FM",
+        "_value": "You removed her from your team after she tricked <$NPC1:Fullname> into thinking an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f46d9d878e2944e2ab0edd983de98989_NM",
+        "_value": "You removed them from your team after they tricked <$NPC1:Fullname> into thinking an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f46d9d878e2944e2ab0edd983de98989_MF",
+        "_value": "You removed him from your team after he tricked <$NPC1:Fullname> into thinking an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f46d9d878e2944e2ab0edd983de98989_FF",
+        "_value": "You removed her from your team after she tricked <$NPC1:Fullname> into thinking an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f46d9d878e2944e2ab0edd983de98989_NF",
+        "_value": "You removed them from your team after they tricked <$NPC1:Fullname> into thinking an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f46d9d878e2944e2ab0edd983de98989_MN",
+        "_value": "You removed him from your team after he tricked <$NPC1:Fullname> into thinking an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f46d9d878e2944e2ab0edd983de98989_FN",
+        "_value": "You removed her from your team after she tricked <$NPC1:Fullname> into thinking an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f46d9d878e2944e2ab0edd983de98989_NN",
+        "_value": "You removed them from your team after they tricked <$NPC1:Fullname> into thinking an alien had made contact"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9807dd87c6d5491c807eec27aa880ca6",
+        "_value": "Was excited to see you join in the smashing at the Anger House"
+      },
+      {
+        "_displayName": "",
+        "_guid": "68fe31cf06594af18e90cea9497e836d",
+        "_value": "Experienced you power cycling the ship at <$NPC_Sage:Lastname>’s gathering"
+      },
+      {
+        "_displayName": "",
+        "_guid": "68fe31cf06594af18e90cea9497e836d_M",
+        "_value": "Experienced you power cycling the ship at <$NPC_Sage:Lastname>’s gathering"
+      },
+      {
+        "_displayName": "",
+        "_guid": "68fe31cf06594af18e90cea9497e836d_F",
+        "_value": "Experienced you power cycling the ship at <$NPC_Sage:Lastname>’s gathering"
+      },
+      {
+        "_displayName": "",
+        "_guid": "68fe31cf06594af18e90cea9497e836d_N",
+        "_value": "Experienced you power cycling the ship at <$NPC_Sage:Lastname>’s gathering"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8e260a18abc46cd8407d6a0b95be60b",
+        "_value": "Went on a lovely hike with you on <$Rememberer:PronounPossAdj> birthday, when nobody else showed up to <$Rememberer:PronounPossAdj> party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8e260a18abc46cd8407d6a0b95be60b_M",
+        "_value": "Went on a lovely hike with you on his birthday, when nobody else showed up to his party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8e260a18abc46cd8407d6a0b95be60b_F",
+        "_value": "Went on a lovely hike with you on her birthday, when nobody else showed up to her party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8e260a18abc46cd8407d6a0b95be60b_N",
+        "_value": "Went on a lovely hike with you on their birthday, when nobody else showed up to their party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b535584f99ff44b09d984fdbfa30cec8",
+        "_value": "Uses a hallucinatory visor for stress relief, now that its settings have been reduced"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e025ba05535e43eebc317a2ee74f36a3",
+        "_value": "Fought you fair and square in a secret factory fight club after hours — what a fight!"
+      },
+      {
+        "_displayName": "",
+        "_guid": "932b3b4a8953419dbc4e6d4bb59b1b07",
+        "_value": "You talked <$NPC_Sage:Lastname> out of power cycling the ship"
+      },
+      {
+        "_displayName": "",
+        "_guid": "932b3b4a8953419dbc4e6d4bb59b1b07_M",
+        "_value": "You talked <$NPC_Sage:Lastname> out of power cycling the ship"
+      },
+      {
+        "_displayName": "",
+        "_guid": "932b3b4a8953419dbc4e6d4bb59b1b07_F",
+        "_value": "You talked <$NPC_Sage:Lastname> out of power cycling the ship"
+      },
+      {
+        "_displayName": "",
+        "_guid": "932b3b4a8953419dbc4e6d4bb59b1b07_N",
+        "_value": "You talked <$NPC_Sage:Lastname> out of power cycling the ship"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f4bd569c3e7d4a7f92a09f035695f00c",
+        "_value": "Discovered a body that looked exactly like you, only for it to disappear when no one was looking"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e7134e08bb34887ad0434848dc73069",
+        "_value": "Had your company on <$Rememberer:PronounPossAdj> birthday when nobody else showed up to <$Rememberer:PronounPossAdj> party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e7134e08bb34887ad0434848dc73069_M",
+        "_value": "Had your company on his birthday when nobody else showed up to his party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e7134e08bb34887ad0434848dc73069_F",
+        "_value": "Had your company on her birthday when nobody else showed up to her party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e7134e08bb34887ad0434848dc73069_N",
+        "_value": "Had your company on their birthday when nobody else showed up to their party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9763bc2393364e90ace45dd76c4b61c7",
+        "_value": "Felt vindicated because you put the person suspected of attempting to murder <$Rememberer:PronounPossAdj> partner under house arrest"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9763bc2393364e90ace45dd76c4b61c7_M",
+        "_value": "Felt vindicated because you put the person suspected of attempting to murder his partner under house arrest"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9763bc2393364e90ace45dd76c4b61c7_F",
+        "_value": "Felt vindicated because you put the person suspected of attempting to murder her partner under house arrest"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9763bc2393364e90ace45dd76c4b61c7_N",
+        "_value": "Felt vindicated because you put the person suspected of attempting to murder their partner under house arrest"
+      },
+      {
+        "_displayName": "",
+        "_guid": "838f74b4443e414a8ba085b5e6d5c3fb",
+        "_value": "Was relieved you shut off a DJ’s loud nighttime music, allowing <$Rememberer:PronounObject> to sleep"
+      },
+      {
+        "_displayName": "",
+        "_guid": "838f74b4443e414a8ba085b5e6d5c3fb_M",
+        "_value": "Was relieved you shut off a DJ’s loud nighttime music, allowing him to sleep"
+      },
+      {
+        "_displayName": "",
+        "_guid": "838f74b4443e414a8ba085b5e6d5c3fb_F",
+        "_value": "Was relieved you shut off a DJ’s loud nighttime music, allowing her to sleep"
+      },
+      {
+        "_displayName": "",
+        "_guid": "838f74b4443e414a8ba085b5e6d5c3fb_N",
+        "_value": "Was relieved you shut off a DJ’s loud nighttime music, allowing them to sleep"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4159a6c669eb4012b2344d78bba79e8c",
+        "_value": "Has heard rumors that you punched <$TTM:Fullname> to death during a factory brawl"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4159a6c669eb4012b2344d78bba79e8c_M",
+        "_value": "Has heard rumors that you punched <$TTM:Fullname> to death during a factory brawl"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4159a6c669eb4012b2344d78bba79e8c_F",
+        "_value": "Has heard rumors that you punched <$TTM:Fullname> to death during a factory brawl"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4159a6c669eb4012b2344d78bba79e8c_N",
+        "_value": "Has heard rumors that you punched <$TTM:Fullname> to death during a factory brawl"
+      },
+      {
+        "_displayName": "",
+        "_guid": "96752a1be28e4d6fa2983281d8576ba4",
+        "_value": "Enjoyed a lakeside picnic with you on <$Rememberer:PronounPossAdj> birthday, when nobody else showed up to <$Rememberer:PronounPossAdj> party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "96752a1be28e4d6fa2983281d8576ba4_M",
+        "_value": "Enjoyed a lakeside picnic with you on his birthday, when nobody else showed up to his party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "96752a1be28e4d6fa2983281d8576ba4_F",
+        "_value": "Enjoyed a lakeside picnic with you on her birthday, when nobody else showed up to her party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "96752a1be28e4d6fa2983281d8576ba4_N",
+        "_value": "Enjoyed a lakeside picnic with you on their birthday, when nobody else showed up to their party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a6ffb19eae9b45169b923e159c1695c1",
+        "_value": "You ruled <$Rememberer:PronounObject> innocent of an attempted murder by rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a6ffb19eae9b45169b923e159c1695c1_M",
+        "_value": "You ruled him innocent of an attempted murder by rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a6ffb19eae9b45169b923e159c1695c1_F",
+        "_value": "You ruled her innocent of an attempted murder by rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a6ffb19eae9b45169b923e159c1695c1_N",
+        "_value": "You ruled them innocent of an attempted murder by rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a79b3a84bb746bfb2cc9bf82b95e9a1",
+        "_value": "You angered <$Rememberer:PronounObject> by failing to shut off a DJ’s loud nighttime music"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a79b3a84bb746bfb2cc9bf82b95e9a1_M",
+        "_value": "You angered him by failing to shut off a DJ’s loud nighttime music"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a79b3a84bb746bfb2cc9bf82b95e9a1_F",
+        "_value": "You angered her by failing to shut off a DJ’s loud nighttime music"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a79b3a84bb746bfb2cc9bf82b95e9a1_N",
+        "_value": "You angered them by failing to shut off a DJ’s loud nighttime music"
+      },
+      {
+        "_displayName": "",
+        "_guid": "837eab2911974208be1ec19098bfe8ba",
+        "_value": "Explored a cave with you on <$Rememberer:PronounPossAdj> birthday, when nobody else showed up to <$Rememberer:PronounPossAdj> party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "837eab2911974208be1ec19098bfe8ba_M",
+        "_value": "Explored a cave with you on his birthday, when nobody else showed up to his party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "837eab2911974208be1ec19098bfe8ba_F",
+        "_value": "Explored a cave with you on her birthday, when nobody else showed up to her party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "837eab2911974208be1ec19098bfe8ba_N",
+        "_value": "Explored a cave with you on their birthday, when nobody else showed up to their party"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cd61fe299194431989282f937715f946",
+        "_value": "Promised to keep quiet about your corpse copy, only for it to vanish"
+      },
+      {
+        "_displayName": "",
+        "_guid": "35849485d1894f029c2c7d038278ea93",
+        "_value": "Saw you punch <$TTM:Fullname> so hard <$TTM:PronounSubject> fell down and died"
+      },
+      {
+        "_displayName": "",
+        "_guid": "35849485d1894f029c2c7d038278ea93_M",
+        "_value": "Saw you punch <$TTM:Fullname> so hard he fell down and died"
+      },
+      {
+        "_displayName": "",
+        "_guid": "35849485d1894f029c2c7d038278ea93_F",
+        "_value": "Saw you punch <$TTM:Fullname> so hard she fell down and died"
+      },
+      {
+        "_displayName": "",
+        "_guid": "35849485d1894f029c2c7d038278ea93_N",
+        "_value": "Saw you punch <$TTM:Fullname> so hard they fell down and died"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb3087efc8934e6a8c36eb607ba81b46",
+        "_value": "Quit your team after <$Rememberer:PronounSubject> saw you shove your own corpse onto the train tracks — really, what would <$Rememberer:PronounSubject> have done in your place"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb3087efc8934e6a8c36eb607ba81b46_M",
+        "_value": "Quit your team after he saw you shove your own corpse onto the train tracks — really, what would he have done in your place"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb3087efc8934e6a8c36eb607ba81b46_F",
+        "_value": "Quit your team after she saw you shove your own corpse onto the train tracks — really, what would she have done in your place"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb3087efc8934e6a8c36eb607ba81b46_N",
+        "_value": "Quit your team after they saw you shove your own corpse onto the train tracks — really, what would they have done in your place"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6676cec7e08e46d2b7dec6b8ddcc4ee2",
+        "_value": "Saw you make a fool of yourself in an attempt to end an airlock rave"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cd6e52767fe4fd9928b859908399b58",
+        "_value": "Was part of a mob dispensing ‘justice’ after you determined <$Mechanic:Fullname> tried to kill <$NPC_Coma:Fullname> by rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cd6e52767fe4fd9928b859908399b58_MM",
+        "_value": "Was part of a mob dispensing ‘justice’ after you determined <$Mechanic:Fullname> tried to kill <$NPC_Coma:Fullname> by rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cd6e52767fe4fd9928b859908399b58_FM",
+        "_value": "Was part of a mob dispensing ‘justice’ after you determined <$Mechanic:Fullname> tried to kill <$NPC_Coma:Fullname> by rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cd6e52767fe4fd9928b859908399b58_NM",
+        "_value": "Was part of a mob dispensing ‘justice’ after you determined <$Mechanic:Fullname> tried to kill <$NPC_Coma:Fullname> by rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cd6e52767fe4fd9928b859908399b58_MF",
+        "_value": "Was part of a mob dispensing ‘justice’ after you determined <$Mechanic:Fullname> tried to kill <$NPC_Coma:Fullname> by rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cd6e52767fe4fd9928b859908399b58_FF",
+        "_value": "Was part of a mob dispensing ‘justice’ after you determined <$Mechanic:Fullname> tried to kill <$NPC_Coma:Fullname> by rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cd6e52767fe4fd9928b859908399b58_NF",
+        "_value": "Was part of a mob dispensing ‘justice’ after you determined <$Mechanic:Fullname> tried to kill <$NPC_Coma:Fullname> by rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cd6e52767fe4fd9928b859908399b58_MN",
+        "_value": "Was part of a mob dispensing ‘justice’ after you determined <$Mechanic:Fullname> tried to kill <$NPC_Coma:Fullname> by rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cd6e52767fe4fd9928b859908399b58_FN",
+        "_value": "Was part of a mob dispensing ‘justice’ after you determined <$Mechanic:Fullname> tried to kill <$NPC_Coma:Fullname> by rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cd6e52767fe4fd9928b859908399b58_NN",
+        "_value": "Was part of a mob dispensing ‘justice’ after you determined <$Mechanic:Fullname> tried to kill <$NPC_Coma:Fullname> by rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "74cd813bc259438aacf977ebc5757cd1",
+        "_value": "Was confined to house arrest under suspicion of trying to murder <$NPC_Coma:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "74cd813bc259438aacf977ebc5757cd1_M",
+        "_value": "Was confined to house arrest under suspicion of trying to murder <$NPC_Coma:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "74cd813bc259438aacf977ebc5757cd1_F",
+        "_value": "Was confined to house arrest under suspicion of trying to murder <$NPC_Coma:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "74cd813bc259438aacf977ebc5757cd1_N",
+        "_value": "Was confined to house arrest under suspicion of trying to murder <$NPC_Coma:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "dacd1f4199a64a08b1a31756ae80c639",
+        "_value": "Relegated to mob justice after being accused of the attempted murder of <$NPC_Coma:Fullname> via rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "dacd1f4199a64a08b1a31756ae80c639_M",
+        "_value": "Relegated to mob justice after being accused of the attempted murder of <$NPC_Coma:Fullname> via rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "dacd1f4199a64a08b1a31756ae80c639_F",
+        "_value": "Relegated to mob justice after being accused of the attempted murder of <$NPC_Coma:Fullname> via rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "dacd1f4199a64a08b1a31756ae80c639_N",
+        "_value": "Relegated to mob justice after being accused of the attempted murder of <$NPC_Coma:Fullname> via rover sabotage"
+      },
+      {
+        "_displayName": "",
+        "_guid": "15f51dd8aaa54d2ea88b8b9293efb263",
+        "_value": "Witnessed you refusing to power cycle the ship at <$NPC_Sage:Lastname>’s gathering"
+      },
+      {
+        "_displayName": "",
+        "_guid": "15f51dd8aaa54d2ea88b8b9293efb263_M",
+        "_value": "Witnessed you refusing to power cycle the ship at <$NPC_Sage:Lastname>’s gathering"
+      },
+      {
+        "_displayName": "",
+        "_guid": "15f51dd8aaa54d2ea88b8b9293efb263_F",
+        "_value": "Witnessed you refusing to power cycle the ship at <$NPC_Sage:Lastname>’s gathering"
+      },
+      {
+        "_displayName": "",
+        "_guid": "15f51dd8aaa54d2ea88b8b9293efb263_N",
+        "_value": "Witnessed you refusing to power cycle the ship at <$NPC_Sage:Lastname>’s gathering"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5f23a0d69d5b4b81b4cc050e3dbb243b",
+        "_value": "Believes you power cycled the ship at <$NPC_Sage:Lastname>’s gathering, even though you only turned the lights off"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5f23a0d69d5b4b81b4cc050e3dbb243b_M",
+        "_value": "Believes you power cycled the ship at <$NPC_Sage:Lastname>’s gathering, even though you only turned the lights off"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5f23a0d69d5b4b81b4cc050e3dbb243b_F",
+        "_value": "Believes you power cycled the ship at <$NPC_Sage:Lastname>’s gathering, even though you only turned the lights off"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5f23a0d69d5b4b81b4cc050e3dbb243b_N",
+        "_value": "Believes you power cycled the ship at <$NPC_Sage:Lastname>’s gathering, even though you only turned the lights off"
+      },
+      {
+        "_displayName": "",
+        "_guid": "55e3501c71ea4ed1b38de4f473a5660c",
+        "_value": "Agreed to keep the corpse that looked like you a secret, only for it to disappear when unattended"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f70746a5427e44878131b997b1a7923f",
+        "_value": "Was shocked when you surrendered the person who may have tried to kill <$Rememberer:PronounPossAdj> partner to a mob"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f70746a5427e44878131b997b1a7923f_M",
+        "_value": "Was shocked when you surrendered the person who may have tried to kill his partner to a mob"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f70746a5427e44878131b997b1a7923f_F",
+        "_value": "Was shocked when you surrendered the person who may have tried to kill her partner to a mob"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f70746a5427e44878131b997b1a7923f_N",
+        "_value": "Was shocked when you surrendered the person who may have tried to kill their partner to a mob"
+      },
+      {
+        "_displayName": "",
+        "_guid": "dd0dbd542236426b941574ec6206bde9",
+        "_value": "Saw you persuade everyone to end the airlock rave, and even kept some of your dignity"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f285fac8041c40a89388005115c694ca",
+        "_value": "Cheered at the secret factory brawl between you and <$TTM:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f285fac8041c40a89388005115c694ca_M",
+        "_value": "Cheered at the secret factory brawl between you and <$TTM:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f285fac8041c40a89388005115c694ca_F",
+        "_value": "Cheered at the secret factory brawl between you and <$TTM:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f285fac8041c40a89388005115c694ca_N",
+        "_value": "Cheered at the secret factory brawl between you and <$TTM:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5d27cacaa60945c2b58883bbc6da6a34",
+        "_value": "Talked with you about <$Rememberer:PronounPossAdj> problems instead of using the hallucinatory visor, which wasn’t safe to use"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5d27cacaa60945c2b58883bbc6da6a34_M",
+        "_value": "Talked with you about his problems instead of using the hallucinatory visor, which wasn’t safe to use"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5d27cacaa60945c2b58883bbc6da6a34_F",
+        "_value": "Talked with you about her problems instead of using the hallucinatory visor, which wasn’t safe to use"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5d27cacaa60945c2b58883bbc6da6a34_N",
+        "_value": "Talked with you about their problems instead of using the hallucinatory visor, which wasn’t safe to use"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7daf629126f24151a66acb285dc2830a",
+        "_value": "Saw you dance about as well as a dying fish at the airlock rave"
+      },
+      {
+        "_displayName": "",
+        "_guid": "829ee9bec4bc4803acdff48f32d773ac",
+        "_value": "Saw you dance like a superstar at the airlock rave"
+      },
+      {
+        "_displayName": "",
+        "_guid": "366d7cc99dc7497b9c6ec19f5d50a99e",
+        "_value": "Upset with you for putting a stop to the team’s Anger House, the one-stop shop for smashing"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2bd1b0b757a0404b98eb575e5683b218",
+        "_value": "Was happy you took the decision about the capybaras in the water tanks out of <$Rememberer:PronounPossAdj> hands"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2bd1b0b757a0404b98eb575e5683b218_M",
+        "_value": "Was happy you took the decision about the capybaras in the water tanks out of his hands"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2bd1b0b757a0404b98eb575e5683b218_F",
+        "_value": "Was happy you took the decision about the capybaras in the water tanks out of her hands"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2bd1b0b757a0404b98eb575e5683b218_N",
+        "_value": "Was happy you took the decision about the capybaras in the water tanks out of their hands"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6f74788e4c514f3291b0ecc8d1db9a54",
+        "_value": "You tried and failed to fool <$NPC_Sage:Lastname> and the audience into thinking you power cycled the ship, when you only turned the lights off"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6f74788e4c514f3291b0ecc8d1db9a54_M",
+        "_value": "You tried and failed to fool <$NPC_Sage:Lastname> and the audience into thinking you power cycled the ship, when you only turned the lights off"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6f74788e4c514f3291b0ecc8d1db9a54_F",
+        "_value": "You tried and failed to fool <$NPC_Sage:Lastname> and the audience into thinking you power cycled the ship, when you only turned the lights off"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6f74788e4c514f3291b0ecc8d1db9a54_N",
+        "_value": "You tried and failed to fool <$NPC_Sage:Lastname> and the audience into thinking you power cycled the ship, when you only turned the lights off"
+      },
+      {
+        "_displayName": "",
+        "_guid": "13d9676785e143668fd81228ac3218d1",
+        "_value": "Saw a humanoid shadow figure crouching in the corner of <$Rememberer:PronounPossAdj> room one night"
+      },
+      {
+        "_displayName": "",
+        "_guid": "13d9676785e143668fd81228ac3218d1_M",
+        "_value": "Saw a humanoid shadow figure crouching in the corner of his room one night"
+      },
+      {
+        "_displayName": "",
+        "_guid": "13d9676785e143668fd81228ac3218d1_F",
+        "_value": "Saw a humanoid shadow figure crouching in the corner of her room one night"
+      },
+      {
+        "_displayName": "",
+        "_guid": "13d9676785e143668fd81228ac3218d1_N",
+        "_value": "Saw a humanoid shadow figure crouching in the corner of their room one night"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8834054b8c5a4d5d829f3457e6d69a9d",
+        "_value": "Saw a goatlike creature with fangs leaving the livestock pens one evening"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2fb07d5a64d04cde9695b3d668da2ce0",
+        "_value": "Saw an unidentifiable, large, hairy bipedal ape at a distance in the temperate biome"
+      },
+      {
+        "_displayName": "",
+        "_guid": "77ced319905b4728933aa0911db9e017",
+        "_value": "Cultivated a somewhat humanoid giant tuber, whose offshoots are being used to feed many"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1fd756b0c8724564965e585f8d5b9245",
+        "_value": "<$NPC:Fullname> destroyed the high-yield edible humanoid plant <$Rememberer:PronounSubject> had cultivated for months"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1fd756b0c8724564965e585f8d5b9245_MM",
+        "_value": "<$NPC:Fullname> destroyed the high-yield edible humanoid plant he had cultivated for months"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1fd756b0c8724564965e585f8d5b9245_FM",
+        "_value": "<$NPC:Fullname> destroyed the high-yield edible humanoid plant he had cultivated for months"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1fd756b0c8724564965e585f8d5b9245_NM",
+        "_value": "<$NPC:Fullname> destroyed the high-yield edible humanoid plant he had cultivated for months"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1fd756b0c8724564965e585f8d5b9245_MF",
+        "_value": "<$NPC:Fullname> destroyed the high-yield edible humanoid plant she had cultivated for months"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1fd756b0c8724564965e585f8d5b9245_FF",
+        "_value": "<$NPC:Fullname> destroyed the high-yield edible humanoid plant she had cultivated for months"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1fd756b0c8724564965e585f8d5b9245_NF",
+        "_value": "<$NPC:Fullname> destroyed the high-yield edible humanoid plant she had cultivated for months"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1fd756b0c8724564965e585f8d5b9245_MN",
+        "_value": "<$NPC:Fullname> destroyed the high-yield edible humanoid plant they had cultivated for months"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1fd756b0c8724564965e585f8d5b9245_FN",
+        "_value": "<$NPC:Fullname> destroyed the high-yield edible humanoid plant they had cultivated for months"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1fd756b0c8724564965e585f8d5b9245_NN",
+        "_value": "<$NPC:Fullname> destroyed the high-yield edible humanoid plant they had cultivated for months"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb4355006a0d4067a6e99c5af774a47e",
+        "_value": "Found your directive to isolate and monitor the humanoid tuber to be insultingly off the mark"
+      },
+      {
+        "_displayName": "",
+        "_guid": "85437898ef774a3497c21fa2307903c6",
+        "_value": "Destroyed a distressing human-like tuber before anyone could eat more of it"
+      },
+      {
+        "_displayName": "",
+        "_guid": "892cfe3a0d0243b68d21f2fba49a3c52",
+        "_value": "Disgusted and horrified by the source of the delicious tubers that are feeding many — and you didn’t let them stop it"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bcfcb656ad674716b0966da82afa6fe0",
+        "_value": "Always always always helps"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7a552e2dac1a4851b2d8333f3c9d7d4b",
+        "_value": "Was infuriated you rejected <$Rememberer:PronounPossAdj> audition to join your team"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7a552e2dac1a4851b2d8333f3c9d7d4b_M",
+        "_value": "Was infuriated you rejected his audition to join your team"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7a552e2dac1a4851b2d8333f3c9d7d4b_F",
+        "_value": "Was infuriated you rejected her audition to join your team"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7a552e2dac1a4851b2d8333f3c9d7d4b_N",
+        "_value": "Was infuriated you rejected their audition to join your team"
+      },
+      {
+        "_displayName": "",
+        "_guid": "864f5b2941f8456b99465183148d87af",
+        "_value": "Was delighted you accepted <$Rememberer:PronounPossAdj> audition to join your team"
+      },
+      {
+        "_displayName": "",
+        "_guid": "864f5b2941f8456b99465183148d87af_M",
+        "_value": "Was delighted you accepted his audition to join your team"
+      },
+      {
+        "_displayName": "",
+        "_guid": "864f5b2941f8456b99465183148d87af_F",
+        "_value": "Was delighted you accepted her audition to join your team"
+      },
+      {
+        "_displayName": "",
+        "_guid": "864f5b2941f8456b99465183148d87af_N",
+        "_value": "Was delighted you accepted their audition to join your team"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e0e5fc4c9b11417e8dbf0a816df9375f",
+        "_value": "Something in the taiga wilderness scared <$Rememberer:PronounObject> so much that <$Rememberer:PronounPossAdj> hair turned white "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e0e5fc4c9b11417e8dbf0a816df9375f_M",
+        "_value": "Something in the taiga wilderness scared him so much that his hair turned white "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e0e5fc4c9b11417e8dbf0a816df9375f_F",
+        "_value": "Something in the taiga wilderness scared her so much that her hair turned white "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e0e5fc4c9b11417e8dbf0a816df9375f_N",
+        "_value": "Something in the taiga wilderness scared them so much that their hair turned white "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f978c2868f84387ba04e1b42408dbb0",
+        "_value": "Survived the oneiric summons to eat and become a night-blooming flower"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ed650744bf2d4774be76266d2f6568cf",
+        "_value": "Was deeply unnerved when a shadowy figure appeared in <$Rememberer:PronounPossAdj> room and struggled, but failed, to speak "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ed650744bf2d4774be76266d2f6568cf_M",
+        "_value": "Was deeply unnerved when a shadowy figure appeared in his room and struggled, but failed, to speak "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ed650744bf2d4774be76266d2f6568cf_F",
+        "_value": "Was deeply unnerved when a shadowy figure appeared in her room and struggled, but failed, to speak "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ed650744bf2d4774be76266d2f6568cf_N",
+        "_value": "Was deeply unnerved when a shadowy figure appeared in their room and struggled, but failed, to speak "
+      },
+      {
+        "_displayName": "",
+        "_guid": "23be193d615f4753be369e48d07920a6",
+        "_value": "Helped develop a cure for the screaming-coma disease"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2133b8bdf6eb4256833d728259e50643",
+        "_value": "Was in a place for a while, or maybe just was the place"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d379bd9d0e2e49c28705ca9cd58d6826",
+        "_value": "Helped establish quarantine during the spread of the screaming coma disease"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab0ae2543cc74bc9b87419a8bcef2d33",
+        "_value": "Divided <$Rememberer:PronounPossAdj> cells one by one to become this"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab0ae2543cc74bc9b87419a8bcef2d33_M",
+        "_value": "Divided his cells one by one to become this"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab0ae2543cc74bc9b87419a8bcef2d33_F",
+        "_value": "Divided her cells one by one to become this"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab0ae2543cc74bc9b87419a8bcef2d33_N",
+        "_value": "Divided their cells one by one to become this"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7a30c2dc7bd04c5f968ea48d6701aea1",
+        "_value": "Inhabited a place of nothing but screaming void, in which one could only scream back"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7d1893d304c444088682320a51e783f",
+        "_value": "Didn’t want to keep the doppelganger corpse a secret, but too bad — it vanished"
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbfcdca5aa384c40993d0f3caf6cd288",
+        "_value": "Agreed, under duress, to keep quiet about your corpse copy, only for it to vanish"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3cdd57becd69411a993f10772db937fa",
+        "_value": "You left <$Rememberer:PronounObject> alone with <$Rememberer:PronounPossAdj> cake on <$Rememberer:PronounPossAdj> birthday "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3cdd57becd69411a993f10772db937fa_M",
+        "_value": "You left him alone with his cake on his birthday "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3cdd57becd69411a993f10772db937fa_F",
+        "_value": "You left her alone with her cake on her birthday "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3cdd57becd69411a993f10772db937fa_N",
+        "_value": "You left them alone with their cake on their birthday "
+      },
+      {
+        "_displayName": "",
+        "_guid": "33a09a6b45474d8584bb4f421dbfa426",
+        "_value": "Was seriously injured in a fight after you allowed <$Rememberer:PronounPossAdj> brawling club to continue"
+      },
+      {
+        "_displayName": "",
+        "_guid": "33a09a6b45474d8584bb4f421dbfa426_M",
+        "_value": "Was seriously injured in a fight after you allowed his brawling club to continue"
+      },
+      {
+        "_displayName": "",
+        "_guid": "33a09a6b45474d8584bb4f421dbfa426_F",
+        "_value": "Was seriously injured in a fight after you allowed her brawling club to continue"
+      },
+      {
+        "_displayName": "",
+        "_guid": "33a09a6b45474d8584bb4f421dbfa426_N",
+        "_value": "Was seriously injured in a fight after you allowed their brawling club to continue"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ef0b1c5761e64df1a648569969b604a3",
+        "_value": "Was part of an after-hours bareknuckle fight club that you disbanded"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1aaa73a068c54e29bdbc40f8abd8c611",
+        "_value": "Watched <$TTM:Fullname> get their lights punched out after you let people keep brawling in the factory after hours"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1aaa73a068c54e29bdbc40f8abd8c611_M",
+        "_value": "Watched <$TTM:Fullname> get their lights punched out after you let people keep brawling in the factory after hours"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1aaa73a068c54e29bdbc40f8abd8c611_F",
+        "_value": "Watched <$TTM:Fullname> get their lights punched out after you let people keep brawling in the factory after hours"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1aaa73a068c54e29bdbc40f8abd8c611_N",
+        "_value": "Watched <$TTM:Fullname> get their lights punched out after you let people keep brawling in the factory after hours"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ae53518b06b435e814f126c30eed5db",
+        "_value": "Helped keep the coma-screamers quiet via liberal application of opiates"
+      },
+      {
+        "_displayName": "",
+        "_guid": "612651ef0c0b473a8403d6774fa949ff",
+        "_value": "Watched you have a terrific, destructive time using the hallucinatory visor"
+      },
+      {
+        "_displayName": "",
+        "_guid": "79b6d79c27b54b9da3044139d69ac21c",
+        "_value": "You let the person who tried to kill <$Rememberer:PronounPossAdj> partner by sabotaging a rover go free"
+      },
+      {
+        "_displayName": "",
+        "_guid": "79b6d79c27b54b9da3044139d69ac21c_M",
+        "_value": "You let the person who tried to kill his partner by sabotaging a rover go free"
+      },
+      {
+        "_displayName": "",
+        "_guid": "79b6d79c27b54b9da3044139d69ac21c_F",
+        "_value": "You let the person who tried to kill her partner by sabotaging a rover go free"
+      },
+      {
+        "_displayName": "",
+        "_guid": "79b6d79c27b54b9da3044139d69ac21c_N",
+        "_value": "You let the person who tried to kill their partner by sabotaging a rover go free"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5d37e683dbf14bbf8be035bea216e690",
+        "_value": "Built a definitely perfectly functional alien comms device, and a relationship, with <$NPC1:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5d37e683dbf14bbf8be035bea216e690_M",
+        "_value": "Built a definitely perfectly functional alien comms device, and a relationship, with <$NPC1:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5d37e683dbf14bbf8be035bea216e690_F",
+        "_value": "Built a definitely perfectly functional alien comms device, and a relationship, with <$NPC1:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5d37e683dbf14bbf8be035bea216e690_N",
+        "_value": "Built a definitely perfectly functional alien comms device, and a relationship, with <$NPC1:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3377f2a87f174d17ba13682f032f52fd",
+        "_value": "Wasted some resources trying to make an aliens comms device with <$NPC1:Fullname>, but they ended up falling in love"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3377f2a87f174d17ba13682f032f52fd_M",
+        "_value": "Wasted some resources trying to make an aliens comms device with <$NPC1:Fullname>, but they ended up falling in love"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3377f2a87f174d17ba13682f032f52fd_F",
+        "_value": "Wasted some resources trying to make an aliens comms device with <$NPC1:Fullname>, but they ended up falling in love"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3377f2a87f174d17ba13682f032f52fd_N",
+        "_value": "Wasted some resources trying to make an aliens comms device with <$NPC1:Fullname>, but they ended up falling in love"
+      },
+      {
+        "_displayName": "",
+        "_guid": "45d42ecdf2256ff459ab5b5e2771b988",
+        "_value": "Saw you earn <$NPC_Sage:Lastname>’s contempt by failing to talk <$NPC_Sage:PronounObject> out of power cycling the ship"
+      },
+      {
+        "_displayName": "",
+        "_guid": "45d42ecdf2256ff459ab5b5e2771b988_M",
+        "_value": "Saw you earn <$NPC_Sage:Lastname>’s contempt by failing to talk him out of power cycling the ship"
+      },
+      {
+        "_displayName": "",
+        "_guid": "45d42ecdf2256ff459ab5b5e2771b988_F",
+        "_value": "Saw you earn <$NPC_Sage:Lastname>’s contempt by failing to talk her out of power cycling the ship"
+      },
+      {
+        "_displayName": "",
+        "_guid": "45d42ecdf2256ff459ab5b5e2771b988_N",
+        "_value": "Saw you earn <$NPC_Sage:Lastname>’s contempt by failing to talk them out of power cycling the ship"
+      },
+      {
+        "_displayName": "",
+        "_guid": "008858d8c5a645fc91d7c5e73a4ddddf",
+        "_value": "The proud creator of a popular audio drama about aliens and their surprisingly human foibles"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1e94a5772a2d1944199cba45c9119cdb",
+        "_value": "Saw a large, long-necked creature in a lake, once, from afar"
+      },
+      {
+        "_displayName": "",
+        "_guid": "29b006a8b49047248b24e9966e52f0f3",
+        "_value": "You weren’t interested in <$Rememberer:PronounPossAdj> suggestion to eat capybaras, which incensed <$Rememberer:PronounObject>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "29b006a8b49047248b24e9966e52f0f3_M",
+        "_value": "You weren’t interested in his suggestion to eat capybaras, which incensed him"
+      },
+      {
+        "_displayName": "",
+        "_guid": "29b006a8b49047248b24e9966e52f0f3_F",
+        "_value": "You weren’t interested in her suggestion to eat capybaras, which incensed her"
+      },
+      {
+        "_displayName": "",
+        "_guid": "29b006a8b49047248b24e9966e52f0f3_N",
+        "_value": "You weren’t interested in their suggestion to eat capybaras, which incensed them"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c714273a6f19ad54cbefa56eb631fe13",
+        "_value": "A longtime listener of <$AlienRadio:Nickname>'s ongoing alien radio drama"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c714273a6f19ad54cbefa56eb631fe13_M",
+        "_value": "A longtime listener of <$AlienRadio:Nickname>'s ongoing alien radio drama"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c714273a6f19ad54cbefa56eb631fe13_F",
+        "_value": "A longtime listener of <$AlienRadio:Nickname>'s ongoing alien radio drama"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c714273a6f19ad54cbefa56eb631fe13_N",
+        "_value": "A longtime listener of <$AlienRadio:Nickname>'s ongoing alien radio drama"
+      },
+      {
+        "_displayName": "",
+        "_guid": "82aefe0934dab5247bad7dbfb25a9a08",
+        "_value": "<$Rememberer:PronounSubjectCap> seems inseparable from the skeleton finger -- where did it come from?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "82aefe0934dab5247bad7dbfb25a9a08_M",
+        "_value": "He seems inseparable from the skeleton finger -- where did it come from?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "82aefe0934dab5247bad7dbfb25a9a08_F",
+        "_value": "She seems inseparable from the skeleton finger -- where did it come from?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "82aefe0934dab5247bad7dbfb25a9a08_N",
+        "_value": "They seem inseparable from the skeleton finger -- where did it come from?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bec63fe32df270f45b2111f764af987f",
+        "_value": "Solved the brownout problem by offloading habitat lighting to <$Rememberer:PronounPossAdj> bioluminescent lanterns"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bec63fe32df270f45b2111f764af987f_M",
+        "_value": "Solved the brownout problem by offloading habitat lighting to his bioluminescent lanterns"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bec63fe32df270f45b2111f764af987f_F",
+        "_value": "Solved the brownout problem by offloading habitat lighting to her bioluminescent lanterns"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bec63fe32df270f45b2111f764af987f_N",
+        "_value": "Solved the brownout problem by offloading habitat lighting to their bioluminescent lanterns"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c7c7e3abd1f5e6e47bbac7876972984d",
+        "_value": "Helped cull a mass of food crickets that were disturbing nearby habitats with their chirps"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0629e4c79327b8b44a4f1efa04419740",
+        "_value": "You refused to play along with <$Rememberer:PronounPossAdj> scheme to reboot the ship, earning <$Rememberer:PronounPossAdj> animosity"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0629e4c79327b8b44a4f1efa04419740_M",
+        "_value": "You refused to play along with his scheme to reboot the ship, earning his animosity"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0629e4c79327b8b44a4f1efa04419740_F",
+        "_value": "You refused to play along with her scheme to reboot the ship, earning her animosity"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0629e4c79327b8b44a4f1efa04419740_N",
+        "_value": "You refused to play along with their scheme to reboot the ship, earning their animosity"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f47fc33f1281b2849963ddff1c1bc90a",
+        "_value": "Helped tag <$NPCGrudge:Fullname>’s habitat building in retaliation for <$NPCGrudge:PronounObject> doing it to you first"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f47fc33f1281b2849963ddff1c1bc90a_M",
+        "_value": "Helped tag <$NPCGrudge:Fullname>’s habitat building in retaliation for him doing it to you first"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f47fc33f1281b2849963ddff1c1bc90a_F",
+        "_value": "Helped tag <$NPCGrudge:Fullname>’s habitat building in retaliation for her doing it to you first"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f47fc33f1281b2849963ddff1c1bc90a_N",
+        "_value": "Helped tag <$NPCGrudge:Fullname>’s habitat building in retaliation for them doing it to you first"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b00375bbb2d7c094594cf3dfe3195d6f",
+        "_value": "Did not help clean <$NPCGrudge:Fullname>’s graffiti off of your habitat, and in fact skated destructively in it"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b00375bbb2d7c094594cf3dfe3195d6f_M",
+        "_value": "Did not help clean <$NPCGrudge:Fullname>’s graffiti off of your habitat, and in fact skated destructively in it"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b00375bbb2d7c094594cf3dfe3195d6f_F",
+        "_value": "Did not help clean <$NPCGrudge:Fullname>’s graffiti off of your habitat, and in fact skated destructively in it"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b00375bbb2d7c094594cf3dfe3195d6f_N",
+        "_value": "Did not help clean <$NPCGrudge:Fullname>’s graffiti off of your habitat, and in fact skated destructively in it"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c796e802da434bf398ac513485de4c95",
+        "_value": "Helped clean <$NPCGrudge:Fullname>’s graffiti off of your habitat in exchange for a really good meal"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c796e802da434bf398ac513485de4c95_M",
+        "_value": "Helped clean <$NPCGrudge:Fullname>’s graffiti off of your habitat in exchange for a really good meal"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c796e802da434bf398ac513485de4c95_F",
+        "_value": "Helped clean <$NPCGrudge:Fullname>’s graffiti off of your habitat in exchange for a really good meal"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c796e802da434bf398ac513485de4c95_N",
+        "_value": "Helped clean <$NPCGrudge:Fullname>’s graffiti off of your habitat in exchange for a really good meal"
+      },
+      {
+        "_displayName": "",
+        "_guid": "795e2e33eb813a54682d40290d8ce6b2",
+        "_value": "Was uninterested in helping clean up the mess <$Rememberer:PronounSubject> made in the waste disposal building"
+      },
+      {
+        "_displayName": "",
+        "_guid": "795e2e33eb813a54682d40290d8ce6b2_M",
+        "_value": "Was uninterested in helping clean up the mess he made in the waste disposal building"
+      },
+      {
+        "_displayName": "",
+        "_guid": "795e2e33eb813a54682d40290d8ce6b2_F",
+        "_value": "Was uninterested in helping clean up the mess she made in the waste disposal building"
+      },
+      {
+        "_displayName": "",
+        "_guid": "795e2e33eb813a54682d40290d8ce6b2_N",
+        "_value": "Was uninterested in helping clean up the mess they made in the waste disposal building"
+      },
+      {
+        "_displayName": "",
+        "_guid": "561ef629673b5c24e9cd0882a70dc18f",
+        "_value": "Was convinced to clean up the mess <$Rememberer:PronounSubject> helped make by skating in a waste disposal building"
+      },
+      {
+        "_displayName": "",
+        "_guid": "561ef629673b5c24e9cd0882a70dc18f_M",
+        "_value": "Was convinced to clean up the mess he helped make by skating in a waste disposal building"
+      },
+      {
+        "_displayName": "",
+        "_guid": "561ef629673b5c24e9cd0882a70dc18f_F",
+        "_value": "Was convinced to clean up the mess she helped make by skating in a waste disposal building"
+      },
+      {
+        "_displayName": "",
+        "_guid": "561ef629673b5c24e9cd0882a70dc18f_N",
+        "_value": "Was convinced to clean up the mess they helped make by skating in a waste disposal building"
+      },
+      {
+        "_displayName": "",
+        "_guid": "02689c99609396546ad502f7885fb333",
+        "_value": "Must live with an unearthly, quivering shadow that haunts <$Rememberer:PronounPoss> mirror"
+      },
+      {
+        "_displayName": "",
+        "_guid": "02689c99609396546ad502f7885fb333_M",
+        "_value": "Must live with an unearthly, quivering shadow that haunts <$Rememberer:PronounPoss> mirror"
+      },
+      {
+        "_displayName": "",
+        "_guid": "02689c99609396546ad502f7885fb333_F",
+        "_value": "Must live with an unearthly, quivering shadow that haunts <$Rememberer:PronounPoss> mirror"
+      },
+      {
+        "_displayName": "",
+        "_guid": "02689c99609396546ad502f7885fb333_N",
+        "_value": "Must live with an unearthly, quivering shadow that haunts <$Rememberer:PronounPoss> mirror"
+      },
+      {
+        "_displayName": "",
+        "_guid": "36a3754c176525944b43c2d441be1954",
+        "_value": "Used to be a popular singer back on Earth, or at least that’s what Buddy says"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5131b42087033e1459493f6352952bd6",
+        "_value": "Insists <$Rememberer:PronounSubject> saw <$Rememberer:PronounPossAdj> dead friend after <$BindingNPC_1:PronounPossAdj> time of death"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5131b42087033e1459493f6352952bd6_MM",
+        "_value": "Insists he saw his dead friend after his time of death"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5131b42087033e1459493f6352952bd6_FM",
+        "_value": "Insists she saw her dead friend after his time of death"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5131b42087033e1459493f6352952bd6_NM",
+        "_value": "Insists they saw their dead friend after his time of death"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5131b42087033e1459493f6352952bd6_MF",
+        "_value": "Insists he saw his dead friend after her time of death"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5131b42087033e1459493f6352952bd6_FF",
+        "_value": "Insists she saw her dead friend after her time of death"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5131b42087033e1459493f6352952bd6_NF",
+        "_value": "Insists they saw their dead friend after her time of death"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5131b42087033e1459493f6352952bd6_MN",
+        "_value": "Insists he saw his dead friend after their time of death"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5131b42087033e1459493f6352952bd6_FN",
+        "_value": "Insists she saw her dead friend after their time of death"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5131b42087033e1459493f6352952bd6_NN",
+        "_value": "Insists they saw their dead friend after their time of death"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4269f091ebcaa7849b55cfb25e79796e",
+        "_value": "Graffitied your habitat building, but you got some teens to graffiti <$Rememberer:PronounObject> right back"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4269f091ebcaa7849b55cfb25e79796e_M",
+        "_value": "Graffitied your habitat building, but you got some teens to graffiti him right back"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4269f091ebcaa7849b55cfb25e79796e_F",
+        "_value": "Graffitied your habitat building, but you got some teens to graffiti her right back"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4269f091ebcaa7849b55cfb25e79796e_N",
+        "_value": "Graffitied your habitat building, but you got some teens to graffiti them right back"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a84176c0fdcbe254bbb80b0fee3f50dc",
+        "_value": "Graffitied your building in retaliation for what you did, and you had to clean it up"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cfe9a624d905c97439998d6fde22fac9",
+        "_value": "Graffitied your building in retaliation for what you did, and drove you to bribe teens to clean it up"
+      },
+      {
+        "_displayName": "",
+        "_guid": "744412e7dda447e498a7137592f0eb5c",
+        "_value": "No longer needs to eat much food, since the sunlight provides"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a73f6aca3f76c6843b3c4e50c44b0078",
+        "_value": "Doesn’t see why the plant growing from <$Rememberer:PronounPossAdj> skull is such a big deal"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a73f6aca3f76c6843b3c4e50c44b0078_M",
+        "_value": "Doesn’t see why the plant growing from his skull is such a big deal"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a73f6aca3f76c6843b3c4e50c44b0078_F",
+        "_value": "Doesn’t see why the plant growing from her skull is such a big deal"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a73f6aca3f76c6843b3c4e50c44b0078_N",
+        "_value": "Doesn’t see why the plant growing from their skull is such a big deal"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9de434549a187544be2660642008395",
+        "_value": "Hazily recalls going on a walk with a shadow holding a bright light"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d057aec05698e3e4ba122479eb7fe32e",
+        "_value": "Supposedly lost a child to the lamp man "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c7a23efb9dbb2d40968101c5cda1599",
+        "_value": "Impersonated you and ordered a crewmember to dismantle and sanitize a rover"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cbccc076e5b37514fb3bd0a36f7e4a9e",
+        "_value": "Was duped into dismantling and sanitizing a rover by someone with a grudge against you"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1402dd088d46be8469de32438b476925",
+        "_value": "Was abandoned in the infirmary chaos while you attended another emergency"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e5a3681faa3a9c34b8f76c2c71201edc",
+        "_value": "Was abandoned in the waste facility chaos while you attended another emergency"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c475a42c3c3a6cd46ab1de59f8ce98b9",
+        "_value": "You made <$Rememberer:PronounObject> drink <$Rememberer:PronounPossAdj> own contaminated beer, and watched <$Rememberer:PronounObject> change color"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c475a42c3c3a6cd46ab1de59f8ce98b9_M",
+        "_value": "You made him drink his own contaminated beer, and watched him change color"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c475a42c3c3a6cd46ab1de59f8ce98b9_F",
+        "_value": "You made her drink her own contaminated beer, and watched her change color"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c475a42c3c3a6cd46ab1de59f8ce98b9_N",
+        "_value": "You made them drink their own contaminated beer, and watched them change color"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb6480b3b17cf904a86504c73cf0d512",
+        "_value": "<$Rememberer:PronounPossAdjCap> skin color changed because of something <$NPCGrudger:Fullname> put in <$Rememberer:PronounPossAdj> beer"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb6480b3b17cf904a86504c73cf0d512_MM",
+        "_value": "His skin color changed because of something <$NPCGrudger:Fullname> put in his beer"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb6480b3b17cf904a86504c73cf0d512_FM",
+        "_value": "Her skin color changed because of something <$NPCGrudger:Fullname> put in her beer"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb6480b3b17cf904a86504c73cf0d512_NM",
+        "_value": "Their skin color changed because of something <$NPCGrudger:Fullname> put in their beer"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb6480b3b17cf904a86504c73cf0d512_MF",
+        "_value": "His skin color changed because of something <$NPCGrudger:Fullname> put in his beer"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb6480b3b17cf904a86504c73cf0d512_FF",
+        "_value": "Her skin color changed because of something <$NPCGrudger:Fullname> put in her beer"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb6480b3b17cf904a86504c73cf0d512_NF",
+        "_value": "Their skin color changed because of something <$NPCGrudger:Fullname> put in their beer"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb6480b3b17cf904a86504c73cf0d512_MN",
+        "_value": "His skin color changed because of something <$NPCGrudger:Fullname> put in his beer"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb6480b3b17cf904a86504c73cf0d512_FN",
+        "_value": "Her skin color changed because of something <$NPCGrudger:Fullname> put in her beer"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb6480b3b17cf904a86504c73cf0d512_NN",
+        "_value": "Their skin color changed because of something <$NPCGrudger:Fullname> put in their beer"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c834acb7aab2ff40a2c0f344579c8e8",
+        "_value": "Turned you this strange color with something in your beer"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2cce2b680a5b4594bc8274456bd91d35",
+        "_value": "Deplored your craven choice to shut down a popular play <$BindingNPC_1:PronounSubject> worked on"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2cce2b680a5b4594bc8274456bd91d35_M",
+        "_value": "Deplored your craven choice to shut down a popular play he worked on"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2cce2b680a5b4594bc8274456bd91d35_F",
+        "_value": "Deplored your craven choice to shut down a popular play she worked on"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2cce2b680a5b4594bc8274456bd91d35_N",
+        "_value": "Deplored your craven choice to shut down a popular play they worked on"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9e5fee50fd594b4a809b5568e8808e76",
+        "_value": "Took your self-centered criticism of a play <$BindingNPC_1:PronounSubject> worked on rather hard"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9e5fee50fd594b4a809b5568e8808e76_M",
+        "_value": "Took your self-centered criticism of a play he worked on rather hard"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9e5fee50fd594b4a809b5568e8808e76_F",
+        "_value": "Took your self-centered criticism of a play she worked on rather hard"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9e5fee50fd594b4a809b5568e8808e76_N",
+        "_value": "Took your self-centered criticism of a play they worked on rather hard"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bcd08df84aae48d4a8c34c02c2c9908e",
+        "_value": "Helped develop a liquid that makes sewage smell delightful"
+      },
+      {
+        "_displayName": "",
+        "_guid": "df308419463037a49b71fa5ac79b2e6b",
+        "_value": "You’re pretty sure that <$Rememberer:PronounSubject> was one of those responsible for tagging an unused building"
+      },
+      {
+        "_displayName": "",
+        "_guid": "df308419463037a49b71fa5ac79b2e6b_M",
+        "_value": "You’re pretty sure that he was one of those responsible for tagging an unused building"
+      },
+      {
+        "_displayName": "",
+        "_guid": "df308419463037a49b71fa5ac79b2e6b_F",
+        "_value": "You’re pretty sure that she was one of those responsible for tagging an unused building"
+      },
+      {
+        "_displayName": "",
+        "_guid": "df308419463037a49b71fa5ac79b2e6b_N",
+        "_value": "You’re pretty sure that they were one of those responsible for tagging an unused building"
+      },
+      {
+        "_displayName": "",
+        "_guid": "45f6b6ef4a92b2a438ff52a8ed677aad",
+        "_value": "Witnessed the terrible transformation of the comatose screamers"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ee394f5352314687bb2090960ead8c74",
+        "_value": "Ended the operation of the Anger House, which was a nuisance to run"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2dca2f81f6cf458b937a62355b53b60b",
+        "_value": "You earned <$Rememberer:PronounPossAdj> contempt by failing to convince <$Rememberer:PronounObject> not to powercycle the ship"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2dca2f81f6cf458b937a62355b53b60b_M",
+        "_value": "You earned his contempt by failing to convince him not to powercycle the ship"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2dca2f81f6cf458b937a62355b53b60b_F",
+        "_value": "You earned her contempt by failing to convince her not to powercycle the ship"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2dca2f81f6cf458b937a62355b53b60b_N",
+        "_value": "You earned their contempt by failing to convince them not to powercycle the ship"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a9a3a9f2aff04d6ca2801c55a320d7d6",
+        "_value": "Complained about the graffitied building so many times that it was cleaned off to shut <$Rememberer:PronounObject> up"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a9a3a9f2aff04d6ca2801c55a320d7d6_M",
+        "_value": "Complained about the graffitied building so many times that it was cleaned off to shut him up"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a9a3a9f2aff04d6ca2801c55a320d7d6_F",
+        "_value": "Complained about the graffitied building so many times that it was cleaned off to shut her up"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a9a3a9f2aff04d6ca2801c55a320d7d6_N",
+        "_value": "Complained about the graffitied building so many times that it was cleaned off to shut them up"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5f9c4595b867493ca577664306700d52",
+        "_value": "Gave you a checkup after your mysterious time jump"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b866af017579460480c631f688ae22e0",
+        "_value": "Was speechless to discover you at <$Rememberer:PronounPossAdj> door after you’d been missing for years"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b866af017579460480c631f688ae22e0_M",
+        "_value": "Was speechless to discover you at his door after you’d been missing for years"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b866af017579460480c631f688ae22e0_F",
+        "_value": "Was speechless to discover you at her door after you’d been missing for years"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b866af017579460480c631f688ae22e0_N",
+        "_value": "Was speechless to discover you at their door after you’d been missing for years"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b357c0006e8e4640bcff353fae3d82ff",
+        "_value": "Says <$Rememberer:PronounPossAdj> quarters were trashed after <$Rememberer:PronounSubject> stopped making altar offerings to the house spirits, on your orders"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b357c0006e8e4640bcff353fae3d82ff_M",
+        "_value": "Says his quarters were trashed after he stopped making altar offerings to the house spirits, on your orders"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b357c0006e8e4640bcff353fae3d82ff_F",
+        "_value": "Says her quarters were trashed after she stopped making altar offerings to the house spirits, on your orders"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b357c0006e8e4640bcff353fae3d82ff_N",
+        "_value": "Says their quarters were trashed after they stopped making altar offerings to the house spirits, on your orders"
+      },
+      {
+        "_displayName": "",
+        "_guid": "831d4b8f42604e3faf154d554585f114",
+        "_value": "Says the ship told <$Rememberer:PronounObject> to set fires, for a greater purpose"
+      },
+      {
+        "_displayName": "",
+        "_guid": "831d4b8f42604e3faf154d554585f114_M",
+        "_value": "Says the ship told him to set fires, for a greater purpose"
+      },
+      {
+        "_displayName": "",
+        "_guid": "831d4b8f42604e3faf154d554585f114_F",
+        "_value": "Says the ship told her to set fires, for a greater purpose"
+      },
+      {
+        "_displayName": "",
+        "_guid": "831d4b8f42604e3faf154d554585f114_N",
+        "_value": "Says the ship told them to set fires, for a greater purpose"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a387c5a1849a494b9baf471aa964dade",
+        "_value": "You left <$Rememberer:PronounObject> with the task of dealing with the heavy skeleton, after it could not be composted"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a387c5a1849a494b9baf471aa964dade_M",
+        "_value": "You left him with the task of dealing with the heavy skeleton, after it could not be composted"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a387c5a1849a494b9baf471aa964dade_F",
+        "_value": "You left her with the task of dealing with the heavy skeleton, after it could not be composted"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a387c5a1849a494b9baf471aa964dade_N",
+        "_value": "You left them with the task of dealing with the heavy skeleton, after it could not be composted"
+      },
+      {
+        "_displayName": "",
+        "_guid": "93203a0028804ee295d0e800c2c4d7fa",
+        "_value": "Was embarrassed when a ‘fire artist’ <$Rememberer:PronounSubject> wished to support burned too much"
+      },
+      {
+        "_displayName": "",
+        "_guid": "93203a0028804ee295d0e800c2c4d7fa_M",
+        "_value": "Was embarrassed when a ‘fire artist’ he wished to support burned too much"
+      },
+      {
+        "_displayName": "",
+        "_guid": "93203a0028804ee295d0e800c2c4d7fa_F",
+        "_value": "Was embarrassed when a ‘fire artist’ she wished to support burned too much"
+      },
+      {
+        "_displayName": "",
+        "_guid": "93203a0028804ee295d0e800c2c4d7fa_N",
+        "_value": "Was embarrassed when a ‘fire artist’ they wished to support burned too much"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c51625feebb1447ba888ab36ad36f08a",
+        "_value": "You watched <$Rememberer:PronounObject> scramble on <$Rememberer:PronounPossAdj> hands and knees, trying to find all the seeds <$Rememberer:PronounSubject> sneezed out"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c51625feebb1447ba888ab36ad36f08a_M",
+        "_value": "You watched him scramble on his hands and knees, trying to find all the seeds he sneezed out"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c51625feebb1447ba888ab36ad36f08a_F",
+        "_value": "You watched her scramble on her hands and knees, trying to find all the seeds she sneezed out"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c51625feebb1447ba888ab36ad36f08a_N",
+        "_value": "You watched them scramble on their hands and knees, trying to find all the seeds they sneezed out"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3639df29bd3e4b808bc2382d29baa791",
+        "_value": "Was angry you pandered to an arsonist claiming artistic license"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5d018364b5614addb82b0560138a551e",
+        "_value": "<$Rememberer:PronounPossAdjCap> advice about the arsonist pretending to be an artist was right"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5d018364b5614addb82b0560138a551e_M",
+        "_value": "His advice about the arsonist pretending to be an artist was right"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5d018364b5614addb82b0560138a551e_F",
+        "_value": "Her advice about the arsonist pretending to be an artist was right"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5d018364b5614addb82b0560138a551e_N",
+        "_value": "Their advice about the arsonist pretending to be an artist was right"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e0a8b52a83242f79b088b4a8790f41b",
+        "_value": "Wanted swift punishment of an arsonist while your inaction led to a support beam fire"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0ff26f0b72cf448790a95418d3dbfd6d",
+        "_value": "After <$Rememberer:PronounSubject> halted altar offerings in the habitats, <$Rememberer:PronounSubject> found a desiccated little corpse — but it vanished"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0ff26f0b72cf448790a95418d3dbfd6d_M",
+        "_value": "After he halted altar offerings in the habitats, he found a desiccated little corpse — but it vanished"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0ff26f0b72cf448790a95418d3dbfd6d_F",
+        "_value": "After she halted altar offerings in the habitats, she found a desiccated little corpse — but it vanished"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0ff26f0b72cf448790a95418d3dbfd6d_N",
+        "_value": "After they halted altar offerings in the habitats, they found a desiccated little corpse — but it vanished"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b43678cf8b544bebbc961f4e0b8724c9",
+        "_value": "Spaced an inexplicable too-heavy skeleton — well, most of it, anyway"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b4a88a873e7b4480bc87a0efb3b25dbb",
+        "_value": "Encouraged supporting an ‘artist’ who ended up causing major support beam damage with arson"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ea9ca642916e4da892aa7ca82a42220a",
+        "_value": "Was disappointed when a fire artist <$Rememberer:PronounSubject> admired turned out to be just an arsonist"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ea9ca642916e4da892aa7ca82a42220a_M",
+        "_value": "Was disappointed when a fire artist he admired turned out to be just an arsonist"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ea9ca642916e4da892aa7ca82a42220a_F",
+        "_value": "Was disappointed when a fire artist she admired turned out to be just an arsonist"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ea9ca642916e4da892aa7ca82a42220a_N",
+        "_value": "Was disappointed when a fire artist they admired turned out to be just an arsonist"
+      },
+      {
+        "_displayName": "",
+        "_guid": "44b9c21514784866aca441eeda051fa2",
+        "_value": "Says <$Rememberer:PronounSubject> enjoyed a symbiotic relationship with household spirits thanks to the offerings <$Rememberer:PronounSubject> made"
+      },
+      {
+        "_displayName": "",
+        "_guid": "44b9c21514784866aca441eeda051fa2_M",
+        "_value": "Says he enjoyed a symbiotic relationship with household spirits thanks to the offerings he made"
+      },
+      {
+        "_displayName": "",
+        "_guid": "44b9c21514784866aca441eeda051fa2_F",
+        "_value": "Says she enjoyed a symbiotic relationship with household spirits thanks to the offerings she made"
+      },
+      {
+        "_displayName": "",
+        "_guid": "44b9c21514784866aca441eeda051fa2_N",
+        "_value": "Says they enjoyed a symbiotic relationship with household spirits thanks to the offerings they made"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fbf22dbcb4804028a0b3c2f7139fe269",
+        "_value": "Was overwhelmed by sudden allergies after you tried to trap an alleged house spirit"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ff321367339a459bb73b152fcedb82c2",
+        "_value": "Buried a strange, heavy skeleton out in the fields at your behest"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e202d52882714aaa978fb58e3e85d131",
+        "_value": "Quickly alerted you to a toxic substance in the cargo bay, enabling your quarantine order just in time"
+      },
+      {
+        "_displayName": "",
+        "_guid": "748fa9e868a643bb93aadfb0ad82e34b",
+        "_value": "Got sick caring for quarantined crew exposed to a toxic substance found in the cargo bay"
+      },
+      {
+        "_displayName": "",
+        "_guid": "41d8b44e4278461690b4c2f408f34422",
+        "_value": "Thought a batch of parasite-riddled food crickets would be harmless, but got sick after eating them all the same"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5872754483b4a2b9380046d72a8d8d7",
+        "_value": "Was baffled you wasted water to sort a batch of food crickets stricken with parasites"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cb1726bfb50e4fababdbdd44aa34a541",
+        "_value": "Told you to ignore a powder found in the cargo bay that turned out to be toxic"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c1566228b48f4da099f26493c5ac028b",
+        "_value": "Had you over for a home BBQ after you approved <$Rememberer:PronounPossAdj> kitchen modifications "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c1566228b48f4da099f26493c5ac028b_M",
+        "_value": "Had you over for a home BBQ after you approved his kitchen modifications "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c1566228b48f4da099f26493c5ac028b_F",
+        "_value": "Had you over for a home BBQ after you approved her kitchen modifications "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c1566228b48f4da099f26493c5ac028b_N",
+        "_value": "Had you over for a home BBQ after you approved their kitchen modifications "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a31310fe71fa4d6cae384fb5ed88b3ee",
+        "_value": "Knew eating parasite-riddled crickets was a bad idea even before you let it happen and crew got sick"
+      },
+      {
+        "_displayName": "",
+        "_guid": "31a09000ee7e461eb3191b0d5f0a3cc5",
+        "_value": "Was irritated you ruined <$Rememberer:PronounPossAdj> home meat-grilling hobby "
+      },
+      {
+        "_displayName": "",
+        "_guid": "31a09000ee7e461eb3191b0d5f0a3cc5_M",
+        "_value": "Was irritated you ruined his home meat-grilling hobby "
+      },
+      {
+        "_displayName": "",
+        "_guid": "31a09000ee7e461eb3191b0d5f0a3cc5_F",
+        "_value": "Was irritated you ruined her home meat-grilling hobby "
+      },
+      {
+        "_displayName": "",
+        "_guid": "31a09000ee7e461eb3191b0d5f0a3cc5_N",
+        "_value": "Was irritated you ruined their home meat-grilling hobby "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4b5ab1212d014328a695e70c912695f6",
+        "_value": "You ignored <$Rememberer:PronounPossAdj> warning about a toxic substance in the cargo bay, leading to widespread illness"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4b5ab1212d014328a695e70c912695f6_M",
+        "_value": "You ignored his warning about a toxic substance in the cargo bay, leading to widespread illness"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4b5ab1212d014328a695e70c912695f6_F",
+        "_value": "You ignored her warning about a toxic substance in the cargo bay, leading to widespread illness"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4b5ab1212d014328a695e70c912695f6_N",
+        "_value": "You ignored their warning about a toxic substance in the cargo bay, leading to widespread illness"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e895ea9b632c401f84eaabddaff24e28",
+        "_value": "Once thanked you with some lavender scented bath salts for letting the lavish baths continue"
+      },
+      {
+        "_displayName": "",
+        "_guid": "31e18c2ffa3a485798b5259e23667149",
+        "_value": "Spammed you with dubious studies after you removed <$Rememberer:PronounPossAdj> nice home bathing modifications"
+      },
+      {
+        "_displayName": "",
+        "_guid": "31e18c2ffa3a485798b5259e23667149_M",
+        "_value": "Spammed you with dubious studies after you removed his nice home bathing modifications"
+      },
+      {
+        "_displayName": "",
+        "_guid": "31e18c2ffa3a485798b5259e23667149_F",
+        "_value": "Spammed you with dubious studies after you removed her nice home bathing modifications"
+      },
+      {
+        "_displayName": "",
+        "_guid": "31e18c2ffa3a485798b5259e23667149_N",
+        "_value": "Spammed you with dubious studies after you removed their nice home bathing modifications"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ba1bec42f7b4f1ca23fe3fda3221a19",
+        "_value": "Resented rationing after you culled a batch of parasite-infected food crickets against <$Rememberer:PronounPossAdj> advice"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ba1bec42f7b4f1ca23fe3fda3221a19_M",
+        "_value": "Resented rationing after you culled a batch of parasite-infected food crickets against his advice"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ba1bec42f7b4f1ca23fe3fda3221a19_F",
+        "_value": "Resented rationing after you culled a batch of parasite-infected food crickets against her advice"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ba1bec42f7b4f1ca23fe3fda3221a19_N",
+        "_value": "Resented rationing after you culled a batch of parasite-infected food crickets against their advice"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a561c96c75f45c29745b4ea72917475",
+        "_value": "Was happy you backed <$Rememberer:PronounPossAdj> idea to sort through a batch of food crickets with parasites"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a561c96c75f45c29745b4ea72917475_M",
+        "_value": "Was happy you backed his idea to sort through a batch of food crickets with parasites"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a561c96c75f45c29745b4ea72917475_F",
+        "_value": "Was happy you backed her idea to sort through a batch of food crickets with parasites"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a561c96c75f45c29745b4ea72917475_N",
+        "_value": "Was happy you backed their idea to sort through a batch of food crickets with parasites"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7da09e0fa8694af6936cac16f77f9c33",
+        "_value": "Was relieved you culled the parasite-infested batch of food crickets"
+      },
+      {
+        "_displayName": "",
+        "_guid": "527304a680a948bfb00b364c12aa3884",
+        "_value": "Was run ragged providing care for poisoned crew after you ignored an unidentified powder found in the cargo bay "
+      },
+      {
+        "_displayName": "",
+        "_guid": "42c558e9f1614820af4081f748145bf8",
+        "_value": "Was the first to realize the flower was calling out to the elderly in their dreams "
+      },
+      {
+        "_displayName": "",
+        "_guid": "42b8915501fa4ac19ab55bed6a4465df",
+        "_value": "Bonded with <$TTM:Firstname> over the hilarious star appeal of a staring capybara"
+      },
+      {
+        "_displayName": "",
+        "_guid": "42b8915501fa4ac19ab55bed6a4465df_M",
+        "_value": "Bonded with <$TTM:Firstname> over the hilarious star appeal of a staring capybara"
+      },
+      {
+        "_displayName": "",
+        "_guid": "42b8915501fa4ac19ab55bed6a4465df_F",
+        "_value": "Bonded with <$TTM:Firstname> over the hilarious star appeal of a staring capybara"
+      },
+      {
+        "_displayName": "",
+        "_guid": "42b8915501fa4ac19ab55bed6a4465df_N",
+        "_value": "Bonded with <$TTM:Firstname> over the hilarious star appeal of a staring capybara"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6bf7a33c7ba34c8e9e55dfad4662aa1c",
+        "_value": "Played a kid genius in the soap opera miniseries <i>Generations</i>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2b4ec62221f44808a904242a151793c6",
+        "_value": "Played a Scales-obsessed fiancé in the soap opera miniseries <i>Generations</i>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "65927d9dd25f461ab31f1705f006628a",
+        "_value": "Endured the terror of paralysis as a shadowy figure crawled into <$Rememberer:PronounPossAdj> bed "
+      },
+      {
+        "_displayName": "",
+        "_guid": "65927d9dd25f461ab31f1705f006628a_M",
+        "_value": "Endured the terror of paralysis as a shadowy figure crawled into his bed "
+      },
+      {
+        "_displayName": "",
+        "_guid": "65927d9dd25f461ab31f1705f006628a_F",
+        "_value": "Endured the terror of paralysis as a shadowy figure crawled into her bed "
+      },
+      {
+        "_displayName": "",
+        "_guid": "65927d9dd25f461ab31f1705f006628a_N",
+        "_value": "Endured the terror of paralysis as a shadowy figure crawled into their bed "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7468940adfb541f0a118f2abe24ee62f",
+        "_value": "Heard a shriek that severed their consciousness at the brainstem for a moment, but finished the job of scaring that <i>thing</i> out of the water tank"
+      },
+      {
+        "_displayName": "",
+        "_guid": "61adec30d84649c9b21ed055d90ade4f",
+        "_value": "Found a note with a lamppost doodle and crucial power grid inefficiency coordinates "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3fd1051f6f24f17b36fcf119f890e32",
+        "_value": "Spent a restless night luring something unseen and viscous from where it clogged a water tank"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fec1c9dc1dd54e07b8f355aa2cca76b3",
+        "_value": "Was struck hard by a heavy object thrown by a shadowy figure "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0827f676f5564f29a9b372e72f0e63c0",
+        "_value": "Played a brooding love interest in the soap opera miniseries <i>Generations</i>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a8107ae8d164cd49099820b42f23ca4",
+        "_value": "Helped preserve some rapid-blooming sprouts of an unknown species growing at a demolition site "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0259b118ebbe4484ae8d7eb669b9640f",
+        "_value": "Insisted a singing pothole exists, but couldn't seem to find it again"
+      },
+      {
+        "_displayName": "",
+        "_guid": "42b674e4b460421d9cd4251f868deebf",
+        "_value": "Was the first to be called by the flower in <$Rememberer:PronounPossAdj> dreams"
+      },
+      {
+        "_displayName": "",
+        "_guid": "42b674e4b460421d9cd4251f868deebf_M",
+        "_value": "Was the first to be called by the flower in his dreams"
+      },
+      {
+        "_displayName": "",
+        "_guid": "42b674e4b460421d9cd4251f868deebf_F",
+        "_value": "Was the first to be called by the flower in her dreams"
+      },
+      {
+        "_displayName": "",
+        "_guid": "42b674e4b460421d9cd4251f868deebf_N",
+        "_value": "Was the first to be called by the flower in their dreams"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c3aec4769a3145368c4d15cccb7273c7",
+        "_value": "May have seen you walk away from the handlike plant that caused a mass panic "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ae2976ec570449fabe81747dcf4de5f",
+        "_value": "Played the ex-sugar baby of a trillionaire in the soap opera miniseries <i>Generations</i>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4f6890fd1d8c4dd9807f23b71658b0b2",
+        "_value": "May have seen you crush the handlike plant that caused a mass panic "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8f08847e04364900a67acbcccf7dc743",
+        "_value": "Felt rejuvenated after eating a bunch of delicious-smelling seeds"
+      },
+      {
+        "_displayName": "",
+        "_guid": "914b001bd73d4412971af46d29b238a7",
+        "_value": "May have seen you pocket the handlike plant that caused a mass panic "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7b0fe8cc35b1470ab33bc9a6d1eb781b",
+        "_value": "When <$Rememberer:PronounSubject> destroyed a mucus-clogged water tank that echoed with the sounds of scrabbling claws, the soil beneath the rubble turned to sterile clay"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7b0fe8cc35b1470ab33bc9a6d1eb781b_M",
+        "_value": "When he destroyed a mucus-clogged water tank that echoed with the sounds of scrabbling claws, the soil beneath the rubble turned to sterile clay"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7b0fe8cc35b1470ab33bc9a6d1eb781b_F",
+        "_value": "When she destroyed a mucus-clogged water tank that echoed with the sounds of scrabbling claws, the soil beneath the rubble turned to sterile clay"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7b0fe8cc35b1470ab33bc9a6d1eb781b_N",
+        "_value": "When they destroyed a mucus-clogged water tank that echoed with the sounds of scrabbling claws, the soil beneath the rubble turned to sterile clay"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e36624e1721a4646a42d1b0c1f2d6db3",
+        "_value": "Witnessed you promise to speed up higher quality habitat construction "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f73dc1daa252465198ae4d51c537c6e1",
+        "_value": "Felt cautiously optimistic about your fair housing rotation plan"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2b88b2227987471eb44d6b928de69efc",
+        "_value": "Kept nicer quarters because you brushed off others' complaints about habitat inequality "
+      },
+      {
+        "_displayName": "",
+        "_guid": "48a49340af0f43dead810315ac8e16b8",
+        "_value": "Kicked the capybaras out of the water tanks they’d been living in; their population never recovered"
+      },
+      {
+        "_displayName": "",
+        "_guid": "30d298f65029425aa55cb8850c385a1a",
+        "_value": "<$Rememberer:PronounSubjectCap> was right by your side during the fearful ascent into the Scales-ravaged temperate biome"
+      },
+      {
+        "_displayName": "",
+        "_guid": "30d298f65029425aa55cb8850c385a1a_M",
+        "_value": "He was right by your side during the fearful ascent into the Scales-ravaged temperate biome"
+      },
+      {
+        "_displayName": "",
+        "_guid": "30d298f65029425aa55cb8850c385a1a_F",
+        "_value": "She was right by your side during the fearful ascent into the Scales-ravaged temperate biome"
+      },
+      {
+        "_displayName": "",
+        "_guid": "30d298f65029425aa55cb8850c385a1a_N",
+        "_value": "They were right by your side during the fearful ascent into the Scales-ravaged temperate biome"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f8ab6e243b648169172526d09bbdd3c",
+        "_value": "Hid with you in the tunnels of the ship while the biome outside roiled with strange forces"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ad49bebc1a05493d9f2a54b150baa65b",
+        "_value": "Recoiled at the idea of Buddy killing capybara pups — but that’s what Buddy is for"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f1f997cb990c4bf7b168945849e1acfc",
+        "_value": "Had to surrender a nice home because of your 'fair' restructuring"
+      },
+      {
+        "_displayName": "",
+        "_guid": "32d12cea0adf40d2ad9f2b62bf498b2a",
+        "_value": "Helped keep you sane in the long months in the tunnels of the ship, while the Scales rampaged above"
+      },
+      {
+        "_displayName": "",
+        "_guid": "19f9da6cca2742dda04bda91f0c8b29a",
+        "_value": "Got access to better quarters after your restructuring"
+      },
+      {
+        "_displayName": "",
+        "_guid": "13b1a4e97c954044856fad0d15e9ebe9",
+        "_value": "Stayed with you while you cowered for months in the undercarriage of the ship"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1165fcceb1b34b51b3ff582635b593ac",
+        "_value": "Followed your instructions to relocate the capybaras, saving them from extinction"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ee484fca7d384aef84b6cf0b31951c59",
+        "_value": "Found your pup-culling solution to the capybara problem unpleasant, as did you"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1f149fe3dce44a43b71c328e5b69a101",
+        "_value": "Felt hope for nicer quarters thanks to your promise to upgrade everyone's living situation "
+      },
+      {
+        "_displayName": "",
+        "_guid": "757f4084b7754f18848d2a2fb905c0de",
+        "_value": "Exasperated at your decision to let the capybaras keep their water tanks — people need that water too"
+      },
+      {
+        "_displayName": "",
+        "_guid": "135fc9f4ef884595aa64098649872e24",
+        "_value": "Saw you brush off concerns and offer no solutions about habitat inequality "
+      },
+      {
+        "_displayName": "",
+        "_guid": "407cfdcfc06248e2875d1ea1d95ef3a9",
+        "_value": "Followed your instructions to move the capybaras from the water tanks, but those instructions resulted in extinction of the species"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ff6fd96443bb4560bec3c0255188c202",
+        "_value": "Witnessed your ill-conceived plan to make everyone regularly rotate quarters"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e41c40768e404d3b8a5791957eccb943",
+        "_value": "<$Rememberer:PronounPossAdjCap> tender heart was wounded by your callous attempt to make eating capybaras sound morally acceptable"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e41c40768e404d3b8a5791957eccb943_M",
+        "_value": "His tender heart was wounded by your callous attempt to make eating capybaras sound morally acceptable"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e41c40768e404d3b8a5791957eccb943_F",
+        "_value": "Her tender heart was wounded by your callous attempt to make eating capybaras sound morally acceptable"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e41c40768e404d3b8a5791957eccb943_N",
+        "_value": "Their tender heart was wounded by your callous attempt to make eating capybaras sound morally acceptable"
+      },
+      {
+        "_displayName": "",
+        "_guid": "337a3402fcfd40b98a4ee690853b57a6",
+        "_value": "Talked you into cooking the capybara population to feed the hungry"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1e74d17ea09b1dd42a7539e4989ebd80",
+        "_value": "Mourned the death of their former colleague <$Dead:FullName>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1e74d17ea09b1dd42a7539e4989ebd80_M",
+        "_value": "Mourned the death of their former colleague <$Dead:FullName>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1e74d17ea09b1dd42a7539e4989ebd80_F",
+        "_value": "Mourned the death of their former colleague <$Dead:FullName>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1e74d17ea09b1dd42a7539e4989ebd80_N",
+        "_value": "Mourned the death of their former colleague <$Dead:FullName>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "33324f2cea698a343803edf6d110708e",
+        "_value": "Died of excessive stress and trauma during duties as your steward."
+      }
+    ]
+  }
+}

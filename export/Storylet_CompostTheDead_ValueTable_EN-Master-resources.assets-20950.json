@@ -1,0 +1,202 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_CompostTheDead_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "baae0722f954436a8257dc074c2cfdfb",
+        "_guid": "baae0722f954436a8257dc074c2cfdfb",
+        "_value": "|In your cabin, Buddy alerts you to a pressing matter: \"There are corpses in the airlock!\" This is unusual and demands your immediate attention.|"
+      },
+      {
+        "_displayName": "d54c3e4e64e8434e9a0c708622e78744",
+        "_guid": "d54c3e4e64e8434e9a0c708622e78744",
+        "_value": "|Before you rush off to the airlock, you have an opportunity to get a little more information from Buddy — \"Although unalive, their bodies will still erupt in the unforgiving coldness of space!\" — or read a report on your computer about an ever-increasing corpse decomposer backlog due to ongoing repairs.|"
+      },
+      {
+        "_displayName": "d5fb889f3cf64ed8af1bc3b7fa6bd5a6",
+        "_guid": "d5fb889f3cf64ed8af1bc3b7fa6bd5a6",
+        "_value": "|You find <$NPC1:Fullname> in the airlock, alongside a bunch of body bags. Exhausted, <$NPC1:PronounSubject> explains that there’s just no more room for bodies on the ship. They’re going to start stinking up the place and causing diseases. Nobody on the ship wants to talk about the corpses, so <$NPC1:PronounSubject> figured <$NPC1:PronounSubject> would take it upon <$NPC1:PronounReflex> to make the decision and jettison the excess.|"
+      },
+      {
+        "_displayName": "d5fb889f3cf64ed8af1bc3b7fa6bd5a6_M",
+        "_guid": "d5fb889f3cf64ed8af1bc3b7fa6bd5a6_M",
+        "_value": "|You find <$NPC1:Fullname> in the airlock, alongside a bunch of body bags. Exhausted, he explains that there’s just no more room for bodies on the ship. They’re going to start stinking up the place and causing diseases. Nobody on the ship wants to talk about the corpses, so he figured he would take it upon himself to make the decision and jettison the excess.|"
+      },
+      {
+        "_displayName": "d5fb889f3cf64ed8af1bc3b7fa6bd5a6_F",
+        "_guid": "d5fb889f3cf64ed8af1bc3b7fa6bd5a6_F",
+        "_value": "|You find <$NPC1:Fullname> in the airlock, alongside a bunch of body bags. Exhausted, she explains that there’s just no more room for bodies on the ship. They’re going to start stinking up the place and causing diseases. Nobody on the ship wants to talk about the corpses, so she figured she would take it upon herself to make the decision and jettison the excess.|"
+      },
+      {
+        "_displayName": "d5fb889f3cf64ed8af1bc3b7fa6bd5a6_N",
+        "_guid": "d5fb889f3cf64ed8af1bc3b7fa6bd5a6_N",
+        "_value": "|You find <$NPC1:Fullname> in the airlock, alongside a bunch of body bags. Exhausted, they explains that there’s just no more room for bodies on the ship. They’re going to start stinking up the place and causing diseases. Nobody on the ship wants to talk about the corpses, so they figured they would take it upon themself to make the decision and jettison the excess.|"
+      },
+      {
+        "_displayName": "c60ba905ff824178822efc45a03c9255",
+        "_guid": "c60ba905ff824178822efc45a03c9255",
+        "_value": "|Buddy tells you that jettisoning the bodies will incur a loss of valuable organic material. <$NPC1:Fullname> counters that disease is a bigger problem. They both look to you for a solution.|"
+      },
+      {
+        "_displayName": "c60ba905ff824178822efc45a03c9255_M",
+        "_guid": "c60ba905ff824178822efc45a03c9255_M",
+        "_value": "|Buddy tells you that jettisoning the bodies will incur a loss of valuable organic material. <$NPC1:Fullname> counters that disease is a bigger problem. They both look to you for a solution.|"
+      },
+      {
+        "_displayName": "c60ba905ff824178822efc45a03c9255_F",
+        "_guid": "c60ba905ff824178822efc45a03c9255_F",
+        "_value": "|Buddy tells you that jettisoning the bodies will incur a loss of valuable organic material. <$NPC1:Fullname> counters that disease is a bigger problem. They both look to you for a solution.|"
+      },
+      {
+        "_displayName": "c60ba905ff824178822efc45a03c9255_N",
+        "_guid": "c60ba905ff824178822efc45a03c9255_N",
+        "_value": "|Buddy tells you that jettisoning the bodies will incur a loss of valuable organic material. <$NPC1:Fullname> counters that disease is a bigger problem. They both look to you for a solution.|"
+      },
+      {
+        "_displayName": "6313d01fac754dae8e31e60ddf88bdce",
+        "_guid": "6313d01fac754dae8e31e60ddf88bdce",
+        "_value": "[Hand: |Have the corpses broken down by hand.|]"
+      },
+      {
+        "_displayName": "554ef210345f4bd9808767ed610e5049",
+        "_guid": "554ef210345f4bd9808767ed610e5049",
+        "_value": "[Jettison: |Jettison the corpses from the airlock.|]"
+      },
+      {
+        "_displayName": "7ff24c2b8c954a5d9c7e377162a63ff3",
+        "_guid": "7ff24c2b8c954a5d9c7e377162a63ff3",
+        "_value": "[Cemetery: |Bury the bodies in a permanent cemetery.|]"
+      },
+      {
+        "_displayName": "e490e4413a1a425abe5dc8491f4be5ad",
+        "_guid": "e490e4413a1a425abe5dc8491f4be5ad",
+        "_value": "[Scales: |Give the corpses to the Scales.|]"
+      },
+      {
+        "_displayName": "acd3e241293c48f0a646b3d77dc98347",
+        "_guid": "acd3e241293c48f0a646b3d77dc98347",
+        "_value": "|You decide that the corpses should be buried in a cemetery, and <$NPC1:Fullname> is in charge of construction. The cemetery takes up a tile and cannot be used for other structures. Crewmembers are happy that they get to properly mourn and visit the gravesites, but <$NPC1:Fullname> dislikes the work.|"
+      },
+      {
+        "_displayName": "acd3e241293c48f0a646b3d77dc98347_M",
+        "_guid": "acd3e241293c48f0a646b3d77dc98347_M",
+        "_value": "|You decide that the corpses should be buried in a cemetery, and <$NPC1:Fullname> is in charge of construction. The cemetery takes up a tile and cannot be used for other structures. Crewmembers are happy that they get to properly mourn and visit the gravesites, but <$NPC1:Fullname> dislikes the work.|"
+      },
+      {
+        "_displayName": "acd3e241293c48f0a646b3d77dc98347_F",
+        "_guid": "acd3e241293c48f0a646b3d77dc98347_F",
+        "_value": "|You decide that the corpses should be buried in a cemetery, and <$NPC1:Fullname> is in charge of construction. The cemetery takes up a tile and cannot be used for other structures. Crewmembers are happy that they get to properly mourn and visit the gravesites, but <$NPC1:Fullname> dislikes the work.|"
+      },
+      {
+        "_displayName": "acd3e241293c48f0a646b3d77dc98347_N",
+        "_guid": "acd3e241293c48f0a646b3d77dc98347_N",
+        "_value": "|You decide that the corpses should be buried in a cemetery, and <$NPC1:Fullname> is in charge of construction. The cemetery takes up a tile and cannot be used for other structures. Crewmembers are happy that they get to properly mourn and visit the gravesites, but <$NPC1:Fullname> dislikes the work.|"
+      },
+      {
+        "_displayName": "f6bf08faea614c00b3efe165b6e9ada6",
+        "_guid": "f6bf08faea614c00b3efe165b6e9ada6",
+        "_value": "|Crewmembers will have to break down the corpses —  i.e. chop them up into decomposable bits. Buddy volunteers <$NPC1:Fullname> to lead this effort, decreasing <$NPC1:PronounPossAdj> opinion of you and increasing <$NPC1:PronounPossAdj> stress. Other crewmembers are also unhappy about being roped into this grisly task.|"
+      },
+      {
+        "_displayName": "f6bf08faea614c00b3efe165b6e9ada6_M",
+        "_guid": "f6bf08faea614c00b3efe165b6e9ada6_M",
+        "_value": "|Crewmembers will have to break down the corpses —  i.e. chop them up into decomposable bits. Buddy volunteers <$NPC1:Fullname> to lead this effort, decreasing his opinion of you and increasing his stress. Other crewmembers are also unhappy about being roped into this grisly task.|"
+      },
+      {
+        "_displayName": "f6bf08faea614c00b3efe165b6e9ada6_F",
+        "_guid": "f6bf08faea614c00b3efe165b6e9ada6_F",
+        "_value": "|Crewmembers will have to break down the corpses —  i.e. chop them up into decomposable bits. Buddy volunteers <$NPC1:Fullname> to lead this effort, decreasing her opinion of you and increasing her stress. Other crewmembers are also unhappy about being roped into this grisly task.|"
+      },
+      {
+        "_displayName": "f6bf08faea614c00b3efe165b6e9ada6_N",
+        "_guid": "f6bf08faea614c00b3efe165b6e9ada6_N",
+        "_value": "|Crewmembers will have to break down the corpses —  i.e. chop them up into decomposable bits. Buddy volunteers <$NPC1:Fullname> to lead this effort, decreasing their opinion of you and increasing their stress. Other crewmembers are also unhappy about being roped into this grisly task.|"
+      },
+      {
+        "_displayName": "201a342003fb4357845d09ea13b41d84",
+        "_guid": "201a342003fb4357845d09ea13b41d84",
+        "_value": "|You agree that the path of least resistance — i.e. the vacuum of space — is the best course of action. <$NPC1:Fullname> receives the go ahead to shoot the corpses out of the airlock. You lose the organic materials, but <$NPC1:Fullname> is pleased.|"
+      },
+      {
+        "_displayName": "201a342003fb4357845d09ea13b41d84_M",
+        "_guid": "201a342003fb4357845d09ea13b41d84_M",
+        "_value": "|You agree that the path of least resistance — i.e. the vacuum of space — is the best course of action. <$NPC1:Fullname> receives the go ahead to shoot the corpses out of the airlock. You lose the organic materials, but <$NPC1:Fullname> is pleased.|"
+      },
+      {
+        "_displayName": "201a342003fb4357845d09ea13b41d84_F",
+        "_guid": "201a342003fb4357845d09ea13b41d84_F",
+        "_value": "|You agree that the path of least resistance — i.e. the vacuum of space — is the best course of action. <$NPC1:Fullname> receives the go ahead to shoot the corpses out of the airlock. You lose the organic materials, but <$NPC1:Fullname> is pleased.|"
+      },
+      {
+        "_displayName": "201a342003fb4357845d09ea13b41d84_N",
+        "_guid": "201a342003fb4357845d09ea13b41d84_N",
+        "_value": "|You agree that the path of least resistance — i.e. the vacuum of space — is the best course of action. <$NPC1:Fullname> receives the go ahead to shoot the corpses out of the airlock. You lose the organic materials, but <$NPC1:Fullname> is pleased.|"
+      },
+      {
+        "_displayName": "4f867e2e5fea4f94b469170e6bc4c9de",
+        "_guid": "4f867e2e5fea4f94b469170e6bc4c9de",
+        "_value": "|A surplus of dead bodies isn’t an opportunity that comes around all too often, and there is science to be done. You tell <$NPC1:Fullname> to haul the bodies out to an area where they may be found by the Scales, which <$NPC1:PronounSubject> isn’t happy about.|"
+      },
+      {
+        "_displayName": "4f867e2e5fea4f94b469170e6bc4c9de_M",
+        "_guid": "4f867e2e5fea4f94b469170e6bc4c9de_M",
+        "_value": "|A surplus of dead bodies isn’t an opportunity that comes around all too often, and there is science to be done. You tell <$NPC1:Fullname> to haul the bodies out to an area where they may be found by the Scales, which he isn’t happy about.|"
+      },
+      {
+        "_displayName": "4f867e2e5fea4f94b469170e6bc4c9de_F",
+        "_guid": "4f867e2e5fea4f94b469170e6bc4c9de_F",
+        "_value": "|A surplus of dead bodies isn’t an opportunity that comes around all too often, and there is science to be done. You tell <$NPC1:Fullname> to haul the bodies out to an area where they may be found by the Scales, which she isn’t happy about.|"
+      },
+      {
+        "_displayName": "4f867e2e5fea4f94b469170e6bc4c9de_N",
+        "_guid": "4f867e2e5fea4f94b469170e6bc4c9de_N",
+        "_value": "|A surplus of dead bodies isn’t an opportunity that comes around all too often, and there is science to be done. You tell <$NPC1:Fullname> to haul the bodies out to an area where they may be found by the Scales, which they isn’t happy about.|"
+      },
+      {
+        "_displayName": "24368113766a4e73a6dec41bda1a0fa4",
+        "_guid": "24368113766a4e73a6dec41bda1a0fa4",
+        "_value": "|Later…|"
+      },
+      {
+        "_displayName": "94c51c81835f41d3aa88453c9d768595",
+        "_guid": "94c51c81835f41d3aa88453c9d768595",
+        "_value": "|<$NPC1:Fullname> comes to your quarters to give you an update.|"
+      },
+      {
+        "_displayName": "94c51c81835f41d3aa88453c9d768595_M",
+        "_guid": "94c51c81835f41d3aa88453c9d768595_M",
+        "_value": "|<$NPC1:Fullname> comes to your quarters to give you an update.|"
+      },
+      {
+        "_displayName": "94c51c81835f41d3aa88453c9d768595_F",
+        "_guid": "94c51c81835f41d3aa88453c9d768595_F",
+        "_value": "|<$NPC1:Fullname> comes to your quarters to give you an update.|"
+      },
+      {
+        "_displayName": "94c51c81835f41d3aa88453c9d768595_N",
+        "_guid": "94c51c81835f41d3aa88453c9d768595_N",
+        "_value": "|<$NPC1:Fullname> comes to your quarters to give you an update.|"
+      },
+      {
+        "_displayName": "75179e5e356445088e868de28e5a1408",
+        "_guid": "75179e5e356445088e868de28e5a1408",
+        "_value": "|The Scales devoured the corpses. Nothing seemed to happen for a couple of days, until people started finding strange new insects shaped like the faces of the people fed to the Scales.|"
+      },
+      {
+        "_displayName": "c25346e33e9d4753ace0ab3775d20fc7",
+        "_guid": "c25346e33e9d4753ace0ab3775d20fc7",
+        "_value": "|Folks are understandably terrified of these new insects. Still, the flies are excellent pollinators, increasing yields for food crops.|"
+      }
+    ]
+  }
+}

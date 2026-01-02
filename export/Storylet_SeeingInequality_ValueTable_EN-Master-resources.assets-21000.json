@@ -1,0 +1,657 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_SeeingInequality_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "83609953de7340599bbb8ef5a3fbbb09",
+        "_value": "You've come to the community hall for some caffeine and a moment to yourself."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3dd57109a0624ac39118d27fc744dd98",
+        "_value": "You've had one sip of your coffee when you overhear someone at the table behind you shout. \"That's unfair!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d7f8e7bedbec45b3a81b612a002f0e0e",
+        "_value": "[Approach: Approach the table to see what's wrong.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c6d0bc272c0424bacd7ea622d4b08b3",
+        "_value": "[Avoid: Sneak out of there.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "654b30c3d77740809c7f191cc98caa80",
+        "_value": "Shouting is usually your cue to step in.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7fc7872a694448698538c1b30d8ca2a4",
+        "_value": "What would be really unfair is if your precious coffee break was ruined. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7d4dc53d221f4db2a06a43140d282d8f",
+        "_value": "You act nonchalant and make your move. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d196ae815034e1e8abd77a160149d7b",
+        "_value": "You've been spotted."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbe28d536c324460a50659e6d3d24491",
+        "_value": "\"Hey, <$Player:Firstname>! Great timing, can you come here?\" You recognize <$NPC_TTM6:Fullname>'s voice. It has an edge of urgency to it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbe28d536c324460a50659e6d3d24491_MM",
+        "_value": "\"Hey, <$Player:Firstname>! Great timing, can you come here?\" You recognize <$NPC_TTM6:Fullname>'s voice. It has an edge of urgency to it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbe28d536c324460a50659e6d3d24491_FM",
+        "_value": "\"Hey, <$Player:Firstname>! Great timing, can you come here?\" You recognize <$NPC_TTM6:Fullname>'s voice. It has an edge of urgency to it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbe28d536c324460a50659e6d3d24491_NM",
+        "_value": "\"Hey, <$Player:Firstname>! Great timing, can you come here?\" You recognize <$NPC_TTM6:Fullname>'s voice. It has an edge of urgency to it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbe28d536c324460a50659e6d3d24491_MF",
+        "_value": "\"Hey, <$Player:Firstname>! Great timing, can you come here?\" You recognize <$NPC_TTM6:Fullname>'s voice. It has an edge of urgency to it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbe28d536c324460a50659e6d3d24491_FF",
+        "_value": "\"Hey, <$Player:Firstname>! Great timing, can you come here?\" You recognize <$NPC_TTM6:Fullname>'s voice. It has an edge of urgency to it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbe28d536c324460a50659e6d3d24491_NF",
+        "_value": "\"Hey, <$Player:Firstname>! Great timing, can you come here?\" You recognize <$NPC_TTM6:Fullname>'s voice. It has an edge of urgency to it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbe28d536c324460a50659e6d3d24491_MN",
+        "_value": "\"Hey, <$Player:Firstname>! Great timing, can you come here?\" You recognize <$NPC_TTM6:Fullname>'s voice. It has an edge of urgency to it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbe28d536c324460a50659e6d3d24491_FN",
+        "_value": "\"Hey, <$Player:Firstname>! Great timing, can you come here?\" You recognize <$NPC_TTM6:Fullname>'s voice. It has an edge of urgency to it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbe28d536c324460a50659e6d3d24491_NN",
+        "_value": "\"Hey, <$Player:Firstname>! Great timing, can you come here?\" You recognize <$NPC_TTM6:Fullname>'s voice. It has an edge of urgency to it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b47ed5217fae457f8c9cbdb0d88b791c",
+        "_value": "Everyone is frowning and glaring at one another, except for <$NPC_TTM6:Firstname>, whose forced smile is almost a grimace."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b47ed5217fae457f8c9cbdb0d88b791c_M",
+        "_value": "Everyone is frowning and glaring at one another, except for <$NPC_TTM6:Firstname>, whose forced smile is almost a grimace."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b47ed5217fae457f8c9cbdb0d88b791c_F",
+        "_value": "Everyone is frowning and glaring at one another, except for <$NPC_TTM6:Firstname>, whose forced smile is almost a grimace."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b47ed5217fae457f8c9cbdb0d88b791c_N",
+        "_value": "Everyone is frowning and glaring at one another, except for <$NPC_TTM6:Firstname>, whose forced smile is almost a grimace."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4601225afa6a45fdba8f1ea99aec7a30",
+        "_value": "\"Look, it might not be fair, but life's not fair,\" <$NPC_Flashy1:Fullname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4601225afa6a45fdba8f1ea99aec7a30_M",
+        "_value": "\"Look, it might not be fair, but life's not fair,\" <$NPC_Flashy1:Fullname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4601225afa6a45fdba8f1ea99aec7a30_F",
+        "_value": "\"Look, it might not be fair, but life's not fair,\" <$NPC_Flashy1:Fullname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4601225afa6a45fdba8f1ea99aec7a30_N",
+        "_value": "\"Look, it might not be fair, but life's not fair,\" <$NPC_Flashy1:Fullname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bea8cf4b3f8549d89837f605fbcd785f",
+        "_value": "\"You'll all get your turn someplace nice eventually.\" <$NPC_Flashy2:Fullname> shrugs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bea8cf4b3f8549d89837f605fbcd785f_M",
+        "_value": "\"You'll all get your turn someplace nice eventually.\" <$NPC_Flashy2:Fullname> shrugs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bea8cf4b3f8549d89837f605fbcd785f_F",
+        "_value": "\"You'll all get your turn someplace nice eventually.\" <$NPC_Flashy2:Fullname> shrugs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bea8cf4b3f8549d89837f605fbcd785f_N",
+        "_value": "\"You'll all get your turn someplace nice eventually.\" <$NPC_Flashy2:Fullname> shrugs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "06cbc5f49a7c4beeb5d21b5296b8196b",
+        "_value": "This launches another wave of arguing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "32a67baa74854faca1e0973606ece1ff",
+        "_value": "<$NPC_Poor5:Firstname>'s voice cuts over the others'. \"I work with industrial chemicals and sleep in a box, and you two work at a keyboard and sleep in mansions. This isn't right.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "32a67baa74854faca1e0973606ece1ff_M",
+        "_value": "<$NPC_Poor5:Firstname>'s voice cuts over the others'. \"I work with industrial chemicals and sleep in a box, and you two work at a keyboard and sleep in mansions. This isn't right.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "32a67baa74854faca1e0973606ece1ff_F",
+        "_value": "<$NPC_Poor5:Firstname>'s voice cuts over the others'. \"I work with industrial chemicals and sleep in a box, and you two work at a keyboard and sleep in mansions. This isn't right.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "32a67baa74854faca1e0973606ece1ff_N",
+        "_value": "<$NPC_Poor5:Firstname>'s voice cuts over the others'. \"I work with industrial chemicals and sleep in a box, and you two work at a keyboard and sleep in mansions. This isn't right.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8e72f8a53eff4e5b83eea181ac01e97c",
+        "_value": "A few other people in the community hall are looking over at this table, curious and disapproving.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cb4fd9c104664547a91f5105760a55e8",
+        "_value": "<$NPC_TTM6:Firstname> shoots you a pleading look."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cb4fd9c104664547a91f5105760a55e8_M",
+        "_value": "<$NPC_TTM6:Firstname> shoots you a pleading look."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cb4fd9c104664547a91f5105760a55e8_F",
+        "_value": "<$NPC_TTM6:Firstname> shoots you a pleading look."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cb4fd9c104664547a91f5105760a55e8_N",
+        "_value": "<$NPC_TTM6:Firstname> shoots you a pleading look."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c2e238234b4a47b78c11857045e6bc7c",
+        "_value": "[Redistribute: Redistribute quarters based on job difficulty.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1545cb8ce31348959cdb442a49ec2e3d",
+        "_value": "[Rotate: Try to think of another way to assign quarters fairly.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cec9a06e9c4149be95757488f2a0249d",
+        "_value": "[Appease: Calm everyone down and promise to resolve the issue later.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e047f202667f417ca07510213ee3ac11",
+        "_value": "<$NPC_Poor5:Firstname> and the others are right. The quarters assignment system needs a change. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e047f202667f417ca07510213ee3ac11_M",
+        "_value": "<$NPC_Poor5:Firstname> and the others are right. The quarters assignment system needs a change. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e047f202667f417ca07510213ee3ac11_F",
+        "_value": "<$NPC_Poor5:Firstname> and the others are right. The quarters assignment system needs a change. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e047f202667f417ca07510213ee3ac11_N",
+        "_value": "<$NPC_Poor5:Firstname> and the others are right. The quarters assignment system needs a change. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "38f06e029eb24ff29d366f949a011859",
+        "_value": "There's got to be another way to approach this…"
+      },
+      {
+        "_displayName": "",
+        "_guid": "33e85643629145849ef31d1061376e45",
+        "_value": "The housing situation can't be solved right now, but this argument can. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a919615f824d4c42922fe52881277b8d",
+        "_value": "<$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>'s faces fall as you agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a919615f824d4c42922fe52881277b8d_MM",
+        "_value": "<$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>'s faces fall as you agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a919615f824d4c42922fe52881277b8d_FM",
+        "_value": "<$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>'s faces fall as you agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a919615f824d4c42922fe52881277b8d_NM",
+        "_value": "<$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>'s faces fall as you agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a919615f824d4c42922fe52881277b8d_MF",
+        "_value": "<$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>'s faces fall as you agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a919615f824d4c42922fe52881277b8d_FF",
+        "_value": "<$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>'s faces fall as you agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a919615f824d4c42922fe52881277b8d_NF",
+        "_value": "<$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>'s faces fall as you agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a919615f824d4c42922fe52881277b8d_MN",
+        "_value": "<$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>'s faces fall as you agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a919615f824d4c42922fe52881277b8d_FN",
+        "_value": "<$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>'s faces fall as you agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a919615f824d4c42922fe52881277b8d_NN",
+        "_value": "<$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>'s faces fall as you agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8844f54e4b1247369c72157d4693baa6",
+        "_value": "This should be a ship where the hardest workers get the best quarters, until everyone is elevated to the same standard of living. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5bdf275382e64da5964e1c8adc7e368a",
+        "_value": "Some tentative smiles appear."
+      },
+      {
+        "_displayName": "",
+        "_guid": "103a30922fc94637ad3a53c97014a660",
+        "_value": "\"Pretty self-serving toward your own team,\" <$NPC_Flashy2:Firstname> interjects. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "103a30922fc94637ad3a53c97014a660_M",
+        "_value": "\"Pretty self-serving toward your own team,\" <$NPC_Flashy2:Firstname> interjects. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "103a30922fc94637ad3a53c97014a660_F",
+        "_value": "\"Pretty self-serving toward your own team,\" <$NPC_Flashy2:Firstname> interjects. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "103a30922fc94637ad3a53c97014a660_N",
+        "_value": "\"Pretty self-serving toward your own team,\" <$NPC_Flashy2:Firstname> interjects. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae68a55d9e0a4b48b2a4806660a0ff0f",
+        "_value": "\"We wouldn't— we'll be exempt,\" <$NPC_TTM6:Firstname> says hastily."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae68a55d9e0a4b48b2a4806660a0ff0f_M",
+        "_value": "\"We wouldn't— we'll be exempt,\" <$NPC_TTM6:Firstname> says hastily."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae68a55d9e0a4b48b2a4806660a0ff0f_F",
+        "_value": "\"We wouldn't— we'll be exempt,\" <$NPC_TTM6:Firstname> says hastily."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae68a55d9e0a4b48b2a4806660a0ff0f_N",
+        "_value": "\"We wouldn't— we'll be exempt,\" <$NPC_TTM6:Firstname> says hastily."
+      },
+      {
+        "_displayName": "",
+        "_guid": "33772d422a284152a72b9f20a809201d",
+        "_value": "Your nod conjures a sigh of relief from everyone but <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "33772d422a284152a72b9f20a809201d_MM",
+        "_value": "Your nod conjures a sigh of relief from everyone but <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "33772d422a284152a72b9f20a809201d_FM",
+        "_value": "Your nod conjures a sigh of relief from everyone but <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "33772d422a284152a72b9f20a809201d_NM",
+        "_value": "Your nod conjures a sigh of relief from everyone but <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "33772d422a284152a72b9f20a809201d_MF",
+        "_value": "Your nod conjures a sigh of relief from everyone but <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "33772d422a284152a72b9f20a809201d_FF",
+        "_value": "Your nod conjures a sigh of relief from everyone but <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "33772d422a284152a72b9f20a809201d_NF",
+        "_value": "Your nod conjures a sigh of relief from everyone but <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "33772d422a284152a72b9f20a809201d_MN",
+        "_value": "Your nod conjures a sigh of relief from everyone but <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "33772d422a284152a72b9f20a809201d_FN",
+        "_value": "Your nod conjures a sigh of relief from everyone but <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "33772d422a284152a72b9f20a809201d_NN",
+        "_value": "Your nod conjures a sigh of relief from everyone but <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ec615463d0a47609cc59bed8d2246a4",
+        "_value": "You excuse yourself to go set the wheels in motion and enjoy your coffee. You earned it.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b7f26e50aa9243329f3582196a78730e",
+        "_value": "There's not enough of the nicer quarters to go around, at least not yet. Distributing them permanently to anyone is bound to upset some people, regardless of the justification for it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c62c620ade8416ea068ccfab5311705",
+        "_value": "The only solution is to make everyone take turns. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "420b43adc7504309b7f09792e07bd741",
+        "_value": "Yes, that's it. Rotating housing! A new way of living."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3387fdb80a644102b7c6d72dab2bd44f",
+        "_value": "The plan comes together as it comes out of your mouth. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d195f27647594d5fa874974197c785ac",
+        "_value": "To maximize the opportunities to stay in nicer quarters, everyone will rotate housing every six months. No exceptions—that could lead to people getting overly attached and reluctant to leave a place. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9c1c999d9e9246feaf3041911716b9a4",
+        "_value": "There are a few hesitant looks, especially when you dub the plan \"carousel quarters,\" but no one objects. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e5386442f89489197454c0c562c6494",
+        "_value": "<$NPC_TTM6:Firstname> neutrally says <$NPC_TTM6:PronounSubject> will make sure the plan gets started. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e5386442f89489197454c0c562c6494_M",
+        "_value": "<$NPC_TTM6:Firstname> neutrally says he will make sure the plan gets started. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e5386442f89489197454c0c562c6494_F",
+        "_value": "<$NPC_TTM6:Firstname> neutrally says she will make sure the plan gets started. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e5386442f89489197454c0c562c6494_N",
+        "_value": "<$NPC_TTM6:Firstname> neutrally says they will make sure the plan gets started. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d7e959031d0e40a89fd14806ee91b2b7",
+        "_value": "You excuse yourself to go enjoy your coffee. You earned it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ecc43bef262b496eb8f97d41ad258f44",
+        "_value": "You think you hear <$NPC_Flashy2:Firstname> mutter about how excited <$NPC_Flashy2:PronounSubject> is to start living out of boxes. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ecc43bef262b496eb8f97d41ad258f44_M",
+        "_value": "You think you hear <$NPC_Flashy2:Firstname> mutter about how excited he is to start living out of boxes. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ecc43bef262b496eb8f97d41ad258f44_F",
+        "_value": "You think you hear <$NPC_Flashy2:Firstname> mutter about how excited she is to start living out of boxes. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ecc43bef262b496eb8f97d41ad258f44_N",
+        "_value": "You think you hear <$NPC_Flashy2:Firstname> mutter about how excited they are to start living out of boxes. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ff974dc2209d47f9a3fbd0b686e2e889",
+        "_value": "You describe a plan — what if six month stints in the more deluxe residences were chosen by lottery? Permanent assignment would have to wait until there was enough for everyone, but this way everyone can enjoy some time in a spacious apartment, when their number comes up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5c8dfdfa5de740bfa5f08293d688d40a",
+        "_value": "Around the table, people start nodding. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1aa39cab0db04f65af6174fccd093f56",
+        "_value": "\"That sounds…decent,\" <$NPC_Poor5:Firstname> says, ever so slowly, like the idea might bite."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1aa39cab0db04f65af6174fccd093f56_M",
+        "_value": "\"That sounds…decent,\" <$NPC_Poor5:Firstname> says, ever so slowly, like the idea might bite."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1aa39cab0db04f65af6174fccd093f56_F",
+        "_value": "\"That sounds…decent,\" <$NPC_Poor5:Firstname> says, ever so slowly, like the idea might bite."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1aa39cab0db04f65af6174fccd093f56_N",
+        "_value": "\"That sounds…decent,\" <$NPC_Poor5:Firstname> says, ever so slowly, like the idea might bite."
+      },
+      {
+        "_displayName": "",
+        "_guid": "97616a7759d241b7b5a9a65145bddfec",
+        "_value": "The table begins discussing the new system with excitement, ignoring <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname> frowning in silent resignation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "97616a7759d241b7b5a9a65145bddfec_MM",
+        "_value": "The table begins discussing the new system with excitement, ignoring <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname> frowning in silent resignation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "97616a7759d241b7b5a9a65145bddfec_FM",
+        "_value": "The table begins discussing the new system with excitement, ignoring <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname> frowning in silent resignation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "97616a7759d241b7b5a9a65145bddfec_NM",
+        "_value": "The table begins discussing the new system with excitement, ignoring <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname> frowning in silent resignation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "97616a7759d241b7b5a9a65145bddfec_MF",
+        "_value": "The table begins discussing the new system with excitement, ignoring <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname> frowning in silent resignation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "97616a7759d241b7b5a9a65145bddfec_FF",
+        "_value": "The table begins discussing the new system with excitement, ignoring <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname> frowning in silent resignation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "97616a7759d241b7b5a9a65145bddfec_NF",
+        "_value": "The table begins discussing the new system with excitement, ignoring <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname> frowning in silent resignation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "97616a7759d241b7b5a9a65145bddfec_MN",
+        "_value": "The table begins discussing the new system with excitement, ignoring <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname> frowning in silent resignation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "97616a7759d241b7b5a9a65145bddfec_FN",
+        "_value": "The table begins discussing the new system with excitement, ignoring <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname> frowning in silent resignation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "97616a7759d241b7b5a9a65145bddfec_NN",
+        "_value": "The table begins discussing the new system with excitement, ignoring <$NPC_Flashy1:Firstname> and <$NPC_Flashy2:Firstname> frowning in silent resignation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9283a4c685414cc48ce4455cfce72935",
+        "_value": "You excuse yourself to go set the wheels in motion and enjoy your coffee. You earned it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7a1c0a391d884e188dc5831aa3bbf756",
+        "_value": "You remind them that you can't prioritize issues based on bickering in the community hall.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2bd0b3672de48f39c0655699a1150c7",
+        "_value": "And who'd expect life aboard a spaceship to be luxurious? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "37c2327dc9b04ab2a3350cff40017bd1",
+        "_value": "You stop talking just long enough to notice everyone at the table is frowning into their drinks, looking sidelong at one another. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a745d669e7f64524938ff3077ef0a17b",
+        "_value": "You excuse yourself to enjoy your coffee before you get back to your real work. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ea98ada391334bb384d3f5b6e611e648",
+        "_value": "They don't even wait for you to exit earshot before the bickering resumes, and you distinctly hear your name in a dismissive tone more than once. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9dfaf27692a64ced84b710307a3b6fa3",
+        "_value": "You tell them you'll work on a solution. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "933bb5c195fa4c80b2966623fe677d42",
+        "_value": "Maybe you can speed up construction of higher-quality, more spacious residences, you suggest. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6aa9b43a588448cac1d0821893cd77b",
+        "_value": "<$NPC_TTM6:Firstname> chimes in. \"I bet if we converted one unit in every building to a rec room, it could take some of the pressure off.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6aa9b43a588448cac1d0821893cd77b_M",
+        "_value": "<$NPC_TTM6:Firstname> chimes in. \"I bet if we converted one unit in every building to a rec room, it could take some of the pressure off.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6aa9b43a588448cac1d0821893cd77b_F",
+        "_value": "<$NPC_TTM6:Firstname> chimes in. \"I bet if we converted one unit in every building to a rec room, it could take some of the pressure off.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6aa9b43a588448cac1d0821893cd77b_N",
+        "_value": "<$NPC_TTM6:Firstname> chimes in. \"I bet if we converted one unit in every building to a rec room, it could take some of the pressure off.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "10c3b9c3da7a481897536ef8bcd304ab",
+        "_value": "\"Or,\" <$NPC_Poor3:Firstname> says, \"we could knock down a couple of walls and make more double units?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "10c3b9c3da7a481897536ef8bcd304ab_M",
+        "_value": "\"Or,\" <$NPC_Poor3:Firstname> says, \"we could knock down a couple of walls and make more double units?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "10c3b9c3da7a481897536ef8bcd304ab_F",
+        "_value": "\"Or,\" <$NPC_Poor3:Firstname> says, \"we could knock down a couple of walls and make more double units?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "10c3b9c3da7a481897536ef8bcd304ab_N",
+        "_value": "\"Or,\" <$NPC_Poor3:Firstname> says, \"we could knock down a couple of walls and make more double units?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d77ae80606041ffafd1251466ac1964",
+        "_value": "While the brainstorming begins, you excuse yourself to go set the wheels in motion and enjoy your coffee. You earned it."
+      }
+    ]
+  }
+}

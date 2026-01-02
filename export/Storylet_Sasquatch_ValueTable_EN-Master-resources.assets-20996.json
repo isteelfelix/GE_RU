@@ -1,0 +1,1152 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_Sasquatch_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "bfcece40b1ec40b7b0441d34e71a53ab",
+        "_value": "The taiga at sundown hovers beautifully between blinding reflective day and the frigid pit of night.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a63411e055bc45ccb382d38334c2d19c",
+        "_value": "Purple shadows stretch long and the engineered cold is even harsher than your skin remembers."
+      },
+      {
+        "_displayName": "",
+        "_guid": "12a383345d18457a9094e17b0adab94a",
+        "_value": "You've bundled up against it, but as you make your way to the makeshift camp Buddy directed you to, it's still finding ways to creep in. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "47fc096096f04a51a9357632b25ec257",
+        "_value": "<$NPC1_Contact:Fullname> wants to speak to you — in person."
+      },
+      {
+        "_displayName": "",
+        "_guid": "47fc096096f04a51a9357632b25ec257_M",
+        "_value": "<$NPC1_Contact:Fullname> wants to speak to you — in person."
+      },
+      {
+        "_displayName": "",
+        "_guid": "47fc096096f04a51a9357632b25ec257_F",
+        "_value": "<$NPC1_Contact:Fullname> wants to speak to you — in person."
+      },
+      {
+        "_displayName": "",
+        "_guid": "47fc096096f04a51a9357632b25ec257_N",
+        "_value": "<$NPC1_Contact:Fullname> wants to speak to you — in person."
+      },
+      {
+        "_displayName": "",
+        "_guid": "967231866d934813bc42bab7672610e9",
+        "_value": "This is where those crewmembers who couldn't take another winter crammed into the same old habitat ended up.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "25f125614a754eec9ef35987366da53f",
+        "_value": "You look around. You see a little community of low-occupancy insulated tents."
+      },
+      {
+        "_displayName": "",
+        "_guid": "89f8a850ad2244e58aac944dbded4363",
+        "_value": "\"Hey, thanks for coming out again in the cold. You look more prepared this time.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "d95b525594be49478db3c1526779a738",
+        "_value": "You turn to see <$NPC1_Contact:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d95b525594be49478db3c1526779a738_M",
+        "_value": "You turn to see <$NPC1_Contact:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d95b525594be49478db3c1526779a738_F",
+        "_value": "You turn to see <$NPC1_Contact:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d95b525594be49478db3c1526779a738_N",
+        "_value": "You turn to see <$NPC1_Contact:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7a4ad179178434ea2cc80eacdd1495e",
+        "_value": "\"Did <$NPC2_Gone:Fullname> decide on housing somewhere else? Is somebody gonna pick up <$NPC2_Gone:PronounPossAdj> stuff?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7a4ad179178434ea2cc80eacdd1495e_M",
+        "_value": "\"Did <$NPC2_Gone:Fullname> decide on housing somewhere else? Is somebody gonna pick up his stuff?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7a4ad179178434ea2cc80eacdd1495e_F",
+        "_value": "\"Did <$NPC2_Gone:Fullname> decide on housing somewhere else? Is somebody gonna pick up her stuff?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7a4ad179178434ea2cc80eacdd1495e_N",
+        "_value": "\"Did <$NPC2_Gone:Fullname> decide on housing somewhere else? Is somebody gonna pick up their stuff?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dca3117c23454a799f513b4cc1b35ed7",
+        "_value": "You ask <$NPC1_Contact:PronounObject> what <$NPC1_Contact:PronounSubject>'s talking about. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dca3117c23454a799f513b4cc1b35ed7_M",
+        "_value": "You ask him what he's talking about. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dca3117c23454a799f513b4cc1b35ed7_F",
+        "_value": "You ask her what she's talking about. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dca3117c23454a799f513b4cc1b35ed7_N",
+        "_value": "You ask them what they're talking about. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "816e007d66f44c31b58bef092e99090a",
+        "_value": "<$NPC1_Contact:Firstname>'s eyes search yours. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "816e007d66f44c31b58bef092e99090a_M",
+        "_value": "<$NPC1_Contact:Firstname>'s eyes search yours. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "816e007d66f44c31b58bef092e99090a_F",
+        "_value": "<$NPC1_Contact:Firstname>'s eyes search yours. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "816e007d66f44c31b58bef092e99090a_N",
+        "_value": "<$NPC1_Contact:Firstname>'s eyes search yours. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9a78957ae5794a389b7304cfdb72b4ec",
+        "_value": "\"I thought you and <$NPC2_Gone:PronounSubject> were out scouting a housing plot or something. What were you doing out in the snow if that wasn't it? You weren't even wearing a coat.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9a78957ae5794a389b7304cfdb72b4ec_M",
+        "_value": "\"I thought you and he were out scouting a housing plot or something. What were you doing out in the snow if that wasn't it? You weren't even wearing a coat.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9a78957ae5794a389b7304cfdb72b4ec_F",
+        "_value": "\"I thought you and she were out scouting a housing plot or something. What were you doing out in the snow if that wasn't it? You weren't even wearing a coat.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9a78957ae5794a389b7304cfdb72b4ec_N",
+        "_value": "\"I thought you and they were out scouting a housing plot or something. What were you doing out in the snow if that wasn't it? You weren't even wearing a coat.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "33f30156ece64560aa5f0a1a4abe2a72",
+        "_value": "Seeing only confusion and wariness in your expression, <$NPC2_Gone:PronounPossAdj> eyes widen. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "33f30156ece64560aa5f0a1a4abe2a72_M",
+        "_value": "Seeing only confusion and wariness in your expression, his eyes widen. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "33f30156ece64560aa5f0a1a4abe2a72_F",
+        "_value": "Seeing only confusion and wariness in your expression, her eyes widen. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "33f30156ece64560aa5f0a1a4abe2a72_N",
+        "_value": "Seeing only confusion and wariness in your expression, their eyes widen. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8bc565c4b5434f6390aa725ea10438ac",
+        "_value": "You say this is the first time you've been near this camp, in fact."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2c6f65d28b5d49b687933172e43969e4",
+        "_value": "\"You swear you didn't see <$NPC2_Gone:Firstname>? Or <$NPC3_Gonezo:Firstname>?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2c6f65d28b5d49b687933172e43969e4_MM",
+        "_value": "\"You swear you didn't see <$NPC2_Gone:Firstname>? Or <$NPC3_Gonezo:Firstname>?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2c6f65d28b5d49b687933172e43969e4_FM",
+        "_value": "\"You swear you didn't see <$NPC2_Gone:Firstname>? Or <$NPC3_Gonezo:Firstname>?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2c6f65d28b5d49b687933172e43969e4_NM",
+        "_value": "\"You swear you didn't see <$NPC2_Gone:Firstname>? Or <$NPC3_Gonezo:Firstname>?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2c6f65d28b5d49b687933172e43969e4_MF",
+        "_value": "\"You swear you didn't see <$NPC2_Gone:Firstname>? Or <$NPC3_Gonezo:Firstname>?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2c6f65d28b5d49b687933172e43969e4_FF",
+        "_value": "\"You swear you didn't see <$NPC2_Gone:Firstname>? Or <$NPC3_Gonezo:Firstname>?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2c6f65d28b5d49b687933172e43969e4_NF",
+        "_value": "\"You swear you didn't see <$NPC2_Gone:Firstname>? Or <$NPC3_Gonezo:Firstname>?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2c6f65d28b5d49b687933172e43969e4_MN",
+        "_value": "\"You swear you didn't see <$NPC2_Gone:Firstname>? Or <$NPC3_Gonezo:Firstname>?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2c6f65d28b5d49b687933172e43969e4_FN",
+        "_value": "\"You swear you didn't see <$NPC2_Gone:Firstname>? Or <$NPC3_Gonezo:Firstname>?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2c6f65d28b5d49b687933172e43969e4_NN",
+        "_value": "\"You swear you didn't see <$NPC2_Gone:Firstname>? Or <$NPC3_Gonezo:Firstname>?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a64feb088ad41c8a4e831301a663bbb",
+        "_value": "<$NPC1_Contact:PronounSubjectCap> points toward the place where the trees thicken, the threshold of the biome's parklike replication of a wilderness into something that almost is truly wild."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a64feb088ad41c8a4e831301a663bbb_M",
+        "_value": "He points toward the place where the trees thicken, the threshold of the biome's parklike replication of a wilderness into something that almost is truly wild."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a64feb088ad41c8a4e831301a663bbb_F",
+        "_value": "She points toward the place where the trees thicken, the threshold of the biome's parklike replication of a wilderness into something that almost is truly wild."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a64feb088ad41c8a4e831301a663bbb_N",
+        "_value": "They points toward the place where the trees thicken, the threshold of the biome's parklike replication of a wilderness into something that almost is truly wild."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0e373b3ebfa34d889715a73b79313841",
+        "_value": "You shake your head. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c784cc38557440fbb0879b3aab859992",
+        "_value": "This is the first time you've heard of anyone missing, you say."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4a02d693c272488891b061f42b31a59d",
+        "_value": "\"Well,\" <$NPC1_Contact:PronounSubject> says slowly, \"something's not right. I know what I saw. You were there, with <$NPC2_Gone:Firstname>.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4a02d693c272488891b061f42b31a59d_MM",
+        "_value": "\"Well,\" he says slowly, \"something's not right. I know what I saw. You were there, with <$NPC2_Gone:Firstname>.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4a02d693c272488891b061f42b31a59d_FM",
+        "_value": "\"Well,\" she says slowly, \"something's not right. I know what I saw. You were there, with <$NPC2_Gone:Firstname>.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4a02d693c272488891b061f42b31a59d_NM",
+        "_value": "\"Well,\" they say slowly, \"something's not right. I know what I saw. You were there, with <$NPC2_Gone:Firstname>.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4a02d693c272488891b061f42b31a59d_MF",
+        "_value": "\"Well,\" he says slowly, \"something's not right. I know what I saw. You were there, with <$NPC2_Gone:Firstname>.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4a02d693c272488891b061f42b31a59d_FF",
+        "_value": "\"Well,\" she says slowly, \"something's not right. I know what I saw. You were there, with <$NPC2_Gone:Firstname>.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4a02d693c272488891b061f42b31a59d_NF",
+        "_value": "\"Well,\" they say slowly, \"something's not right. I know what I saw. You were there, with <$NPC2_Gone:Firstname>.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4a02d693c272488891b061f42b31a59d_MN",
+        "_value": "\"Well,\" he says slowly, \"something's not right. I know what I saw. You were there, with <$NPC2_Gone:Firstname>.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4a02d693c272488891b061f42b31a59d_FN",
+        "_value": "\"Well,\" she says slowly, \"something's not right. I know what I saw. You were there, with <$NPC2_Gone:Firstname>.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4a02d693c272488891b061f42b31a59d_NN",
+        "_value": "\"Well,\" they say slowly, \"something's not right. I know what I saw. You were there, with <$NPC2_Gone:Firstname>.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d",
+        "_value": "<$NPC1_Contact:PronounSubjectCap> looks down and starts to talk it through to <$NPC1_Contact:PronounReflex>, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, <$NPC3_Gonezo:PronounSubject> was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_MMM",
+        "_value": "He looks down and starts to talk it through to himself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, he was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_FMM",
+        "_value": "She looks down and starts to talk it through to herself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, he was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_NMM",
+        "_value": "They look down and start to talk it through to themself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, he was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_MFM",
+        "_value": "He looks down and starts to talk it through to himself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, she was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_FFM",
+        "_value": "She looks down and starts to talk it through to herself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, she was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_NFM",
+        "_value": "They look down and start to talk it through to themself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, she was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_MNM",
+        "_value": "He looks down and starts to talk it through to himself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, they were going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_FNM",
+        "_value": "She looks down and starts to talk it through to herself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, they were going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_NNM",
+        "_value": "They look down and start to talk it through to themself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, they were going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_MMF",
+        "_value": "He looks down and starts to talk it through to himself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, he was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_FMF",
+        "_value": "She looks down and starts to talk it through to herself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, he was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_NMF",
+        "_value": "They look down and start to talk it through to themself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, he was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_MFF",
+        "_value": "He looks down and starts to talk it through to himself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, she was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_FFF",
+        "_value": "She looks down and starts to talk it through to herself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, she was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_NFF",
+        "_value": "They look down and start to talk it through to themself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, she was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_MNF",
+        "_value": "He looks down and starts to talk it through to himself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, they were going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_FNF",
+        "_value": "She looks down and starts to talk it through to herself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, they were going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_NNF",
+        "_value": "They look down and start to talk it through to themself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, they were going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_MMN",
+        "_value": "He looks down and starts to talk it through to himself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, he was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_FMN",
+        "_value": "She looks down and starts to talk it through to herself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, he was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_NMN",
+        "_value": "They look down and start to talk it through to themself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, he was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_MFN",
+        "_value": "He looks down and starts to talk it through to himself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, she was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_FFN",
+        "_value": "She looks down and starts to talk it through to herself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, she was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_NFN",
+        "_value": "They look down and start to talk it through to themself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, she was going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_MNN",
+        "_value": "He looks down and starts to talk it through to himself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, they were going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_FNN",
+        "_value": "She looks down and starts to talk it through to herself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, they were going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "600083789eca42dcac2bdbfd4778738d_NNN",
+        "_value": "They look down and start to talk it through to themself, trying to make sense of things. \"The last time anybody saw <$NPC3_Gonezo:Firstname>, they were going into the trees, we figured to use the bathroom. Later that day I saw you out there, and <$NPC2_Gone:Firstname> went to go talk to you…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b6192a3c253f46b9bc5da5a5c2003fc5",
+        "_value": "<$NPC1_Contact:PronounPossAdjCap> eyes snap up to yours — consternation, verging on blame. \"What the hell is going on?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b6192a3c253f46b9bc5da5a5c2003fc5_M",
+        "_value": "His eyes snap up to yours — consternation, verging on blame. \"What the hell is going on?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b6192a3c253f46b9bc5da5a5c2003fc5_F",
+        "_value": "Her eyes snap up to yours — consternation, verging on blame. \"What the hell is going on?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b6192a3c253f46b9bc5da5a5c2003fc5_N",
+        "_value": "Their eyes snap up to yours — consternation, verging on blame. \"What the hell is going on?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4b609f540f6e449ca979c8157848265a",
+        "_value": "You don't know. But you do have a decision to make."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f68958be2be3442ab454b3ae2b9c7029",
+        "_value": "The temperature and artificial sunlight are dropping."
+      },
+      {
+        "_displayName": "",
+        "_guid": "78427d2b683949c2b294dba8e08ed4cd",
+        "_value": "[Check: Go to the treeline where \"you\" were last seen.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "70154e8c1ed646b8bebb54cdc35fbf81",
+        "_value": "[Proof: Ask for proof of foul play.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0625b1daf2724c0396dc39af4848fc77",
+        "_value": "You'll go and take a look. Maybe you can figure out what's going on here."
+      },
+      {
+        "_displayName": "",
+        "_guid": "be1747dbf85d4f82baddfb1b9001bf1d",
+        "_value": "You tell <$NPC1_Contact:Firstname> that <$NPC1_Contact:PronounSubject>'s welcome to try to grab this supposed lookalike the next time they come by camp."
+      },
+      {
+        "_displayName": "",
+        "_guid": "be1747dbf85d4f82baddfb1b9001bf1d_M",
+        "_value": "You tell <$NPC1_Contact:Firstname> that he's welcome to try to grab this supposed lookalike the next time they come by camp."
+      },
+      {
+        "_displayName": "",
+        "_guid": "be1747dbf85d4f82baddfb1b9001bf1d_F",
+        "_value": "You tell <$NPC1_Contact:Firstname> that she's welcome to try to grab this supposed lookalike the next time they come by camp."
+      },
+      {
+        "_displayName": "",
+        "_guid": "be1747dbf85d4f82baddfb1b9001bf1d_N",
+        "_value": "You tell <$NPC1_Contact:Firstname> that they're welcome to try to grab this supposed lookalike the next time they come by camp."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e21cd55f3be54b4085303468ba156a10",
+        "_value": "But until then, you can't chase down glimpses and maybes.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2283c1225bb433b8bc3d381ad4f8649",
+        "_value": "<$NPC1_Contact:Firstname> watches you head to the treeline. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2283c1225bb433b8bc3d381ad4f8649_M",
+        "_value": "<$NPC1_Contact:Firstname> watches you head to the treeline. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2283c1225bb433b8bc3d381ad4f8649_F",
+        "_value": "<$NPC1_Contact:Firstname> watches you head to the treeline. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2283c1225bb433b8bc3d381ad4f8649_N",
+        "_value": "<$NPC1_Contact:Firstname> watches you head to the treeline. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c60ae390e5d5402fa73d51f4df499339",
+        "_value": "Snow crunches under your boots. It's the only sound for miles around."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7117a91001e940dba4ae843cb469e406",
+        "_value": "In other circumstances, it would be tranquil. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8de12e353a8f4ba18a63ad557dad9548",
+        "_value": "You pass the threshold of darkness leading to deeper, darker forest. The lack of light seems to amplify the scents of musky pine sap and crisp ozone.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d372e08baf894d9f96c1df3e43aabd8c",
+        "_value": "You look around."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c72273a8ab2a4a45a08b02cc19b6af42",
+        "_value": "If there were tracks here, the new snow has hidden them. You realize you were hoping for something like a telltale splash of red or scraps of fabric. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c288cbadeace4593b436a7d02f6ad2fb",
+        "_value": "But not even a single tree bough looks disturbed. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "96282e7a3b6a453c891f47aa55b1eaea",
+        "_value": "You glance behind you. <$NPC1_Contact:Firstname> is waiting there in the distance, warm light at <$NPC1_Contact:PronounPossAdj> back. You again resolve to take a proper look. It's the least you can do. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "96282e7a3b6a453c891f47aa55b1eaea_M",
+        "_value": "You glance behind you. <$NPC1_Contact:Firstname> is waiting there in the distance, warm light at his back. You again resolve to take a proper look. It's the least you can do. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "96282e7a3b6a453c891f47aa55b1eaea_F",
+        "_value": "You glance behind you. <$NPC1_Contact:Firstname> is waiting there in the distance, warm light at her back. You again resolve to take a proper look. It's the least you can do. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "96282e7a3b6a453c891f47aa55b1eaea_N",
+        "_value": "You glance behind you. <$NPC1_Contact:Firstname> is waiting there in the distance, warm light at their back. You again resolve to take a proper look. It's the least you can do. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ea6767f6ad124b7d9dd3c9029af44529",
+        "_value": "There's nothing out here to guide you, so you follow the treeline a little ways."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c03f1f1c985a4ed184f0fe0886f1e9c4",
+        "_value": "Crunch. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ff95c1e9fb84441fa8df1def88cc2d12",
+        "_value": "Crunch. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "634a2ae645ac4114b38ed76c550f9535",
+        "_value": "Crunch. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "14fe600d28654801bdbb02754f7a8973",
+        "_value": "You're starting to think you've put in enough effort to justify returning to the camp, when something catches your eye. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "071475bcb0864a24ae77c25dd4d2b476",
+        "_value": "A bird? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6f6cf71b7ad94e989cceabfd2b319f25",
+        "_value": "No… "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1bb72a923fa446429299da5daddce269",
+        "_value": "A mirror? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "164521cc9fd04befa8097c7674da7ba5",
+        "_value": "Yourself. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "53793c207114434190304a3ff2cf0fd8",
+        "_value": "Just as <$NPC1_Contact:Firstname> said."
+      },
+      {
+        "_displayName": "",
+        "_guid": "53793c207114434190304a3ff2cf0fd8_M",
+        "_value": "Just as <$NPC1_Contact:Firstname> said."
+      },
+      {
+        "_displayName": "",
+        "_guid": "53793c207114434190304a3ff2cf0fd8_F",
+        "_value": "Just as <$NPC1_Contact:Firstname> said."
+      },
+      {
+        "_displayName": "",
+        "_guid": "53793c207114434190304a3ff2cf0fd8_N",
+        "_value": "Just as <$NPC1_Contact:Firstname> said."
+      },
+      {
+        "_displayName": "",
+        "_guid": "52377bba1031402baf55f94384ba8076",
+        "_value": "You push through the snow hard, surging forward to where you saw yourself slip between the trees. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ba500c82f7d644feb9fc12c5947fd950",
+        "_value": "But you find nothing there. you're alone and panting, looking around you like a mad thing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4bd8e6de36e64e1b9cd047d62ed20d15",
+        "_value": "There are no footprints. You shout — \"Who's there?\" — but the snow just swallows it up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ffe84a749dc4957b8dc823145b6aa4e",
+        "_value": "Your hindbrain screams that you've got to get away. Out of the trees, back to where people are, anywhere safer than here, alone — or not alone.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a76c3a94db794e7e92995d409a098801",
+        "_value": "You struggle to regain control of your breathing as you return to camp, looking over your shoulder with every other step. Your panic is an animal crashing against the cage bars of your ribs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "68f947ff45864cefa7e1a5299e6ad484",
+        "_value": "You remember, as a child, turning off your bedroom light and darting to get into the safety of your bed so the monster underneath it couldn't grab your ankle."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4cb22cc1cb624861bef4f4348014e4e8",
+        "_value": "Your pulse only slows when you're in sight of the tents."
+      },
+      {
+        "_displayName": "",
+        "_guid": "759a1467a0dc42378944d10f1d8401ee",
+        "_value": "<$NPC1_Contact:Firstname> isn't waiting for you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "759a1467a0dc42378944d10f1d8401ee_M",
+        "_value": "<$NPC1_Contact:Firstname> isn't waiting for you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "759a1467a0dc42378944d10f1d8401ee_F",
+        "_value": "<$NPC1_Contact:Firstname> isn't waiting for you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "759a1467a0dc42378944d10f1d8401ee_N",
+        "_value": "<$NPC1_Contact:Firstname> isn't waiting for you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "839b479b8e16450fab9ccbb8137cca01",
+        "_value": "Still panting, you look around at the faces of the people turning in for the night. You don't spot <$NPC1_Contact:PronounObject>."
+      },
+      {
+        "_displayName": "",
+        "_guid": "839b479b8e16450fab9ccbb8137cca01_M",
+        "_value": "Still panting, you look around at the faces of the people turning in for the night. You don't spot him."
+      },
+      {
+        "_displayName": "",
+        "_guid": "839b479b8e16450fab9ccbb8137cca01_F",
+        "_value": "Still panting, you look around at the faces of the people turning in for the night. You don't spot her."
+      },
+      {
+        "_displayName": "",
+        "_guid": "839b479b8e16450fab9ccbb8137cca01_N",
+        "_value": "Still panting, you look around at the faces of the people turning in for the night. You don't spot them."
+      },
+      {
+        "_displayName": "",
+        "_guid": "93b7cc6297e94e8faaff0198446c29dc",
+        "_value": "You speak to others, one by one, but nobody has seen <$NPC1_Contact:PronounObject> for a little while."
+      },
+      {
+        "_displayName": "",
+        "_guid": "93b7cc6297e94e8faaff0198446c29dc_M",
+        "_value": "You speak to others, one by one, but nobody has seen him for a little while."
+      },
+      {
+        "_displayName": "",
+        "_guid": "93b7cc6297e94e8faaff0198446c29dc_F",
+        "_value": "You speak to others, one by one, but nobody has seen her for a little while."
+      },
+      {
+        "_displayName": "",
+        "_guid": "93b7cc6297e94e8faaff0198446c29dc_N",
+        "_value": "You speak to others, one by one, but nobody has seen them for a little while."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f2bec98569004474b5798bfc33e97709",
+        "_value": "One person you speak to, <$NPC4_Random:Fullname>, blinks in confusion at your questions. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f2bec98569004474b5798bfc33e97709_M",
+        "_value": "One person you speak to, <$NPC4_Random:Fullname>, blinks in confusion at your questions. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f2bec98569004474b5798bfc33e97709_F",
+        "_value": "One person you speak to, <$NPC4_Random:Fullname>, blinks in confusion at your questions. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f2bec98569004474b5798bfc33e97709_N",
+        "_value": "One person you speak to, <$NPC4_Random:Fullname>, blinks in confusion at your questions. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b7c96744b8bf4f22b4971fe2c33a1911",
+        "_value": "The last place <$NPC4_Random:PronounSubject> saw <$NPC1_Contact:PronounObject> was following you, toward the woods. Wasn't long ago at all. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b7c96744b8bf4f22b4971fe2c33a1911_MM",
+        "_value": "The last place he saw him was following you, toward the woods. Wasn't long ago at all. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b7c96744b8bf4f22b4971fe2c33a1911_FM",
+        "_value": "The last place she saw him was following you, toward the woods. Wasn't long ago at all. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b7c96744b8bf4f22b4971fe2c33a1911_NM",
+        "_value": "The last place they saw him was following you, toward the woods. Wasn't long ago at all. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b7c96744b8bf4f22b4971fe2c33a1911_MF",
+        "_value": "The last place he saw her was following you, toward the woods. Wasn't long ago at all. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b7c96744b8bf4f22b4971fe2c33a1911_FF",
+        "_value": "The last place she saw her was following you, toward the woods. Wasn't long ago at all. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b7c96744b8bf4f22b4971fe2c33a1911_NF",
+        "_value": "The last place they saw her was following you, toward the woods. Wasn't long ago at all. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b7c96744b8bf4f22b4971fe2c33a1911_MN",
+        "_value": "The last place he saw them was following you, toward the woods. Wasn't long ago at all. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b7c96744b8bf4f22b4971fe2c33a1911_FN",
+        "_value": "The last place she saw them was following you, toward the woods. Wasn't long ago at all. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b7c96744b8bf4f22b4971fe2c33a1911_NN",
+        "_value": "The last place they saw them was following you, toward the woods. Wasn't long ago at all. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6a1f86f6e4ba4b0ba2df4427de8d4844",
+        "_value": "There's definitely something there. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d19cbbee7e2d44db8d51d4830e39b307",
+        "_value": "You know in your gut what it is before you get close enough to confirm it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9a0f6c40b39b4312b0116f6e9ffd082a",
+        "_value": "It's <$NPC3_Gonezo:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9a0f6c40b39b4312b0116f6e9ffd082a_M",
+        "_value": "It's <$NPC3_Gonezo:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9a0f6c40b39b4312b0116f6e9ffd082a_F",
+        "_value": "It's <$NPC3_Gonezo:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9a0f6c40b39b4312b0116f6e9ffd082a_N",
+        "_value": "It's <$NPC3_Gonezo:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "947f5c20849b470d9f4d22208b8b40f8",
+        "_value": "You bend down and check <$NPC3_Gonezo:PronounPossAdj> neck with a gloveless hand, but it's a ritual rather than a real hope. <$NPC3_Gonezo:PronounSubjectCap>'s dead. There's a little snow on <$NPC3_Gonezo:PronounPossAdj> cold body. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "947f5c20849b470d9f4d22208b8b40f8_M",
+        "_value": "You bend down and check his neck with a gloveless hand, but it's a ritual rather than a real hope. He's dead. There's a little snow on his cold body. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "947f5c20849b470d9f4d22208b8b40f8_F",
+        "_value": "You bend down and check her neck with a gloveless hand, but it's a ritual rather than a real hope. She's dead. There's a little snow on her cold body. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "947f5c20849b470d9f4d22208b8b40f8_N",
+        "_value": "You bend down and check their neck with a gloveless hand, but it's a ritual rather than a real hope. They're dead. There's a little snow on their cold body. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7abdecde58c24f54a9f5a03adbede97b",
+        "_value": "You look around, but there are no signs of anyone else — no second set of footprints. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "341c4053b03042af9f446f060f50b03c",
+        "_value": "<$NPC3_Gonezo:PronounPossAdjCap> body also seems completely untouched. It's as if <$NPC3_Gonezo:Firstname> simply went to sleep on top of the snow. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "341c4053b03042af9f446f060f50b03c_M",
+        "_value": "His body also seems completely untouched. It's as if <$NPC3_Gonezo:Firstname> simply went to sleep on top of the snow. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "341c4053b03042af9f446f060f50b03c_F",
+        "_value": "Her body also seems completely untouched. It's as if <$NPC3_Gonezo:Firstname> simply went to sleep on top of the snow. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "341c4053b03042af9f446f060f50b03c_N",
+        "_value": "Their body also seems completely untouched. It's as if <$NPC3_Gonezo:Firstname> simply went to sleep on top of the snow. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac9b88dc595542d6b96bd72cb381ce63",
+        "_value": "Your hindbrain screams that you've got to get away. Out of the trees, back to where people are, anywhere safer than here, alone — or not alone.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "17479b27a51241b794115538b4086215",
+        "_value": "You struggle to regain control of your breathing as you return to camp, looking over your shoulder with every other step. Your panic is an animal crashing against the cage bars of your ribs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9b54b021dfc647d197cab47fa7983159",
+        "_value": "You remember, as a child, turning off your bedroom light and darting to get into the safety of your bed so the monster underneath it couldn't grab your ankle."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7a4270c8d89a44df979a2603c49c78ab",
+        "_value": "Your pulse only slows when you're clear of the trees. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "72ca6b5fbc954c47a4befb202b97589a",
+        "_value": "You don't spot <$NPC1_Contact:Firstname> waiting for you any more. <$NPC1_Contact:PronounSubjectCap> must have gone inside to get out of the cold. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "72ca6b5fbc954c47a4befb202b97589a_M",
+        "_value": "You don't spot <$NPC1_Contact:Firstname> waiting for you any more. He must have gone inside to get out of the cold. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "72ca6b5fbc954c47a4befb202b97589a_F",
+        "_value": "You don't spot <$NPC1_Contact:Firstname> waiting for you any more. She must have gone inside to get out of the cold. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "72ca6b5fbc954c47a4befb202b97589a_N",
+        "_value": "You don't spot <$NPC1_Contact:Firstname> waiting for you any more. They must have gone inside to get out of the cold. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "08ee5dbde4ea47f0aea7598ec3dcd06e",
+        "_value": "You can't take this anymore. You need to be safe in your cabin. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac0632a3e89449e9b372a7f90e18706f",
+        "_value": "You remember to call in a report to Buddy as you're walking back, and tell it to let <$NPC1_Contact:Firstname> know what happened."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac0632a3e89449e9b372a7f90e18706f_M",
+        "_value": "You remember to call in a report to Buddy as you're walking back, and tell it to let <$NPC1_Contact:Firstname> know what happened."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac0632a3e89449e9b372a7f90e18706f_F",
+        "_value": "You remember to call in a report to Buddy as you're walking back, and tell it to let <$NPC1_Contact:Firstname> know what happened."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac0632a3e89449e9b372a7f90e18706f_N",
+        "_value": "You remember to call in a report to Buddy as you're walking back, and tell it to let <$NPC1_Contact:Firstname> know what happened."
+      },
+      {
+        "_displayName": "",
+        "_guid": "052058382604481fa6ffd10a49cadba2",
+        "_value": "You've just got to get home."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7a729cfa86d54cf183581142def65eeb",
+        "_value": "It's not long until you're back inside the living hub, its familiarity and warmth a balm on for your nerves."
+      },
+      {
+        "_displayName": "",
+        "_guid": "eba1bf8fb53d4e819997fd5120d0e654",
+        "_value": "Learning what's happening out there has proven to be beyond you. For now, you're inside, and grateful for it.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5b128eaa12849fd9e948a0ed97ae381",
+        "_value": "The curses <$NPC1_Contact:Firstname> flung at your retreating back will stick with you for a while."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5b128eaa12849fd9e948a0ed97ae381_M",
+        "_value": "The curses <$NPC1_Contact:Firstname> flung at your retreating back will stick with you for a while."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5b128eaa12849fd9e948a0ed97ae381_F",
+        "_value": "The curses <$NPC1_Contact:Firstname> flung at your retreating back will stick with you for a while."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5b128eaa12849fd9e948a0ed97ae381_N",
+        "_value": "The curses <$NPC1_Contact:Firstname> flung at your retreating back will stick with you for a while."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f8d1486d0c4746db8158d8d33e6508cc",
+        "_value": "You get it; you get to go home to a warm bed while they're stuck out there, camping in the cold, disappearing one by one. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e215e970381049f1982cab1316137fed",
+        "_value": "You hit the lights panel as you enter your quarters."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e8a851e56d4a44d0905a36b409d1ead7",
+        "_value": "Nothing happens."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0998d229f385457382d09844c02e396a",
+        "_value": "You hit it again. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "41e4e6b057b64545985040c354aab014",
+        "_value": "Again, nothing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84aaa458fb7440819bd0162288c2acf7",
+        "_value": "You gasp —"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e065b490636c4012ac500edf0ca43f0b",
+        "_value": "And you stare until your eyes are dry, fearful of what will happen if you dare close them even once. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ea88333a15824189b0013adf815d16e9",
+        "_value": "The moment your aching eyes force you to blink and your aching lungs force you to exhale, it vanishes."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3502c959cfd945b6999f2f9cf5fa979c",
+        "_value": "Sleep is no longer possible. It was you. It was <i>you</i>.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ea67036a91cc448ab3305c1315b092c1",
+        "_value": "You breathe raggedly. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0b58a234fbbf4a85983cf83c35046b11",
+        "_value": "A thought rams itself into your consciousness. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "953a23a83c844ce39f349c3abc03dfc3",
+        "_value": "What if — you think — and then you're in motion down the hall to find <$NPC1_Contact:Fullname>."
+      },
+      {
+        "_displayName": "",
+        "_guid": "953a23a83c844ce39f349c3abc03dfc3_M",
+        "_value": "What if — you think — and then you're in motion down the hall to find <$NPC1_Contact:Fullname>."
+      },
+      {
+        "_displayName": "",
+        "_guid": "953a23a83c844ce39f349c3abc03dfc3_F",
+        "_value": "What if — you think — and then you're in motion down the hall to find <$NPC1_Contact:Fullname>."
+      },
+      {
+        "_displayName": "",
+        "_guid": "953a23a83c844ce39f349c3abc03dfc3_N",
+        "_value": "What if — you think — and then you're in motion down the hall to find <$NPC1_Contact:Fullname>."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6aeb7bba154d4700916d242a8cc6fc0f",
+        "_value": "You're sweating inside your cold weather gear by the time you're in sight of the camp, your throat dry."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3fa4ca897e5248b884d25492c704ce6b",
+        "_value": "It's okay, you assure yourself."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5260231c63a94af8baa9a2ccb6a0b416",
+        "_value": "You just want to warn them. Make sure the same thing didn't happen to them. Then you can go back, and your cabin will be yours again. You try not to imagine it following you here."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4dfaeec61e7c4eef9698617e3beb0edf",
+        "_value": "Good. Everyone must have gone to bed already."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7bd0c04f4d82415792ddcfa25c247c0b",
+        "_value": "You draw closer to the tents. Not a single light is on inside any of them, no movement or noise. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5baedb1b57ff4577999427b06deb5e56",
+        "_value": "There should be something. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ee70a6d862f34afda74a142b99b9323e",
+        "_value": "You call out a hello."
+      },
+      {
+        "_displayName": "",
+        "_guid": "db7ce8892b2c4e85bbb54b414ae0671f",
+        "_value": "No answer. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ee54eaa0a88743e49fcef09f89da169a",
+        "_value": "You fumble open the nearest tent's entryway with a gloved hand, politeness be damned, knowing what you'll find."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b40c75cc68284bfbb111cf0a96d65819",
+        "_value": "Nobody is inside. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2762582331be46cb9efe384628fe2278",
+        "_value": "Nobody's inside any of these tents. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bde8e490a2704360b0b22ec936ffb2fb",
+        "_value": "One by one, you check and confirm. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "601cadca8eb34cafa2b538e14016955e",
+        "_value": "Everybody's just gone. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "722d7fc2868e4523ae87670228237925",
+        "_value": "You call it in to Buddy, and return to your cabin, helpless, buzzing with fear and frustration."
+      }
+    ]
+  }
+}

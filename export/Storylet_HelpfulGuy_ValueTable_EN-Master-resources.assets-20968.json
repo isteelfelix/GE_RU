@@ -1,0 +1,1212 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_HelpfulGuy_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "3f0c2ae84445405f9dbcc6dd2a1a63c3",
+        "_value": "With the lab closed for the evening and all the chatty distractions removed, you can finally catch up on why you came here in the first place: trying to replicate some potentially exciting data that just came in.    "
+      },
+      {
+        "_displayName": "",
+        "_guid": "69fa109dac9e48ebb8bc76a2f4d1c4e4",
+        "_value": "You gradually sink into the flow of the task, absorbing the experiment's details and design.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f95eadcd1a2549eeb4c3c35aa87a7642",
+        "_value": "You lose track of time in the world of charts and tables on your screen. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "161037ea6ccb4b2dae0f8d7cb3a6d434",
+        "_value": "Then, you hear footsteps.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1955533766845a0aceba3a68394a1e6",
+        "_value": "Someone has come right up to you. You wait for <$NPC1:PronounObject> to say something, but <$NPC1:PronounSubject> only smiles. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1955533766845a0aceba3a68394a1e6_M",
+        "_value": "Someone has come right up to you. You wait for him to say something, but he only smiles. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1955533766845a0aceba3a68394a1e6_F",
+        "_value": "Someone has come right up to you. You wait for her to say something, but she only smiles. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1955533766845a0aceba3a68394a1e6_N",
+        "_value": "Someone has come right up to you. You wait for them to say something, but they only smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dff132ca248a4c64af480df47d2f44ed",
+        "_value": "You ask if there's something you can help <$NPC1:PronounObject> with. <$NPC1:PronounSubjectCap> nods and eagerly passes you a small piece of paper. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dff132ca248a4c64af480df47d2f44ed_M",
+        "_value": "You ask if there's something you can help him with. He nods and eagerly passes you a small piece of paper. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dff132ca248a4c64af480df47d2f44ed_F",
+        "_value": "You ask if there's something you can help her with. She nods and eagerly passes you a small piece of paper. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dff132ca248a4c64af480df47d2f44ed_N",
+        "_value": "You ask if there's something you can help them with. They nod and eagerly pass you a small piece of paper. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f7004abe04e4199b8b13e30d6a732ab",
+        "_value": "In a very neat hand, it reads:"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fd1f4ea13e694e70bedc8362c0f8ed96",
+        "_value": "IT WAS VERY GOOD COMPLETING OUR LAST JOB\nREADY FOR OUR NEXT TASK RIGHT AWAY PLEASE"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d020f333b0eb4384b6c95e468391e447",
+        "_value": "There is a little drawing of a lamppost at the bottom of the note, almost like a signature. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "78900c39fd8641b9ba57688228c21c46",
+        "_value": "Lamp-post"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ea887b0ee5a444068d403fb0b2845b67",
+        "_value": "A pure mammalian instinct makes you almost squirm in your seat. <$NPC1:PronounSubjectCap>'s too close, too… strange. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ea887b0ee5a444068d403fb0b2845b67_M",
+        "_value": "A pure mammalian instinct makes you almost squirm in your seat. He's too close, too… strange. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ea887b0ee5a444068d403fb0b2845b67_F",
+        "_value": "A pure mammalian instinct makes you almost squirm in your seat. She's too close, too… strange. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ea887b0ee5a444068d403fb0b2845b67_N",
+        "_value": "A pure mammalian instinct makes you almost squirm in your seat. They're too close, too… strange. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "318f03e64f76411c8b999d6ef6c5e702",
+        "_value": "At the same time, <$NPC1:PronounPossAdj> unabashed grin is a bit endearing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "318f03e64f76411c8b999d6ef6c5e702_M",
+        "_value": "At the same time, his unabashed grin is a bit endearing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "318f03e64f76411c8b999d6ef6c5e702_F",
+        "_value": "At the same time, her unabashed grin is a bit endearing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "318f03e64f76411c8b999d6ef6c5e702_N",
+        "_value": "At the same time, their unabashed grin is a bit endearing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "feb94b6383d448f880032d7481d6595c",
+        "_value": "[Assign: Assign <$NPC1:PronounObject> a task.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "feb94b6383d448f880032d7481d6595c_M",
+        "_value": "[Assign: Assign him a task.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "feb94b6383d448f880032d7481d6595c_F",
+        "_value": "[Assign: Assign her a task.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "feb94b6383d448f880032d7481d6595c_N",
+        "_value": "[Assign: Assign them a task.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "090b5b10f9b84ca5ac33351b2d270226",
+        "_value": "[Question: Ask who <$NPC1:PronounSubject> is.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "090b5b10f9b84ca5ac33351b2d270226_M",
+        "_value": "[Question: Ask who he is.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "090b5b10f9b84ca5ac33351b2d270226_F",
+        "_value": "[Question: Ask who she is.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "090b5b10f9b84ca5ac33351b2d270226_N",
+        "_value": "[Question: Ask who they are.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3f0da61a2e34074821eb37a5d6bc06e",
+        "_value": "You tell <$NPC1:PronounObject>, sure, you'll give <$NPC1:PronounObject> something to do, since <$NPC1:PronounSubject> asked. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3f0da61a2e34074821eb37a5d6bc06e_M",
+        "_value": "You tell him, sure, you'll give him something to do, since he asked. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3f0da61a2e34074821eb37a5d6bc06e_F",
+        "_value": "You tell her, sure, you'll give her something to do, since she asked. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3f0da61a2e34074821eb37a5d6bc06e_N",
+        "_value": "You tell them, sure, you'll give them something to do, since they asked. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c4a0cd3e04364805a7df1e525a68b781",
+        "_value": "You state that you don't know who <$NPC1:PronounSubject> is — but you know <$NPC1:PronounSubject>'s definitely not on your task team. Why is <$NPC1:PronounSubject> here?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c4a0cd3e04364805a7df1e525a68b781_M",
+        "_value": "You state that you don't know who he is — but you know he's definitely not on your task team. Why is he here?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c4a0cd3e04364805a7df1e525a68b781_F",
+        "_value": "You state that you don't know who she is — but you know she's definitely not on your task team. Why is she here?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c4a0cd3e04364805a7df1e525a68b781_N",
+        "_value": "You state that you don't know who they is — but you know they're definitely not on your task team. Why are they here?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4d29c29d75c446e88beebb1e67f03a33",
+        "_value": "You consider what job to entrust to …<i>Lamp-post</i>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b2207a02546a41ed8ce5b7f9e89b0ba0",
+        "_value": "[Clean: The environment scrubbers could use an efficiency analysis.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d3112b751e8b4e3a8366eb7820d93a25",
+        "_value": "[Super: There's always little fixes around the living quarters that need doing.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c8fc2b65115d44bb948f87d7775c9815",
+        "_value": "[Waste: The waste storage facilities ought to have a leak inspection.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6dace30630f40cc89134bf85a8f23a9",
+        "_value": "<$NPC1:PronounSubjectCap> tilts <$NPC1:PronounPossAdj> head while listening to you talk about the neglected environment scrubbers. <$NPC1:PronounPossAdjCap> gaze goes far, far away, features limp for a moment — focus returns in a flash, <$NPC1:PronounPossAdj> pupils terrifying little pinpricks.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6dace30630f40cc89134bf85a8f23a9_M",
+        "_value": "He tilts his head while listening to you talk about the neglected environment scrubbers. His gaze goes far, far away, features limp for a moment — focus returns in a flash, his pupils terrifying little pinpricks.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6dace30630f40cc89134bf85a8f23a9_F",
+        "_value": "She tilts her head while listening to you talk about the neglected environment scrubbers. Her gaze goes far, far away, features limp for a moment — focus returns in a flash, her pupils terrifying little pinpricks.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6dace30630f40cc89134bf85a8f23a9_N",
+        "_value": "They tilt their head while listening to you talk about the neglected environment scrubbers. Their gaze goes far, far away, features limp for a moment — focus returns in a flash, their pupils terrifying little pinpricks.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d08e289d230a4280ae0d390be3ef05d5",
+        "_value": "<$NPC1:PronounSubjectCap> stares, unblinking, as you suggest <$NPC1:PronounSubject> approach people in the living quarters to pick up some maintenance tasks. <$NPC1:PronounPossAdjCap> lips purse in deep concentration and <$NPC1:PronounPossAdj> jaw flexes. You think you hear <$NPC1:PronounPossAdj> molars squeak with the pressure. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d08e289d230a4280ae0d390be3ef05d5_M",
+        "_value": "He stares, unblinking, as you suggest he approach people in the living quarters to pick up some maintenance tasks. His lips purse in deep concentration and his jaw flexes. You think you hear his molars squeak with the pressure. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d08e289d230a4280ae0d390be3ef05d5_F",
+        "_value": "She stares, unblinking, as you suggest she approach people in the living quarters to pick up some maintenance tasks. Her lips purse in deep concentration and her jaw flexes. You think you hear her molars squeak with the pressure. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d08e289d230a4280ae0d390be3ef05d5_N",
+        "_value": "They stare, unblinking, as you suggest they approach people in the living quarters to pick up some maintenance tasks. Their lips purse in deep concentration and their jaw flexes. You think you hear their molars squeak with the pressure. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8954a88f46ff454abe7e091fb4ad3fab",
+        "_value": "<$NPC1:PronounPossAdjCap> pupils dilate as you detail the leak inspection process. <$NPC1:PronounPossAdjCap> eyes start darting around, looking for something invisible in the air between you. <$NPC1:PronounPossAdjCap> lips purse in deep concentration.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8954a88f46ff454abe7e091fb4ad3fab_M",
+        "_value": "His pupils dilate as you detail the leak inspection process. His eyes start darting around, looking for something invisible in the air between you. His lips purse in deep concentration.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8954a88f46ff454abe7e091fb4ad3fab_F",
+        "_value": "Her pupils dilate as you detail the leak inspection process. Her eyes start darting around, looking for something invisible in the air between you. Her lips purse in deep concentration.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8954a88f46ff454abe7e091fb4ad3fab_N",
+        "_value": "Their pupils dilate as you detail the leak inspection process. Their eyes start darting around, looking for something invisible in the air between you. Their lips purse in deep concentration.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "27d2eeb85bb746f7982ee3c4abcc61d8",
+        "_value": "You're barely done speaking when <$NPC1:PronounSubject> turns away from you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "27d2eeb85bb746f7982ee3c4abcc61d8_M",
+        "_value": "You're barely done speaking when he turns away from you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "27d2eeb85bb746f7982ee3c4abcc61d8_F",
+        "_value": "You're barely done speaking when she turns away from you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "27d2eeb85bb746f7982ee3c4abcc61d8_N",
+        "_value": "You're barely done speaking when they turn away from you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "13bac2f36f7245b7b23e088d871bb9a6",
+        "_value": "Without another word, <$NPC1:PronounSubject> races out of the lab at a full sprint. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "13bac2f36f7245b7b23e088d871bb9a6_M",
+        "_value": "Without another word, he races out of the lab at a full sprint. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "13bac2f36f7245b7b23e088d871bb9a6_F",
+        "_value": "Without another word, she races out of the lab at a full sprint. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "13bac2f36f7245b7b23e088d871bb9a6_N",
+        "_value": "Without another word, they race out of the lab at a full sprint. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e1c5e5f2c9434f7faaad2acdc0465f05",
+        "_value": "The door clicks shut in <$NPC1:PronounPossAdj> wake, leaving you alone again. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e1c5e5f2c9434f7faaad2acdc0465f05_M",
+        "_value": "The door clicks shut in his wake, leaving you alone again. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e1c5e5f2c9434f7faaad2acdc0465f05_F",
+        "_value": "The door clicks shut in her wake, leaving you alone again. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e1c5e5f2c9434f7faaad2acdc0465f05_N",
+        "_value": "The door clicks shut in their wake, leaving you alone again. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9623106308e44534a5072b5eb7472d65",
+        "_value": "You try to refocus on the experiment you need to try to replicate, but your mind keeps jumping back to this stranger. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0dc02a239fcb41b6b9124ce1ecff8fa7",
+        "_value": "It's not long before you give up on work for the evening. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a0abf3cc173f477a84ea1685da85bffc",
+        "_value": "A few days later, you receive a thank-you note from <$NPC8_Scrubber:Fullname>, stationed at the environment scrubbers. <$NPC8_Scrubber:PronounSubjectCap> writes:"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a0abf3cc173f477a84ea1685da85bffc_M",
+        "_value": "A few days later, you receive a thank-you note from <$NPC8_Scrubber:Fullname>, stationed at the environment scrubbers. He writes:"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a0abf3cc173f477a84ea1685da85bffc_F",
+        "_value": "A few days later, you receive a thank-you note from <$NPC8_Scrubber:Fullname>, stationed at the environment scrubbers. She writes:"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a0abf3cc173f477a84ea1685da85bffc_N",
+        "_value": "A few days later, you receive a thank-you note from <$NPC8_Scrubber:Fullname>, stationed at the environment scrubbers. They write:"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d53ed04521634b6188f2b02b9a58c2f1",
+        "_value": "\"Thanks so much for sending that terrific specialist out to us. I'm embarrassed to admit we were a bit put off at first, but <$NPC1:PronounSubject> took one look at the situation and recalibrated things so well that we're running at record efficiency.  No need to talk if you can do your job that well I guess!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "d53ed04521634b6188f2b02b9a58c2f1_M",
+        "_value": "\"Thanks so much for sending that terrific specialist out to us. I'm embarrassed to admit we were a bit put off at first, but he took one look at the situation and recalibrated things so well that we're running at record efficiency.  No need to talk if you can do your job that well I guess!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "d53ed04521634b6188f2b02b9a58c2f1_F",
+        "_value": "\"Thanks so much for sending that terrific specialist out to us. I'm embarrassed to admit we were a bit put off at first, but she took one look at the situation and recalibrated things so well that we're running at record efficiency.  No need to talk if you can do your job that well I guess!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "d53ed04521634b6188f2b02b9a58c2f1_N",
+        "_value": "\"Thanks so much for sending that terrific specialist out to us. I'm embarrassed to admit we were a bit put off at first, but they took one look at the situation and recalibrated things so well that we're running at record efficiency.  No need to talk if you can do your job that well I guess!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e7d57123c30541ab8a39ed346eba5f04",
+        "_value": "You think <$NPC8_Scrubber:PronounSubject> has a point."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e7d57123c30541ab8a39ed346eba5f04_M",
+        "_value": "You think he has a point."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e7d57123c30541ab8a39ed346eba5f04_F",
+        "_value": "You think she has a point."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e7d57123c30541ab8a39ed346eba5f04_N",
+        "_value": "You think they have a point."
+      },
+      {
+        "_displayName": "",
+        "_guid": "af4ece79034d4d448f0987e40d1bdbb8",
+        "_value": "A few days later, you receive several emails all asking the same question — who came by and fixed the living quarters up? Little nuisances, from flickering lights to dripping faucets to sticky locks, all seemed to disappear overnight. People want to convey their thanks, but don't know who's responsible."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9974db7eda2a4ed2bc340c466ab390f8",
+        "_value": "You tell them that if you see the worker again, you'll make sure the compliments are passed along. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2101c9d4fae4b39b8796c4fc03f5be9",
+        "_value": "A few days later, Buddy notifies you that a sensor package in a waste storage facility was faulty and producing incorrect projections about capacity — but now it's fixed, and all that empty space can actually be used. No one working there has any idea how it happened, but they assume you took care of it.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d594ff63de284ae29e68d30a3fe1305e",
+        "_value": "You shake your head and elect not to explain. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2d8e46b29f5b417c8b3d128750dc7755",
+        "_value": "<i>Lamp-post<i> suddenly makes a sound — it sounds like human vocal cords trying to replicate the sound of running water. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "15b016b0739b4bf0b63e3583f22f5b0b",
+        "_value": "Lights dance at the corners of your vision, and just when your heartbeat accelerates with the fear of passing out, <$NPC1:PronounSubject> falls silent."
+      },
+      {
+        "_displayName": "",
+        "_guid": "15b016b0739b4bf0b63e3583f22f5b0b_M",
+        "_value": "Lights dance at the corners of your vision, and just when your heartbeat accelerates with the fear of passing out, he falls silent."
+      },
+      {
+        "_displayName": "",
+        "_guid": "15b016b0739b4bf0b63e3583f22f5b0b_F",
+        "_value": "Lights dance at the corners of your vision, and just when your heartbeat accelerates with the fear of passing out, she falls silent."
+      },
+      {
+        "_displayName": "",
+        "_guid": "15b016b0739b4bf0b63e3583f22f5b0b_N",
+        "_value": "Lights dance at the corners of your vision, and just when your heartbeat accelerates with the fear of passing out, they fall silent."
+      },
+      {
+        "_displayName": "",
+        "_guid": "34d7354ba8ed45b58cf07036f3f6492b",
+        "_value": "<$NPC1:PronounSubjectCap> abruptly turns away from you and takes off at a full sprint from the lab. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "34d7354ba8ed45b58cf07036f3f6492b_M",
+        "_value": "He abruptly turns away from you and takes off at a full sprint from the lab. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "34d7354ba8ed45b58cf07036f3f6492b_F",
+        "_value": "She abruptly turns away from you and takes off at a full sprint from the lab. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "34d7354ba8ed45b58cf07036f3f6492b_N",
+        "_value": "They abruptly turn away from you and take off at a full sprint from the lab. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b90050eb657e4ad881e84d904a526177",
+        "_value": "What the hell was that? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "919c0a0dc8574778a70ef66b6f09f13e",
+        "_value": "You feel woozy, and your heart thuds with a lingering anxiety. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f67c2ef9c84249a182d875c76c0c6a49",
+        "_value": "There's a strange smell of raw mushrooms left in the air, and for some reason it makes your saliva feel thick and nauseous."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1d94ed8a99c499092dc48dea688013f",
+        "_value": "You pack up to go home. That's enough for the day. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3430610ffbee4f78b8afb6cfaa284147",
+        "_value": "Over the next several days, you keep catching the scent of dirt in the air.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "80cbbc660a1940c79452a18f5b9f2aec",
+        "_value": "Sometimes the smell is a little closer to compost, while other times it's distinctly fungal. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "89bab82f7bba4040ae055c2c981bdfa8",
+        "_value": "The scent memory sometimes triggers a flash of <$NPC1:PronounPossAdj> smile in your mind's eye. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "89bab82f7bba4040ae055c2c981bdfa8_M",
+        "_value": "The scent memory sometimes triggers a flash of his smile in your mind's eye. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "89bab82f7bba4040ae055c2c981bdfa8_F",
+        "_value": "The scent memory sometimes triggers a flash of her smile in your mind's eye. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "89bab82f7bba4040ae055c2c981bdfa8_N",
+        "_value": "The scent memory sometimes triggers a flash of their smile in your mind's eye. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "71e702a1910749c69d0f942307c5f128",
+        "_value": "You receive a report that you almost dismiss as irrelevant, but something makes you pull up the file."
+      },
+      {
+        "_displayName": "",
+        "_guid": "995bbba3af614cc4835aa9dc51e9b1cf",
+        "_value": "Attached are pictures of enormous brown-grey piles of plant material and dirt."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a712956e4d2f404db5aaf5c4d8322374",
+        "_value": "You zoom in."
+      },
+      {
+        "_displayName": "",
+        "_guid": "29a7d62e97dc4e4b8e67f7f2dfbb226a",
+        "_value": "It's mostly dead leaves and soil, but there are scattered corn husks and whole emaciated cobs, eerie lotus seed pods like vacant eyes, and clusters of redbud tree seed pods like gnarled fingers.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "04c24cbcbe79425bbf4c6069f1ffa2d1",
+        "_value": "The environment scrubber's intake valves are clogged to bursting, loose soil and specks of dry plant detritus having spilled out on both ends of the machinery, flowing into heaps like dirt waterfalls. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "37acbfe9ba6a4862a13f70f8f135abd3",
+        "_value": "A few feathery-looking mushrooms dot the soil's spillover perimeter.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0b6b304941ad49f9b016c47e99a7c06a",
+        "_value": "Mounds and mounds of the detritus cover the living quarters, making no distinction between public and private space. Pictures show it spilling out of toilet tanks, cabinets, and bathroom air vents. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fad40fa22893422f95f68155448d63b6",
+        "_value": "Gilly little mushrooms have sprung up everywhere, turning bathrooms into strange forests. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "56ae2b3f2e664bd698c5761fb9113d45",
+        "_value": "Several pictures show it spilling out of sensor-protecting grates throughout the facility, previously compacted so densely that the first explosive burst from the pressure clearly spattered over multiple meters. Corncobs stick out at erratic angles. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f18c41bcf24e45089a26893197edc97c",
+        "_value": "The storage floor itself is hip deep in the detritus, fronded little mushrooms growing at the edges. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "032de6342b534a90b746d03b7f7251e1",
+        "_value": "People have already been using the piles as soft landing zones, jumping off of chairs, desks, and ladders into them like you'd jump into a heap of autumn leaves after raking the yard. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "73d0162e851b4f178cbf499373e878dc",
+        "_value": "Cleanup is going to take a while. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d17ccfc92e884394bdaa2931d41fc1be",
+        "_value": "<$NPC1:PronounSubjectCap> waves <$NPC1:PronounPossAdj> hands as if dispelling a misunderstanding. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d17ccfc92e884394bdaa2931d41fc1be_M",
+        "_value": "He waves his hands as if dispelling a misunderstanding. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d17ccfc92e884394bdaa2931d41fc1be_F",
+        "_value": "She waves her hands as if dispelling a misunderstanding. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d17ccfc92e884394bdaa2931d41fc1be_N",
+        "_value": "They wave their hands as if dispelling a misunderstanding. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "73540f79d9fe4cfaab08eebeca99cbf9",
+        "_value": "<$NPC1:PronounSubjectCap> reaches toward you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "73540f79d9fe4cfaab08eebeca99cbf9_M",
+        "_value": "He reaches toward you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "73540f79d9fe4cfaab08eebeca99cbf9_F",
+        "_value": "She reaches toward you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "73540f79d9fe4cfaab08eebeca99cbf9_N",
+        "_value": "They reach toward you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d3c82e493b14436abdb18c4f8824965",
+        "_value": "[Allow: Let it happen.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8b2ab5ec0d9d46b78f4b672e9e8f3127",
+        "_value": "[Recoil: Pull away from the touch.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "81068820285547eba0e55acd26b96d06",
+        "_value": "You let <$NPC1:PronounPossAdj> hand come to rest on top of your head."
+      },
+      {
+        "_displayName": "",
+        "_guid": "81068820285547eba0e55acd26b96d06_M",
+        "_value": "You let his hand come to rest on top of your head."
+      },
+      {
+        "_displayName": "",
+        "_guid": "81068820285547eba0e55acd26b96d06_F",
+        "_value": "You let her hand come to rest on top of your head."
+      },
+      {
+        "_displayName": "",
+        "_guid": "81068820285547eba0e55acd26b96d06_N",
+        "_value": "You let their hand come to rest on top of your head."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2da5fb0125cb4fc6ba165852609d05f0",
+        "_value": "You draw away from <$NPC1:PronounObject>. But <$NPC1:PronounSubject>'s quick — <$NPC1:PronounPossAdj> hand darts forward, <$NPC1:PronounPossAdj> fingertips brushing against your forehead. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2da5fb0125cb4fc6ba165852609d05f0_M",
+        "_value": "You draw away from him. But he's quick — his hand darts forward, his fingertips brushing against your forehead. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2da5fb0125cb4fc6ba165852609d05f0_F",
+        "_value": "You draw away from her. But she's quick — her hand darts forward, her fingertips brushing against your forehead. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2da5fb0125cb4fc6ba165852609d05f0_N",
+        "_value": "You draw away from them. But they're quick — their hand darts forward, their fingertips brushing against your forehead. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa4b0efc59154f52a660acdf775c791e",
+        "_value": "Something pours through your veins, melts outward from your capillaries, diffusing into all of you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "064d0431e751434ca26c499fe50c6582",
+        "_value": "A part of your mind thinks you should panic, but you can't bring yourself to. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e8fd93203661459da4a8b9dd16192461",
+        "_value": "Trust. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dff06592e2d44f0f90e5f76024164d55",
+        "_value": "Peace."
+      },
+      {
+        "_displayName": "",
+        "_guid": "826e96804cff41df96a51354ae25e51a",
+        "_value": "No thoughts, only that warm melting."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6e6406d5f824b7e8656f22f3902f710",
+        "_value": "…"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdec2daa7e1c4f6dbfa6b08337b2b815",
+        "_value": "Your eyes open. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "58af404539bd4c759c705566ea287105",
+        "_value": "The computer screen's light hurts your eyes. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c59f3a2900f411f899716d94aa154c3",
+        "_value": "You blink to clear your vision."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2b382e15acbb4ecf8a0074a1bd1b180e",
+        "_value": "You feel like you must have nodded off. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7101d9768d6b47599478d9ef6d1d1bf0",
+        "_value": "Yes, that's right. You were in the middle of working. Maybe you can pick up where you left off. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "834203548a224627a2f71a541ece9499",
+        "_value": "You look at the screen."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f52855ff5204dbd9a90d73edca8054b",
+        "_value": "There are words there, ones you don't remember typing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0ac36dfb17264b2baa6c7fae84431c6f",
+        "_value": "- Anthropocene Carnival Day\n- Hold Your Breath For O2 Conservation Day\n- Day for Eating Too Much Fruit\n- Desalination Celebration \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "eff7f25cba674750a03756ff42d02d6d",
+        "_value": "Below this list is another:"
+      },
+      {
+        "_displayName": "",
+        "_guid": "df7cc1e7d8844ac1827f8b2cb1b1ecf0",
+        "_value": "A list assigning animal nicknames to each of your task team members. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "311c99d286f848cab2d935d3a59ac541",
+        "_value": "You look at the list. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_MMM",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_FMM",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_NMM",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_MFM",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_FFM",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_NFM",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_MNM",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_FNM",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_NNM",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_MMF",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_FMF",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_NMF",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_MFF",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_FFF",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_NFF",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_MNF",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_FNF",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_NNF",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_MMN",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_FMN",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_NMN",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_MFN",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_FFN",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_NFN",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_MNN",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_FNN",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "674f78ffeafc4ef9a578395ac001e7ce_NNN",
+        "_value": "<$NPC2_TTM1:Firstname> \"<$NPC2_TTM1:Nickname>\" <$NPC2_TTM1:Lastname> \n<$NPC3_TTM2:Firstname> \"<$NPC3_TTM2:Nickname>\" <$NPC3_TTM2:Lastname> \n<$NPC4_TTM3:Firstname> \"<$NPC4_TTM3:Nickname>\" <$NPC4_TTM3:Lastname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "368de9ad7bde4e808b5963dbf5eccf98",
+        "_value": "Something jumps out right away. No, no, <$NPC2_TTM1:Fullname> isn't a meerkat at all. How could you think that's what <$NPC2_TTM1:PronounSubject> is? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "368de9ad7bde4e808b5963dbf5eccf98_M",
+        "_value": "Something jumps out right away. No, no, <$NPC2_TTM1:Fullname> isn't a meerkat at all. How could you think that's what he is? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "368de9ad7bde4e808b5963dbf5eccf98_F",
+        "_value": "Something jumps out right away. No, no, <$NPC2_TTM1:Fullname> isn't a meerkat at all. How could you think that's what she is? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "368de9ad7bde4e808b5963dbf5eccf98_N",
+        "_value": "Something jumps out right away. No, no, <$NPC2_TTM1:Fullname> isn't a meerkat at all. How could you think that's what they are? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "31a8d56dcb944330af4923aa1b8d6808",
+        "_value": "You delete that animal from the list. Now, what <i>is</i> <$NPC2_TTM1:PronounSubject>? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "31a8d56dcb944330af4923aa1b8d6808_M",
+        "_value": "You delete that animal from the list. Now, what <i>is</i> he? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "31a8d56dcb944330af4923aa1b8d6808_F",
+        "_value": "You delete that animal from the list. Now, what <i>is</i> she? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "31a8d56dcb944330af4923aa1b8d6808_N",
+        "_value": "You delete that animal from the list. Now, what <i>are</i> they? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a2d78e7bde69499c896f192b40849c01",
+        "_value": "[Tiger: <$NPC2_TTM1:PronounSubjectCap>'s an intimidating and elusive tiger.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a2d78e7bde69499c896f192b40849c01_M",
+        "_value": "[Tiger: He's an intimidating and elusive tiger.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a2d78e7bde69499c896f192b40849c01_F",
+        "_value": "[Tiger: She's an intimidating and elusive tiger.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a2d78e7bde69499c896f192b40849c01_N",
+        "_value": "[Tiger: They're an intimidating and elusive tiger.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "940ffa53279a4403b327126de757a1f9",
+        "_value": "[Beetle: Clearly <$NPC2_TTM1:PronounSubject>'s a beetle, tough, hardworking, underappreciated.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "940ffa53279a4403b327126de757a1f9_M",
+        "_value": "[Beetle: Clearly he's a beetle, tough, hardworking, underappreciated.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "940ffa53279a4403b327126de757a1f9_F",
+        "_value": "[Beetle: Clearly she's a beetle, tough, hardworking, underappreciated.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "940ffa53279a4403b327126de757a1f9_N",
+        "_value": "[Beetle: Clearly they're a beetle, tough, hardworking, underappreciated.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "17bc5444ed5b46ce9e2d42bb2479d2aa",
+        "_value": "[Duck: <$NPC2_TTM1:PronounSubjectCap>'s a photogenic and tranquil mandarin duck, no doubt about it.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "17bc5444ed5b46ce9e2d42bb2479d2aa_M",
+        "_value": "[Duck: He's a photogenic and tranquil mandarin duck, no doubt about it.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "17bc5444ed5b46ce9e2d42bb2479d2aa_F",
+        "_value": "[Duck: She's a photogenic and tranquil mandarin duck, no doubt about it.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "17bc5444ed5b46ce9e2d42bb2479d2aa_N",
+        "_value": "[Duck: They're a photogenic and tranquil mandarin duck, no doubt about it.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fbef5dc55d764919a097b4dce5cb5d05",
+        "_value": "[Wait: Wait, why are you thinking about this?]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "800eb250c2534a949811301af0b4f218",
+        "_value": "You wouldn't bestow such a powerful nickname on just anyone. But after your careful consideration, <$NPC2_TTM1:PronounSubject> deserves it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "800eb250c2534a949811301af0b4f218_M",
+        "_value": "You wouldn't bestow such a powerful nickname on just anyone. But after your careful consideration, he deserves it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "800eb250c2534a949811301af0b4f218_F",
+        "_value": "You wouldn't bestow such a powerful nickname on just anyone. But after your careful consideration, she deserves it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "800eb250c2534a949811301af0b4f218_N",
+        "_value": "You wouldn't bestow such a powerful nickname on just anyone. But after your careful consideration, they deserve it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d19bb1306f374f7784fe43c402c774c5",
+        "_value": "You daydream for a little while about the many, many kinds of beetles there are. Each one you visualize makes you more sure of your choice. You're convinced <$NPC2_TTM1:PronounSubject> even resembles a beetle, at least a little. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d19bb1306f374f7784fe43c402c774c5_M",
+        "_value": "You daydream for a little while about the many, many kinds of beetles there are. Each one you visualize makes you more sure of your choice. You're convinced he even resembles a beetle, at least a little. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d19bb1306f374f7784fe43c402c774c5_F",
+        "_value": "You daydream for a little while about the many, many kinds of beetles there are. Each one you visualize makes you more sure of your choice. You're convinced she even resembles a beetle, at least a little. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d19bb1306f374f7784fe43c402c774c5_N",
+        "_value": "You daydream for a little while about the many, many kinds of beetles there are. Each one you visualize makes you more sure of your choice. You're convinced they even resemble a beetle, at least a little. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa8bfa1721564011a5022b432b0a3cb1",
+        "_value": "The moment you decide on the nickname, its sense of <i>rightness</i> increases. Some people just seem to glide through life unbothered, like <$NPC2_TTM1:PronounSubject> does. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa8bfa1721564011a5022b432b0a3cb1_M",
+        "_value": "The moment you decide on the nickname, its sense of <i>rightness</i> increases. Some people just seem to glide through life unbothered, like he does. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa8bfa1721564011a5022b432b0a3cb1_F",
+        "_value": "The moment you decide on the nickname, its sense of <i>rightness</i> increases. Some people just seem to glide through life unbothered, like she does. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa8bfa1721564011a5022b432b0a3cb1_N",
+        "_value": "The moment you decide on the nickname, its sense of <i>rightness</i> increases. Some people just seem to glide through life unbothered, like they do. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "37d5104f5c6244c3bdd4cbc69705a0b8",
+        "_value": "You press your palms against your tired eyes for a moment. Surely this wasn't what you came to the lab to work on. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ba5588c784fb4c058a9d77ed0c68be7d",
+        "_value": "You look around your workstation. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "27e28021e8584be59b7b551c6604ffa5",
+        "_value": "You dimly recall someone talking to you, or wanting to talk to you, about something urgent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "92a7a391948345da8204b86c7f141f93",
+        "_value": "But there's nobody else around. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "439206dbaec44c4a98c1824e4a48fb63",
+        "_value": "You must be mistaken. Tired. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7c7584854fea459fbffc23791f194904",
+        "_value": "You decide to pack it in for the evening."
+      },
+      {
+        "_displayName": "",
+        "_guid": "846534bbe7e24bbfa49666ca78a3aaa9",
+        "_value": "Iguana"
+      },
+      {
+        "_displayName": "",
+        "_guid": "927d92488c114f419659b03ed3d5795a",
+        "_value": "Pigeon"
+      },
+      {
+        "_displayName": "",
+        "_guid": "88a6857d13834895a462c3b1eb70fac7",
+        "_value": "Antelope"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c5d788da6d774dd8acd8ee35c8733b11",
+        "_value": "Duck"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5eb4b7b64dd4ce8bbad2eb23d63f76b",
+        "_value": "Triceratops"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e54d0da32d54674b7791f1f06fb65a9",
+        "_value": "Anteater"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8fcd1eadb3164114aa1e44459ebf4795",
+        "_value": "Trout"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c546557345584869bdabcc311c7f6148",
+        "_value": "Beetle"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c4390c0c22ea46bf89a22790c876cec6",
+        "_value": "Quokka"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6833b125fa6b4c9aaf68f4c1b0a655f8",
+        "_value": "Tiger"
+      },
+      {
+        "_displayName": "",
+        "_guid": "173a140308d54ddc9c213ef11d6d540a",
+        "_value": "Chameleon"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a046255a312840ec8724b67305661283",
+        "_value": "Orca"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f592fb00fa7c4545898d0dc18d838ddd",
+        "_value": "Goat"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8fa5d81ed9634aafbc80190cd4d06885",
+        "_value": "Cuttlefish"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7969ed4d37964367aa218571bd405539",
+        "_value": "Pomeranian"
+      },
+      {
+        "_displayName": "",
+        "_guid": "40d2f0c9fd0b477eb66d5c8b1fad5e81",
+        "_value": "Gecko"
+      },
+      {
+        "_displayName": "",
+        "_guid": "93779cced9f44f8e8a2b02e6eea8431f",
+        "_value": "Cricket "
+      },
+      {
+        "_displayName": "",
+        "_guid": "37441e5d85dc4322a9e1ef992f700bd3",
+        "_value": "Horse"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5a1a2048494344968469c740d26a0097",
+        "_value": "Grackle"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f52ac379d9ee433aa7fe4a9ef1cf972a",
+        "_value": "Meerkat"
+      }
+    ]
+  }
+}

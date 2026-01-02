@@ -1,0 +1,1787 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_IWantToBelieve_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "c872476df3794dc787b97f6062684b3f",
+        "_value": "You barely register the sound of someone knocking at your door before it flies open."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6763079b9119459b8b17a63400bbdf37",
+        "_value": "\"They're gonna think I hung up on them! Hurry, please. You've gotta let me have more parts.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "298f64a499ef4a268e4c046edf232cd1",
+        "_value": "You calm down just enough to recognize <$NPC1_ET:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "298f64a499ef4a268e4c046edf232cd1_M",
+        "_value": "You calm down just enough to recognize <$NPC1_ET:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "298f64a499ef4a268e4c046edf232cd1_F",
+        "_value": "You calm down just enough to recognize <$NPC1_ET:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "298f64a499ef4a268e4c046edf232cd1_N",
+        "_value": "You calm down just enough to recognize <$NPC1_ET:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cbdcb864a62479ba1fbc0e1407414d9",
+        "_value": "You don't recognize the person in front of you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c64b75dc6d54d3bb3f0e18bec4d3d64",
+        "_value": "You ask who (the hell) they are. <$NPC1_ET:PronounSubjectCap> gives <$NPC1_ET:PronounPossAdj> name as <$NPC1_ET:Fullname>, with great irritation at the interruption for niceties."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c64b75dc6d54d3bb3f0e18bec4d3d64_M",
+        "_value": "You ask who (the hell) they are. He gives his name as <$NPC1_ET:Fullname>, with great irritation at the interruption for niceties."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c64b75dc6d54d3bb3f0e18bec4d3d64_F",
+        "_value": "You ask who (the hell) they are. She gives her name as <$NPC1_ET:Fullname>, with great irritation at the interruption for niceties."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c64b75dc6d54d3bb3f0e18bec4d3d64_N",
+        "_value": "You ask who (the hell) they are. They give their name as <$NPC1_ET:Fullname>, with great irritation at the interruption for niceties."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f4cf0725825942119935027ebcc58ec5",
+        "_value": "Now, what's this about parts?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4dcb1527efb44063a26391a7c7694318",
+        "_value": "<$NPC1_ET:PronounSubjectCap> explains breathlessly: \"I've got aliens, real aliens, swapping signals with me! But our ship and theirs must be getting too far apart because I can't reach them anymore. I <i>have</i> to boost transmission power or they'll think I hung up on them!\" <$NPC1_ET:PronounSubjectCap> looks near tears, desperate to rekindle contact. \"I just need your sign-off on some radio materials!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4dcb1527efb44063a26391a7c7694318_M",
+        "_value": "He explains breathlessly: \"I've got aliens, real aliens, swapping signals with me! But our ship and theirs must be getting too far apart because I can't reach them anymore. I <i>have</i> to boost transmission power or they'll think I hung up on them!\" He looks near tears, desperate to rekindle contact. \"I just need your sign-off on some radio materials!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4dcb1527efb44063a26391a7c7694318_F",
+        "_value": "She explains breathlessly: \"I've got aliens, real aliens, swapping signals with me! But our ship and theirs must be getting too far apart because I can't reach them anymore. I <i>have</i> to boost transmission power or they'll think I hung up on them!\" She looks near tears, desperate to rekindle contact. \"I just need your sign-off on some radio materials!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4dcb1527efb44063a26391a7c7694318_N",
+        "_value": "They explain breathlessly: \"I've got aliens, real aliens, swapping signals with me! But our ship and theirs must be getting too far apart because I can't reach them anymore. I <i>have</i> to boost transmission power or they'll think I hung up on them!\" They look near tears, desperate to rekindle contact. \"I just need your sign-off on some radio materials!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "faea11e5f2fc4f388c01816384ccdecc",
+        "_value": "Aliens are news to you. Even half-awake, you have some questions."
+      },
+      {
+        "_displayName": "",
+        "_guid": "04dc2ea0c9bd423f9ee09fb19e2b618f",
+        "_value": "[A1_Investigate:  Investigate this 'aliens' claim.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "54512da297ec4bc68d72eafb5d4a6cd3",
+        "_value": "[A2_Redirect: Redirect this enthusiasm away from radio materials.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "827a9459b4fb40fe8f0eef3228677a19",
+        "_value": "[A3_Give: Just hand over the materials.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b0ee130f5dc14e15b3d109bf7a4e496e",
+        "_value": "You drag yourself to your computer console. Before going further, you can at least check the signal transmission logs."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3c459ec34eb45e891d2ef5115de1c5c",
+        "_value": "You have to hand it to <$NPC1_ET:PronounObject> — <$NPC1_ET:PronounSubject> has a lot of enthusiasm. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3c459ec34eb45e891d2ef5115de1c5c_M",
+        "_value": "You have to hand it to him — he has a lot of enthusiasm. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3c459ec34eb45e891d2ef5115de1c5c_F",
+        "_value": "You have to hand it to her — she has a lot of enthusiasm. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3c459ec34eb45e891d2ef5115de1c5c_N",
+        "_value": "You have to hand it to them — they have a lot of enthusiasm. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0fd8ea3f347f4e57a36b9ef9eda8c4d2",
+        "_value": "<$NPC1_ET:PronounPossAdjCap> eyes light up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0fd8ea3f347f4e57a36b9ef9eda8c4d2_M",
+        "_value": "His eyes light up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0fd8ea3f347f4e57a36b9ef9eda8c4d2_F",
+        "_value": "Her eyes light up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0fd8ea3f347f4e57a36b9ef9eda8c4d2_N",
+        "_value": "Their eyes light up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f2d73d11123648fcb465406085ab0d57",
+        "_value": "\"Yes! I knew you'd understand. This will be the moment when everything changes. Get ready to caress the face of humanity's next chapter!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "eee6c1c124d74db288a75ef81a552725",
+        "_value": "<$NPC1_ET:PronounSubjectCap> thrusts an authorization for requisitioning components under your nose, and you know the faster you sign it, the faster <$NPC1_ET:PronounSubject> will be somewhere else. You have never approved anything faster and as soon as it's done, <$NPC1_ET:PronounSubject> pivots on <$NPC1_ET:PronounPossAdj> heel and rushes out of the room."
+      },
+      {
+        "_displayName": "",
+        "_guid": "eee6c1c124d74db288a75ef81a552725_M",
+        "_value": "He thrusts an authorization for requisitioning components under your nose, and you know the faster you sign it, the faster he will be somewhere else. You have never approved anything faster and as soon as it's done, he pivots on his heel and rushes out of the room."
+      },
+      {
+        "_displayName": "",
+        "_guid": "eee6c1c124d74db288a75ef81a552725_F",
+        "_value": "She thrusts an authorization for requisitioning components under your nose, and you know the faster you sign it, the faster she will be somewhere else. You have never approved anything faster and as soon as it's done, she pivots on her heel and rushes out of the room."
+      },
+      {
+        "_displayName": "",
+        "_guid": "eee6c1c124d74db288a75ef81a552725_N",
+        "_value": "They thrust an authorization for requisitioning components under your nose, and you know the faster you sign it, the faster they will be somewhere else. You have never approved anything faster and as soon as it's done, they pivot on their heel and rush out of the room."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a174b58b423a4e3687a0a9d8ccb4a1b3",
+        "_value": "You tune out <$NPC1_ET:Firstname>'s background explanations and remarkably specific claims while you search the logs. You think to begin the search with outbound signals from <$NPC1_ET:Firstname>'s quarters, and that instinct is rewarded: a lengthy log of results, dating back through the entire week, scrolls before you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a174b58b423a4e3687a0a9d8ccb4a1b3_M",
+        "_value": "You tune out <$NPC1_ET:Firstname>'s background explanations and remarkably specific claims while you search the logs. You think to begin the search with outbound signals from <$NPC1_ET:Firstname>'s quarters, and that instinct is rewarded: a lengthy log of results, dating back through the entire week, scrolls before you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a174b58b423a4e3687a0a9d8ccb4a1b3_F",
+        "_value": "You tune out <$NPC1_ET:Firstname>'s background explanations and remarkably specific claims while you search the logs. You think to begin the search with outbound signals from <$NPC1_ET:Firstname>'s quarters, and that instinct is rewarded: a lengthy log of results, dating back through the entire week, scrolls before you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a174b58b423a4e3687a0a9d8ccb4a1b3_N",
+        "_value": "You tune out <$NPC1_ET:Firstname>'s background explanations and remarkably specific claims while you search the logs. You think to begin the search with outbound signals from <$NPC1_ET:Firstname>'s quarters, and that instinct is rewarded: a lengthy log of results, dating back through the entire week, scrolls before you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e73ddfb6b1824e7588f1dbd9fcddb656",
+        "_value": "Decrypting the inbound signal's origin will be the hard part. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "986e84fa7ed64cf08228c4be4686a710",
+        "_value": "But then you find it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c530aa8d1b054ac69811987163d389f7",
+        "_value": "The inbound signals were mostly received via the ship's long-range radio telescope. Except for one. One originated aboard the ship itself. From the quarters of one of your team members. <$NPC2_TTM:Fullname>'s room."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c530aa8d1b054ac69811987163d389f7_M",
+        "_value": "The inbound signals were mostly received via the ship's long-range radio telescope. Except for one. One originated aboard the ship itself. From the quarters of one of your team members. <$NPC2_TTM:Fullname>'s room."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c530aa8d1b054ac69811987163d389f7_F",
+        "_value": "The inbound signals were mostly received via the ship's long-range radio telescope. Except for one. One originated aboard the ship itself. From the quarters of one of your team members. <$NPC2_TTM:Fullname>'s room."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c530aa8d1b054ac69811987163d389f7_N",
+        "_value": "The inbound signals were mostly received via the ship's long-range radio telescope. Except for one. One originated aboard the ship itself. From the quarters of one of your team members. <$NPC2_TTM:Fullname>'s room."
+      },
+      {
+        "_displayName": "",
+        "_guid": "06106f4b92764007b656724e598a843b",
+        "_value": "So the signals were <i>spoofed</i> to appear that they were originating from beyond the ship. But one night, the spoofing failed, and <$NPC2_TTM:PronounPossAdj> tracks were left uncovered."
+      },
+      {
+        "_displayName": "",
+        "_guid": "06106f4b92764007b656724e598a843b_M",
+        "_value": "So the signals were <i>spoofed</i> to appear that they were originating from beyond the ship. But one night, the spoofing failed, and his tracks were left uncovered."
+      },
+      {
+        "_displayName": "",
+        "_guid": "06106f4b92764007b656724e598a843b_F",
+        "_value": "So the signals were <i>spoofed</i> to appear that they were originating from beyond the ship. But one night, the spoofing failed, and her tracks were left uncovered."
+      },
+      {
+        "_displayName": "",
+        "_guid": "06106f4b92764007b656724e598a843b_N",
+        "_value": "So the signals were <i>spoofed</i> to appear that they were originating from beyond the ship. But one night, the spoofing failed, and their tracks were left uncovered."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b4c87305be0744529981020fb2b1b60d",
+        "_value": "[B1_Tell: Share everything you've learned.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8f0d7996bcd64c32a49a7bef4c1c3e5c",
+        "_value": "[B2_Fuel: Hide the truth and encourage this (hilarious) alien encounter.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "506a3bd17d734d6aa4b7be32064fa22d",
+        "_value": "<$NPC1_ET:Firstname>'s mouth hangs open as you tell <$NPC1_ET:PronounObject> the full truth."
+      },
+      {
+        "_displayName": "",
+        "_guid": "506a3bd17d734d6aa4b7be32064fa22d_M",
+        "_value": "<$NPC1_ET:Firstname>'s mouth hangs open as you tell him the full truth."
+      },
+      {
+        "_displayName": "",
+        "_guid": "506a3bd17d734d6aa4b7be32064fa22d_F",
+        "_value": "<$NPC1_ET:Firstname>'s mouth hangs open as you tell her the full truth."
+      },
+      {
+        "_displayName": "",
+        "_guid": "506a3bd17d734d6aa4b7be32064fa22d_N",
+        "_value": "<$NPC1_ET:Firstname>'s mouth hangs open as you tell them the full truth."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7ed777e845734bce9d434a2bd2ca0b71",
+        "_value": "A silence stretches on for so long after you're done speaking that you're about to speak again, but <$NPC1_ET:Firstname> snaps out of it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7ed777e845734bce9d434a2bd2ca0b71_M",
+        "_value": "A silence stretches on for so long after you're done speaking that you're about to speak again, but <$NPC1_ET:Firstname> snaps out of it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7ed777e845734bce9d434a2bd2ca0b71_F",
+        "_value": "A silence stretches on for so long after you're done speaking that you're about to speak again, but <$NPC1_ET:Firstname> snaps out of it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7ed777e845734bce9d434a2bd2ca0b71_N",
+        "_value": "A silence stretches on for so long after you're done speaking that you're about to speak again, but <$NPC1_ET:Firstname> snaps out of it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "477feeb9f7ac4121b8b94d87dbd8ca97",
+        "_value": "\"I've been xenophile… catfished? By <$NPC2_TTM:Lastname>?! I can't believe this.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "477feeb9f7ac4121b8b94d87dbd8ca97_M",
+        "_value": "\"I've been xenophile… catfished? By <$NPC2_TTM:Lastname>?! I can't believe this.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "477feeb9f7ac4121b8b94d87dbd8ca97_F",
+        "_value": "\"I've been xenophile… catfished? By <$NPC2_TTM:Lastname>?! I can't believe this.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "477feeb9f7ac4121b8b94d87dbd8ca97_N",
+        "_value": "\"I've been xenophile… catfished? By <$NPC2_TTM:Lastname>?! I can't believe this.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c3fa208188ea47c3a82af8dd3f232515",
+        "_value": "<$NPC1_ET:PronounSubjectCap> turns and marches out of your quarters. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c3fa208188ea47c3a82af8dd3f232515_M",
+        "_value": "He turns and marches out of your quarters. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c3fa208188ea47c3a82af8dd3f232515_F",
+        "_value": "She turns and marches out of your quarters. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c3fa208188ea47c3a82af8dd3f232515_N",
+        "_value": "They turns and march out of your quarters. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "33ce81f8478b47bc856ef76e5596aa1c",
+        "_value": "That's… hilarious."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e755b8cb60e8403ab15f21da496889ec",
+        "_value": "You'll have to commend <$NPC2_TTM:Firstname> for this one. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e755b8cb60e8403ab15f21da496889ec_M",
+        "_value": "You'll have to commend <$NPC2_TTM:Firstname> for this one. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e755b8cb60e8403ab15f21da496889ec_F",
+        "_value": "You'll have to commend <$NPC2_TTM:Firstname> for this one. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e755b8cb60e8403ab15f21da496889ec_N",
+        "_value": "You'll have to commend <$NPC2_TTM:Firstname> for this one. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3b2638a8c89646449507d76ef706cafd",
+        "_value": "You smile at <$NPC1_ET:Firstname>. Of course <$NPC1_ET:PronounSubject> can have the materials. It's abundantly clear these alien signals deserve further investigation. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3b2638a8c89646449507d76ef706cafd_M",
+        "_value": "You smile at <$NPC1_ET:Firstname>. Of course he can have the materials. It's abundantly clear these alien signals deserve further investigation. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3b2638a8c89646449507d76ef706cafd_F",
+        "_value": "You smile at <$NPC1_ET:Firstname>. Of course she can have the materials. It's abundantly clear these alien signals deserve further investigation. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3b2638a8c89646449507d76ef706cafd_N",
+        "_value": "You smile at <$NPC1_ET:Firstname>. Of course they can have the materials. It's abundantly clear these alien signals deserve further investigation. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1407773a47d74ca0afc1df2b143663a0",
+        "_value": "It's so late. You're grateful for the quiet that allows you to go back to sleep."
+      },
+      {
+        "_displayName": "",
+        "_guid": "46373f9d858940bcae0c67496b1425a0",
+        "_value": "You're nearly drifting off when a thought crashes through your peace just like <$NPC1_ET:Firstname> bursting into your room."
+      },
+      {
+        "_displayName": "",
+        "_guid": "46373f9d858940bcae0c67496b1425a0_M",
+        "_value": "You're nearly drifting off when a thought crashes through your peace just like <$NPC1_ET:Firstname> bursting into your room."
+      },
+      {
+        "_displayName": "",
+        "_guid": "46373f9d858940bcae0c67496b1425a0_F",
+        "_value": "You're nearly drifting off when a thought crashes through your peace just like <$NPC1_ET:Firstname> bursting into your room."
+      },
+      {
+        "_displayName": "",
+        "_guid": "46373f9d858940bcae0c67496b1425a0_N",
+        "_value": "You're nearly drifting off when a thought crashes through your peace just like <$NPC1_ET:Firstname> bursting into your room."
+      },
+      {
+        "_displayName": "",
+        "_guid": "84a603ca4a81437882608e59e80b125d",
+        "_value": "<$NPC1_ET:PronounSubjectCap> didn't say where <$NPC1_ET:PronounSubject> was going when <$NPC1_ET:PronounSubject> left. And <$NPC1_ET:PronounSubject> knows <$NPC2_TTM:Firstname> is responsible.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84a603ca4a81437882608e59e80b125d_MM",
+        "_value": "He didn't say where he was going when he left. And he knows <$NPC2_TTM:Firstname> is responsible.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84a603ca4a81437882608e59e80b125d_FM",
+        "_value": "She didn't say where she was going when she left. And she knows <$NPC2_TTM:Firstname> is responsible.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84a603ca4a81437882608e59e80b125d_NM",
+        "_value": "They didn't say where they were going when they left. And they know <$NPC2_TTM:Firstname> is responsible.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84a603ca4a81437882608e59e80b125d_MF",
+        "_value": "He didn't say where he was going when he left. And he knows <$NPC2_TTM:Firstname> is responsible.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84a603ca4a81437882608e59e80b125d_FF",
+        "_value": "She didn't say where she was going when she left. And she knows <$NPC2_TTM:Firstname> is responsible.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84a603ca4a81437882608e59e80b125d_NF",
+        "_value": "They didn't say where they were going when they left. And they know <$NPC2_TTM:Firstname> is responsible.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84a603ca4a81437882608e59e80b125d_MN",
+        "_value": "He didn't say where he was going when he left. And he knows <$NPC2_TTM:Firstname> is responsible.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84a603ca4a81437882608e59e80b125d_FN",
+        "_value": "She didn't say where she was going when she left. And she knows <$NPC2_TTM:Firstname> is responsible.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84a603ca4a81437882608e59e80b125d_NN",
+        "_value": "They didn't say where they were going when they left. And they know <$NPC2_TTM:Firstname> is responsible.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85661f174e0c4af3b6131f811d9a80db",
+        "_value": "You quickly get back up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d774d417dee24000aec6602e8d40b8b5",
+        "_value": "You hurry to <$NPC2_TTM:Fullname>'s quarters."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d774d417dee24000aec6602e8d40b8b5_M",
+        "_value": "You hurry to <$NPC2_TTM:Fullname>'s quarters."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d774d417dee24000aec6602e8d40b8b5_F",
+        "_value": "You hurry to <$NPC2_TTM:Fullname>'s quarters."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d774d417dee24000aec6602e8d40b8b5_N",
+        "_value": "You hurry to <$NPC2_TTM:Fullname>'s quarters."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d05848b96fbf487ba19db8b64d64972c",
+        "_value": "You find <$NPC2_TTM:PronounObject> in the hallway amidst a chaotic pile of <$NPC2_TTM:PronounPossAdj> belongings. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d05848b96fbf487ba19db8b64d64972c_M",
+        "_value": "You find him in the hallway amidst a chaotic pile of his belongings. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d05848b96fbf487ba19db8b64d64972c_F",
+        "_value": "You find her in the hallway amidst a chaotic pile of her belongings. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d05848b96fbf487ba19db8b64d64972c_N",
+        "_value": "You find them in the hallway amidst a chaotic pile of their belongings. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9d06bcde7554d6685f98384b97243e6",
+        "_value": "<$NPC2_TTM:PronounSubjectCap> wears an expression somewhere between confusion and fury. \"What the hell is this? Someone busted into my place when I was out, and threw everything I own all over! It's even worse inside.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9d06bcde7554d6685f98384b97243e6_M",
+        "_value": "He wears an expression somewhere between confusion and fury. \"What the hell is this? Someone busted into my place when I was out, and threw everything I own all over! It's even worse inside.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9d06bcde7554d6685f98384b97243e6_F",
+        "_value": "She wears an expression somewhere between confusion and fury. \"What the hell is this? Someone busted into my place when I was out, and threw everything I own all over! It's even worse inside.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9d06bcde7554d6685f98384b97243e6_N",
+        "_value": "They wear an expression somewhere between confusion and fury. \"What the hell is this? Someone busted into my place when I was out, and threw everything I own all over! It's even worse inside.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "25cad2067c114d7f886081eb4f24a9e8",
+        "_value": "[C1_Karma: Ask if — just maybe — there's someone who might have a reason to be upset with them.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "78e35476182c4606ba58aad3ea9d97ea",
+        "_value": "[C2_Broadcast: You're here to talk about mysterious alien broadcasts.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1384df429314194991cd40e8d94c1b6",
+        "_value": "<$NPC2_TTM:Firstname> looks sharply at you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1384df429314194991cd40e8d94c1b6_M",
+        "_value": "<$NPC2_TTM:Firstname> looks sharply at you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1384df429314194991cd40e8d94c1b6_F",
+        "_value": "<$NPC2_TTM:Firstname> looks sharply at you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1384df429314194991cd40e8d94c1b6_N",
+        "_value": "<$NPC2_TTM:Firstname> looks sharply at you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a924204c7760412cae40798c688df9dd",
+        "_value": "<$NPC2_TTM:Firstname> immediately draws closer. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a924204c7760412cae40798c688df9dd_M",
+        "_value": "<$NPC2_TTM:Firstname> immediately draws closer. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a924204c7760412cae40798c688df9dd_F",
+        "_value": "<$NPC2_TTM:Firstname> immediately draws closer. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a924204c7760412cae40798c688df9dd_N",
+        "_value": "<$NPC2_TTM:Firstname> immediately draws closer. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "74a7dd826378412091d55d0cf3248880",
+        "_value": "\"Oh. You…know about that, huh.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "a50a1f7b05ec48a7bb0a40f6e2637291",
+        "_value": "<$NPC2_TTM:PronounSubjectCap> scoffs. \"Look. Don't blame me if someone else is gullible.\" <$NPC2_TTM:PronounSubjectCap> gestures at all of <$NPC2_TTM:PronounPossAdj> things scattered at <$NPC2_TTM:PronounPossAdj> feet. \"Not to mention <i>dramatic</i>. Reacting like this to a harmless joke is an absurd overreaction.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "a50a1f7b05ec48a7bb0a40f6e2637291_M",
+        "_value": "He scoffs. \"Look. Don't blame me if someone else is gullible.\" He gestures at all of his things scattered at his feet. \"Not to mention <i>dramatic</i>. Reacting like this to a harmless joke is an absurd overreaction.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "a50a1f7b05ec48a7bb0a40f6e2637291_F",
+        "_value": "She scoffs. \"Look. Don't blame me if someone else is gullible.\" She gestures at all of her things scattered at her feet. \"Not to mention <i>dramatic</i>. Reacting like this to a harmless joke is an absurd overreaction.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "a50a1f7b05ec48a7bb0a40f6e2637291_N",
+        "_value": "They scoff. \"Look. Don't blame me if someone else is gullible.\" They gesture at all of their things scattered at their feet. \"Not to mention <i>dramatic</i>. Reacting like this to a harmless joke is an absurd overreaction.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6bd02cebb81a451ba79e2e755b0cf075",
+        "_value": "<$NPC2_TTM:PronounPossAdjCap> head hangs. \"I didn't think it'd go this far,\" <$NPC2_TTM:PronounSubject> mumbles. \"I honestly thought <$NPC1_ET:Firstname> was in on it. When I realized they thought it was all real, I tried to cut it off, but I guess they were already in too deep…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6bd02cebb81a451ba79e2e755b0cf075_MM",
+        "_value": "His head hangs. \"I didn't think it'd go this far,\" he mumbles. \"I honestly thought <$NPC1_ET:Firstname> was in on it. When I realized they thought it was all real, I tried to cut it off, but I guess they were already in too deep…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6bd02cebb81a451ba79e2e755b0cf075_FM",
+        "_value": "Her head hangs. \"I didn't think it'd go this far,\" she mumbles. \"I honestly thought <$NPC1_ET:Firstname> was in on it. When I realized they thought it was all real, I tried to cut it off, but I guess they were already in too deep…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6bd02cebb81a451ba79e2e755b0cf075_NM",
+        "_value": "Their head hangs. \"I didn't think it'd go this far,\" they mumble. \"I honestly thought <$NPC1_ET:Firstname> was in on it. When I realized they thought it was all real, I tried to cut it off, but I guess they were already in too deep…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6bd02cebb81a451ba79e2e755b0cf075_MF",
+        "_value": "His head hangs. \"I didn't think it'd go this far,\" he mumbles. \"I honestly thought <$NPC1_ET:Firstname> was in on it. When I realized they thought it was all real, I tried to cut it off, but I guess they were already in too deep…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6bd02cebb81a451ba79e2e755b0cf075_FF",
+        "_value": "Her head hangs. \"I didn't think it'd go this far,\" she mumbles. \"I honestly thought <$NPC1_ET:Firstname> was in on it. When I realized they thought it was all real, I tried to cut it off, but I guess they were already in too deep…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6bd02cebb81a451ba79e2e755b0cf075_NF",
+        "_value": "Their head hangs. \"I didn't think it'd go this far,\" they mumble. \"I honestly thought <$NPC1_ET:Firstname> was in on it. When I realized they thought it was all real, I tried to cut it off, but I guess they were already in too deep…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6bd02cebb81a451ba79e2e755b0cf075_MN",
+        "_value": "His head hangs. \"I didn't think it'd go this far,\" he mumbles. \"I honestly thought <$NPC1_ET:Firstname> was in on it. When I realized they thought it was all real, I tried to cut it off, but I guess they were already in too deep…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6bd02cebb81a451ba79e2e755b0cf075_FN",
+        "_value": "Her head hangs. \"I didn't think it'd go this far,\" she mumbles. \"I honestly thought <$NPC1_ET:Firstname> was in on it. When I realized they thought it was all real, I tried to cut it off, but I guess they were already in too deep…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6bd02cebb81a451ba79e2e755b0cf075_NN",
+        "_value": "Their head hangs. \"I didn't think it'd go this far,\" they mumble. \"I honestly thought <$NPC1_ET:Firstname> was in on it. When I realized they thought it was all real, I tried to cut it off, but I guess they were already in too deep…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "dc856468e9b54a2793047c7d7bd08c68",
+        "_value": "You tell <$NPC2_TTM:Firstname>, <$NPC2_TTM:PronounSubject>'s deceived a crewmate for no reason, quite possibly eroding their trust in others more generally. This was, at best, mean-spirited and needless."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dc856468e9b54a2793047c7d7bd08c68_M",
+        "_value": "You tell <$NPC2_TTM:Firstname>, he's deceived a crewmate for no reason, quite possibly eroding their trust in others more generally. This was, at best, mean-spirited and needless."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dc856468e9b54a2793047c7d7bd08c68_F",
+        "_value": "You tell <$NPC2_TTM:Firstname>, she's deceived a crewmate for no reason, quite possibly eroding their trust in others more generally. This was, at best, mean-spirited and needless."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dc856468e9b54a2793047c7d7bd08c68_N",
+        "_value": "You tell <$NPC2_TTM:Firstname>, they's deceived a crewmate for no reason, quite possibly eroding their trust in others more generally. This was, at best, mean-spirited and needless."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb95da07f174457bbd9b2cb3284d7c07",
+        "_value": "For now, you ask <$NPC2_TTM:PronounObject> to apologize to <$NPC1_ET:Firstname> and clean up <$NPC2_TTM:PronounPossAdj> mess — literally and figuratively."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb95da07f174457bbd9b2cb3284d7c07_MM",
+        "_value": "For now, you ask him to apologize to <$NPC1_ET:Firstname> and clean up his mess — literally and figuratively."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb95da07f174457bbd9b2cb3284d7c07_FM",
+        "_value": "For now, you ask her to apologize to <$NPC1_ET:Firstname> and clean up her mess — literally and figuratively."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb95da07f174457bbd9b2cb3284d7c07_NM",
+        "_value": "For now, you ask them to apologize to <$NPC1_ET:Firstname> and clean up their mess — literally and figuratively."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb95da07f174457bbd9b2cb3284d7c07_MF",
+        "_value": "For now, you ask him to apologize to <$NPC1_ET:Firstname> and clean up his mess — literally and figuratively."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb95da07f174457bbd9b2cb3284d7c07_FF",
+        "_value": "For now, you ask her to apologize to <$NPC1_ET:Firstname> and clean up her mess — literally and figuratively."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb95da07f174457bbd9b2cb3284d7c07_NF",
+        "_value": "For now, you ask them to apologize to <$NPC1_ET:Firstname> and clean up their mess — literally and figuratively."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb95da07f174457bbd9b2cb3284d7c07_MN",
+        "_value": "For now, you ask him to apologize to <$NPC1_ET:Firstname> and clean up his mess — literally and figuratively."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb95da07f174457bbd9b2cb3284d7c07_FN",
+        "_value": "For now, you ask her to apologize to <$NPC1_ET:Firstname> and clean up her mess — literally and figuratively."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb95da07f174457bbd9b2cb3284d7c07_NN",
+        "_value": "For now, you ask them to apologize to <$NPC1_ET:Firstname> and clean up their mess — literally and figuratively."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8a57b9855754483938a657bf8fa3ee4",
+        "_value": "You tell <$NPC2_TTM:PronounObject> this episode has further eroded your trust in <$NPC2_TTM:PronounObject>. It's not the first time <$NPC2_TTM:PronounSubject>'s done something irresponsible."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8a57b9855754483938a657bf8fa3ee4_M",
+        "_value": "You tell him this episode has further eroded your trust in him. It's not the first time he's done something irresponsible."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8a57b9855754483938a657bf8fa3ee4_F",
+        "_value": "You tell her this episode has further eroded your trust in her. It's not the first time she's done something irresponsible."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8a57b9855754483938a657bf8fa3ee4_N",
+        "_value": "You tell them this episode has further eroded your trust in them. It's not the first time they's done something irresponsible."
+      },
+      {
+        "_displayName": "",
+        "_guid": "94acd8152fb9422596e2428a28188f38",
+        "_value": "[D1_Boot: Remove <$NPC2_TTM:PronounObject> from your task team.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "94acd8152fb9422596e2428a28188f38_M",
+        "_value": "[D1_Boot: Remove him from your task team.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "94acd8152fb9422596e2428a28188f38_F",
+        "_value": "[D1_Boot: Remove her from your task team.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "94acd8152fb9422596e2428a28188f38_N",
+        "_value": "[D1_Boot: Remove them from your task team.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4b1ee8ef4d124253be1a18bbb163ed28",
+        "_value": "[D2_Warning: Warn <$NPC2_TTM:PronounObject> not to prank again.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4b1ee8ef4d124253be1a18bbb163ed28_M",
+        "_value": "[D2_Warning: Warn him not to prank again.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4b1ee8ef4d124253be1a18bbb163ed28_F",
+        "_value": "[D2_Warning: Warn her not to prank again.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4b1ee8ef4d124253be1a18bbb163ed28_N",
+        "_value": "[D2_Warning: Warn them not to prank again.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "682b7d5277a54c46abecfde8a600cde9",
+        "_value": "<$NPC2_TTM:Firstname> was, at best, mean-spirited and reckless. You need people who foster trust among their crewmates, not betray it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "682b7d5277a54c46abecfde8a600cde9_M",
+        "_value": "<$NPC2_TTM:Firstname> was, at best, mean-spirited and reckless. You need people who foster trust among their crewmates, not betray it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "682b7d5277a54c46abecfde8a600cde9_F",
+        "_value": "<$NPC2_TTM:Firstname> was, at best, mean-spirited and reckless. You need people who foster trust among their crewmates, not betray it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "682b7d5277a54c46abecfde8a600cde9_N",
+        "_value": "<$NPC2_TTM:Firstname> was, at best, mean-spirited and reckless. You need people who foster trust among their crewmates, not betray it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdc020d0421647969509682389655ccb",
+        "_value": "You tell <$NPC2_TTM:PronounObject> that <$NPC2_TTM:PronounPossAdj> position will be reassigned. A look of disbelief corrodes into a scowl."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdc020d0421647969509682389655ccb_M",
+        "_value": "You tell him that his position will be reassigned. A look of disbelief corrodes into a scowl."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdc020d0421647969509682389655ccb_F",
+        "_value": "You tell her that her position will be reassigned. A look of disbelief corrodes into a scowl."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdc020d0421647969509682389655ccb_N",
+        "_value": "You tell them that their position will be reassigned. A look of disbelief corrodes into a scowl."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9fef680e3584416b8d6331b4db63a78c",
+        "_value": "\"Well then. Hope it won't be too awkward next time I see you in the community hall.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ce97a3ab38a4e33833d602bdf164392",
+        "_value": "<$NPC2_TTM:Firstname> can be a bit unpredictable, but you don't think this is worth escalating. You do, however, give <$NPC2_TTM:PronounObject> a firm warning—no more pranks. <$NPC2_TTM:PronounPossAdjCap> place on the team is on the line."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ce97a3ab38a4e33833d602bdf164392_M",
+        "_value": "<$NPC2_TTM:Firstname> can be a bit unpredictable, but you don't think this is worth escalating. You do, however, give him a firm warning—no more pranks. His place on the team is on the line."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ce97a3ab38a4e33833d602bdf164392_F",
+        "_value": "<$NPC2_TTM:Firstname> can be a bit unpredictable, but you don't think this is worth escalating. You do, however, give her a firm warning—no more pranks. Her place on the team is on the line."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ce97a3ab38a4e33833d602bdf164392_N",
+        "_value": "<$NPC2_TTM:Firstname> can be a bit unpredictable, but you don't think this is worth escalating. You do, however, give them a firm warning—no more pranks. Their place on the team is on the line."
+      },
+      {
+        "_displayName": "",
+        "_guid": "325dd51ce374478b9b8a7d99a41b397a",
+        "_value": "<$NPC2_TTM:PronounSubjectCap> looks surprised. \"Right. I understand.\" <$NPC2_TTM:PronounSubjectCap> doesn't apologize immediately, but you chalk it up to surprise rather than defiance."
+      },
+      {
+        "_displayName": "",
+        "_guid": "325dd51ce374478b9b8a7d99a41b397a_M",
+        "_value": "He looks surprised. \"Right. I understand.\" He doesn't apologize immediately, but you chalk it up to surprise rather than defiance."
+      },
+      {
+        "_displayName": "",
+        "_guid": "325dd51ce374478b9b8a7d99a41b397a_F",
+        "_value": "She looks surprised. \"Right. I understand.\" She doesn't apologize immediately, but you chalk it up to surprise rather than defiance."
+      },
+      {
+        "_displayName": "",
+        "_guid": "325dd51ce374478b9b8a7d99a41b397a_N",
+        "_value": "They look surprised. \"Right. I understand.\" They don't  apologize immediately, but you chalk it up to surprise rather than defiance."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2aa131efda3f442f9a104c35cb6ec82b",
+        "_value": "You take your leave to let <$NPC2_TTM:PronounObject> clean up the pile of <$NPC2_TTM:PronounPossAdj> belongings. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2aa131efda3f442f9a104c35cb6ec82b_M",
+        "_value": "You take your leave to let him clean up the pile of his belongings. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2aa131efda3f442f9a104c35cb6ec82b_F",
+        "_value": "You take your leave to let her clean up the pile of her belongings. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2aa131efda3f442f9a104c35cb6ec82b_N",
+        "_value": "You take your leave to let them clean up the pile of their belongings. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "52d81e057d994d69a111124733a83f4f",
+        "_value": "<$NPC2_TTM:Firstname> is removed from your team. The next time you see <$NPC1_ET:Firstname>, <$NPC1_ET:PronounSubject> sheepishly thanks you for telling <$NPC1_ET:PronounObject> the truth but you can hear faint notes of disappointment that <$NPC1_ET:PronounPossAdj> world is now a little more mundane."
+      },
+      {
+        "_displayName": "",
+        "_guid": "52d81e057d994d69a111124733a83f4f_MM",
+        "_value": "<$NPC2_TTM:Firstname> is removed from your team. The next time you see <$NPC1_ET:Firstname>, he sheepishly thanks you for telling him the truth but you can hear faint notes of disappointment that his world is now a little more mundane."
+      },
+      {
+        "_displayName": "",
+        "_guid": "52d81e057d994d69a111124733a83f4f_FM",
+        "_value": "<$NPC2_TTM:Firstname> is removed from your team. The next time you see <$NPC1_ET:Firstname>, he sheepishly thanks you for telling him the truth but you can hear faint notes of disappointment that his world is now a little more mundane."
+      },
+      {
+        "_displayName": "",
+        "_guid": "52d81e057d994d69a111124733a83f4f_NM",
+        "_value": "<$NPC2_TTM:Firstname> is removed from your team. The next time you see <$NPC1_ET:Firstname>, he sheepishly thanks you for telling him the truth but you can hear faint notes of disappointment that his world is now a little more mundane."
+      },
+      {
+        "_displayName": "",
+        "_guid": "52d81e057d994d69a111124733a83f4f_MF",
+        "_value": "<$NPC2_TTM:Firstname> is removed from your team. The next time you see <$NPC1_ET:Firstname>, she sheepishly thanks you for telling her the truth but you can hear faint notes of disappointment that her world is now a little more mundane."
+      },
+      {
+        "_displayName": "",
+        "_guid": "52d81e057d994d69a111124733a83f4f_FF",
+        "_value": "<$NPC2_TTM:Firstname> is removed from your team. The next time you see <$NPC1_ET:Firstname>, she sheepishly thanks you for telling her the truth but you can hear faint notes of disappointment that her world is now a little more mundane."
+      },
+      {
+        "_displayName": "",
+        "_guid": "52d81e057d994d69a111124733a83f4f_NF",
+        "_value": "<$NPC2_TTM:Firstname> is removed from your team. The next time you see <$NPC1_ET:Firstname>, she sheepishly thanks you for telling her the truth but you can hear faint notes of disappointment that her world is now a little more mundane."
+      },
+      {
+        "_displayName": "",
+        "_guid": "52d81e057d994d69a111124733a83f4f_MN",
+        "_value": "<$NPC2_TTM:Firstname> is removed from your team. The next time you see <$NPC1_ET:Firstname>, they sheepishly thank you for telling them the truth but you can hear faint notes of disappointment that their world is now a little more mundane."
+      },
+      {
+        "_displayName": "",
+        "_guid": "52d81e057d994d69a111124733a83f4f_FN",
+        "_value": "<$NPC2_TTM:Firstname> is removed from your team. The next time you see <$NPC1_ET:Firstname>, they sheepishly thank you for telling them the truth but you can hear faint notes of disappointment that their world is now a little more mundane."
+      },
+      {
+        "_displayName": "",
+        "_guid": "52d81e057d994d69a111124733a83f4f_NN",
+        "_value": "<$NPC2_TTM:Firstname> is removed from your team. The next time you see <$NPC1_ET:Firstname>, they sheepishly thank you for telling them the truth but you can hear faint notes of disappointment that their world is now a little more mundane."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a1a42cd95b9242a5976899cd530e61ef",
+        "_value": "A few days later, <$NPC2_TTM:Firstname> emails you and <$NPC1_ET:Firstname>, apologizing for the confusion."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a1a42cd95b9242a5976899cd530e61ef_MM",
+        "_value": "A few days later, <$NPC2_TTM:Firstname> emails you and <$NPC1_ET:Firstname>, apologizing for the confusion."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a1a42cd95b9242a5976899cd530e61ef_FM",
+        "_value": "A few days later, <$NPC2_TTM:Firstname> emails you and <$NPC1_ET:Firstname>, apologizing for the confusion."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a1a42cd95b9242a5976899cd530e61ef_NM",
+        "_value": "A few days later, <$NPC2_TTM:Firstname> emails you and <$NPC1_ET:Firstname>, apologizing for the confusion."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a1a42cd95b9242a5976899cd530e61ef_MF",
+        "_value": "A few days later, <$NPC2_TTM:Firstname> emails you and <$NPC1_ET:Firstname>, apologizing for the confusion."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a1a42cd95b9242a5976899cd530e61ef_FF",
+        "_value": "A few days later, <$NPC2_TTM:Firstname> emails you and <$NPC1_ET:Firstname>, apologizing for the confusion."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a1a42cd95b9242a5976899cd530e61ef_NF",
+        "_value": "A few days later, <$NPC2_TTM:Firstname> emails you and <$NPC1_ET:Firstname>, apologizing for the confusion."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a1a42cd95b9242a5976899cd530e61ef_MN",
+        "_value": "A few days later, <$NPC2_TTM:Firstname> emails you and <$NPC1_ET:Firstname>, apologizing for the confusion."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a1a42cd95b9242a5976899cd530e61ef_FN",
+        "_value": "A few days later, <$NPC2_TTM:Firstname> emails you and <$NPC1_ET:Firstname>, apologizing for the confusion."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a1a42cd95b9242a5976899cd530e61ef_NN",
+        "_value": "A few days later, <$NPC2_TTM:Firstname> emails you and <$NPC1_ET:Firstname>, apologizing for the confusion."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9f7913f89fb4ef7833d5a89abb1f9b5",
+        "_value": "<$NPC2_TTM:PronounSubjectCap> hopes <$NPC1_ET:Firstname> will use this opportunity to become less credulous. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9f7913f89fb4ef7833d5a89abb1f9b5_MM",
+        "_value": "He hopes <$NPC1_ET:Firstname> will use this opportunity to become less credulous. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9f7913f89fb4ef7833d5a89abb1f9b5_FM",
+        "_value": "She hopes <$NPC1_ET:Firstname> will use this opportunity to become less credulous. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9f7913f89fb4ef7833d5a89abb1f9b5_NM",
+        "_value": "They hope <$NPC1_ET:Firstname> will use this opportunity to become less credulous. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9f7913f89fb4ef7833d5a89abb1f9b5_MF",
+        "_value": "He hopes <$NPC1_ET:Firstname> will use this opportunity to become less credulous. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9f7913f89fb4ef7833d5a89abb1f9b5_FF",
+        "_value": "She hopes <$NPC1_ET:Firstname> will use this opportunity to become less credulous. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9f7913f89fb4ef7833d5a89abb1f9b5_NF",
+        "_value": "They hope <$NPC1_ET:Firstname> will use this opportunity to become less credulous. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9f7913f89fb4ef7833d5a89abb1f9b5_MN",
+        "_value": "He hopes <$NPC1_ET:Firstname> will use this opportunity to become less credulous. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9f7913f89fb4ef7833d5a89abb1f9b5_FN",
+        "_value": "She hopes <$NPC1_ET:Firstname> will use this opportunity to become less credulous. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9f7913f89fb4ef7833d5a89abb1f9b5_NN",
+        "_value": "They hope <$NPC1_ET:Firstname> will use this opportunity to become less credulous. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2972e7e6c9854d4bad6f204744ae326f",
+        "_value": "<$NPC2_TTM:PronounSubjectCap> says <$NPC2_TTM:PronounSubject>'ll try to think <$NPC2_TTM:PronounPossAdj> actions through before <$NPC2_TTM:PronounSubject> acts, in the future.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2972e7e6c9854d4bad6f204744ae326f_M",
+        "_value": "He says he'll try to think his actions through before he acts, in the future.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2972e7e6c9854d4bad6f204744ae326f_F",
+        "_value": "She says she'll try to think her actions through before she acts, in the future.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2972e7e6c9854d4bad6f204744ae326f_N",
+        "_value": "They say they'll try to think their actions through before they act, in the future.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8ae7a319208142e0860e3b0ceb01caa6",
+        "_value": "\"You've heard about that?\" <$NPC2_TTM:PronounPossAdjCap> eyes grow wide. <$NPC2_TTM:PronounSubjectCap> glances up and down the hall. \"Did you get them too, then? I've been dying to talk to someone about it. Thank goodness you're here.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8ae7a319208142e0860e3b0ceb01caa6_M",
+        "_value": "\"You've heard about that?\" His eyes grow wide. He glances up and down the hall. \"Did you get them too, then? I've been dying to talk to someone about it. Thank goodness you're here.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8ae7a319208142e0860e3b0ceb01caa6_F",
+        "_value": "\"You've heard about that?\" Her eyes grow wide. She glances up and down the hall. \"Did you get them too, then? I've been dying to talk to someone about it. Thank goodness you're here.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8ae7a319208142e0860e3b0ceb01caa6_N",
+        "_value": "\"You've heard about that?\" Their eyes grow wide. They glance up and down the hall. \"Did you get them too, then? I've been dying to talk to someone about it. Thank goodness you're here.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "dcd8a0ff17ac4f39b23c1bfaa54a9591",
+        "_value": "<$NPC2_TTM:PronounSubjectCap> began broadcasting some transmissions, via the ship's radio telescope. Encodings of snippets of songs, drawings, math formulas and more, inspired by some of Earth's earliest deep space probes. <$NPC2_TTM:PronounSubjectCap> was sure that if anyone was listening, they'd be able to tell it was more than background cosmic radiations. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dcd8a0ff17ac4f39b23c1bfaa54a9591_M",
+        "_value": "He began broadcasting some transmissions, via the ship's radio telescope. Encodings of snippets of songs, drawings, math formulas and more, inspired by some of Earth's earliest deep space probes. He was sure that if anyone was listening, they'd be able to tell it was more than background cosmic radiations. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dcd8a0ff17ac4f39b23c1bfaa54a9591_F",
+        "_value": "She began broadcasting some transmissions, via the ship's radio telescope. Encodings of snippets of songs, drawings, math formulas and more, inspired by some of Earth's earliest deep space probes. She was sure that if anyone was listening, they'd be able to tell it was more than background cosmic radiations. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dcd8a0ff17ac4f39b23c1bfaa54a9591_N",
+        "_value": "They began broadcasting some transmissions, via the ship's radio telescope. Encodings of snippets of songs, drawings, math formulas and more, inspired by some of Earth's earliest deep space probes. They were sure that if anyone was listening, they'd be able to tell it was more than background cosmic radiations. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f2e00b8ccbc41ff85c517b307407770",
+        "_value": "Then, suddenly, <i><$NPC2_TTM:PronounSubject></i> picked up a signal. More and more signals followed as <$NPC2_TTM:PronounSubject> tried to understand their messages. The aliens' technology was so advanced, <$NPC2_TTM:PronounSubject> didn't even need to keep using the radio telescope, <$NPC2_TTM:PronounSubject> could just broadcast from <$NPC2_TTM:PronounPossAdj> quarters! And <$NPC2_TTM:PronounSubject>'s so close to breaking through and being able to—"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f2e00b8ccbc41ff85c517b307407770_M",
+        "_value": "Then, suddenly, <i>he</i> picked up a signal. More and more signals followed as he tried to understand their messages. The aliens' technology was so advanced, he didn't even need to keep using the radio telescope, he could just broadcast from his quarters! And he's so close to breaking through and being able to—"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f2e00b8ccbc41ff85c517b307407770_F",
+        "_value": "Then, suddenly, <i>she</i> picked up a signal. More and more signals followed as she tried to understand their messages. The aliens' technology was so advanced, she didn't even need to keep using the radio telescope, she could just broadcast from her quarters! And she's so close to breaking through and being able to—"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f2e00b8ccbc41ff85c517b307407770_N",
+        "_value": "Then, suddenly, <i>they</i> picked up a signal. More and more signals followed as they tried to understand their messages. The aliens' technology was so advanced, they didn't even need to keep using the radio telescope, they could just broadcast from their quarters! And they're so close to breaking through and being able to—"
+      },
+      {
+        "_displayName": "",
+        "_guid": "85d127e3cd25400289d9b844d8e8bc68",
+        "_value": "You stop <$NPC2_TTM:PronounObject> before <$NPC2_TTM:PronounSubject> gets too excited. The other 'alien' is a human, you say. <$NPC1_ET:Fullname>, in fact. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85d127e3cd25400289d9b844d8e8bc68_MM",
+        "_value": "You stop him before he gets too excited. The other 'alien' is a human, you say. <$NPC1_ET:Fullname>, in fact. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85d127e3cd25400289d9b844d8e8bc68_FM",
+        "_value": "You stop her before she gets too excited. The other 'alien' is a human, you say. <$NPC1_ET:Fullname>, in fact. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85d127e3cd25400289d9b844d8e8bc68_NM",
+        "_value": "You stop them before they get too excited. The other 'alien' is a human, you say. <$NPC1_ET:Fullname>, in fact. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85d127e3cd25400289d9b844d8e8bc68_MF",
+        "_value": "You stop him before he gets too excited. The other 'alien' is a human, you say. <$NPC1_ET:Fullname>, in fact. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85d127e3cd25400289d9b844d8e8bc68_FF",
+        "_value": "You stop her before she gets too excited. The other 'alien' is a human, you say. <$NPC1_ET:Fullname>, in fact. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85d127e3cd25400289d9b844d8e8bc68_NF",
+        "_value": "You stop them before they get too excited. The other 'alien' is a human, you say. <$NPC1_ET:Fullname>, in fact. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85d127e3cd25400289d9b844d8e8bc68_MN",
+        "_value": "You stop him before he gets too excited. The other 'alien' is a human, you say. <$NPC1_ET:Fullname>, in fact. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85d127e3cd25400289d9b844d8e8bc68_FN",
+        "_value": "You stop her before she gets too excited. The other 'alien' is a human, you say. <$NPC1_ET:Fullname>, in fact. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85d127e3cd25400289d9b844d8e8bc68_NN",
+        "_value": "You stop them before they get too excited. The other 'alien' is a human, you say. <$NPC1_ET:Fullname>, in fact. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cf2f501c26e47eea03d4f40d1d808b0",
+        "_value": "The enthusiasm fades from <$NPC2_TTM:PronounPossAdj> eyes. \"Oh…\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cf2f501c26e47eea03d4f40d1d808b0_M",
+        "_value": "The enthusiasm fades from his eyes. \"Oh…\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cf2f501c26e47eea03d4f40d1d808b0_F",
+        "_value": "The enthusiasm fades from her eyes. \"Oh…\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cf2f501c26e47eea03d4f40d1d808b0_N",
+        "_value": "The enthusiasm fades from their eyes. \"Oh…\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd3ccc3da8434492a57f1a1d61e3d01b",
+        "_value": "Before the disappointment can fully take root, you carefully mention that <$NPC1_ET:Firstname> almost certainly didn't mean any harm by it. And won't it make a funny story to share over drinks one day?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd3ccc3da8434492a57f1a1d61e3d01b_M",
+        "_value": "Before the disappointment can fully take root, you carefully mention that <$NPC1_ET:Firstname> almost certainly didn't mean any harm by it. And won't it make a funny story to share over drinks one day?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd3ccc3da8434492a57f1a1d61e3d01b_F",
+        "_value": "Before the disappointment can fully take root, you carefully mention that <$NPC1_ET:Firstname> almost certainly didn't mean any harm by it. And won't it make a funny story to share over drinks one day?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd3ccc3da8434492a57f1a1d61e3d01b_N",
+        "_value": "Before the disappointment can fully take root, you carefully mention that <$NPC1_ET:Firstname> almost certainly didn't mean any harm by it. And won't it make a funny story to share over drinks one day?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d8d40a72e44743fea824307b07de18c4",
+        "_value": "Days pass."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dc8800903de34938816d0a6b191248fd",
+        "_value": "You hear that the two 'aliens' met shortly after the misadventure."
+      },
+      {
+        "_displayName": "",
+        "_guid": "839d2fe5e13d4e0c867b2e4d2f817426",
+        "_value": "They claim to have made a 'real' broadcast array capable of contacting intelligent life beyond the ship but as of yet, you haven't heard of any replies. However, the object itself is strangely eye-catching and ends up as a beloved part of an abstract art display in one of the habitat hubs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "17d1e1fed5f24f14bb30b4ab23770952",
+        "_value": "Additionally, these two have been inseparable of late — are they an item?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a30b20cb9c64209858c53e82a77dd0d",
+        "_value": "They have apparently been hard at work trying to create a 'real' alien broadcast array together, which you learn only after <$NPC2_TTM:Firstname> meekly submits a damaged equipment report. In trying to amplify some of the ship's onboard telecom equipment, they ended up frying some essential wires and chips that will need replacing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a30b20cb9c64209858c53e82a77dd0d_M",
+        "_value": "They have apparently been hard at work trying to create a 'real' alien broadcast array together, which you learn only after <$NPC2_TTM:Firstname> meekly submits a damaged equipment report. In trying to amplify some of the ship's onboard telecom equipment, they ended up frying some essential wires and chips that will need replacing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a30b20cb9c64209858c53e82a77dd0d_F",
+        "_value": "They have apparently been hard at work trying to create a 'real' alien broadcast array together, which you learn only after <$NPC2_TTM:Firstname> meekly submits a damaged equipment report. In trying to amplify some of the ship's onboard telecom equipment, they ended up frying some essential wires and chips that will need replacing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a30b20cb9c64209858c53e82a77dd0d_N",
+        "_value": "They have apparently been hard at work trying to create a 'real' alien broadcast array together, which you learn only after <$NPC2_TTM:Firstname> meekly submits a damaged equipment report. In trying to amplify some of the ship's onboard telecom equipment, they ended up frying some essential wires and chips that will need replacing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "93875ac688d845ef8e49c7500f1eb979",
+        "_value": "This failure hasn't stopped them from enjoying their time together, however. It seems these two are now an item.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "00270ff2aa934036b6fb3c0a8fc4a3af",
+        "_value": "There are, however, some data traces that seem to show transmission origins aboard the ship. You're reasonably sure about that. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "25be1946866844f2a8daea3e34820c7e",
+        "_value": "<$NPC1_ET:Firstname> leans in close to your screen, squinting at it. <$NPC1_ET:PronounSubjectCap> presses the keys to scroll through the data before you can stop <$NPC1_ET:PronounObject>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "25be1946866844f2a8daea3e34820c7e_M",
+        "_value": "<$NPC1_ET:Firstname> leans in close to your screen, squinting at it. He presses the keys to scroll through the data before you can stop him. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "25be1946866844f2a8daea3e34820c7e_F",
+        "_value": "<$NPC1_ET:Firstname> leans in close to your screen, squinting at it. She presses the keys to scroll through the data before you can stop her. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "25be1946866844f2a8daea3e34820c7e_N",
+        "_value": "<$NPC1_ET:Firstname> leans in close to your screen, squinting at it. They press the keys to scroll through the data before you can stop them. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8dd7915f27d4465185c26bd774adf71d",
+        "_value": "\"On the ship is right,\" <$NPC1_ET:PronounSubject> mutters. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8dd7915f27d4465185c26bd774adf71d_M",
+        "_value": "\"On the ship is right,\" he mutters. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8dd7915f27d4465185c26bd774adf71d_F",
+        "_value": "\"On the ship is right,\" she mutters. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8dd7915f27d4465185c26bd774adf71d_N",
+        "_value": "\"On the ship is right,\" they mutter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a8b71e31b3d4a48a449426b62588676",
+        "_value": "Without another word to you, <$NPC1_ET:PronounSubject> briskly exits your quarters."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a8b71e31b3d4a48a449426b62588676_M",
+        "_value": "Without another word to you, he briskly exits your quarters."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a8b71e31b3d4a48a449426b62588676_F",
+        "_value": "Without another word to you, she briskly exits your quarters."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a8b71e31b3d4a48a449426b62588676_N",
+        "_value": "Without another word to you, they briskly exit your quarters."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9deae2ed79e44bbe9d2cf45899fd9810",
+        "_value": "The next morning, Buddy alerts you to an email marked urgent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e2775878df447968942d6d62be01c79",
+        "_value": "It's <$NPC2_TTM:Fullname>, asking you to stop by <$NPC2_TTM:PronounPossAdj> quarters as soon as you can."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e2775878df447968942d6d62be01c79_M",
+        "_value": "It's <$NPC2_TTM:Fullname>, asking you to stop by his quarters as soon as you can."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e2775878df447968942d6d62be01c79_F",
+        "_value": "It's <$NPC2_TTM:Fullname>, asking you to stop by her quarters as soon as you can."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e2775878df447968942d6d62be01c79_N",
+        "_value": "It's <$NPC2_TTM:Fullname>, asking you to stop by their quarters as soon as you can."
+      },
+      {
+        "_displayName": "",
+        "_guid": "666a3838a2814914a234f96c44116d9d",
+        "_value": "<$NPC1_ET:PronounPossAdjCap> grin flashes brighter. \"You get it, you get it,\" <$NPC1_ET:PronounSubject> says. \"And, oh, <$Player:Firstname>, if you'd only seen the communications themselves, like I have. The society, the mind behind those messages…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "666a3838a2814914a234f96c44116d9d_MM",
+        "_value": "His grin flashes brighter. \"You get it, you get it,\" he says. \"And, oh, <$Player:Firstname>, if you'd only seen the communications themselves, like I have. The society, the mind behind those messages…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "666a3838a2814914a234f96c44116d9d_FM",
+        "_value": "Her grin flashes brighter. \"You get it, you get it,\" she says. \"And, oh, <$Player:Firstname>, if you'd only seen the communications themselves, like I have. The society, the mind behind those messages…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "666a3838a2814914a234f96c44116d9d_NM",
+        "_value": "Their grin flashes brighter. \"You get it, you get it,\" they says. \"And, oh, <$Player:Firstname>, if you'd only seen the communications themselves, like I have. The society, the mind behind those messages…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "666a3838a2814914a234f96c44116d9d_MF",
+        "_value": "His grin flashes brighter. \"You get it, you get it,\" he says. \"And, oh, <$Player:Firstname>, if you'd only seen the communications themselves, like I have. The society, the mind behind those messages…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "666a3838a2814914a234f96c44116d9d_FF",
+        "_value": "Her grin flashes brighter. \"You get it, you get it,\" she says. \"And, oh, <$Player:Firstname>, if you'd only seen the communications themselves, like I have. The society, the mind behind those messages…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "666a3838a2814914a234f96c44116d9d_NF",
+        "_value": "Their grin flashes brighter. \"You get it, you get it,\" they says. \"And, oh, <$Player:Firstname>, if you'd only seen the communications themselves, like I have. The society, the mind behind those messages…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "666a3838a2814914a234f96c44116d9d_MN",
+        "_value": "His grin flashes brighter. \"You get it, you get it,\" he says. \"And, oh, <$Player:Firstname>, if you'd only seen the communications themselves, like I have. The society, the mind behind those messages…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "666a3838a2814914a234f96c44116d9d_FN",
+        "_value": "Her grin flashes brighter. \"You get it, you get it,\" she says. \"And, oh, <$Player:Firstname>, if you'd only seen the communications themselves, like I have. The society, the mind behind those messages…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "666a3838a2814914a234f96c44116d9d_NN",
+        "_value": "Their grin flashes brighter. \"You get it, you get it,\" they says. \"And, oh, <$Player:Firstname>, if you'd only seen the communications themselves, like I have. The society, the mind behind those messages…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cf6465e7711440d9458ce9cf4387e73",
+        "_value": "<$NPC1_ET:PronounSubjectCap> trails off, looking into a thrilling future (the middle distance) with awe."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cf6465e7711440d9458ce9cf4387e73_M",
+        "_value": "He trails off, looking into a thrilling future (the middle distance) with awe."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cf6465e7711440d9458ce9cf4387e73_F",
+        "_value": "She trails off, looking into a thrilling future (the middle distance) with awe."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cf6465e7711440d9458ce9cf4387e73_N",
+        "_value": "They trail off, looking into a thrilling future (the middle distance) with awe."
+      },
+      {
+        "_displayName": "",
+        "_guid": "04eac6f8910942788a0874ef9187a56f",
+        "_value": "You remark that sudden news of aliens might be difficult to take—for both the aliens and the crew. Some people will think they mean us harm. And the aliens might take that to heart. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7cb385bd99b247b4bd43bb55c2d0037c",
+        "_value": "Or whatever their anatomical equivalent is. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb55ef52759f4fe48029fa82ec0a4e50",
+        "_value": "<$NPC1_ET:PronounPossAdjCap> smile starts to fade, the gears turning in <$NPC1_ET:PronounPossAdj> head. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb55ef52759f4fe48029fa82ec0a4e50_M",
+        "_value": "His smile starts to fade, the gears turning in his head. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb55ef52759f4fe48029fa82ec0a4e50_F",
+        "_value": "Her smile starts to fade, the gears turning in her head. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb55ef52759f4fe48029fa82ec0a4e50_N",
+        "_value": "Their smile starts to fade, the gears turning in their head. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f5ee80e99a343459b8a1ce74bd49873",
+        "_value": "But, you add, maybe <$NPC1_ET:PronounSubject> can be essential in preventing this from happening. Maybe <$NPC1_ET:PronounSubject> can become an ambassador for the idea of peaceful alien-human coexistence?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f5ee80e99a343459b8a1ce74bd49873_M",
+        "_value": "But, you add, maybe he can be essential in preventing this from happening. Maybe he can become an ambassador for the idea of peaceful alien-human coexistence?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f5ee80e99a343459b8a1ce74bd49873_F",
+        "_value": "But, you add, maybe she can be essential in preventing this from happening. Maybe she can become an ambassador for the idea of peaceful alien-human coexistence?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f5ee80e99a343459b8a1ce74bd49873_N",
+        "_value": "But, you add, maybe they can be essential in preventing this from happening. Maybe they can become an ambassador for the idea of peaceful alien-human coexistence?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "654f7b43b71c4cbe90ffd122d9ef9291",
+        "_value": "\"You are…so…right.\" <$NPC1_ET:PronounPossAdjCap> mouth hangs open for a few moments."
+      },
+      {
+        "_displayName": "",
+        "_guid": "654f7b43b71c4cbe90ffd122d9ef9291_M",
+        "_value": "\"You are…so…right.\" His mouth hangs open for a few moments."
+      },
+      {
+        "_displayName": "",
+        "_guid": "654f7b43b71c4cbe90ffd122d9ef9291_F",
+        "_value": "\"You are…so…right.\" Her mouth hangs open for a few moments."
+      },
+      {
+        "_displayName": "",
+        "_guid": "654f7b43b71c4cbe90ffd122d9ef9291_N",
+        "_value": "\"You are…so…right.\" Their mouth hangs open for a few moments."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e980308a83144552a08ed35893f4bdf8",
+        "_value": "\"I'm going to get right on this, Caretaker. Hearts and minds need to be gently introduced to the truth! Not everyone can just accept it like me. I've got the perfect idea!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cd42d7aa0ac745d28d12f8eaaddf4dfb",
+        "_value": "<$NPC1_ET:PronounSubjectCap>'s out the door and down the hall at once, nearly running in <$NPC1_ET:PronounPossAdj> excitement."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cd42d7aa0ac745d28d12f8eaaddf4dfb_M",
+        "_value": "He's out the door and down the hall at once, nearly running in his excitement."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cd42d7aa0ac745d28d12f8eaaddf4dfb_F",
+        "_value": "She's out the door and down the hall at once, nearly running in her excitement."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cd42d7aa0ac745d28d12f8eaaddf4dfb_N",
+        "_value": "They's out the door and down the hall at once, nearly running in their excitement."
+      },
+      {
+        "_displayName": "",
+        "_guid": "759239a9def744deaa12862710745f62",
+        "_value": "Grateful, you return to sleep."
+      },
+      {
+        "_displayName": "",
+        "_guid": "eecf921f63714af08544e7adc80dd251",
+        "_value": "SETI"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9b6438d5ab0c44f4ac9a2bf9192648d1",
+        "_value": "Weeks later, <$NPC1_ET:PronounPossAdj> perfect idea hits the ship's intranet: a weekly audio drama about a team of investigators seeking, and finding, evidence of aliens that turn out to be just as friendly and lonely as the humans. It soon becomes quite popular aboard. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9b6438d5ab0c44f4ac9a2bf9192648d1_M",
+        "_value": "Weeks later, his perfect idea hits the ship's intranet: a weekly audio drama about a team of investigators seeking, and finding, evidence of aliens that turn out to be just as friendly and lonely as the humans. It soon becomes quite popular aboard. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9b6438d5ab0c44f4ac9a2bf9192648d1_F",
+        "_value": "Weeks later, her perfect idea hits the ship's intranet: a weekly audio drama about a team of investigators seeking, and finding, evidence of aliens that turn out to be just as friendly and lonely as the humans. It soon becomes quite popular aboard. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9b6438d5ab0c44f4ac9a2bf9192648d1_N",
+        "_value": "Weeks later, their perfect idea hits the ship's intranet: a weekly audio drama about a team of investigators seeking, and finding, evidence of aliens that turn out to be just as friendly and lonely as the humans. It soon becomes quite popular aboard. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2453cc73f2d340c8aa2eae101ceaadd3",
+        "_value": "One day, passing <$NPC1_ET:Fullname> in the hall, <$NPC1_ET:PronounSubject> winks at you and taps <$NPC1_ET:PronounPossAdj> nose. \"Hearts and minds, <$Player:Firstname>. Hearts and minds.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2453cc73f2d340c8aa2eae101ceaadd3_MM",
+        "_value": "One day, passing <$NPC1_ET:Fullname> in the hall, he winks at you and taps his nose. \"Hearts and minds, <$Player:Firstname>. Hearts and minds.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2453cc73f2d340c8aa2eae101ceaadd3_FM",
+        "_value": "One day, passing <$NPC1_ET:Fullname> in the hall, she winks at you and taps her nose. \"Hearts and minds, <$Player:Firstname>. Hearts and minds.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2453cc73f2d340c8aa2eae101ceaadd3_NM",
+        "_value": "One day, passing <$NPC1_ET:Fullname> in the hall, they wink at you and tap their nose. \"Hearts and minds, <$Player:Firstname>. Hearts and minds.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2453cc73f2d340c8aa2eae101ceaadd3_MF",
+        "_value": "One day, passing <$NPC1_ET:Fullname> in the hall, he winks at you and taps his nose. \"Hearts and minds, <$Player:Firstname>. Hearts and minds.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2453cc73f2d340c8aa2eae101ceaadd3_FF",
+        "_value": "One day, passing <$NPC1_ET:Fullname> in the hall, she winks at you and taps her nose. \"Hearts and minds, <$Player:Firstname>. Hearts and minds.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2453cc73f2d340c8aa2eae101ceaadd3_NF",
+        "_value": "One day, passing <$NPC1_ET:Fullname> in the hall, they wink at you and tap their nose. \"Hearts and minds, <$Player:Firstname>. Hearts and minds.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2453cc73f2d340c8aa2eae101ceaadd3_MN",
+        "_value": "One day, passing <$NPC1_ET:Fullname> in the hall, he winks at you and taps his nose. \"Hearts and minds, <$Player:Firstname>. Hearts and minds.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2453cc73f2d340c8aa2eae101ceaadd3_FN",
+        "_value": "One day, passing <$NPC1_ET:Fullname> in the hall, she winks at you and taps her nose. \"Hearts and minds, <$Player:Firstname>. Hearts and minds.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2453cc73f2d340c8aa2eae101ceaadd3_NN",
+        "_value": "One day, passing <$NPC1_ET:Fullname> in the hall, they wink at you and tap their nose. \"Hearts and minds, <$Player:Firstname>. Hearts and minds.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9015f4ce33304bfcaf7a127f7c0cdc73",
+        "_value": "<$NPC1_ET:PronounPossAdjCap> lips press together and <$NPC1_ET:PronounSubject> nods rather enthusiastically. \"You're right. The truth needs a midwife to deliver it. You've got the right person, Caretaker.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9015f4ce33304bfcaf7a127f7c0cdc73_M",
+        "_value": "His lips press together and he nods rather enthusiastically. \"You're right. The truth needs a midwife to deliver it. You've got the right person, Caretaker.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9015f4ce33304bfcaf7a127f7c0cdc73_F",
+        "_value": "Her lips press together and she nods rather enthusiastically. \"You're right. The truth needs a midwife to deliver it. You've got the right person, Caretaker.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9015f4ce33304bfcaf7a127f7c0cdc73_N",
+        "_value": "Their lips press together and they nods rather enthusiastically. \"You're right. The truth needs a midwife to deliver it. You've got the right person, Caretaker.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "952b6b6a4b374ac48e951caf741e07af",
+        "_value": "Before you can ask for an explanation, <$NPC1_ET:PronounSubject> turns and leaves your quarters. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "952b6b6a4b374ac48e951caf741e07af_M",
+        "_value": "Before you can ask for an explanation, he turns and leaves your quarters. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "952b6b6a4b374ac48e951caf741e07af_F",
+        "_value": "Before you can ask for an explanation, she turns and leaves your quarters. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "952b6b6a4b374ac48e951caf741e07af_N",
+        "_value": "Before you can ask for an explanation, they turns and leaves your quarters. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "71f531c5790a4efa8239c92d2ca60f03",
+        "_value": "<$NPC1_ET:Firstname> soon releases <$NPC1_ET:PronounPossAdj> comms data, and asks whoever's interested to help <$NPC1_ET:PronounObject> find the source. <$NPC1_ET:PronounSubjectCap> records and broadcasts long, meandering sound files about aliens in the meantime, as 'motivation.'\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "71f531c5790a4efa8239c92d2ca60f03_M",
+        "_value": "<$NPC1_ET:Firstname> soon releases his comms data, and asks whoever's interested to help him find the source. He records and broadcasts long, meandering sound files about aliens in the meantime, as 'motivation.'\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "71f531c5790a4efa8239c92d2ca60f03_F",
+        "_value": "<$NPC1_ET:Firstname> soon releases her comms data, and asks whoever's interested to help her find the source. She records and broadcasts long, meandering sound files about aliens in the meantime, as 'motivation.'\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "71f531c5790a4efa8239c92d2ca60f03_N",
+        "_value": "<$NPC1_ET:Firstname> soon releases their comms data, and asks whoever's interested to help them find the source. They record and broadcast long, meandering sound files about aliens in the meantime, as 'motivation.'\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d1aa897a67464004b88d6a0bf4fd4fd3",
+        "_value": "Only a day later, Buddy informs you that there has been a breakthrough. But it reveals the broadcasts originated aboard the ship. A single, identifiable origin location aboard, in fact. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1832d10fd59c4c00aa876f1c80abdc50",
+        "_value": "This wasn't the work of aliens at all. Was this someone's idea of a joke?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4c673a4404164962b19ce9c82602f5ac",
+        "_value": "At this moment, you receive a message from <$NPC2_TTM:Fullname> asking you to come to <$NPC2_TTM:PronounPossAdj> quarters as soon as possible."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4c673a4404164962b19ce9c82602f5ac_M",
+        "_value": "At this moment, you receive a message from <$NPC2_TTM:Fullname> asking you to come to his quarters as soon as possible."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4c673a4404164962b19ce9c82602f5ac_F",
+        "_value": "At this moment, you receive a message from <$NPC2_TTM:Fullname> asking you to come to her quarters as soon as possible."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4c673a4404164962b19ce9c82602f5ac_N",
+        "_value": "At this moment, you receive a message from <$NPC2_TTM:Fullname> asking you to come to their quarters as soon as possible."
+      },
+      {
+        "_displayName": "",
+        "_guid": "722d594eee9e4206a6618852ed5fbb81",
+        "_value": "You take a moment to write a quick email to <$NPC2_TTM:Firstname>, congratulating <$NPC2_TTM:PronounObject> on the hilarious alien prank. That's the kind of ingenuity you like to see on your team. Only next time, you write, try to be more thorough; you were able to see through the data. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "722d594eee9e4206a6618852ed5fbb81_M",
+        "_value": "You take a moment to write a quick email to <$NPC2_TTM:Firstname>, congratulating him on the hilarious alien prank. That's the kind of ingenuity you like to see on your team. Only next time, you write, try to be more thorough; you were able to see through the data. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "722d594eee9e4206a6618852ed5fbb81_F",
+        "_value": "You take a moment to write a quick email to <$NPC2_TTM:Firstname>, congratulating her on the hilarious alien prank. That's the kind of ingenuity you like to see on your team. Only next time, you write, try to be more thorough; you were able to see through the data. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "722d594eee9e4206a6618852ed5fbb81_N",
+        "_value": "You take a moment to write a quick email to <$NPC2_TTM:Firstname>, congratulating them on the hilarious alien prank. That's the kind of ingenuity you like to see on your team. Only next time, you write, try to be more thorough; you were able to see through the data. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c67be70a51854022b8690bbdb076e45b",
+        "_value": "At last, you rest."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a45e2adeb52e4a1b9cfb3728ff5e72de",
+        "_value": "Several days later, word reaches you of <$NPC1_ET:Firstname>'s ambitious attempts to make first contact. No doubt it was a real test of <$NPC1_ET:PronounPossAdj> skill, though technical or creative, you couldn't say with confidence.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a45e2adeb52e4a1b9cfb3728ff5e72de_M",
+        "_value": "Several days later, word reaches you of <$NPC1_ET:Firstname>'s ambitious attempts to make first contact. No doubt it was a real test of his skill, though technical or creative, you couldn't say with confidence.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a45e2adeb52e4a1b9cfb3728ff5e72de_F",
+        "_value": "Several days later, word reaches you of <$NPC1_ET:Firstname>'s ambitious attempts to make first contact. No doubt it was a real test of her skill, though technical or creative, you couldn't say with confidence.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a45e2adeb52e4a1b9cfb3728ff5e72de_N",
+        "_value": "Several days later, word reaches you of <$NPC1_ET:Firstname>'s ambitious attempts to make first contact. No doubt it was a real test of their skill, though technical or creative, you couldn't say with confidence.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5ec309fea39440089293e85ef4592f8",
+        "_value": "<$NPC1_ET:PronounSubjectCap> claims to have made a 'real' broadcast array capable of contacting intelligent life beyond the ship but as of yet, you haven't heard of any replies. However, the object itself is strangely eye-catching and ends up as a beloved part of an abstract art display in one of the habitat hubs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5ec309fea39440089293e85ef4592f8_M",
+        "_value": "He claims to have made a 'real' broadcast array capable of contacting intelligent life beyond the ship but as of yet, you haven't heard of any replies. However, the object itself is strangely eye-catching and ends up as a beloved part of an abstract art display in one of the habitat hubs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5ec309fea39440089293e85ef4592f8_F",
+        "_value": "She claims to have made a 'real' broadcast array capable of contacting intelligent life beyond the ship but as of yet, you haven't heard of any replies. However, the object itself is strangely eye-catching and ends up as a beloved part of an abstract art display in one of the habitat hubs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5ec309fea39440089293e85ef4592f8_N",
+        "_value": "They claim to have made a 'real' broadcast array capable of contacting intelligent life beyond the ship but as of yet, you haven't heard of any replies. However, the object itself is strangely eye-catching and ends up as a beloved part of an abstract art display in one of the habitat hubs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bafc418a09a2498ba4f030df5e237dfb",
+        "_value": "<$NPC1_ET:Firstname> has meekly submitted a damaged equipment report. In trying to amplify some of the ship's onboard telecom equipment, <$NPC1_ET:PronounSubject> ended up frying some essential wires and chips that will need replacing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bafc418a09a2498ba4f030df5e237dfb_M",
+        "_value": "<$NPC1_ET:Firstname> has meekly submitted a damaged equipment report. In trying to amplify some of the ship's onboard telecom equipment, he ended up frying some essential wires and chips that will need replacing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bafc418a09a2498ba4f030df5e237dfb_F",
+        "_value": "<$NPC1_ET:Firstname> has meekly submitted a damaged equipment report. In trying to amplify some of the ship's onboard telecom equipment, she ended up frying some essential wires and chips that will need replacing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bafc418a09a2498ba4f030df5e237dfb_N",
+        "_value": "<$NPC1_ET:Firstname> has meekly submitted a damaged equipment report. In trying to amplify some of the ship's onboard telecom equipment, they ended up frying some essential wires and chips that will need replacing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6292ad28575b4c76bb424e1dd62c24cb",
+        "_value": "You ask <$NPC1_ET:PronounObject> to direct <$NPC1_ET:PronounPossAdj> love of non-human intelligences away from such experimental efforts in the future. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6292ad28575b4c76bb424e1dd62c24cb_M",
+        "_value": "You ask him to direct his love of non-human intelligences away from such experimental efforts in the future. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6292ad28575b4c76bb424e1dd62c24cb_F",
+        "_value": "You ask her to direct her love of non-human intelligences away from such experimental efforts in the future. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6292ad28575b4c76bb424e1dd62c24cb_N",
+        "_value": "You ask them to direct their love of non-human intelligences away from such experimental efforts in the future. "
+      }
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_HauntingSoundsPart02_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "19e13ec137da46e1980986e4d2bca0ad",
+        "_guid": "19e13ec137da46e1980986e4d2bca0ad",
+        "_value": "You’re heading back to your rooms after a long day of work."
+      },
+      {
+        "_displayName": "43846a5c6d8b4f9c870b6897e8033e3c",
+        "_guid": "43846a5c6d8b4f9c870b6897e8033e3c",
+        "_value": "The halls are quiet. Everyone on the day shift is at home and sleeping."
+      },
+      {
+        "_displayName": "d3c8ba84f5a8477c89f513dc9445d47e",
+        "_guid": "d3c8ba84f5a8477c89f513dc9445d47e",
+        "_value": "You feel, suddenly, as if you’re being watched."
+      },
+      {
+        "_displayName": "37554be1fc3c472f91e78e2a1d7825e4",
+        "_guid": "37554be1fc3c472f91e78e2a1d7825e4",
+        "_value": "You know that you are, because there are cameras in these halls, but this is different."
+      },
+      {
+        "_displayName": "1079e5374beb4f3ca8fecbb0e31c577b",
+        "_guid": "1079e5374beb4f3ca8fecbb0e31c577b",
+        "_value": "You turn, expecting to see someone else, but there is no one."
+      },
+      {
+        "_displayName": "ee74af3e156d4399a79559eb6b05a8ee",
+        "_guid": "ee74af3e156d4399a79559eb6b05a8ee",
+        "_value": "Just as you continue forward, you hear something."
+      },
+      {
+        "_displayName": "7af25d61e8214dcda5a6f9f5917bd756",
+        "_guid": "7af25d61e8214dcda5a6f9f5917bd756",
+        "_value": "Someone."
+      },
+      {
+        "_displayName": "4772f5ad549447e9b9776f6a2420c9cc",
+        "_guid": "4772f5ad549447e9b9776f6a2420c9cc",
+        "_value": "<i>there you are</i>"
+      },
+      {
+        "_displayName": "74f4e443bdd04e32bf1bb1f6c58c3d0c",
+        "_guid": "74f4e443bdd04e32bf1bb1f6c58c3d0c",
+        "_value": "You think you heard that."
+      },
+      {
+        "_displayName": "32493c532fc64258ad00214175564cb3",
+        "_guid": "32493c532fc64258ad00214175564cb3",
+        "_value": "<i>I see you</i>"
+      },
+      {
+        "_displayName": "9ec91232020c48ceab7c9bb46dd04aba",
+        "_guid": "9ec91232020c48ceab7c9bb46dd04aba",
+        "_value": "The voice seems familiar. It’s someone you know, or knew. Someone who isn’t with you any more."
+      },
+      {
+        "_displayName": "68a4f3e314b045ada86c03fa0cc510aa",
+        "_guid": "68a4f3e314b045ada86c03fa0cc510aa",
+        "_value": "Your mind is just about to reach for that familiarity when a sensation of vertigo hits you and you realize this moment is a precipice."
+      },
+      {
+        "_displayName": "5c6075f213574e7eb967ffdbddeb0a40",
+        "_guid": "5c6075f213574e7eb967ffdbddeb0a40",
+        "_value": "What if you <i>do</i> recognize that voice? Where could that possibly lead you?"
+      },
+      {
+        "_displayName": "668e42fa35734c28a7f69cc85c17459f",
+        "_guid": "668e42fa35734c28a7f69cc85c17459f",
+        "_value": "If you fixate on it, it might grow stronger. And you might realize it’s you, most of all, who needs enforced rest."
+      },
+      {
+        "_displayName": "154ecd45529b4bceba595fa7207c77b4",
+        "_guid": "154ecd45529b4bceba595fa7207c77b4",
+        "_value": "<i>rest</i>"
+      },
+      {
+        "_displayName": "fc6a33f727a144b095eff48033daea25",
+        "_guid": "fc6a33f727a144b095eff48033daea25",
+        "_value": "<i>their lives are in your hands</i>"
+      },
+      {
+        "_displayName": "dda4146f712047f0bfbc4a8752d7f515",
+        "_guid": "dda4146f712047f0bfbc4a8752d7f515",
+        "_value": "Nope. No. That’s enough of that."
+      },
+      {
+        "_displayName": "761a67b2615c40339361e75b59a12dad",
+        "_guid": "761a67b2615c40339361e75b59a12dad",
+        "_value": "You hurry out of the hallway, hoping to leave all of this behind."
+      },
+      {
+        "_displayName": "980394ba82c24b7180600128149e3619",
+        "_guid": "980394ba82c24b7180600128149e3619",
+        "_value": "Are the teens not contributing enough? Do they have energy and a mind for this type of nonsense?"
+      },
+      {
+        "_displayName": "272c46bea109415f84fc8dc8a9692dd8",
+        "_guid": "272c46bea109415f84fc8dc8a9692dd8",
+        "_value": "Or, were you wrong…?"
+      },
+      {
+        "_displayName": "3d8b4b2fcbe94c3db5d2c88aa1dae5f8",
+        "_guid": "3d8b4b2fcbe94c3db5d2c88aa1dae5f8",
+        "_value": "<i>youth remembers</i>"
+      },
+      {
+        "_displayName": "0700ba17322d4871a695346bb0c86138",
+        "_guid": "0700ba17322d4871a695346bb0c86138",
+        "_value": "All right, that’s enough of that."
+      },
+      {
+        "_displayName": "b4672357e667431fabe09c31dd99112b",
+        "_guid": "b4672357e667431fabe09c31dd99112b",
+        "_value": "You power walk through the hall to your quarters, closing the doors of your mind as surely as you close its door behind you."
+      },
+      {
+        "_displayName": "f43d8f231c25429a8f2c58225e07d640",
+        "_guid": "f43d8f231c25429a8f2c58225e07d640",
+        "_value": "Nowhere good."
+      },
+      {
+        "_displayName": "dacede7f9ece43d9a58dc64b73a8c240",
+        "_guid": "dacede7f9ece43d9a58dc64b73a8c240",
+        "_value": "Your heart sinks to think you may have been right, and what that could mean."
+      },
+      {
+        "_displayName": "e5cf016e675c49a6ab4f0d1641c122ed",
+        "_guid": "e5cf016e675c49a6ab4f0d1641c122ed",
+        "_value": "<i>don’t be afraid</i>"
+      },
+      {
+        "_displayName": "e1d53d86e6694b2d85f59ceb480bc333",
+        "_guid": "e1d53d86e6694b2d85f59ceb480bc333",
+        "_value": "The words have the opposite effect, especially since the familiarity of that voice still dances at the corner of your mind. It feels like someone you should remember, but can’t place."
+      },
+      {
+        "_displayName": "c846190057d84ef8a312e3804bc43966",
+        "_guid": "c846190057d84ef8a312e3804bc43966",
+        "_value": "You decide not to wait for it to introduce itself properly, and hurry home to your quarters."
+      },
+      {
+        "_displayName": "57db8a8064d74be5b50e81218304ebe1",
+        "_guid": "57db8a8064d74be5b50e81218304ebe1",
+        "_value": "To the supernatural, maybe."
+      },
+      {
+        "_displayName": "c3c6b19b13814dd5a1716c27bf5cb87b",
+        "_guid": "c3c6b19b13814dd5a1716c27bf5cb87b",
+        "_value": "To proof of an afterlife, albeit one that includes hellish entrapment in the ducts of a spaceship."
+      },
+      {
+        "_displayName": "22dd8c1bdf4244139d14f69b0fcd9a3f",
+        "_guid": "22dd8c1bdf4244139d14f69b0fcd9a3f",
+        "_value": "Still. If there was some proof about what had really happened to everyone, proof about their deaths, or relocations, or whatever had truly occurred…"
+      },
+      {
+        "_displayName": "aeedddd7e7364ed1ab5ed784ea52f4f2",
+        "_guid": "aeedddd7e7364ed1ab5ed784ea52f4f2",
+        "_value": "<i>let go of me</i>"
+      },
+      {
+        "_displayName": "245709f961f54e9e8845c4b559edfd2c",
+        "_guid": "245709f961f54e9e8845c4b559edfd2c",
+        "_value": "Who <i>is</i> that? You feel like a name or relation is just on the tip of your tongue…"
+      },
+      {
+        "_displayName": "a5aac7321b584c40a9b9cd8410706ecc",
+        "_guid": "a5aac7321b584c40a9b9cd8410706ecc",
+        "_value": "<i>let go of US</i>"
+      },
+      {
+        "_displayName": "df3ca10f39474d98bca9ef696f442c77",
+        "_guid": "df3ca10f39474d98bca9ef696f442c77",
+        "_value": "That startles you. It sounded quite real, and it sounded like many."
+      },
+      {
+        "_displayName": "255ca523e82c4ac3a2298fcc289d959a",
+        "_guid": "255ca523e82c4ac3a2298fcc289d959a",
+        "_value": "The desolation of the hallway and the implications of what you’re hearing squeeze your adrenal glands. They empty into your bloodstream and before you know it, you’re hurrying back to your quarters."
+      },
+      {
+        "_displayName": "1b4aa017c94247c7a28d6bac5568860d",
+        "_guid": "1b4aa017c94247c7a28d6bac5568860d",
+        "_value": "Surely you just need sleep. If you can get any, after this."
+      }
+    ]
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_Chapter2-3Timejump_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "3639144e6ef54d88a27d2e3be126ba9b",
+        "_value": "The Taiga has started to worry you less, you realize. You think back on the long months of beetle mitigation and temperature regulation and shake your head -- we've come so far."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9722ca1bc8044bb68536126959c867bb",
+        "_value": "You're headed back to your quarters, still wearing your coat -- the Taiga is a little too cold for you, even indoors. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "99f79181e0bc4b30921ce9cc0fe90380",
+        "_value": "You're thinking about the planning session you just completed, for the rest of the biome restoration. It'll take time, there's no getting around that. But it will happen."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6b5009eb87624e50815785856aac2f57",
+        "_value": "You walk down the hallway, focused inward."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ee18f78943694a8a9ca0bf41442fe6e8",
+        "_value": "You turn the corner to your cabin to find, with a jolt, a staircase."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3e43c0c57b84e9ba2314e2eb0e115b2",
+        "_value": "You look around, carefully, as if by observation you can find your mistake. You're not in the right place. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "00511ebe428a44e5b068ff810e4a01be",
+        "_value": "What-- is that feeling?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "43869d479519438d84307c3af8d0a151",
+        "_value": "You know it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4de71e5ad94a404c9cc2364407ce1e7f",
+        "_value": "You reach for it, feeling the familiar warmth."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8ea99a1249b0424388655ce938ac2e6d",
+        "_value": "You breathe."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5ef8e96cc5914eda88a274295215fc91",
+        "_value": "It's so green here. The scent of plant life is all around you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4f00324feeb54f18a47f778ffc9ba999",
+        "_value": "A sudden jolt of recognition — <i>this is Grasslands!</i>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ced4954a00248f890e6c7593164179b",
+        "_value": "What are you doing here? The path has been blocked for so long."
+      },
+      {
+        "_displayName": "",
+        "_guid": "447e65684b47484f8755ed710c5ba8c6",
+        "_value": "This is real, you tell yourself, your nerves crackling as you try to comprehend. You need to find people. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ff6283a23fd44a188baf1185ed8f3d71",
+        "_value": "Where do you go?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3bf88c57b56e4a5db289a6cf60ddaf5a",
+        "_value": "[CommHall:Go to the Community Hall.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5163ae27dae84ce5aa2c5d01001b4ef6",
+        "_value": "[RosterHouse:Go to <$RosterA:Fullname>'s building.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5163ae27dae84ce5aa2c5d01001b4ef6_M",
+        "_value": "[RosterHouse:Go to <$RosterA:Fullname>'s building.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5163ae27dae84ce5aa2c5d01001b4ef6_F",
+        "_value": "[RosterHouse:Go to <$RosterA:Fullname>'s building.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5163ae27dae84ce5aa2c5d01001b4ef6_N",
+        "_value": "[RosterHouse:Go to <$RosterA:Fullname>'s building.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e40326f7053844339873da9e713ae387",
+        "_value": "[Hospital:Go to the Hospital.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6fbe4b850b6f4e788398d600661beb64",
+        "_value": "You enter as if in a dream."
+      },
+      {
+        "_displayName": "",
+        "_guid": "401d65ec168d4b2293fea1f027ec5931",
+        "_value": "Slowly, silence overtakes the room. You're being recognized."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dc73eb1377644712baba64433ca96bc7",
+        "_value": "Someone is holding your elbow, talking too close to your face. \"Caretaker! My god, where have you been? Where have you <i>been</i>?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d73722e851e43e6b0e34dbdc541eff9",
+        "_value": "You knock on <$RosterA:Firstname>'s door. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d73722e851e43e6b0e34dbdc541eff9_M",
+        "_value": "You knock on <$RosterA:Firstname>'s door. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d73722e851e43e6b0e34dbdc541eff9_F",
+        "_value": "You knock on <$RosterA:Firstname>'s door. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d73722e851e43e6b0e34dbdc541eff9_N",
+        "_value": "You knock on <$RosterA:Firstname>'s door. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "454bbaef73734afdb57d28f4d8ee2122",
+        "_value": "You watch <$RosterA:PronounPossAdj> face shift from polite interest to confusion to something like awe, or horror. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "454bbaef73734afdb57d28f4d8ee2122_M",
+        "_value": "You watch his face shift from polite interest to confusion to something like awe, or horror. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "454bbaef73734afdb57d28f4d8ee2122_F",
+        "_value": "You watch her face shift from polite interest to confusion to something like awe, or horror. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "454bbaef73734afdb57d28f4d8ee2122_N",
+        "_value": "You watch their face shift from polite interest to confusion to something like awe, or horror. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "55f4767fcb57495c882e7d4f6ab37cc8",
+        "_value": "<$RosterA:PronounSubjectCap> eventually sits you down on the sofa. <$RosterA:PronounSubjectCap>'s older, the lines on <$RosterA:PronounPossAdj> face clear as day. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "55f4767fcb57495c882e7d4f6ab37cc8_M",
+        "_value": "He eventually sits you down on the sofa. He's older, the lines on his face clear as day. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "55f4767fcb57495c882e7d4f6ab37cc8_F",
+        "_value": "She eventually sits you down on the sofa. She's older, the lines on her face clear as day. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "55f4767fcb57495c882e7d4f6ab37cc8_N",
+        "_value": "They eventually sit you down on the sofa. They're older, the lines on their face clear as day. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "705929f0ab0a4984bf124b759aef80f4",
+        "_value": "\"But where have you <i>been</i>?\" <$RosterA:PronounSubject> asks you. \"How is this possible?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "705929f0ab0a4984bf124b759aef80f4_M",
+        "_value": "\"But where have you <i>been</i>?\" he asks you. \"How is this possible?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "705929f0ab0a4984bf124b759aef80f4_F",
+        "_value": "\"But where have you <i>been</i>?\" she asks you. \"How is this possible?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "705929f0ab0a4984bf124b759aef80f4_N",
+        "_value": "\"But where have you <i>been</i>?\" they ask you. \"How is this possible?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b302e4d9857b4cf8883ac2accb51b465",
+        "_value": "You ask the doctor on duty at the hospital to check you over, and confused, <$Doc:PronounSubject> does so. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b302e4d9857b4cf8883ac2accb51b465_M",
+        "_value": "You ask the doctor on duty at the hospital to check you over, and confused, he does so. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b302e4d9857b4cf8883ac2accb51b465_F",
+        "_value": "You ask the doctor on duty at the hospital to check you over, and confused, she does so. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b302e4d9857b4cf8883ac2accb51b465_N",
+        "_value": "You ask the doctor on duty at the hospital to check you over, and confused, they do so. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cc429277abfd4eb6bd91de52dd238c7b",
+        "_value": "You sit around, waiting for results, and sooner or later someone recognizes you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a7c647f6564e4f09834b653f50244553",
+        "_value": "Then it's all commotion, more tests, more people. So many people know your face. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8c8b7c1691642a4a39ab3e020ac6e7e",
+        "_value": "You're not able to tell any of them where you were in the time they all experienced, but that you didn't. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dd62392fcd0244a2a855cdaac2cf6ef7",
+        "_value": "You talk with crewmembers for hours. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b678a4bc94164938b1aba84bd04b8981",
+        "_value": "<$RosterA:Firstname> has brought the rest of them, all aged like <$RosterA:PronounObject>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b678a4bc94164938b1aba84bd04b8981_M",
+        "_value": "<$RosterA:Firstname> has brought the rest of them, all aged like him. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b678a4bc94164938b1aba84bd04b8981_F",
+        "_value": "<$RosterA:Firstname> has brought the rest of them, all aged like her. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b678a4bc94164938b1aba84bd04b8981_N",
+        "_value": "<$RosterA:Firstname> has brought the rest of them, all aged like them. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "88a38a5ac1564ebda95e7953d2dde87f",
+        "_value": "<$RosterA:Fullname> and <$RosterB:Fullname> are here, all of them are. They're all… older. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "88a38a5ac1564ebda95e7953d2dde87f_MM",
+        "_value": "<$RosterA:Fullname> and <$RosterB:Fullname> are here, all of them are. They're all… older. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "88a38a5ac1564ebda95e7953d2dde87f_FM",
+        "_value": "<$RosterA:Fullname> and <$RosterB:Fullname> are here, all of them are. They're all… older. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "88a38a5ac1564ebda95e7953d2dde87f_NM",
+        "_value": "<$RosterA:Fullname> and <$RosterB:Fullname> are here, all of them are. They're all… older. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "88a38a5ac1564ebda95e7953d2dde87f_MF",
+        "_value": "<$RosterA:Fullname> and <$RosterB:Fullname> are here, all of them are. They're all… older. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "88a38a5ac1564ebda95e7953d2dde87f_FF",
+        "_value": "<$RosterA:Fullname> and <$RosterB:Fullname> are here, all of them are. They're all… older. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "88a38a5ac1564ebda95e7953d2dde87f_NF",
+        "_value": "<$RosterA:Fullname> and <$RosterB:Fullname> are here, all of them are. They're all… older. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "88a38a5ac1564ebda95e7953d2dde87f_MN",
+        "_value": "<$RosterA:Fullname> and <$RosterB:Fullname> are here, all of them are. They're all… older. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "88a38a5ac1564ebda95e7953d2dde87f_FN",
+        "_value": "<$RosterA:Fullname> and <$RosterB:Fullname> are here, all of them are. They're all… older. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "88a38a5ac1564ebda95e7953d2dde87f_NN",
+        "_value": "<$RosterA:Fullname> and <$RosterB:Fullname> are here, all of them are. They're all… older. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6a7485eb4d144b05b0f74f8567c59dd6",
+        "_value": "They say you've been gone for years."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ca9adad2ecd844d684be7a53973e9571",
+        "_value": "They keep asking where <i>were</i> you? And you can only shake your head helplessly. You were just… <i>here</i>, instantaneously. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "244bb024b1ad45209faca4e13704ef31",
+        "_value": "Your team members shake their heads as well. They don't know what you're talking about when you mention the glow. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6e6636faa244e07a89083ed155451b9",
+        "_value": "\"You're here now, though,\" <$RosterA:Firstname> manages. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6e6636faa244e07a89083ed155451b9_M",
+        "_value": "\"You're here now, though,\" <$RosterA:Firstname> manages. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6e6636faa244e07a89083ed155451b9_F",
+        "_value": "\"You're here now, though,\" <$RosterA:Firstname> manages. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6e6636faa244e07a89083ed155451b9_N",
+        "_value": "\"You're here now, though,\" <$RosterA:Firstname> manages. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "525efe3066054c4e8381f46baf268dda",
+        "_value": "The Grasslands biome is the current focus, they explain, since the Taiga is stable — albeit still in need of care. They tell you the things they're working on. All you can do is listen and learn."
+      },
+      {
+        "_displayName": "",
+        "_guid": "282c9d8f26f04ec6a7b202e2b8a15f57",
+        "_value": "You're back."
+      },
+      {
+        "_displayName": "",
+        "_guid": "170ff5f3b88c469f9668aca402b11b30",
+        "_value": "You think of a golden light. "
+      }
+    ]
+  }
+}

@@ -1,0 +1,567 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_LogicalObsession_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "c2858673905248d199fd0e268f098b04",
+        "_guid": "c2858673905248d199fd0e268f098b04",
+        "_value": "|While walking the halls late at night, you hear the telltale sounds of a computer keyboard clackety-clacking from within a lab. You decide to investigate.|"
+      },
+      {
+        "_displayName": "a4d5642624164a6e9b27c14f8a353c78",
+        "_guid": "a4d5642624164a6e9b27c14f8a353c78",
+        "_value": "|You find <$NPC1:Fullname>, a member of your Task Team, in the lab. <$NPC1:PronounPossAdjCap> surroundings suggest <$NPC1:PronounSubject> is overworking and not taking care of <$NPC1:PronounReflex>. Before you speak to $her, you can inspect some of these items: a jar of pee, a pile of coffee mugs, scattered print-outs of coordinates and various measurements.|"
+      },
+      {
+        "_displayName": "a4d5642624164a6e9b27c14f8a353c78_M",
+        "_guid": "a4d5642624164a6e9b27c14f8a353c78_M",
+        "_value": "|You find <$NPC1:Fullname>, a member of your Task Team, in the lab. His surroundings suggest he is overworking and not taking care of himself. Before you speak to $her, you can inspect some of these items: a jar of pee, a pile of coffee mugs, scattered print-outs of coordinates and various measurements.|"
+      },
+      {
+        "_displayName": "a4d5642624164a6e9b27c14f8a353c78_F",
+        "_guid": "a4d5642624164a6e9b27c14f8a353c78_F",
+        "_value": "|You find <$NPC1:Fullname>, a member of your Task Team, in the lab. Her surroundings suggest she is overworking and not taking care of herself. Before you speak to $her, you can inspect some of these items: a jar of pee, a pile of coffee mugs, scattered print-outs of coordinates and various measurements.|"
+      },
+      {
+        "_displayName": "a4d5642624164a6e9b27c14f8a353c78_N",
+        "_guid": "a4d5642624164a6e9b27c14f8a353c78_N",
+        "_value": "|You find <$NPC1:Fullname>, a member of your Task Team, in the lab. Their surroundings suggest they is overworking and not taking care of themself. Before you speak to $her, you can inspect some of these items: a jar of pee, a pile of coffee mugs, scattered print-outs of coordinates and various measurements.|"
+      },
+      {
+        "_displayName": "9c7aa4eb82f849dbb55d752a520652c1",
+        "_guid": "9c7aa4eb82f849dbb55d752a520652c1",
+        "_value": "|Once you speak to <$NPC1:Firstname>, <$NPC1:PronounSubject> launches into the subject of <$NPC1:PronounPossAdj> obvious obsession. <$NPC1:PronounSubjectCap> is poring over all of the data <$NPC1:PronounSubject> can get <$NPC1:PronounPossAdj> hands on so <$NPC1:PronounSubject> can answer a single question:  What happened to the bodies of everyone who \"died\" during the Incident?|"
+      },
+      {
+        "_displayName": "9c7aa4eb82f849dbb55d752a520652c1_M",
+        "_guid": "9c7aa4eb82f849dbb55d752a520652c1_M",
+        "_value": "|Once you speak to <$NPC1:Firstname>, he launches into the subject of his obvious obsession. He is poring over all of the data he can get his hands on so he can answer a single question:  What happened to the bodies of everyone who \"died\" during the Incident?|"
+      },
+      {
+        "_displayName": "9c7aa4eb82f849dbb55d752a520652c1_F",
+        "_guid": "9c7aa4eb82f849dbb55d752a520652c1_F",
+        "_value": "|Once you speak to <$NPC1:Firstname>, she launches into the subject of her obvious obsession. She is poring over all of the data she can get her hands on so she can answer a single question:  What happened to the bodies of everyone who \"died\" during the Incident?|"
+      },
+      {
+        "_displayName": "9c7aa4eb82f849dbb55d752a520652c1_N",
+        "_guid": "9c7aa4eb82f849dbb55d752a520652c1_N",
+        "_value": "|Once you speak to <$NPC1:Firstname>, they launches into the subject of their obvious obsession. They is poring over all of the data they can get their hands on so they can answer a single question:  What happened to the bodies of everyone who \"died\" during the Incident?|"
+      },
+      {
+        "_displayName": "eaa09edc05cf49189fa6af9d44c34c08",
+        "_guid": "eaa09edc05cf49189fa6af9d44c34c08",
+        "_value": "|<$NPC1:PronounSubjectCap> has, so far, found no evidence that the victims’ biomass was reincorporated into the ship’s various ecosystems. Which means that these \"victims\" may still be alive — a possibility that, to you, sounds absurd.|"
+      },
+      {
+        "_displayName": "eaa09edc05cf49189fa6af9d44c34c08_M",
+        "_guid": "eaa09edc05cf49189fa6af9d44c34c08_M",
+        "_value": "|He has, so far, found no evidence that the victims’ biomass was reincorporated into the ship’s various ecosystems. Which means that these \"victims\" may still be alive — a possibility that, to you, sounds absurd.|"
+      },
+      {
+        "_displayName": "eaa09edc05cf49189fa6af9d44c34c08_F",
+        "_guid": "eaa09edc05cf49189fa6af9d44c34c08_F",
+        "_value": "|She has, so far, found no evidence that the victims’ biomass was reincorporated into the ship’s various ecosystems. Which means that these \"victims\" may still be alive — a possibility that, to you, sounds absurd.|"
+      },
+      {
+        "_displayName": "eaa09edc05cf49189fa6af9d44c34c08_N",
+        "_guid": "eaa09edc05cf49189fa6af9d44c34c08_N",
+        "_value": "|They has, so far, found no evidence that the victims’ biomass was reincorporated into the ship’s various ecosystems. Which means that these \"victims\" may still be alive — a possibility that, to you, sounds absurd.|"
+      },
+      {
+        "_displayName": "34467ac9b5ae4c1da4aaac417573ddd0",
+        "_guid": "34467ac9b5ae4c1da4aaac417573ddd0",
+        "_value": "|Unfortunately, all concurrent records and evidence from the Incident itself has been wiped, or it was never recorded in the first place. <$NPC1:PronounSubjectCap> is upset about this. Peoples’ lives may still be on the line!|"
+      },
+      {
+        "_displayName": "34467ac9b5ae4c1da4aaac417573ddd0_M",
+        "_guid": "34467ac9b5ae4c1da4aaac417573ddd0_M",
+        "_value": "|Unfortunately, all concurrent records and evidence from the Incident itself has been wiped, or it was never recorded in the first place. He is upset about this. Peoples’ lives may still be on the line!|"
+      },
+      {
+        "_displayName": "34467ac9b5ae4c1da4aaac417573ddd0_F",
+        "_guid": "34467ac9b5ae4c1da4aaac417573ddd0_F",
+        "_value": "|Unfortunately, all concurrent records and evidence from the Incident itself has been wiped, or it was never recorded in the first place. She is upset about this. Peoples’ lives may still be on the line!|"
+      },
+      {
+        "_displayName": "34467ac9b5ae4c1da4aaac417573ddd0_N",
+        "_guid": "34467ac9b5ae4c1da4aaac417573ddd0_N",
+        "_value": "|Unfortunately, all concurrent records and evidence from the Incident itself has been wiped, or it was never recorded in the first place. They is upset about this. Peoples’ lives may still be on the line!|"
+      },
+      {
+        "_displayName": "91566ec30ef94d23a9566e74d9f59910",
+        "_guid": "91566ec30ef94d23a9566e74d9f59910",
+        "_value": "|You must how decide how to approach these claims, given <$NPC1:PronounPossAdj> fragile state of mind.|"
+      },
+      {
+        "_displayName": "91566ec30ef94d23a9566e74d9f59910_M",
+        "_guid": "91566ec30ef94d23a9566e74d9f59910_M",
+        "_value": "|You must how decide how to approach these claims, given his fragile state of mind.|"
+      },
+      {
+        "_displayName": "91566ec30ef94d23a9566e74d9f59910_F",
+        "_guid": "91566ec30ef94d23a9566e74d9f59910_F",
+        "_value": "|You must how decide how to approach these claims, given her fragile state of mind.|"
+      },
+      {
+        "_displayName": "91566ec30ef94d23a9566e74d9f59910_N",
+        "_guid": "91566ec30ef94d23a9566e74d9f59910_N",
+        "_value": "|You must how decide how to approach these claims, given their fragile state of mind.|"
+      },
+      {
+        "_displayName": "5e751e9079ec47b984d18839bd6fcb9c",
+        "_guid": "5e751e9079ec47b984d18839bd6fcb9c",
+        "_value": "[Scales:|Use examples of the Scales’ behavior to explain the missing biomass.|]"
+      },
+      {
+        "_displayName": "0128049a1e1142bd851952b91fb7db06",
+        "_guid": "0128049a1e1142bd851952b91fb7db06",
+        "_value": "[Help:|Offer to help with <$NPC1:PronounPossAdj> research.|]"
+      },
+      {
+        "_displayName": "0128049a1e1142bd851952b91fb7db06_M",
+        "_guid": "0128049a1e1142bd851952b91fb7db06_M",
+        "_value": "[Help:|Offer to help with his research.|]"
+      },
+      {
+        "_displayName": "0128049a1e1142bd851952b91fb7db06_F",
+        "_guid": "0128049a1e1142bd851952b91fb7db06_F",
+        "_value": "[Help:|Offer to help with her research.|]"
+      },
+      {
+        "_displayName": "0128049a1e1142bd851952b91fb7db06_N",
+        "_guid": "0128049a1e1142bd851952b91fb7db06_N",
+        "_value": "[Help:|Offer to help with their research.|]"
+      },
+      {
+        "_displayName": "e5e17a69c340425fb4058139f49b1a2d",
+        "_guid": "e5e17a69c340425fb4058139f49b1a2d",
+        "_value": "[Coax:|Coax <$NPC1:PronounObject> out of <$NPC1:PronounPossAdj> obsession.|]"
+      },
+      {
+        "_displayName": "e5e17a69c340425fb4058139f49b1a2d_M",
+        "_guid": "e5e17a69c340425fb4058139f49b1a2d_M",
+        "_value": "[Coax:|Coax him out of his obsession.|]"
+      },
+      {
+        "_displayName": "e5e17a69c340425fb4058139f49b1a2d_F",
+        "_guid": "e5e17a69c340425fb4058139f49b1a2d_F",
+        "_value": "[Coax:|Coax her out of her obsession.|]"
+      },
+      {
+        "_displayName": "e5e17a69c340425fb4058139f49b1a2d_N",
+        "_guid": "e5e17a69c340425fb4058139f49b1a2d_N",
+        "_value": "[Coax:|Coax them out of their obsession.|]"
+      },
+      {
+        "_displayName": "84048c520ffa41349dbd915eb9260779",
+        "_guid": "84048c520ffa41349dbd915eb9260779",
+        "_value": "|You draw on your memory of the Scales’ bizarre abilities and actions to explain the missing bodies…|"
+      },
+      {
+        "_displayName": "181e679b7a9842cf8cc66de9540325bc",
+        "_guid": "181e679b7a9842cf8cc66de9540325bc",
+        "_value": "|You sit down with <$NPC1:PronounObject> and sift through the data.|"
+      },
+      {
+        "_displayName": "181e679b7a9842cf8cc66de9540325bc_M",
+        "_guid": "181e679b7a9842cf8cc66de9540325bc_M",
+        "_value": "|You sit down with him and sift through the data.|"
+      },
+      {
+        "_displayName": "181e679b7a9842cf8cc66de9540325bc_F",
+        "_guid": "181e679b7a9842cf8cc66de9540325bc_F",
+        "_value": "|You sit down with her and sift through the data.|"
+      },
+      {
+        "_displayName": "181e679b7a9842cf8cc66de9540325bc_N",
+        "_guid": "181e679b7a9842cf8cc66de9540325bc_N",
+        "_value": "|You sit down with them and sift through the data.|"
+      },
+      {
+        "_displayName": "0319e4165025449cb4358949f715ee1e",
+        "_guid": "0319e4165025449cb4358949f715ee1e",
+        "_value": "|You see the grief beneath <$NPC1:PronounPossAdj> obsession and try to address it.|"
+      },
+      {
+        "_displayName": "0319e4165025449cb4358949f715ee1e_M",
+        "_guid": "0319e4165025449cb4358949f715ee1e_M",
+        "_value": "|You see the grief beneath his obsession and try to address it.|"
+      },
+      {
+        "_displayName": "0319e4165025449cb4358949f715ee1e_F",
+        "_guid": "0319e4165025449cb4358949f715ee1e_F",
+        "_value": "|You see the grief beneath her obsession and try to address it.|"
+      },
+      {
+        "_displayName": "0319e4165025449cb4358949f715ee1e_N",
+        "_guid": "0319e4165025449cb4358949f715ee1e_N",
+        "_value": "|You see the grief beneath their obsession and try to address it.|"
+      },
+      {
+        "_displayName": "f9788e75909c4a759bf4f9944d22cd6b",
+        "_guid": "f9788e75909c4a759bf4f9944d22cd6b",
+        "_value": "|…the way the Scales accelerated the growth of the monstrous potatoes to devastating effect…|"
+      },
+      {
+        "_displayName": "1c80f6f7a97c4d8ea3119b0b48aa7930",
+        "_guid": "1c80f6f7a97c4d8ea3119b0b48aa7930",
+        "_value": "|…the insects which bore the faces of lost crewmembers…|"
+      },
+      {
+        "_displayName": "5c20c5c397224887b1c2bbfc881c7f78",
+        "_guid": "5c20c5c397224887b1c2bbfc881c7f78",
+        "_value": "|…the plant that looked — and moved — eerily like human fingers…|"
+      },
+      {
+        "_displayName": "38d3af3f20924598b0c15c6c36989d5c",
+        "_guid": "38d3af3f20924598b0c15c6c36989d5c",
+        "_value": "|…the ghostly noises that you suspect the Scales was responsible for…|"
+      },
+      {
+        "_displayName": "4aff9aa1f19e4fb5975af0ac0c7f5da0",
+        "_guid": "4aff9aa1f19e4fb5975af0ac0c7f5da0",
+        "_value": "|…of course, the Scales’ infiltration of your own biology…|"
+      },
+      {
+        "_displayName": "b165fafc22e64e0b8e8897aa9dde2ed1",
+        "_guid": "b165fafc22e64e0b8e8897aa9dde2ed1",
+        "_value": "|…but you draw a blank.|"
+      },
+      {
+        "_displayName": "e1e9d7c4c8c941f6819ddc749b8f1689",
+        "_guid": "e1e9d7c4c8c941f6819ddc749b8f1689",
+        "_value": "|<$NPC1:Fullname> is understandably unconvinced by your lackluster argument laying the blame for the missing bodies on the Scales’ wild behavior. <$NPC1:PronounSubjectCap> decides to quit your Task Team to pursue <$NPC1:PronounPossAdj> research full-time.|"
+      },
+      {
+        "_displayName": "e1e9d7c4c8c941f6819ddc749b8f1689_M",
+        "_guid": "e1e9d7c4c8c941f6819ddc749b8f1689_M",
+        "_value": "|<$NPC1:Fullname> is understandably unconvinced by your lackluster argument laying the blame for the missing bodies on the Scales’ wild behavior. He decides to quit your Task Team to pursue his research full-time.|"
+      },
+      {
+        "_displayName": "e1e9d7c4c8c941f6819ddc749b8f1689_F",
+        "_guid": "e1e9d7c4c8c941f6819ddc749b8f1689_F",
+        "_value": "|<$NPC1:Fullname> is understandably unconvinced by your lackluster argument laying the blame for the missing bodies on the Scales’ wild behavior. She decides to quit your Task Team to pursue her research full-time.|"
+      },
+      {
+        "_displayName": "e1e9d7c4c8c941f6819ddc749b8f1689_N",
+        "_guid": "e1e9d7c4c8c941f6819ddc749b8f1689_N",
+        "_value": "|<$NPC1:Fullname> is understandably unconvinced by your lackluster argument laying the blame for the missing bodies on the Scales’ wild behavior. They decides to quit your Task Team to pursue their research full-time.|"
+      },
+      {
+        "_displayName": "27806fd953f04db1a6cc1166b87ece68",
+        "_guid": "27806fd953f04db1a6cc1166b87ece68",
+        "_value": "|Later…|"
+      },
+      {
+        "_displayName": "2e46578d7c4d41cdb7b211a363826a46",
+        "_guid": "2e46578d7c4d41cdb7b211a363826a46",
+        "_value": "|You decide to check in on <$NPC1:Fullname> after a few days. You find the lab abandoned, <$NPC1:PronounPossAdj> chair empty. Well, not <i>totally</i> empty: in the seat rests a brain made of coral.|"
+      },
+      {
+        "_displayName": "2e46578d7c4d41cdb7b211a363826a46_M",
+        "_guid": "2e46578d7c4d41cdb7b211a363826a46_M",
+        "_value": "|You decide to check in on <$NPC1:Fullname> after a few days. You find the lab abandoned, his chair empty. Well, not <i>totally</i> empty: in the seat rests a brain made of coral.|"
+      },
+      {
+        "_displayName": "2e46578d7c4d41cdb7b211a363826a46_F",
+        "_guid": "2e46578d7c4d41cdb7b211a363826a46_F",
+        "_value": "|You decide to check in on <$NPC1:Fullname> after a few days. You find the lab abandoned, her chair empty. Well, not <i>totally</i> empty: in the seat rests a brain made of coral.|"
+      },
+      {
+        "_displayName": "2e46578d7c4d41cdb7b211a363826a46_N",
+        "_guid": "2e46578d7c4d41cdb7b211a363826a46_N",
+        "_value": "|You decide to check in on <$NPC1:Fullname> after a few days. You find the lab abandoned, their chair empty. Well, not <i>totally</i> empty: in the seat rests a brain made of coral.|"
+      },
+      {
+        "_displayName": "4220727ce4234a9f9e7bf6300be4ada4",
+        "_guid": "4220727ce4234a9f9e7bf6300be4ada4",
+        "_value": "|<$NPC1:Fullname> is declared missing and gains the \"Obsessive\" trait.|"
+      },
+      {
+        "_displayName": "4220727ce4234a9f9e7bf6300be4ada4_M",
+        "_guid": "4220727ce4234a9f9e7bf6300be4ada4_M",
+        "_value": "|<$NPC1:Fullname> is declared missing and gains the \"Obsessive\" trait.|"
+      },
+      {
+        "_displayName": "4220727ce4234a9f9e7bf6300be4ada4_F",
+        "_guid": "4220727ce4234a9f9e7bf6300be4ada4_F",
+        "_value": "|<$NPC1:Fullname> is declared missing and gains the \"Obsessive\" trait.|"
+      },
+      {
+        "_displayName": "4220727ce4234a9f9e7bf6300be4ada4_N",
+        "_guid": "4220727ce4234a9f9e7bf6300be4ada4_N",
+        "_value": "|<$NPC1:Fullname> is declared missing and gains the \"Obsessive\" trait.|"
+      },
+      {
+        "_displayName": "5aa16617c8d240ae9f505d24f8636ae9",
+        "_guid": "5aa16617c8d240ae9f505d24f8636ae9",
+        "_value": "|<$NPC1:Fullname> reluctantly agrees to stop <$NPC1:PronounPossAdj> search, although <$NPC1:PronounSubject> remains somewhat unconvinced that all of the bodies were incorporated by the Scales.|"
+      },
+      {
+        "_displayName": "5aa16617c8d240ae9f505d24f8636ae9_M",
+        "_guid": "5aa16617c8d240ae9f505d24f8636ae9_M",
+        "_value": "|<$NPC1:Fullname> reluctantly agrees to stop his search, although he remains somewhat unconvinced that all of the bodies were incorporated by the Scales.|"
+      },
+      {
+        "_displayName": "5aa16617c8d240ae9f505d24f8636ae9_F",
+        "_guid": "5aa16617c8d240ae9f505d24f8636ae9_F",
+        "_value": "|<$NPC1:Fullname> reluctantly agrees to stop her search, although she remains somewhat unconvinced that all of the bodies were incorporated by the Scales.|"
+      },
+      {
+        "_displayName": "5aa16617c8d240ae9f505d24f8636ae9_N",
+        "_guid": "5aa16617c8d240ae9f505d24f8636ae9_N",
+        "_value": "|<$NPC1:Fullname> reluctantly agrees to stop their search, although they remains somewhat unconvinced that all of the bodies were incorporated by the Scales.|"
+      },
+      {
+        "_displayName": "b9a5757583e44b5a99a740c77e3c88f5",
+        "_guid": "b9a5757583e44b5a99a740c77e3c88f5",
+        "_value": "|<$NPC1:PronounSubjectCap> takes a high stress penalty and returns to work, but gains an Obsessive trait.|"
+      },
+      {
+        "_displayName": "b9a5757583e44b5a99a740c77e3c88f5_M",
+        "_guid": "b9a5757583e44b5a99a740c77e3c88f5_M",
+        "_value": "|He takes a high stress penalty and returns to work, but gains an Obsessive trait.|"
+      },
+      {
+        "_displayName": "b9a5757583e44b5a99a740c77e3c88f5_F",
+        "_guid": "b9a5757583e44b5a99a740c77e3c88f5_F",
+        "_value": "|She takes a high stress penalty and returns to work, but gains an Obsessive trait.|"
+      },
+      {
+        "_displayName": "b9a5757583e44b5a99a740c77e3c88f5_N",
+        "_guid": "b9a5757583e44b5a99a740c77e3c88f5_N",
+        "_value": "|They takes a high stress penalty and returns to work, but gains an Obsessive trait.|"
+      },
+      {
+        "_displayName": "fb91770ecc5440b8b98de262fcaafc6c",
+        "_guid": "fb91770ecc5440b8b98de262fcaafc6c",
+        "_value": "|<$NPC1:Fullname> agrees to stop <$NPC1:PronounPossAdj> search, more or less convinced that the Scales have done something with the bodies.|"
+      },
+      {
+        "_displayName": "fb91770ecc5440b8b98de262fcaafc6c_M",
+        "_guid": "fb91770ecc5440b8b98de262fcaafc6c_M",
+        "_value": "|<$NPC1:Fullname> agrees to stop his search, more or less convinced that the Scales have done something with the bodies.|"
+      },
+      {
+        "_displayName": "fb91770ecc5440b8b98de262fcaafc6c_F",
+        "_guid": "fb91770ecc5440b8b98de262fcaafc6c_F",
+        "_value": "|<$NPC1:Fullname> agrees to stop her search, more or less convinced that the Scales have done something with the bodies.|"
+      },
+      {
+        "_displayName": "fb91770ecc5440b8b98de262fcaafc6c_N",
+        "_guid": "fb91770ecc5440b8b98de262fcaafc6c_N",
+        "_value": "|<$NPC1:Fullname> agrees to stop their search, more or less convinced that the Scales have done something with the bodies.|"
+      },
+      {
+        "_displayName": "c6a22ca1805f4e8496bc396735f33330",
+        "_guid": "c6a22ca1805f4e8496bc396735f33330",
+        "_value": "|<$NPC1:PronounSubjectCap> takes a moderate stress penalty and returns to work.|"
+      },
+      {
+        "_displayName": "c6a22ca1805f4e8496bc396735f33330_M",
+        "_guid": "c6a22ca1805f4e8496bc396735f33330_M",
+        "_value": "|He takes a moderate stress penalty and returns to work.|"
+      },
+      {
+        "_displayName": "c6a22ca1805f4e8496bc396735f33330_F",
+        "_guid": "c6a22ca1805f4e8496bc396735f33330_F",
+        "_value": "|She takes a moderate stress penalty and returns to work.|"
+      },
+      {
+        "_displayName": "c6a22ca1805f4e8496bc396735f33330_N",
+        "_guid": "c6a22ca1805f4e8496bc396735f33330_N",
+        "_value": "|They takes a moderate stress penalty and returns to work.|"
+      },
+      {
+        "_displayName": "9e203f0968f743948febe88255e28960",
+        "_guid": "9e203f0968f743948febe88255e28960",
+        "_value": "|<$NPC1:Fullname> agrees  to stop <$NPC1:PronounPossAdj> search, thoroughly convinced that the Scales have done something with the bodies.|"
+      },
+      {
+        "_displayName": "9e203f0968f743948febe88255e28960_M",
+        "_guid": "9e203f0968f743948febe88255e28960_M",
+        "_value": "|<$NPC1:Fullname> agrees  to stop his search, thoroughly convinced that the Scales have done something with the bodies.|"
+      },
+      {
+        "_displayName": "9e203f0968f743948febe88255e28960_F",
+        "_guid": "9e203f0968f743948febe88255e28960_F",
+        "_value": "|<$NPC1:Fullname> agrees  to stop her search, thoroughly convinced that the Scales have done something with the bodies.|"
+      },
+      {
+        "_displayName": "9e203f0968f743948febe88255e28960_N",
+        "_guid": "9e203f0968f743948febe88255e28960_N",
+        "_value": "|<$NPC1:Fullname> agrees  to stop their search, thoroughly convinced that the Scales have done something with the bodies.|"
+      },
+      {
+        "_displayName": "ea16f4dfdf6b4c2ebd077efe8b6f25a5",
+        "_guid": "ea16f4dfdf6b4c2ebd077efe8b6f25a5",
+        "_value": "|<$NPC1:PronounSubjectCap> returns to work with no stress penalty or additional traits. Success!|"
+      },
+      {
+        "_displayName": "ea16f4dfdf6b4c2ebd077efe8b6f25a5_M",
+        "_guid": "ea16f4dfdf6b4c2ebd077efe8b6f25a5_M",
+        "_value": "|He returns to work with no stress penalty or additional traits. Success!|"
+      },
+      {
+        "_displayName": "ea16f4dfdf6b4c2ebd077efe8b6f25a5_F",
+        "_guid": "ea16f4dfdf6b4c2ebd077efe8b6f25a5_F",
+        "_value": "|She returns to work with no stress penalty or additional traits. Success!|"
+      },
+      {
+        "_displayName": "ea16f4dfdf6b4c2ebd077efe8b6f25a5_N",
+        "_guid": "ea16f4dfdf6b4c2ebd077efe8b6f25a5_N",
+        "_value": "|They returns to work with no stress penalty or additional traits. Success!|"
+      },
+      {
+        "_displayName": "76845b150f324170a6c28b4b4fb51739",
+        "_guid": "76845b150f324170a6c28b4b4fb51739",
+        "_value": "|You find evidence that the biomass isn’t missing — it’s simply been absorbed by the Scales. You relay this to <$NPC1:Fullname> in diplomatic fashion. <$NPC1:PronounSubjectCap> buys this explanation. <$NPC1:PronounPossAdjCap> opinion of you increases greatly.|"
+      },
+      {
+        "_displayName": "76845b150f324170a6c28b4b4fb51739_M",
+        "_guid": "76845b150f324170a6c28b4b4fb51739_M",
+        "_value": "|You find evidence that the biomass isn’t missing — it’s simply been absorbed by the Scales. You relay this to <$NPC1:Fullname> in diplomatic fashion. He buys this explanation. His opinion of you increases greatly.|"
+      },
+      {
+        "_displayName": "76845b150f324170a6c28b4b4fb51739_F",
+        "_guid": "76845b150f324170a6c28b4b4fb51739_F",
+        "_value": "|You find evidence that the biomass isn’t missing — it’s simply been absorbed by the Scales. You relay this to <$NPC1:Fullname> in diplomatic fashion. She buys this explanation. Her opinion of you increases greatly.|"
+      },
+      {
+        "_displayName": "76845b150f324170a6c28b4b4fb51739_N",
+        "_guid": "76845b150f324170a6c28b4b4fb51739_N",
+        "_value": "|You find evidence that the biomass isn’t missing — it’s simply been absorbed by the Scales. You relay this to <$NPC1:Fullname> in diplomatic fashion. They buys this explanation. Their opinion of you increases greatly.|"
+      },
+      {
+        "_displayName": "261f35be7b704125a6e0a83c58fd89b2",
+        "_guid": "261f35be7b704125a6e0a83c58fd89b2",
+        "_value": "|<$NPC1:Fullname> finds clear evidence of what happened before you do: the Scales absorbed the lost crewmembers’ biomass and twisted it to its mystifying ends. The blunt discovery traumatizes <$NPC1:PronounObject>.|"
+      },
+      {
+        "_displayName": "261f35be7b704125a6e0a83c58fd89b2_M",
+        "_guid": "261f35be7b704125a6e0a83c58fd89b2_M",
+        "_value": "|<$NPC1:Fullname> finds clear evidence of what happened before you do: the Scales absorbed the lost crewmembers’ biomass and twisted it to its mystifying ends. The blunt discovery traumatizes him.|"
+      },
+      {
+        "_displayName": "261f35be7b704125a6e0a83c58fd89b2_F",
+        "_guid": "261f35be7b704125a6e0a83c58fd89b2_F",
+        "_value": "|<$NPC1:Fullname> finds clear evidence of what happened before you do: the Scales absorbed the lost crewmembers’ biomass and twisted it to its mystifying ends. The blunt discovery traumatizes her.|"
+      },
+      {
+        "_displayName": "261f35be7b704125a6e0a83c58fd89b2_N",
+        "_guid": "261f35be7b704125a6e0a83c58fd89b2_N",
+        "_value": "|<$NPC1:Fullname> finds clear evidence of what happened before you do: the Scales absorbed the lost crewmembers’ biomass and twisted it to its mystifying ends. The blunt discovery traumatizes them.|"
+      },
+      {
+        "_displayName": "cd7bedfc281b42bcac0fe875fe6e2f05",
+        "_guid": "cd7bedfc281b42bcac0fe875fe6e2f05",
+        "_value": "|<$NPC1:PronounSubjectCap> gains the \"Haunted\" trait and stops <$NPC1:PronounPossAdj> search.|"
+      },
+      {
+        "_displayName": "cd7bedfc281b42bcac0fe875fe6e2f05_M",
+        "_guid": "cd7bedfc281b42bcac0fe875fe6e2f05_M",
+        "_value": "|He gains the \"Haunted\" trait and stops his search.|"
+      },
+      {
+        "_displayName": "cd7bedfc281b42bcac0fe875fe6e2f05_F",
+        "_guid": "cd7bedfc281b42bcac0fe875fe6e2f05_F",
+        "_value": "|She gains the \"Haunted\" trait and stops her search.|"
+      },
+      {
+        "_displayName": "cd7bedfc281b42bcac0fe875fe6e2f05_N",
+        "_guid": "cd7bedfc281b42bcac0fe875fe6e2f05_N",
+        "_value": "|They gains the \"Haunted\" trait and stops their search.|"
+      },
+      {
+        "_displayName": "67884918a3014800b861873f404d4588",
+        "_guid": "67884918a3014800b861873f404d4588",
+        "_value": "|The two of you have a good, cathartic cry together. <$NPC1:PronounSubjectCap> agrees to give up the search.|"
+      },
+      {
+        "_displayName": "67884918a3014800b861873f404d4588_M",
+        "_guid": "67884918a3014800b861873f404d4588_M",
+        "_value": "|The two of you have a good, cathartic cry together. He agrees to give up the search.|"
+      },
+      {
+        "_displayName": "67884918a3014800b861873f404d4588_F",
+        "_guid": "67884918a3014800b861873f404d4588_F",
+        "_value": "|The two of you have a good, cathartic cry together. She agrees to give up the search.|"
+      },
+      {
+        "_displayName": "67884918a3014800b861873f404d4588_N",
+        "_guid": "67884918a3014800b861873f404d4588_N",
+        "_value": "|The two of you have a good, cathartic cry together. They agrees to give up the search.|"
+      },
+      {
+        "_displayName": "e8170d73632d40d1a1faee9b62cc6c84",
+        "_guid": "e8170d73632d40d1a1faee9b62cc6c84",
+        "_value": "|<$NPC1:Fullname>’s Stress is greatly reduced and <$NPC1:PronounSubject> gains the \"Calm\" trait. <$NPC1:PronounPossAdjCap> opinion of you increases a moderate amount.|"
+      },
+      {
+        "_displayName": "e8170d73632d40d1a1faee9b62cc6c84_M",
+        "_guid": "e8170d73632d40d1a1faee9b62cc6c84_M",
+        "_value": "|<$NPC1:Fullname>’s Stress is greatly reduced and he gains the \"Calm\" trait. His opinion of you increases a moderate amount.|"
+      },
+      {
+        "_displayName": "e8170d73632d40d1a1faee9b62cc6c84_F",
+        "_guid": "e8170d73632d40d1a1faee9b62cc6c84_F",
+        "_value": "|<$NPC1:Fullname>’s Stress is greatly reduced and she gains the \"Calm\" trait. Her opinion of you increases a moderate amount.|"
+      },
+      {
+        "_displayName": "e8170d73632d40d1a1faee9b62cc6c84_N",
+        "_guid": "e8170d73632d40d1a1faee9b62cc6c84_N",
+        "_value": "|<$NPC1:Fullname>’s Stress is greatly reduced and they gains the \"Calm\" trait. Their opinion of you increases a moderate amount.|"
+      },
+      {
+        "_displayName": "eaebad8eadfe4e34b773cb1a51344dfa",
+        "_guid": "eaebad8eadfe4e34b773cb1a51344dfa",
+        "_value": "|Your attempt to connect goes over like an lye bath. <$NPC1:Fullname> is offended, shocked, and slightly scared. <$NPC1:PronounSubjectCap> agrees to stop the search, but only to avoid any more strange confrontations with you.|"
+      },
+      {
+        "_displayName": "eaebad8eadfe4e34b773cb1a51344dfa_M",
+        "_guid": "eaebad8eadfe4e34b773cb1a51344dfa_M",
+        "_value": "|Your attempt to connect goes over like an lye bath. <$NPC1:Fullname> is offended, shocked, and slightly scared. He agrees to stop the search, but only to avoid any more strange confrontations with you.|"
+      },
+      {
+        "_displayName": "eaebad8eadfe4e34b773cb1a51344dfa_F",
+        "_guid": "eaebad8eadfe4e34b773cb1a51344dfa_F",
+        "_value": "|Your attempt to connect goes over like an lye bath. <$NPC1:Fullname> is offended, shocked, and slightly scared. She agrees to stop the search, but only to avoid any more strange confrontations with you.|"
+      },
+      {
+        "_displayName": "eaebad8eadfe4e34b773cb1a51344dfa_N",
+        "_guid": "eaebad8eadfe4e34b773cb1a51344dfa_N",
+        "_value": "|Your attempt to connect goes over like an lye bath. <$NPC1:Fullname> is offended, shocked, and slightly scared. They agrees to stop the search, but only to avoid any more strange confrontations with you.|"
+      },
+      {
+        "_displayName": "518e4a42ae56492ea1cb4333f8a52b21",
+        "_guid": "518e4a42ae56492ea1cb4333f8a52b21",
+        "_value": "|<$NPC1:PronounPossAdjCap> stress score increases and <$NPC1:PronounSubject> gains the \"Obsessive\" trait.|"
+      },
+      {
+        "_displayName": "518e4a42ae56492ea1cb4333f8a52b21_M",
+        "_guid": "518e4a42ae56492ea1cb4333f8a52b21_M",
+        "_value": "|His stress score increases and he gains the \"Obsessive\" trait.|"
+      },
+      {
+        "_displayName": "518e4a42ae56492ea1cb4333f8a52b21_F",
+        "_guid": "518e4a42ae56492ea1cb4333f8a52b21_F",
+        "_value": "|Her stress score increases and she gains the \"Obsessive\" trait.|"
+      },
+      {
+        "_displayName": "518e4a42ae56492ea1cb4333f8a52b21_N",
+        "_guid": "518e4a42ae56492ea1cb4333f8a52b21_N",
+        "_value": "|Their stress score increases and they gains the \"Obsessive\" trait.|"
+      }
+    ]
+  }
+}

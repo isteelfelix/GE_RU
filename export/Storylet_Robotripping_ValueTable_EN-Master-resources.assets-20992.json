@@ -1,0 +1,712 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_Robotripping_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "a84b6f11a63746d2b55eecc4de11b6c9",
+        "_value": "Buddy directs you to the next stop on your rounds. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cc00e276d334483bb02ce9b20e46c1e2",
+        "_value": "\"Some recent power surges were traced to a source nearby,\" Buddy says. \"There!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7762febecf18433daa624dc6f6b1244e",
+        "_value": "It points to a door. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e4c6e8e1ef5f479f8f20263c41896fa8",
+        "_value": "As you get closer, you hear an erratic belly laugh from inside. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dfce353383504673bf00499b895edc54",
+        "_value": "You spot <$NPC1_TTM:Fullname> first, sitting quietly.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dfce353383504673bf00499b895edc54_M",
+        "_value": "You spot <$NPC1_TTM:Fullname> first, sitting quietly.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dfce353383504673bf00499b895edc54_F",
+        "_value": "You spot <$NPC1_TTM:Fullname> first, sitting quietly.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dfce353383504673bf00499b895edc54_N",
+        "_value": "You spot <$NPC1_TTM:Fullname> first, sitting quietly.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e45266182f6e491e9593442fabc5f603",
+        "_value": "Then <$NPC2_User:Fullname> throws <$NPC2_User:PronounPossAdj> arms out and laughs wildly, tilting backward. <$NPC2_User:PronounPossAdjCap> laughs and gasps of delight don't match your experience with the training programs that you recall using similar headsets."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e45266182f6e491e9593442fabc5f603_M",
+        "_value": "Then <$NPC2_User:Fullname> throws his arms out and laughs wildly, tilting backward. His laughs and gasps of delight don't match your experience with the training programs that you recall using similar headsets."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e45266182f6e491e9593442fabc5f603_F",
+        "_value": "Then <$NPC2_User:Fullname> throws her arms out and laughs wildly, tilting backward. Her laughs and gasps of delight don't match your experience with the training programs that you recall using similar headsets."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e45266182f6e491e9593442fabc5f603_N",
+        "_value": "Then <$NPC2_User:Fullname> throws their arms out and laughs wildly, tilting backward. Their laughs and gasps of delight don't match your experience with the training programs that you recall using similar headsets."
+      },
+      {
+        "_displayName": "",
+        "_guid": "37bc13c91a1c48b2bd5c7b9af80801ad",
+        "_value": "<$NPC2_User:PronounSubjectCap> sounds almost…intoxicated. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "37bc13c91a1c48b2bd5c7b9af80801ad_M",
+        "_value": "He sounds almost…intoxicated. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "37bc13c91a1c48b2bd5c7b9af80801ad_F",
+        "_value": "She sounds almost…intoxicated. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "37bc13c91a1c48b2bd5c7b9af80801ad_N",
+        "_value": "They sound almost…intoxicated. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ff4092f239443258d2c8ce3b7cf1564",
+        "_value": "\"Another one for the rotation,\" <$NPC3:Fullname> drawls, looking up at you. <$NPC3:PronounSubjectCap> seems lethargic, swaying faintly. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ff4092f239443258d2c8ce3b7cf1564_M",
+        "_value": "\"Another one for the rotation,\" <$NPC3:Fullname> drawls, looking up at you. He seems lethargic, swaying faintly. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ff4092f239443258d2c8ce3b7cf1564_F",
+        "_value": "\"Another one for the rotation,\" <$NPC3:Fullname> drawls, looking up at you. She seems lethargic, swaying faintly. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ff4092f239443258d2c8ce3b7cf1564_N",
+        "_value": "\"Another one for the rotation,\" <$NPC3:Fullname> drawls, looking up at you. They seem lethargic, swaying faintly. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "34b79df5001142748cbbaa34df6fc3b9",
+        "_value": "\"I'm trip-sitting,\" <$NPC1_TTM:Firstname> says quickly. \"You're welcome to join.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "34b79df5001142748cbbaa34df6fc3b9_M",
+        "_value": "\"I'm trip-sitting,\" <$NPC1_TTM:Firstname> says quickly. \"You're welcome to join.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "34b79df5001142748cbbaa34df6fc3b9_F",
+        "_value": "\"I'm trip-sitting,\" <$NPC1_TTM:Firstname> says quickly. \"You're welcome to join.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "34b79df5001142748cbbaa34df6fc3b9_N",
+        "_value": "\"I'm trip-sitting,\" <$NPC1_TTM:Firstname> says quickly. \"You're welcome to join.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9c91801769af44a39f1a92c813c5f269",
+        "_value": "\"Makes you euphoric,\" <$NPC4:Fullname> explains with a grin. \"Hijacks the optic nerve and makes your endorphins go into overdrive. All natural, so it's pretty safe.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9c91801769af44a39f1a92c813c5f269_M",
+        "_value": "\"Makes you euphoric,\" <$NPC4:Fullname> explains with a grin. \"Hijacks the optic nerve and makes your endorphins go into overdrive. All natural, so it's pretty safe.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9c91801769af44a39f1a92c813c5f269_F",
+        "_value": "\"Makes you euphoric,\" <$NPC4:Fullname> explains with a grin. \"Hijacks the optic nerve and makes your endorphins go into overdrive. All natural, so it's pretty safe.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9c91801769af44a39f1a92c813c5f269_N",
+        "_value": "\"Makes you euphoric,\" <$NPC4:Fullname> explains with a grin. \"Hijacks the optic nerve and makes your endorphins go into overdrive. All natural, so it's pretty safe.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f3387d848d1d4405b67c27bc5f87b92e",
+        "_value": "\"Well,\" <$NPC2_User:Firstname> slurs, \"you <i>can</i> still get addicted. Trapped in there, too. But.\" <$NPC2_User:PronounSubjectCap> shrugs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f3387d848d1d4405b67c27bc5f87b92e_M",
+        "_value": "\"Well,\" <$NPC2_User:Firstname> slurs, \"you <i>can</i> still get addicted. Trapped in there, too. But.\" He shrugs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f3387d848d1d4405b67c27bc5f87b92e_F",
+        "_value": "\"Well,\" <$NPC2_User:Firstname> slurs, \"you <i>can</i> still get addicted. Trapped in there, too. But.\" She shrugs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f3387d848d1d4405b67c27bc5f87b92e_N",
+        "_value": "\"Well,\" <$NPC2_User:Firstname> slurs, \"you <i>can</i> still get addicted. Trapped in there, too. But.\" They shrug. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "df533b9f826f4c71a0f29125eded22d4",
+        "_value": "<$NPC3:Firstname> gets impatient and yanks the headset away from <$NPC2_User:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "df533b9f826f4c71a0f29125eded22d4_MM",
+        "_value": "<$NPC3:Firstname> gets impatient and yanks the headset away from <$NPC2_User:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "df533b9f826f4c71a0f29125eded22d4_FM",
+        "_value": "<$NPC3:Firstname> gets impatient and yanks the headset away from <$NPC2_User:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "df533b9f826f4c71a0f29125eded22d4_NM",
+        "_value": "<$NPC3:Firstname> gets impatient and yanks the headset away from <$NPC2_User:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "df533b9f826f4c71a0f29125eded22d4_MF",
+        "_value": "<$NPC3:Firstname> gets impatient and yanks the headset away from <$NPC2_User:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "df533b9f826f4c71a0f29125eded22d4_FF",
+        "_value": "<$NPC3:Firstname> gets impatient and yanks the headset away from <$NPC2_User:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "df533b9f826f4c71a0f29125eded22d4_NF",
+        "_value": "<$NPC3:Firstname> gets impatient and yanks the headset away from <$NPC2_User:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "df533b9f826f4c71a0f29125eded22d4_MN",
+        "_value": "<$NPC3:Firstname> gets impatient and yanks the headset away from <$NPC2_User:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "df533b9f826f4c71a0f29125eded22d4_FN",
+        "_value": "<$NPC3:Firstname> gets impatient and yanks the headset away from <$NPC2_User:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "df533b9f826f4c71a0f29125eded22d4_NN",
+        "_value": "<$NPC3:Firstname> gets impatient and yanks the headset away from <$NPC2_User:Firstname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e561984775ef4ecf94ff17acb85f5cdc",
+        "_value": "When <$NPC3:PronounSubject> plugs it in for a charge, the overhead lights flicker. It's charged in an instant.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e561984775ef4ecf94ff17acb85f5cdc_M",
+        "_value": "When he plugs it in for a charge, the overhead lights flicker. It's charged in an instant.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e561984775ef4ecf94ff17acb85f5cdc_F",
+        "_value": "When she plugs it in for a charge, the overhead lights flicker. It's charged in an instant.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e561984775ef4ecf94ff17acb85f5cdc_N",
+        "_value": "When they plug it in for a charge, the overhead lights flicker. It's charged in an instant.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c65acc8df611411584109289c09de89a",
+        "_value": "\"It's all ready for ya now,\" <$NPC3:Firstname> says, proffering the helmet."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c65acc8df611411584109289c09de89a_M",
+        "_value": "\"It's all ready for ya now,\" <$NPC3:Firstname> says, proffering the helmet."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c65acc8df611411584109289c09de89a_F",
+        "_value": "\"It's all ready for ya now,\" <$NPC3:Firstname> says, proffering the helmet."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c65acc8df611411584109289c09de89a_N",
+        "_value": "\"It's all ready for ya now,\" <$NPC3:Firstname> says, proffering the helmet."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d4a67a210a54451394173dbcceafd3ee",
+        "_value": "\"Terrific stress reliever,\" <$NPC1_TTM:Firstname> says. \"You want a go?\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d4a67a210a54451394173dbcceafd3ee_M",
+        "_value": "\"Terrific stress reliever,\" <$NPC1_TTM:Firstname> says. \"You want a go?\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d4a67a210a54451394173dbcceafd3ee_F",
+        "_value": "\"Terrific stress reliever,\" <$NPC1_TTM:Firstname> says. \"You want a go?\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d4a67a210a54451394173dbcceafd3ee_N",
+        "_value": "\"Terrific stress reliever,\" <$NPC1_TTM:Firstname> says. \"You want a go?\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1da91915a071458e831b521026aa0f45",
+        "_value": "[DoDrugs: You absolutely want a go.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c7dd427a02e4952b16dfef8411fd1b2",
+        "_value": "[EveryoneDrugs: This would be great for everyone if only it was safer.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8d155c2ca3624132b60b73bac325405b",
+        "_value": "[BooDrugs: You need to try to convince them to stop using this thing.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4d41e0d518ad43acb6972d17cb23fd2d",
+        "_value": "Immediately after you don the visor, colors explode in front of your eyes. Your eyeballs shake in their sockets for a moment, and then — euphoria. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3bb0f0f472f749e6a830a211c3fab3d6",
+        "_value": "If it weren't for that addiction risk and the power fluctuations, something like this would be a big help.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cfa0dd123e414cd9b867cab2eae79d92",
+        "_value": "You don't know what's worse, the power fluctuations or the risk of turning their brains into scrambled eggs. This can't go on.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "704c23e9b20140b8a825360431f42b02",
+        "_value": "Every burden on your shoulders evaporates. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "80e1e7388dc14f779ba0c1a9a227ac9e",
+        "_value": "You can't imagine anything ever bothering you ever again, in fact. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d0d771e6aa9445bead618763e86d3db9",
+        "_value": "With this freedom comes an unfolding horizon of limitless technicolor possibilities. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a0d74bf0b4fd406d9602479c79cdb0ab",
+        "_value": "What do you want to do?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "90a21c24278b41ba8262600fd7d9b25e",
+        "_value": "[Dance: Go dancing!]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "eb93b6e652584a6082a7df0c598f2a68",
+        "_value": "[Food: Indulge your suddenly ravenous appetite!]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "445e7c0ca84d4c68ad78c96ae78cd0bf",
+        "_value": "[<$Materials:True>: Make art!]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c8f2d2f1de50484c96edbe19681e247d",
+        "_value": "You need to cut loose, and you know just where to do it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d557c2f81d6843b4bc650398185e4e7a",
+        "_value": "You need fuel, delicious fuel — and you know just where to go to get it.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "02782d61858249dca5160f21386db78b",
+        "_value": "You gotta make something with your hands. You're at the height of your creative abilities. You can't let this feeling go to waste.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ca11961200e945e4a493546e5886f348",
+        "_value": "Everything is a blur of sensation, music, perfection. After a moment of ten thousand years, you black out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d1350e2b031846a38a0d42feb38063d7",
+        "_value": "You awaken in the infirmary, head spinning. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5a32354955104f77b00c45452e38e364",
+        "_value": "Buddy is there. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d0a6901e95c3485fb671bb7e79bd975d",
+        "_value": "\"I've been asked to tell you that you've been treated and are clear to leave the infirmary.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6a668dbe1644ee2b1e174680a22e4e9",
+        "_value": "\"I've also been asked to inform you that you and <$NPC1_TTM:Firstname> forcibly entered <$NPC5_TTMBreakIn:Fullname>'s quarters and demanded <$NPC5_TTMBreakIn:PronounSubject> dance with you until you fainted.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6a668dbe1644ee2b1e174680a22e4e9_MM",
+        "_value": "\"I've also been asked to inform you that you and <$NPC1_TTM:Firstname> forcibly entered <$NPC5_TTMBreakIn:Fullname>'s quarters and demanded he dance with you until you fainted.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6a668dbe1644ee2b1e174680a22e4e9_FM",
+        "_value": "\"I've also been asked to inform you that you and <$NPC1_TTM:Firstname> forcibly entered <$NPC5_TTMBreakIn:Fullname>'s quarters and demanded he dance with you until you fainted.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6a668dbe1644ee2b1e174680a22e4e9_NM",
+        "_value": "\"I've also been asked to inform you that you and <$NPC1_TTM:Firstname> forcibly entered <$NPC5_TTMBreakIn:Fullname>'s quarters and demanded he dance with you until you fainted.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6a668dbe1644ee2b1e174680a22e4e9_MF",
+        "_value": "\"I've also been asked to inform you that you and <$NPC1_TTM:Firstname> forcibly entered <$NPC5_TTMBreakIn:Fullname>'s quarters and demanded she dance with you until you fainted.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6a668dbe1644ee2b1e174680a22e4e9_FF",
+        "_value": "\"I've also been asked to inform you that you and <$NPC1_TTM:Firstname> forcibly entered <$NPC5_TTMBreakIn:Fullname>'s quarters and demanded she dance with you until you fainted.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6a668dbe1644ee2b1e174680a22e4e9_NF",
+        "_value": "\"I've also been asked to inform you that you and <$NPC1_TTM:Firstname> forcibly entered <$NPC5_TTMBreakIn:Fullname>'s quarters and demanded she dance with you until you fainted.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6a668dbe1644ee2b1e174680a22e4e9_MN",
+        "_value": "\"I've also been asked to inform you that you and <$NPC1_TTM:Firstname> forcibly entered <$NPC5_TTMBreakIn:Fullname>'s quarters and demanded they dance with you until you fainted.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6a668dbe1644ee2b1e174680a22e4e9_FN",
+        "_value": "\"I've also been asked to inform you that you and <$NPC1_TTM:Firstname> forcibly entered <$NPC5_TTMBreakIn:Fullname>'s quarters and demanded they dance with you until you fainted.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6a668dbe1644ee2b1e174680a22e4e9_NN",
+        "_value": "\"I've also been asked to inform you that you and <$NPC1_TTM:Firstname> forcibly entered <$NPC5_TTMBreakIn:Fullname>'s quarters and demanded they dance with you until you fainted.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a59235b81927455ea490df5a9a451b43",
+        "_value": "\"Here is the message I was asked to give you.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "abfdf8be34f9466e9af71707033258fa",
+        "_value": "Suddenly you hear <$NPC5_TTMBreakIn:Firstname>'s voice playing from Buddy. <$NPC5_TTMBreakIn:PronounSubjectCap> says, \"whatever the hell that was, it damn well better never happen again. I'm taking a day off.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "abfdf8be34f9466e9af71707033258fa_M",
+        "_value": "Suddenly you hear <$NPC5_TTMBreakIn:Firstname>'s voice playing from Buddy. He says, \"whatever the hell that was, it damn well better never happen again. I'm taking a day off.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "abfdf8be34f9466e9af71707033258fa_F",
+        "_value": "Suddenly you hear <$NPC5_TTMBreakIn:Firstname>'s voice playing from Buddy. She says, \"whatever the hell that was, it damn well better never happen again. I'm taking a day off.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "abfdf8be34f9466e9af71707033258fa_N",
+        "_value": "Suddenly you hear <$NPC5_TTMBreakIn:Firstname>'s voice playing from Buddy. They say, \"whatever the hell that was, it damn well better never happen again. I'm taking a day off.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "14d609f988ed41edaf5775b2776b6e52",
+        "_value": "\"Sorry!\" Buddy says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3813d1f704ec4cf0bfe51bfe3c0aa8a5",
+        "_value": "The abyss. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84d3363752284fbd88d3a94e184609ff",
+        "_value": "There's no food here. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "86a86155f7c14cf393fb1e9e2516904b",
+        "_value": "Wait. What? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4f356529cef14f0893c3dc5730b6822c",
+        "_value": "You regain consciousness. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a943208347ef4feaa9c9b95049c58c94",
+        "_value": "Buddy greets you with cheer. But your mouth tastes like vomit, vegetables, and…ketchup? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "da0cd21b52c94c96afaad100038699bf",
+        "_value": "You hear Buddy telling you that you fainted, but your vitals are stable now and you're free to go when you feel able."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8613a97036a14c048547ead3293fd34c",
+        "_value": "\"Also, you must know this: You and <$NPC1_TTM:Firstname> broke into a food storage cooler and  consumed, contaminated, spilled, or otherwise soiled a large amount of food. Here is the inventory of what you consumed—\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8613a97036a14c048547ead3293fd34c_M",
+        "_value": "\"Also, you must know this: You and <$NPC1_TTM:Firstname> broke into a food storage cooler and  consumed, contaminated, spilled, or otherwise soiled a large amount of food. Here is the inventory of what you consumed—\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8613a97036a14c048547ead3293fd34c_F",
+        "_value": "\"Also, you must know this: You and <$NPC1_TTM:Firstname> broke into a food storage cooler and  consumed, contaminated, spilled, or otherwise soiled a large amount of food. Here is the inventory of what you consumed—\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8613a97036a14c048547ead3293fd34c_N",
+        "_value": "\"Also, you must know this: You and <$NPC1_TTM:Firstname> broke into a food storage cooler and  consumed, contaminated, spilled, or otherwise soiled a large amount of food. Here is the inventory of what you consumed—\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f33fde92cfc34fe196ef3a59e48eb026",
+        "_value": "You try to sit up, mumbling to Buddy that won't be necessary."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1dc81a4430eb4b4d938f813657db3014",
+        "_value": "You smell sawdust, metal, fire, melted plastics. You are Michaelangelo's frescoes. No, you are Edvard Munch's canvases. No, you are Méret Oppenheim's surreal sculptures! "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3fa015cd7ee44b8e889de0626c65aa90",
+        "_value": "You are blacked out. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "178b93b8534f4bc1b42f50f64f5b5dd4",
+        "_value": "You open your eyes and find yourself in the infirmary.\tYou don't know how much time has passed.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2495a4847654cf0a7e5bfa84d4380d5",
+        "_value": "Buddy is there.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d92d7d64b3e411389c6d18d30926c6a",
+        "_value": "As you gather your wits, it tells you that, thankfully, your health is intact and you're cleared to leave the infirmary at your leisure. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c409cb979274425185786be00b3fc168",
+        "_value": "You have a more important question: You ask Buddy what it thinks of the art you made."
+      },
+      {
+        "_displayName": "",
+        "_guid": "503f56d9788a4dce8fd61bcb4e1c4846",
+        "_value": "Buddy doesn't hesitate. \"It is an amateur effort, but arguably thought-provoking. Also, it is very profane!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d408b809333d4a2dba61b1cda8699c73",
+        "_value": "You slink home in embarrassment, eager to put this moment behind you.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "32331d5e240f4c08ad5f8012005c7125",
+        "_value": "You fiddle with the device and ask the experienced users to tell you more about it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b61a1f819e4644638c9903cf0dd99164",
+        "_value": "When you're in the middle of asking about power settings, <$NPC3:Firstname> says, \"I mean you <i>can</i> turn the brainwave-jacking stuff down to its original settings, it's just not as fun.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b61a1f819e4644638c9903cf0dd99164_M",
+        "_value": "When you're in the middle of asking about power settings, <$NPC3:Firstname> says, \"I mean you <i>can</i> turn the brainwave-jacking stuff down to its original settings, it's just not as fun.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b61a1f819e4644638c9903cf0dd99164_F",
+        "_value": "When you're in the middle of asking about power settings, <$NPC3:Firstname> says, \"I mean you <i>can</i> turn the brainwave-jacking stuff down to its original settings, it's just not as fun.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b61a1f819e4644638c9903cf0dd99164_N",
+        "_value": "When you're in the middle of asking about power settings, <$NPC3:Firstname> says, \"I mean you <i>can</i> turn the brainwave-jacking stuff down to its original settings, it's just not as fun.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "89902fdab04c407190d555e76d233790",
+        "_value": "Everyone groans — they know this signals the beginning of the end for their more euphoric trips."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d24df8d212134cf2baeba202f0083422",
+        "_value": "But for you and the rest of the crew, it's just the beginning of a new stress-busting fad, no power dips or risk of scrambled brains required. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "844b44d8bd7f4cd9a72cd826554feddc",
+        "_value": "Looking at the stressed-out crew finding this one moment of biohacked relief, you recognize you'll need a gentle touch to get your point across. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "789f68479f20434e8fbc12de16a600f0",
+        "_value": "You notice <$NPC4:FirstName> seems a little emotional after <$NPC4:PronounPossAdj> trip. You ask <$NPC4:PronounObject> to talk about it, and <$NPC4:PronounSubject> does — <$NPC4:PronounSubject> misses <$NPC4:PronounPossAdj> parents, and the feeling of safety that passed along with them.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "789f68479f20434e8fbc12de16a600f0_M",
+        "_value": "You notice <$NPC4:FirstName> seems a little emotional after his trip. You ask him to talk about it, and he does — he misses his parents, and the feeling of safety that passed along with them.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "789f68479f20434e8fbc12de16a600f0_F",
+        "_value": "You notice <$NPC4:FirstName> seems a little emotional after her trip. You ask her to talk about it, and she does — she misses her parents, and the feeling of safety that passed along with them.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "789f68479f20434e8fbc12de16a600f0_N",
+        "_value": "You notice <$NPC4:FirstName> seems a little emotional after their trip. You ask them to talk about it, and they do — they miss their parents, and the feeling of safety that passed along with them.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6859263d9f6043e79541b658143c4ca0",
+        "_value": "<$NPC4:PronounSubjectCap> had a brief resurgence of that feeling of safety while using the device, but now its absence is all the harder to bear.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6859263d9f6043e79541b658143c4ca0_M",
+        "_value": "He had a brief resurgence of that feeling of safety while using the device, but now its absence is all the harder to bear.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6859263d9f6043e79541b658143c4ca0_F",
+        "_value": "She had a brief resurgence of that feeling of safety while using the device, but now its absence is all the harder to bear.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6859263d9f6043e79541b658143c4ca0_N",
+        "_value": "They had a brief resurgence of that feeling of safety while using the device, but now its absence is all the harder to bear.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "80ebfd7239244956bf05fc22444f29dc",
+        "_value": "You commiserate, talking about a few people you miss from Earth. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3d2703be145e4eb0986af66821ca3e0a",
+        "_value": "Soon everyone is telling one another about their own personal tragedies and losses. Tears fall unhindered. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cb56e696d6434df9a3e8606e00993d3a",
+        "_value": "You gently suggest that they don’t need this device as much as it might have seemed. Everyone seems at peace with this, and the rest of your visit feels convivial and warm."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0c87300d3cd24f019692f64506ad1ccd",
+        "_value": "You ask them to share their feelings, hoping to understand what, exactly, led them to this moment."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f3e587a137a745ff8f947bd557b94612",
+        "_value": "Lips loosened by the little device, soon everyone is pouring their souls out and expressing their stresses. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d50fe470c6b49eab674d9380943ca8c",
+        "_value": "You're quickly overwhelmed by all these people and their unhappiness.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6f49f83cbc034619affa053d736c23d7",
+        "_value": "The conversation slips out of your control. Their complaints feed one another. Everyone is nearly shouting about how terrible everything is. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8de71d63d88344dabb42cb0de4d8e431",
+        "_value": "In the moment, the best you can do is blurt that no one working with you will be allowed to use the visor. At the very least, <$NPC1_TTM:Firstname> will have to give it up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8de71d63d88344dabb42cb0de4d8e431_M",
+        "_value": "In the moment, the best you can do is blurt that no one working with you will be allowed to use the visor. At the very least, <$NPC1_TTM:Firstname> will have to give it up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8de71d63d88344dabb42cb0de4d8e431_F",
+        "_value": "In the moment, the best you can do is blurt that no one working with you will be allowed to use the visor. At the very least, <$NPC1_TTM:Firstname> will have to give it up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8de71d63d88344dabb42cb0de4d8e431_N",
+        "_value": "In the moment, the best you can do is blurt that no one working with you will be allowed to use the visor. At the very least, <$NPC1_TTM:Firstname> will have to give it up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "879a6820f8c24a968633660f7337424b",
+        "_value": "The others snicker at your sudden boss voice.  They start jeering you for being a square. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0369d09834554474b637f3a264018a14",
+        "_value": "You leave the room quickly, their laughter at your back. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cad150242bb445c19def74cfbdedce8a",
+        "_value": "One last insult—\"narc!\"—hits you like a sniper shot. "
+      }
+    ]
+  }
+}

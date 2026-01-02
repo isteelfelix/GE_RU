@@ -1,0 +1,1017 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_GroupSpam_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "b0d6d42aab534afd9b18eb7ee3d15adc",
+        "_guid": "b0d6d42aab534afd9b18eb7ee3d15adc",
+        "_value": "You just watched a nice film, but now <$NPC1:Fullname> is standing between you and the door. "
+      },
+      {
+        "_displayName": "b0d6d42aab534afd9b18eb7ee3d15adc_M",
+        "_guid": "b0d6d42aab534afd9b18eb7ee3d15adc_M",
+        "_value": "You just watched a nice film, but now <$NPC1:Fullname> is standing between you and the door. "
+      },
+      {
+        "_displayName": "b0d6d42aab534afd9b18eb7ee3d15adc_F",
+        "_guid": "b0d6d42aab534afd9b18eb7ee3d15adc_F",
+        "_value": "You just watched a nice film, but now <$NPC1:Fullname> is standing between you and the door. "
+      },
+      {
+        "_displayName": "b0d6d42aab534afd9b18eb7ee3d15adc_N",
+        "_guid": "b0d6d42aab534afd9b18eb7ee3d15adc_N",
+        "_value": "You just watched a nice film, but now <$NPC1:Fullname> is standing between you and the door. "
+      },
+      {
+        "_displayName": "c58321c2397f47d4aed02177a8220cb9",
+        "_guid": "c58321c2397f47d4aed02177a8220cb9",
+        "_value": "<$NPC1:PronounSubjectCap> asks you how the hell you’re able to get anything done with the email spam problem, and why you haven’t addressed it yet."
+      },
+      {
+        "_displayName": "c58321c2397f47d4aed02177a8220cb9_M",
+        "_guid": "c58321c2397f47d4aed02177a8220cb9_M",
+        "_value": "He asks you how the hell you’re able to get anything done with the email spam problem, and why you haven’t addressed it yet."
+      },
+      {
+        "_displayName": "c58321c2397f47d4aed02177a8220cb9_F",
+        "_guid": "c58321c2397f47d4aed02177a8220cb9_F",
+        "_value": "She asks you how the hell you’re able to get anything done with the email spam problem, and why you haven’t addressed it yet."
+      },
+      {
+        "_displayName": "c58321c2397f47d4aed02177a8220cb9_N",
+        "_guid": "c58321c2397f47d4aed02177a8220cb9_N",
+        "_value": "They asks you how the hell you’re able to get anything done with the email spam problem, and why you haven’t addressed it yet."
+      },
+      {
+        "_displayName": "147c8d5b9b454ff8937032857d97926f",
+        "_guid": "147c8d5b9b454ff8937032857d97926f",
+        "_value": "You’re not aware of any spam problem. Buddy pipes up to tell you it’s been filtering thousands of emails per day from your Inbox. <$NPC1:Fullname> affirms that it’s making communication difficult and pissing people off. "
+      },
+      {
+        "_displayName": "147c8d5b9b454ff8937032857d97926f_M",
+        "_guid": "147c8d5b9b454ff8937032857d97926f_M",
+        "_value": "You’re not aware of any spam problem. Buddy pipes up to tell you it’s been filtering thousands of emails per day from your Inbox. <$NPC1:Fullname> affirms that it’s making communication difficult and pissing people off. "
+      },
+      {
+        "_displayName": "147c8d5b9b454ff8937032857d97926f_F",
+        "_guid": "147c8d5b9b454ff8937032857d97926f_F",
+        "_value": "You’re not aware of any spam problem. Buddy pipes up to tell you it’s been filtering thousands of emails per day from your Inbox. <$NPC1:Fullname> affirms that it’s making communication difficult and pissing people off. "
+      },
+      {
+        "_displayName": "147c8d5b9b454ff8937032857d97926f_N",
+        "_guid": "147c8d5b9b454ff8937032857d97926f_N",
+        "_value": "You’re not aware of any spam problem. Buddy pipes up to tell you it’s been filtering thousands of emails per day from your Inbox. <$NPC1:Fullname> affirms that it’s making communication difficult and pissing people off. "
+      },
+      {
+        "_displayName": "4a0538134ade4b9eb45851101dbadb58",
+        "_guid": "4a0538134ade4b9eb45851101dbadb58",
+        "_value": "You’ll look into this."
+      },
+      {
+        "_displayName": "d41bb646b3424d0abaddbe996106031e",
+        "_guid": "d41bb646b3424d0abaddbe996106031e",
+        "_value": "Buddy explains that a lot of the emails are coming from dead crewmembers’ accounts. You ask about disabling them, but he mentions some still receive emails from living relatives. It seems like people are using them to grieve, in the absence of graves. "
+      },
+      {
+        "_displayName": "836d42dd4554410190842dbc15b5ff89",
+        "_guid": "836d42dd4554410190842dbc15b5ff89",
+        "_value": "You ask Buddy what’s causing this. After some digging, it says it seems like a handful of accounts have generated and routed the spam. It finds a common thread of self-advertisement for membership in <GROUP>. Looks like the rest of the messages are by and large a smokescreen. They didn’t count on a computer like Buddy taking a closer look. "
+      },
+      {
+        "_displayName": "ed1b775e70a6469d9ba2cab5c96febb3",
+        "_guid": "ed1b775e70a6469d9ba2cab5c96febb3",
+        "_value": "You consider options."
+      },
+      {
+        "_displayName": "9187580d2c0a4f90ab1edb8de2fb6bc0",
+        "_guid": "9187580d2c0a4f90ab1edb8de2fb6bc0",
+        "_value": "[Delete: Delete dead crewmembers’ email accounts.]"
+      },
+      {
+        "_displayName": "45b479a9c3774048b82fa2285fcb032a",
+        "_guid": "45b479a9c3774048b82fa2285fcb032a",
+        "_value": "[Buddy: Assign Buddy to control all email flow ship-wide.]"
+      },
+      {
+        "_displayName": "0ced1d3019094bd0be489f65cc3eb1b6",
+        "_guid": "0ced1d3019094bd0be489f65cc3eb1b6",
+        "_value": "[Upgrade: Upgrade the ship’s existing filters.]"
+      },
+      {
+        "_displayName": "b894d45de0bd4327bb4c64c01ac16b72",
+        "_guid": "b894d45de0bd4327bb4c64c01ac16b72",
+        "_value": "[RealProblem: Decide this isn’t worth your time.]"
+      },
+      {
+        "_displayName": "7217a9752fe84687af15d5cdb137f30b",
+        "_guid": "7217a9752fe84687af15d5cdb137f30b",
+        "_value": "Can’t send emails from accounts that don’t exist. "
+      },
+      {
+        "_displayName": "07bfdfd62b794117be606a6b8281be05",
+        "_guid": "07bfdfd62b794117be606a6b8281be05",
+        "_value": "Buddy purges all the old accounts."
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MMMM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MMMM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FMMM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FMMM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NMMM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NMMM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MFMM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MFMM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FFMM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FFMM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NFMM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NFMM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MNMM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MNMM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FNMM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FNMM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NNMM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NNMM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MMFM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MMFM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FMFM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FMFM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NMFM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NMFM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MFFM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MFFM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FFFM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FFFM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NFFM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NFFM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MNFM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MNFM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FNFM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FNFM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NNFM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NNFM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MMNM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MMNM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FMNM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FMNM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NMNM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NMNM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MFNM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MFNM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FFNM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FFNM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NFNM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NFNM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MNNM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MNNM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FNNM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FNNM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NNNM",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NNNM",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MMMF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MMMF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FMMF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FMMF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NMMF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NMMF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MFMF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MFMF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FFMF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FFMF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NFMF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NFMF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MNMF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MNMF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FNMF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FNMF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NNMF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NNMF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MMFF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MMFF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FMFF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FMFF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NMFF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NMFF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MFFF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MFFF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FFFF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FFFF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NFFF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NFFF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MNFF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MNFF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FNFF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FNFF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NNFF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NNFF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MMNF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MMNF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FMNF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FMNF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NMNF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NMNF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MFNF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MFNF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FFNF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FFNF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NFNF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NFNF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MNNF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MNNF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FNNF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FNNF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NNNF",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NNNF",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MMMN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MMMN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FMMN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FMMN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NMMN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NMMN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MFMN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MFMN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FFMN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FFMN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NFMN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NFMN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MNMN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MNMN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FNMN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FNMN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NNMN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NNMN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MMFN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MMFN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FMFN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FMFN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NMFN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NMFN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MFFN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MFFN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FFFN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FFFN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NFFN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NFFN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MNFN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MNFN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FNFN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FNFN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NNFN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NNFN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MMNN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MMNN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FMNN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FMNN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NMNN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NMNN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MFNN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MFNN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FFNN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FFNN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NFNN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NFNN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_MNNN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_MNNN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_FNNN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_FNNN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "21bdcdd53b73498f99bf2909498c9292_NNNN",
+        "_guid": "21bdcdd53b73498f99bf2909498c9292_NNNN",
+        "_value": "It’s not long before the living family members who were using them as repositories of their grief email you to complain. A few names stick out: <$NPC2:Fullname>, <$NPC3:Fullname>, <$NPC4:Fullname>, and <$NPC5:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MMMM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MMMM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FMMM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FMMM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NMMM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NMMM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MFMM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MFMM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FFMM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FFMM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NFMM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NFMM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MNMM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MNMM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FNMM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FNMM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NNMM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NNMM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MMFM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MMFM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FMFM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FMFM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NMFM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NMFM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MFFM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MFFM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FFFM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FFFM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NFFM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NFFM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MNFM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MNFM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FNFM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FNFM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NNFM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NNFM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MMNM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MMNM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FMNM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FMNM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NMNM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NMNM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MFNM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MFNM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FFNM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FFNM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NFNM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NFNM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MNNM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MNNM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FNNM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FNNM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NNNM",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NNNM",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MMMF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MMMF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FMMF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FMMF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NMMF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NMMF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MFMF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MFMF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FFMF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FFMF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NFMF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NFMF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MNMF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MNMF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FNMF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FNMF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NNMF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NNMF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MMFF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MMFF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FMFF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FMFF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NMFF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NMFF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MFFF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MFFF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FFFF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FFFF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NFFF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NFFF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MNFF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MNFF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FNFF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FNFF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NNFF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NNFF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MMNF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MMNF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FMNF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FMNF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NMNF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NMNF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MFNF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MFNF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FFNF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FFNF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NFNF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NFNF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MNNF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MNNF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FNNF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FNNF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NNNF",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NNNF",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MMMN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MMMN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FMMN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FMMN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NMMN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NMMN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MFMN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MFMN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FFMN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FFMN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NFMN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NFMN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MNMN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MNMN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FNMN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FNMN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NNMN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NNMN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MMFN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MMFN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FMFN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FMFN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NMFN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NMFN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MFFN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MFFN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FFFN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FFFN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NFFN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NFFN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MNFN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MNFN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FNFN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FNFN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NNFN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NNFN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MMNN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MMNN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FMNN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FMNN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NMNN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NMNN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MFNN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MFNN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FFNN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FFNN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NFNN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NFNN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_MNNN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_MNNN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_FNNN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_FNNN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "98283c8bb8ba40e79c370b5c34d991a5_NNNN",
+        "_guid": "98283c8bb8ba40e79c370b5c34d991a5_NNNN",
+        "_value": "You tell Buddy he’s the email hall monitor now. He says some very spammy things and glitches for a few moments before getting it under control. Later that day, you get a few allcaps screed emails about your \"spying\" from some concerned crew. A few names stick out: <$NPC6:Fullname>, <$NPC7:Fullname>, <$NPC8:Fullname>, and <$NPC9:Fullname>. "
+      },
+      {
+        "_displayName": "785f4a612fb9461dbbc5b1b9d0bb02f3",
+        "_guid": "785f4a612fb9461dbbc5b1b9d0bb02f3",
+        "_value": "You put some of your skills to the test to upgrade the ship’s email filters. "
+      },
+      {
+        "_displayName": "c1b2c99191744f6aa8655c5e7ca14f51",
+        "_guid": "c1b2c99191744f6aa8655c5e7ca14f51",
+        "_value": "Many snacks and carbonated drinks later…"
+      },
+      {
+        "_displayName": "8f12aa9e185d49c18e059cff8097d4ce",
+        "_guid": "8f12aa9e185d49c18e059cff8097d4ce",
+        "_value": "Not only are you able to update the filters in an effective way, you add in some extra features (fonts! colors! animations!) that delight your crew."
+      },
+      {
+        "_displayName": "b810854666594380a024056db8ef5bc5",
+        "_guid": "b810854666594380a024056db8ef5bc5",
+        "_value": "You successfully update the filters so that mass-sent emails are automatically deleted."
+      },
+      {
+        "_displayName": "d20f37b623d24eca9888f7da936619b9",
+        "_guid": "d20f37b623d24eca9888f7da936619b9",
+        "_value": "Your updates ensure that the spam stops — but so does everyone else’s emails. This causes some regrettable chaos until someone more experienced fixes the damage inflicted by your crappy code."
+      },
+      {
+        "_displayName": "f72736506912422286c4a18f116dd7e5",
+        "_guid": "f72736506912422286c4a18f116dd7e5",
+        "_value": "You decide to tell <$NPC1:Fullname> that this issue is a non-issue; it’ll fix itself eventually or we can live with it. "
+      },
+      {
+        "_displayName": "f72736506912422286c4a18f116dd7e5_M",
+        "_guid": "f72736506912422286c4a18f116dd7e5_M",
+        "_value": "You decide to tell <$NPC1:Fullname> that this issue is a non-issue; it’ll fix itself eventually or we can live with it. "
+      },
+      {
+        "_displayName": "f72736506912422286c4a18f116dd7e5_F",
+        "_guid": "f72736506912422286c4a18f116dd7e5_F",
+        "_value": "You decide to tell <$NPC1:Fullname> that this issue is a non-issue; it’ll fix itself eventually or we can live with it. "
+      },
+      {
+        "_displayName": "f72736506912422286c4a18f116dd7e5_N",
+        "_guid": "f72736506912422286c4a18f116dd7e5_N",
+        "_value": "You decide to tell <$NPC1:Fullname> that this issue is a non-issue; it’ll fix itself eventually or we can live with it. "
+      },
+      {
+        "_displayName": "408b4ab9a44c44e99d44b0e2c8691da5",
+        "_guid": "408b4ab9a44c44e99d44b0e2c8691da5",
+        "_value": "Not long after, the ship’s intercommunications network crashes from all the extra traffic. "
+      },
+      {
+        "_displayName": "7a2152963e774e97916d6d08bfc811b2",
+        "_guid": "7a2152963e774e97916d6d08bfc811b2",
+        "_value": "[Throttle: Throttle usage of active users.]"
+      },
+      {
+        "_displayName": "2a5da7bf3e4a4d219febe111fcb284e4",
+        "_guid": "2a5da7bf3e4a4d219febe111fcb284e4",
+        "_value": "[Build: Build more servers right away.]"
+      },
+      {
+        "_displayName": "243331a883574ebbb7a3c11adab1636c",
+        "_guid": "243331a883574ebbb7a3c11adab1636c",
+        "_value": "People are probably flooding the system with superfluous pet pictures anyway. You tell everyone to lay off the superfluous emailing. People are disgruntled."
+      },
+      {
+        "_displayName": "80ecc42083d94a6d923ad84344d18e15",
+        "_guid": "80ecc42083d94a6d923ad84344d18e15",
+        "_value": "You decide to add support infrastructure immediately."
+      }
+    ]
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_TeenRave_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "40824a7bc6064f989841b476f298112e",
+        "_value": "Buddy suddenly beeps. \"Uh oh.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "01ef468ca66e4e1fb77611726b652bb3",
+        "_value": "That's possibly your least favorite notification sound."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a22c3cecc6db48ceb16433a19aecf28c",
+        "_value": "\"Airlock security is breached. This incident report was manually delayed. I strongly recommend immediate investigation!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "08d380094c7444d4b534d0c5555ab786",
+        "_value": "The airlock? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7859e55a59594372887b51314229afac",
+        "_value": "[Irritated: How the hell did somebody get in there?]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8db8da45771c4a9cadb81cee9e2ac813",
+        "_value": "[Angry: Why the hell would somebody go in there?]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c21c602db4454ab78a4838a1efc40a79",
+        "_value": "[Dry: What the hell, you'd better see what's going on in there.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9b4ca7b344d54a68b2406d3a28abef31",
+        "_value": "Buddy points its lens up at you. \"Prior to launch, a safety survey highlighted airlock inaccessibility during accident scenarios. As a result, access codes with only moderate encryption strength were implemented, but that means—\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac4db9bf364f42bf9258acf81ab318bf",
+        "_value": "You quickly tell it you understand. Anyone with middling decryption ability can gain access. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6f26263619644cb2968effe9e13aa726",
+        "_value": "Buddy points its lens up at you. \"That's impossible to know without investigation,\" it says happily.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "86053819c8164aad9970cdc148da3a5a",
+        "_value": "\"That's the spirit!\" Buddy says. It wheels ahead of you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "846a9d091509478caca999ba61f11d4c",
+        "_value": "Time to find out who's in that airlock and why."
+      },
+      {
+        "_displayName": "",
+        "_guid": "27207b91d8b54baa8f5206e0c462f8b2",
+        "_value": "You access the airlock's antechamber."
+      },
+      {
+        "_displayName": "",
+        "_guid": "81081b7c2a2447afbefc91c8ef46b250",
+        "_value": "It's not just one person in the airlock."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ce694845e1214e7ba99cec7f51300cff",
+        "_value": "It's…."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb90195830d74d7eb6a407d76de2b905",
+        "_value": "Teens."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4da9d303d0704fe3b184c03c57edc3a2",
+        "_value": "They thrash like caught fish in a net, inelegant but full of life at death's edge."
+      },
+      {
+        "_displayName": "",
+        "_guid": "101e0172cd833684ebe2e5f2a0a47ede",
+        "_value": "An image of the graffiti-emblazoned building flashes into your mind. Is <$Teen1:Nickname> here? <$Teen2:Nickname>? You wouldn't be surprised at all.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "101e0172cd833684ebe2e5f2a0a47ede_MM",
+        "_value": "An image of the graffiti-emblazoned building flashes into your mind. Is <$Teen1:Nickname> here? <$Teen2:Nickname>? You wouldn't be surprised at all.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "101e0172cd833684ebe2e5f2a0a47ede_FM",
+        "_value": "An image of the graffiti-emblazoned building flashes into your mind. Is <$Teen1:Nickname> here? <$Teen2:Nickname>? You wouldn't be surprised at all.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "101e0172cd833684ebe2e5f2a0a47ede_NM",
+        "_value": "An image of the graffiti-emblazoned building flashes into your mind. Is <$Teen1:Nickname> here? <$Teen2:Nickname>? You wouldn't be surprised at all.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "101e0172cd833684ebe2e5f2a0a47ede_MF",
+        "_value": "An image of the graffiti-emblazoned building flashes into your mind. Is <$Teen1:Nickname> here? <$Teen2:Nickname>? You wouldn't be surprised at all.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "101e0172cd833684ebe2e5f2a0a47ede_FF",
+        "_value": "An image of the graffiti-emblazoned building flashes into your mind. Is <$Teen1:Nickname> here? <$Teen2:Nickname>? You wouldn't be surprised at all.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "101e0172cd833684ebe2e5f2a0a47ede_NF",
+        "_value": "An image of the graffiti-emblazoned building flashes into your mind. Is <$Teen1:Nickname> here? <$Teen2:Nickname>? You wouldn't be surprised at all.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "101e0172cd833684ebe2e5f2a0a47ede_MN",
+        "_value": "An image of the graffiti-emblazoned building flashes into your mind. Is <$Teen1:Nickname> here? <$Teen2:Nickname>? You wouldn't be surprised at all.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "101e0172cd833684ebe2e5f2a0a47ede_FN",
+        "_value": "An image of the graffiti-emblazoned building flashes into your mind. Is <$Teen1:Nickname> here? <$Teen2:Nickname>? You wouldn't be surprised at all.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "101e0172cd833684ebe2e5f2a0a47ede_NN",
+        "_value": "An image of the graffiti-emblazoned building flashes into your mind. Is <$Teen1:Nickname> here? <$Teen2:Nickname>? You wouldn't be surprised at all.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "228791b18f334b358ad07b3d03a2e45b",
+        "_value": "You're sure those chemistry enthusiast teens must be here. <$Teen1:Fullname>? Was that <$Teen1:PronounPossAdj> name?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "228791b18f334b358ad07b3d03a2e45b_M",
+        "_value": "You're sure those chemistry enthusiast teens must be here. <$Teen1:Fullname>? Was that his name?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "228791b18f334b358ad07b3d03a2e45b_F",
+        "_value": "You're sure those chemistry enthusiast teens must be here. <$Teen1:Fullname>? Was that her name?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "228791b18f334b358ad07b3d03a2e45b_N",
+        "_value": "You're sure those chemistry enthusiast teens must be here. <$Teen1:Fullname>? Was that their name?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "85b1f18fe52e480082edbbfa85871830",
+        "_value": "You scan the crowd for <$Teen1:Fullname>, and <$Teen1:PronounPossAdj> skater friends. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85b1f18fe52e480082edbbfa85871830_M",
+        "_value": "You scan the crowd for <$Teen1:Fullname>, and his skater friends. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85b1f18fe52e480082edbbfa85871830_F",
+        "_value": "You scan the crowd for <$Teen1:Fullname>, and her skater friends. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85b1f18fe52e480082edbbfa85871830_N",
+        "_value": "You scan the crowd for <$Teen1:Fullname>, and their skater friends. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac4edab799d2d4b47b5a69341d104aca",
+        "_value": "ZEON"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8fa91a334c8feea4a92683762fd31d04",
+        "_value": "BEETH"
+      },
+      {
+        "_displayName": "",
+        "_guid": "68a9376e0c7f69a4794d54c21591fe33",
+        "_value": "FUNERAL"
+      },
+      {
+        "_displayName": "",
+        "_guid": "14bfd31f2cc84414b9cebd7a87ccdbbb",
+        "_value": "DETHBED"
+      },
+      {
+        "_displayName": "",
+        "_guid": "db32f07b6c5c72448916f057299aceec",
+        "_value": "GREGG"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d37ac25aa7098b441a4778049ff5f66b",
+        "_value": "DOUM"
+      },
+      {
+        "_displayName": "",
+        "_guid": "62149fa16e5d9b449aff0e8bc72c770c",
+        "_value": "GOBLIN"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4aaf98413a99eb7469ca5f4ef5cab610",
+        "_value": "DVOWR"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1dae920b63924dd2928bc06a8891f9ce",
+        "_value": "The music fuels their contortions, rattling their organ systems with dangerous decibels."
+      },
+      {
+        "_displayName": "",
+        "_guid": "693b292577bb4b7eb5f2a81adf4aa44f",
+        "_value": "[Same: You remember dancing like that when you were young.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1dccc5c406f8404aaf733cab563b1a18",
+        "_value": "[Different: You never got the chance to dance like that when you were young.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "dc46d244939841ab9ca26ca9e65aaf44",
+        "_value": "You remember dancing like that when you were young."
+      },
+      {
+        "_displayName": "",
+        "_guid": "66826e154fc14a66af94db1a690994f5",
+        "_value": "It was fun."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fe770c32d1e648f0921a11600cd3d3c6",
+        "_value": "It was more than that, actually. It was cathartic, especially during uncertain times. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "02b1c2ae3af94f1bb2a4dee2f6e1a511",
+        "_value": "There was a lot of uncertainty on Earth. There wasn't supposed to be so much of it up here."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6981e1676a564fa597683b33d1cc84d3",
+        "_value": "You never got the chance to dance like that when you were young."
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa192596880f444b984be5942636cd8a",
+        "_value": "It looks like they're having fun."
+      },
+      {
+        "_displayName": "",
+        "_guid": "599a782d66724796af1b3b1848dea78b",
+        "_value": "It looks like more than that, actually. It looks cathartic, a medicine for uncertain times."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9bbd7704e864417fbd2b4e3889cd0440",
+        "_value": "There was a lot of uncertainty on earth. There wasn't supposed to be so much of it up here."
+      },
+      {
+        "_displayName": "",
+        "_guid": "47314bd7b093429b890ee1e9af624547",
+        "_value": "For a moment, you almost forgot that they're using an airlock as their club."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dea890a5bb35415aafb122ce3e70eaa0",
+        "_value": "They could have used any space in the biome.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "47a7faea9caa425dab760cf948806da2",
+        "_value": "They must be here not despite but <i>because</i> of the danger, the thrill of being right next to the certain death of space. Any flailing elbow could open the doors and suck the whole party out into the void."
+      },
+      {
+        "_displayName": "",
+        "_guid": "487e4e49443f4311a4303e9a93d4d36f",
+        "_value": "The intercom system could interrupt the music and let you talk to them."
+      },
+      {
+        "_displayName": "",
+        "_guid": "521cc3fffa7e4e7183b694668d6d0c41",
+        "_value": "The question is, what will you say?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc19b14efe664ad4aa5cc92c5935d6d2",
+        "_value": "[Shoo: The party's over, this is too dangerous.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2261458896944864a586e0e4022d28bb",
+        "_value": "[Dance: The party's just started now that you're here.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "31734065b41342b0984c17b4a607acd7",
+        "_value": "You press the intercom."
+      },
+      {
+        "_displayName": "",
+        "_guid": "691779292f0c44988b118945305a6106",
+        "_value": "It crackles over the music. Teens immediately stop dancing and turn to stare."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a962cc8734c349deb7e4c145264dbaa3",
+        "_value": "You press the intercom."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cb6484491f30450091baadb93369d457",
+        "_value": "\"Make room in the pit. I'm coming in.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f00b75f17bfd400d84db88803fed8bfe",
+        "_value": "You fail from the moment you begin: you call them \"you teens.\" Their cry for help is duly noted, but now they must turn off the music, cover the door button, and get on out of there before somebody's hormone-powered hip thrust vents the lot of them and leaves the ship with a generation gap to fill."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3456e6bd49be4478a7a78a2255ef2cff",
+        "_value": "You mean for it to sound a bit playful and sarcastic—teens like that kind of thing—but the universal contempt on their faces tells you how they really feel."
+      },
+      {
+        "_displayName": "",
+        "_guid": "43fb962d67c14498bc12a2cdf5c806c6",
+        "_value": "Great."
+      },
+      {
+        "_displayName": "",
+        "_guid": "29a150db707245d68a611bbdc5f72e42",
+        "_value": "The only upside is that your wet fart of an attempt at diplomacy has soured the mood so much that someone does turn off the music. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c659e315f7b464daeff2aa0539f5353",
+        "_value": "You watch them leave, one by one."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4952a86e637041a78c7718adbf8bb636",
+        "_value": "They look at you through the glass, frowning, as they exit."
+      },
+      {
+        "_displayName": "",
+        "_guid": "748799a3f2974dffbf54e9993d2bae42",
+        "_value": "One gives you a stern thumbs-down that cuts you more deeply than any middle finger ever could."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8f1af05533d4c85a8e2349992e5081c",
+        "_value": "Well. You achieved your objective. You killed the vibe so that teens may live.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "54316661e5c14b27841ee90e50830fed",
+        "_value": "You level with them. You're here to kick them all out and you both know it. Fact is, the party died the second you showed up. But you get it. They're stressed out up here in space and don't actually want to die. They just want to feel more alive, don't they?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "eb3162a2fb0047909805f39300571688",
+        "_value": "The teens seem to shuffle awkwardly, stealing glances at one another."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8268a741bfa94e379b0ad3c8b3bbe53a",
+        "_value": "You promise to listen to them about what they need to feel better. But for now, you need to see the safety cap back over the door open button. They can go party in a conference room or even the residential halls right now for all you care, just not here in the airlock. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7591e3ac6f444025a6d5f8b9e4006ba1",
+        "_value": "The teens cut the music and begrudgingly exit in clusters, taking some drinks and lights with them. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9eafe77f1a54ae484cdf3a3b489c359",
+        "_value": "A few glance at you curiously through the glass as they go."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdd815de9f714dbca6886548bb25b742",
+        "_value": "It's not that they respect you, per se, but you sense that they sure could have loathed you more than this. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "92c8462c106b4b6dbe2c31d651a355fb",
+        "_value": "You'll take it. Mission accomplished."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d06684a21cc042688f15bd413384ef77",
+        "_value": "You wade into the crowd, the air thick with ingenious homemade colognes and the flesh-made odors of surging pubescence."
+      },
+      {
+        "_displayName": "",
+        "_guid": "bee35a276adb47c3b2fe9e3841927ba1",
+        "_value": "The music of the youth pulls on your body like gravity, the bass causing all the liquid inside of you to tremble."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fcf987323ce74cdbaa52e1aff529d5a0",
+        "_value": "You try to divine it, to follow its new rhythms, to flow with it like water, like—one of them."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d9a12b63a0e74f2abb6277e64da10d40",
+        "_value": "The rhythms crash over you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "67656670356f434f9e91165764527e72",
+        "_value": "You close your eyes, not moving so much as being moved by the sounds."
+      },
+      {
+        "_displayName": "",
+        "_guid": "347629d88947498a8d902b1ac35a1193",
+        "_value": "Never once do you forget the proximity of death."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9256b7c9ed5b432aa1887af3ef33d1d2",
+        "_value": "You're showing them, you're showing them you too can dance the danse macabre, you understand, you GET them, those teens."
+      },
+      {
+        "_displayName": "",
+        "_guid": "76bcdfa4b2f44994a17bf4dd4292b0a2",
+        "_value": "Your eyes pop open to a sea of mortified faces."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b38c3811ae62484891f0f50cc34b2be2",
+        "_value": "They're cringing away from you like you're emitting a strong magnetic field. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7481e1d56b1740e3a78f51c856f89db8",
+        "_value": "What's worse, you realize—there's pity in their eyes. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "610c59a14aef430989c1084cb2a53e42",
+        "_value": "The party's over. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3fb2eebe32564a50820305295e358eaa",
+        "_value": "A few of the teens pat you on the shoulder as they exit. At least they respect you a little for trying.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3fe5748b3d304fe1890b32e1657198c1",
+        "_value": "Your ego may have been killed, but otherwise you'll all live to dance another day. At least there's that.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8bc38e0c4073479eba054ece18affe1e",
+        "_value": "It's like slipping into a pool of sound."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4f75d2ce3c734b06b72afd3b325228dc",
+        "_value": "A ripple of surprise spreads across the crowd of teens."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fdd17d648a21489482115655a7c6b455",
+        "_value": "Your arms, legs, head, and trunk move in uncomplicated harmony."
+      },
+      {
+        "_displayName": "",
+        "_guid": "69f1e7e17d8143af9526784fc735131a",
+        "_value": "It's not the dance of the teens, but a dance of your own, and it works with the music, saying, showing, look—this is a way you can move through the world, too. You don't have to thrash. You can still take up space, leave your mark, break the rules, invent new forms."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b896ab089dd94579b815ff765a567f49",
+        "_value": "It just feels right, to lose yourself at the threshold of death with these youth."
+      },
+      {
+        "_displayName": "",
+        "_guid": "77dd11b6a5554402ad07fcc5e00f09a4",
+        "_value": "For a moment, you even forget to keep the door button in your peripheral vision."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2feaae7df8d24ada891ee57a72688945",
+        "_value": "The teens hoot and holler around you, crowing like literal roosters and wolves and gibbons, and you join in and time becomes measured in sweat and songs."
+      },
+      {
+        "_displayName": "",
+        "_guid": "defe5c51433c4d928f7c678e094a3374",
+        "_value": "Exhaustion sets in after catharsis."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9865795aff1f4cdeacbd9af38de2fb3b",
+        "_value": "When you finally stumble from the airlock, the teens begin to follow you out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "25a448be897a49ce81c9b9a67b0666a4",
+        "_value": "The party's done, the wave broken on reality's shore."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7ab31e63e6f541d5bf602f26f1489e45",
+        "_value": "But you won't soon forget this. And neither will they. \t"
+      }
+    ]
+  }
+}

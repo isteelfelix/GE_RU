@@ -1,0 +1,132 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_ChandelierScripted_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "fc1f4f2cda5f404584be93e84344a373",
+        "_value": "Your eyes open."
+      },
+      {
+        "_displayName": "",
+        "_guid": "aaad30b6c58a4f49ae88f86a1ddd26a1",
+        "_value": "The ship is as quiet as it's ever been."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a8c29f8dfc884bb79383ad5bddab19fc",
+        "_value": "The myriad little functions of the ship's systems contribute to a low thrumming, which never leaves you. You will live out your life feeling this thrum at every moment. It is constant, natural."
+      },
+      {
+        "_displayName": "",
+        "_guid": "806b11fabd724597adaff8496afe40d8",
+        "_value": "But now there is something else."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c6bc84d852eb4d97852834cb44a16bb1",
+        "_value": "A feeling of expectation. Of something waiting for you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1f6f149a29d4c389707b50615547ede",
+        "_value": "Why not go for a walk while in the grasp of insomnia, you think."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a80230fe04e04734bfc3c7323b161a81",
+        "_value": "You've become curious. You find yourself arising, donning clothes and shoes."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e53331e17748402d96aef4d33b668262",
+        "_value": "You walk through the biome, knowing somehow where you're going."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9c0906ec2244e5ba3d8fa9203e2e982",
+        "_value": "Looking up, you see Earth's view of the stars on the ceiling. That \"sky\" is actually the inner surface of the habitat ring. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a7b64b2248a545c2bfa4b044687ded1b",
+        "_value": "If it were transparent, you wouldn't see the real color-shifted stars sliding past, but the other biomes of the habitat ring arching above you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f151a7596a7e492f8b8f0558e6596085",
+        "_value": "You've never visited them. They're out of reach, access tunnels blocked, crushed, missing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4e20ec2479a44b86bbaa3d516fda002f",
+        "_value": "Here. You find yourself at the mouth of a manmade cave. You can feel something inside, a presence. A person? You can't tell."
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd65a3b57d624d9ba4c1428b591fa39a",
+        "_value": "You pause only a moment before you enter."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ad14cfc6aa8d44ba8586793aa91daa35",
+        "_value": "Inside, the air is cool, and damp. The biome engineers did their jobs well, forming a livable environment out of a functional space. When this biome is in a better state, there will be bats and cave-fish here."
+      },
+      {
+        "_displayName": "",
+        "_guid": "39be9d6e00d74dc390eeb79af06ec0ff",
+        "_value": "You look around you, in the dimness."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9884c58a49df41939b5c68ffb63203a6",
+        "_value": "Then, light, soft and yellow-white, fills the air. Your eyes adjust."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6322c8ca11844c68bdc1e7630025f44f",
+        "_value": "Something hangs from the cave ceiling."
+      },
+      {
+        "_displayName": "",
+        "_guid": "036a20303d474d8cafa9db8c4ef2e090",
+        "_value": "You can't help yourself, you lift a hand to touch it. It seems to reach down to you in return."
+      },
+      {
+        "_displayName": "",
+        "_guid": "36a96c9a87e6400eabfa3e83b263b9e8",
+        "_value": "It feels warm, familiar."
+      },
+      {
+        "_displayName": "",
+        "_guid": "881f8d6abaef4b1b9c93b5d22e189bf6",
+        "_value": "The moment fills your consciousness. What… can it mean? This connection?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c85d41aa2514f3e8de20ab3457db328",
+        "_value": "Then, as you wonder, the light is gone, the warmth is fading. Your reaching hand slowly returns to your side."
+      },
+      {
+        "_displayName": "",
+        "_guid": "36982a34e8fe4a5e92a6c864fb099fd4",
+        "_value": "You are left in darkness."
+      },
+      {
+        "_displayName": "",
+        "_guid": "678564672d1247d1bbcd50a751658525",
+        "_value": "But you feel yourself carrying a glow within you. "
+      }
+    ]
+  }
+}

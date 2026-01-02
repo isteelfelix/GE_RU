@@ -1,0 +1,287 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_PotatoGenes_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "cc9be17bcaaf49dca272ca68ee50fdf1",
+        "_guid": "cc9be17bcaaf49dca272ca68ee50fdf1",
+        "_value": "|<$NPC1:Fullname> summons you to <$NPC1:PronounPossAdj> lab. When you arrive, <$NPC1:PronounSubject> and <$NPC2:Fullname>, a member of your Task Team, are arguing over two potatoes.|"
+      },
+      {
+        "_displayName": "cc9be17bcaaf49dca272ca68ee50fdf1_MM",
+        "_guid": "cc9be17bcaaf49dca272ca68ee50fdf1_MM",
+        "_value": "|<$NPC1:Fullname> summons you to his lab. When you arrive, he and <$NPC2:Fullname>, a member of your Task Team, are arguing over two potatoes.|"
+      },
+      {
+        "_displayName": "cc9be17bcaaf49dca272ca68ee50fdf1_FM",
+        "_guid": "cc9be17bcaaf49dca272ca68ee50fdf1_FM",
+        "_value": "|<$NPC1:Fullname> summons you to her lab. When you arrive, she and <$NPC2:Fullname>, a member of your Task Team, are arguing over two potatoes.|"
+      },
+      {
+        "_displayName": "cc9be17bcaaf49dca272ca68ee50fdf1_NM",
+        "_guid": "cc9be17bcaaf49dca272ca68ee50fdf1_NM",
+        "_value": "|<$NPC1:Fullname> summons you to their lab. When you arrive, they and <$NPC2:Fullname>, a member of your Task Team, are arguing over two potatoes.|"
+      },
+      {
+        "_displayName": "cc9be17bcaaf49dca272ca68ee50fdf1_MF",
+        "_guid": "cc9be17bcaaf49dca272ca68ee50fdf1_MF",
+        "_value": "|<$NPC1:Fullname> summons you to his lab. When you arrive, he and <$NPC2:Fullname>, a member of your Task Team, are arguing over two potatoes.|"
+      },
+      {
+        "_displayName": "cc9be17bcaaf49dca272ca68ee50fdf1_FF",
+        "_guid": "cc9be17bcaaf49dca272ca68ee50fdf1_FF",
+        "_value": "|<$NPC1:Fullname> summons you to her lab. When you arrive, she and <$NPC2:Fullname>, a member of your Task Team, are arguing over two potatoes.|"
+      },
+      {
+        "_displayName": "cc9be17bcaaf49dca272ca68ee50fdf1_NF",
+        "_guid": "cc9be17bcaaf49dca272ca68ee50fdf1_NF",
+        "_value": "|<$NPC1:Fullname> summons you to their lab. When you arrive, they and <$NPC2:Fullname>, a member of your Task Team, are arguing over two potatoes.|"
+      },
+      {
+        "_displayName": "cc9be17bcaaf49dca272ca68ee50fdf1_MN",
+        "_guid": "cc9be17bcaaf49dca272ca68ee50fdf1_MN",
+        "_value": "|<$NPC1:Fullname> summons you to his lab. When you arrive, he and <$NPC2:Fullname>, a member of your Task Team, are arguing over two potatoes.|"
+      },
+      {
+        "_displayName": "cc9be17bcaaf49dca272ca68ee50fdf1_FN",
+        "_guid": "cc9be17bcaaf49dca272ca68ee50fdf1_FN",
+        "_value": "|<$NPC1:Fullname> summons you to her lab. When you arrive, she and <$NPC2:Fullname>, a member of your Task Team, are arguing over two potatoes.|"
+      },
+      {
+        "_displayName": "cc9be17bcaaf49dca272ca68ee50fdf1_NN",
+        "_guid": "cc9be17bcaaf49dca272ca68ee50fdf1_NN",
+        "_value": "|<$NPC1:Fullname> summons you to their lab. When you arrive, they and <$NPC2:Fullname>, a member of your Task Team, are arguing over two potatoes.|"
+      },
+      {
+        "_displayName": "927c4bf141e1400e8c2bdc93b9d60adf",
+        "_guid": "927c4bf141e1400e8c2bdc93b9d60adf",
+        "_value": "|Before you speak to <$NPC1:Fullname>, you can hover over Lab Equipment, a potato, a GIANT WEIRD POTATO, and a computer to read a report on food supplies.|"
+      },
+      {
+        "_displayName": "927c4bf141e1400e8c2bdc93b9d60adf_M",
+        "_guid": "927c4bf141e1400e8c2bdc93b9d60adf_M",
+        "_value": "|Before you speak to <$NPC1:Fullname>, you can hover over Lab Equipment, a potato, a GIANT WEIRD POTATO, and a computer to read a report on food supplies.|"
+      },
+      {
+        "_displayName": "927c4bf141e1400e8c2bdc93b9d60adf_F",
+        "_guid": "927c4bf141e1400e8c2bdc93b9d60adf_F",
+        "_value": "|Before you speak to <$NPC1:Fullname>, you can hover over Lab Equipment, a potato, a GIANT WEIRD POTATO, and a computer to read a report on food supplies.|"
+      },
+      {
+        "_displayName": "927c4bf141e1400e8c2bdc93b9d60adf_N",
+        "_guid": "927c4bf141e1400e8c2bdc93b9d60adf_N",
+        "_value": "|Before you speak to <$NPC1:Fullname>, you can hover over Lab Equipment, a potato, a GIANT WEIRD POTATO, and a computer to read a report on food supplies.|"
+      },
+      {
+        "_displayName": "d37a5894975443408b6304088ab3a7ac",
+        "_guid": "d37a5894975443408b6304088ab3a7ac",
+        "_value": "|<$NPC1:Fullname> explains that the terror-tater is the result of some DNA tinkering and is more calorically dense and resilient than your typical potato. <$NPC1:PronounSubjectCap> wants to take over an existing farm to prove the potato’s suitability as a long-term food solution.|"
+      },
+      {
+        "_displayName": "d37a5894975443408b6304088ab3a7ac_M",
+        "_guid": "d37a5894975443408b6304088ab3a7ac_M",
+        "_value": "|<$NPC1:Fullname> explains that the terror-tater is the result of some DNA tinkering and is more calorically dense and resilient than your typical potato. He wants to take over an existing farm to prove the potato’s suitability as a long-term food solution.|"
+      },
+      {
+        "_displayName": "d37a5894975443408b6304088ab3a7ac_F",
+        "_guid": "d37a5894975443408b6304088ab3a7ac_F",
+        "_value": "|<$NPC1:Fullname> explains that the terror-tater is the result of some DNA tinkering and is more calorically dense and resilient than your typical potato. She wants to take over an existing farm to prove the potato’s suitability as a long-term food solution.|"
+      },
+      {
+        "_displayName": "d37a5894975443408b6304088ab3a7ac_N",
+        "_guid": "d37a5894975443408b6304088ab3a7ac_N",
+        "_value": "|<$NPC1:Fullname> explains that the terror-tater is the result of some DNA tinkering and is more calorically dense and resilient than your typical potato. They wants to take over an existing farm to prove the potato’s suitability as a long-term food solution.|"
+      },
+      {
+        "_displayName": "d3525e3a27f94b42825d5db3212735c7",
+        "_guid": "d3525e3a27f94b42825d5db3212735c7",
+        "_value": "|<$NPC2:Fullname> argues against this test. <$NPC2:PronounSubjectCap> points out that people will not want to eat potatoes that look like this monstrosity, and most will probably believe they are Scales-touched. Besides, is now the time to risk a food crop on an untested hybrid?|"
+      },
+      {
+        "_displayName": "d3525e3a27f94b42825d5db3212735c7_M",
+        "_guid": "d3525e3a27f94b42825d5db3212735c7_M",
+        "_value": "|<$NPC2:Fullname> argues against this test. He points out that people will not want to eat potatoes that look like this monstrosity, and most will probably believe they are Scales-touched. Besides, is now the time to risk a food crop on an untested hybrid?|"
+      },
+      {
+        "_displayName": "d3525e3a27f94b42825d5db3212735c7_F",
+        "_guid": "d3525e3a27f94b42825d5db3212735c7_F",
+        "_value": "|<$NPC2:Fullname> argues against this test. She points out that people will not want to eat potatoes that look like this monstrosity, and most will probably believe they are Scales-touched. Besides, is now the time to risk a food crop on an untested hybrid?|"
+      },
+      {
+        "_displayName": "d3525e3a27f94b42825d5db3212735c7_N",
+        "_guid": "d3525e3a27f94b42825d5db3212735c7_N",
+        "_value": "|<$NPC2:Fullname> argues against this test. They points out that people will not want to eat potatoes that look like this monstrosity, and most will probably believe they are Scales-touched. Besides, is now the time to risk a food crop on an untested hybrid?|"
+      },
+      {
+        "_displayName": "d48ab351b6f94e84bcea5c165e4f609f",
+        "_guid": "d48ab351b6f94e84bcea5c165e4f609f",
+        "_value": "|<$NPC1:Fullname> and <$NPC2:Fullname> look to you for a decision.|"
+      },
+      {
+        "_displayName": "d48ab351b6f94e84bcea5c165e4f609f_MM",
+        "_guid": "d48ab351b6f94e84bcea5c165e4f609f_MM",
+        "_value": "|<$NPC1:Fullname> and <$NPC2:Fullname> look to you for a decision.|"
+      },
+      {
+        "_displayName": "d48ab351b6f94e84bcea5c165e4f609f_FM",
+        "_guid": "d48ab351b6f94e84bcea5c165e4f609f_FM",
+        "_value": "|<$NPC1:Fullname> and <$NPC2:Fullname> look to you for a decision.|"
+      },
+      {
+        "_displayName": "d48ab351b6f94e84bcea5c165e4f609f_NM",
+        "_guid": "d48ab351b6f94e84bcea5c165e4f609f_NM",
+        "_value": "|<$NPC1:Fullname> and <$NPC2:Fullname> look to you for a decision.|"
+      },
+      {
+        "_displayName": "d48ab351b6f94e84bcea5c165e4f609f_MF",
+        "_guid": "d48ab351b6f94e84bcea5c165e4f609f_MF",
+        "_value": "|<$NPC1:Fullname> and <$NPC2:Fullname> look to you for a decision.|"
+      },
+      {
+        "_displayName": "d48ab351b6f94e84bcea5c165e4f609f_FF",
+        "_guid": "d48ab351b6f94e84bcea5c165e4f609f_FF",
+        "_value": "|<$NPC1:Fullname> and <$NPC2:Fullname> look to you for a decision.|"
+      },
+      {
+        "_displayName": "d48ab351b6f94e84bcea5c165e4f609f_NF",
+        "_guid": "d48ab351b6f94e84bcea5c165e4f609f_NF",
+        "_value": "|<$NPC1:Fullname> and <$NPC2:Fullname> look to you for a decision.|"
+      },
+      {
+        "_displayName": "d48ab351b6f94e84bcea5c165e4f609f_MN",
+        "_guid": "d48ab351b6f94e84bcea5c165e4f609f_MN",
+        "_value": "|<$NPC1:Fullname> and <$NPC2:Fullname> look to you for a decision.|"
+      },
+      {
+        "_displayName": "d48ab351b6f94e84bcea5c165e4f609f_FN",
+        "_guid": "d48ab351b6f94e84bcea5c165e4f609f_FN",
+        "_value": "|<$NPC1:Fullname> and <$NPC2:Fullname> look to you for a decision.|"
+      },
+      {
+        "_displayName": "d48ab351b6f94e84bcea5c165e4f609f_NN",
+        "_guid": "d48ab351b6f94e84bcea5c165e4f609f_NN",
+        "_value": "|<$NPC1:Fullname> and <$NPC2:Fullname> look to you for a decision.|"
+      },
+      {
+        "_displayName": "454dd6f59a3841529a964401b0d02727",
+        "_guid": "454dd6f59a3841529a964401b0d02727",
+        "_value": "[NoPotato:|Stick to regular potatoes.|]"
+      },
+      {
+        "_displayName": "f7cfcb83a0c6499380631b58e640bc7a",
+        "_guid": "f7cfcb83a0c6499380631b58e640bc7a",
+        "_value": "[YesPotato:|Test out the Frankenspud at one of your farms.|]"
+      },
+      {
+        "_displayName": "1e6aaa06c15447eeaf19c578e65c5a71",
+        "_guid": "1e6aaa06c15447eeaf19c578e65c5a71",
+        "_value": "|You won’t risk your food supply with unproven potatoes. <$NPC2:Fullname> is pleased. <$NPC1:Fullname> is unhappy and vows to continue <$NPC1:PronounPossAdj> research.|"
+      },
+      {
+        "_displayName": "1e6aaa06c15447eeaf19c578e65c5a71_MM",
+        "_guid": "1e6aaa06c15447eeaf19c578e65c5a71_MM",
+        "_value": "|You won’t risk your food supply with unproven potatoes. <$NPC2:Fullname> is pleased. <$NPC1:Fullname> is unhappy and vows to continue his research.|"
+      },
+      {
+        "_displayName": "1e6aaa06c15447eeaf19c578e65c5a71_FM",
+        "_guid": "1e6aaa06c15447eeaf19c578e65c5a71_FM",
+        "_value": "|You won’t risk your food supply with unproven potatoes. <$NPC2:Fullname> is pleased. <$NPC1:Fullname> is unhappy and vows to continue her research.|"
+      },
+      {
+        "_displayName": "1e6aaa06c15447eeaf19c578e65c5a71_NM",
+        "_guid": "1e6aaa06c15447eeaf19c578e65c5a71_NM",
+        "_value": "|You won’t risk your food supply with unproven potatoes. <$NPC2:Fullname> is pleased. <$NPC1:Fullname> is unhappy and vows to continue their research.|"
+      },
+      {
+        "_displayName": "1e6aaa06c15447eeaf19c578e65c5a71_MF",
+        "_guid": "1e6aaa06c15447eeaf19c578e65c5a71_MF",
+        "_value": "|You won’t risk your food supply with unproven potatoes. <$NPC2:Fullname> is pleased. <$NPC1:Fullname> is unhappy and vows to continue his research.|"
+      },
+      {
+        "_displayName": "1e6aaa06c15447eeaf19c578e65c5a71_FF",
+        "_guid": "1e6aaa06c15447eeaf19c578e65c5a71_FF",
+        "_value": "|You won’t risk your food supply with unproven potatoes. <$NPC2:Fullname> is pleased. <$NPC1:Fullname> is unhappy and vows to continue her research.|"
+      },
+      {
+        "_displayName": "1e6aaa06c15447eeaf19c578e65c5a71_NF",
+        "_guid": "1e6aaa06c15447eeaf19c578e65c5a71_NF",
+        "_value": "|You won’t risk your food supply with unproven potatoes. <$NPC2:Fullname> is pleased. <$NPC1:Fullname> is unhappy and vows to continue their research.|"
+      },
+      {
+        "_displayName": "1e6aaa06c15447eeaf19c578e65c5a71_MN",
+        "_guid": "1e6aaa06c15447eeaf19c578e65c5a71_MN",
+        "_value": "|You won’t risk your food supply with unproven potatoes. <$NPC2:Fullname> is pleased. <$NPC1:Fullname> is unhappy and vows to continue his research.|"
+      },
+      {
+        "_displayName": "1e6aaa06c15447eeaf19c578e65c5a71_FN",
+        "_guid": "1e6aaa06c15447eeaf19c578e65c5a71_FN",
+        "_value": "|You won’t risk your food supply with unproven potatoes. <$NPC2:Fullname> is pleased. <$NPC1:Fullname> is unhappy and vows to continue her research.|"
+      },
+      {
+        "_displayName": "1e6aaa06c15447eeaf19c578e65c5a71_NN",
+        "_guid": "1e6aaa06c15447eeaf19c578e65c5a71_NN",
+        "_value": "|You won’t risk your food supply with unproven potatoes. <$NPC2:Fullname> is pleased. <$NPC1:Fullname> is unhappy and vows to continue their research.|"
+      },
+      {
+        "_displayName": "bedcedf0cbf4450fa34233f343d67deb",
+        "_guid": "bedcedf0cbf4450fa34233f343d67deb",
+        "_value": "|You tell <$NPC1:Fullname> that <$NPC1:PronounSubject> has your support. One of your farms will grow the freaky potatoes. <$NPC1:Fullname> is pleased. <$NPC2:Fullname> tells you that you’re making a mistake.|"
+      },
+      {
+        "_displayName": "bedcedf0cbf4450fa34233f343d67deb_MM",
+        "_guid": "bedcedf0cbf4450fa34233f343d67deb_MM",
+        "_value": "|You tell <$NPC1:Fullname> that he has your support. One of your farms will grow the freaky potatoes. <$NPC1:Fullname> is pleased. <$NPC2:Fullname> tells you that you’re making a mistake.|"
+      },
+      {
+        "_displayName": "bedcedf0cbf4450fa34233f343d67deb_FM",
+        "_guid": "bedcedf0cbf4450fa34233f343d67deb_FM",
+        "_value": "|You tell <$NPC1:Fullname> that she has your support. One of your farms will grow the freaky potatoes. <$NPC1:Fullname> is pleased. <$NPC2:Fullname> tells you that you’re making a mistake.|"
+      },
+      {
+        "_displayName": "bedcedf0cbf4450fa34233f343d67deb_NM",
+        "_guid": "bedcedf0cbf4450fa34233f343d67deb_NM",
+        "_value": "|You tell <$NPC1:Fullname> that they has your support. One of your farms will grow the freaky potatoes. <$NPC1:Fullname> is pleased. <$NPC2:Fullname> tells you that you’re making a mistake.|"
+      },
+      {
+        "_displayName": "bedcedf0cbf4450fa34233f343d67deb_MF",
+        "_guid": "bedcedf0cbf4450fa34233f343d67deb_MF",
+        "_value": "|You tell <$NPC1:Fullname> that he has your support. One of your farms will grow the freaky potatoes. <$NPC1:Fullname> is pleased. <$NPC2:Fullname> tells you that you’re making a mistake.|"
+      },
+      {
+        "_displayName": "bedcedf0cbf4450fa34233f343d67deb_FF",
+        "_guid": "bedcedf0cbf4450fa34233f343d67deb_FF",
+        "_value": "|You tell <$NPC1:Fullname> that she has your support. One of your farms will grow the freaky potatoes. <$NPC1:Fullname> is pleased. <$NPC2:Fullname> tells you that you’re making a mistake.|"
+      },
+      {
+        "_displayName": "bedcedf0cbf4450fa34233f343d67deb_NF",
+        "_guid": "bedcedf0cbf4450fa34233f343d67deb_NF",
+        "_value": "|You tell <$NPC1:Fullname> that they has your support. One of your farms will grow the freaky potatoes. <$NPC1:Fullname> is pleased. <$NPC2:Fullname> tells you that you’re making a mistake.|"
+      },
+      {
+        "_displayName": "bedcedf0cbf4450fa34233f343d67deb_MN",
+        "_guid": "bedcedf0cbf4450fa34233f343d67deb_MN",
+        "_value": "|You tell <$NPC1:Fullname> that he has your support. One of your farms will grow the freaky potatoes. <$NPC1:Fullname> is pleased. <$NPC2:Fullname> tells you that you’re making a mistake.|"
+      },
+      {
+        "_displayName": "bedcedf0cbf4450fa34233f343d67deb_FN",
+        "_guid": "bedcedf0cbf4450fa34233f343d67deb_FN",
+        "_value": "|You tell <$NPC1:Fullname> that she has your support. One of your farms will grow the freaky potatoes. <$NPC1:Fullname> is pleased. <$NPC2:Fullname> tells you that you’re making a mistake.|"
+      },
+      {
+        "_displayName": "bedcedf0cbf4450fa34233f343d67deb_NN",
+        "_guid": "bedcedf0cbf4450fa34233f343d67deb_NN",
+        "_value": "|You tell <$NPC1:Fullname> that they has your support. One of your farms will grow the freaky potatoes. <$NPC1:Fullname> is pleased. <$NPC2:Fullname> tells you that you’re making a mistake.|"
+      }
+    ]
+  }
+}

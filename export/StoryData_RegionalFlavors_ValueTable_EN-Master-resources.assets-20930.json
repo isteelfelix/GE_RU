@@ -1,0 +1,187 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "StoryData_RegionalFlavors_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "f5e9cf2ffc2146dbaae1bc90f4bc3c01",
+        "_guid": "f5e9cf2ffc2146dbaae1bc90f4bc3c01",
+        "_value": "You remember frikadeller, juicy veal and pork meatballs mixed with eggs and onion, fried to crispness in butter. "
+      },
+      {
+        "_displayName": "1ad7cf847b8b4f2fba06b71a0fbd9060",
+        "_guid": "1ad7cf847b8b4f2fba06b71a0fbd9060",
+        "_value": "Stamppot comes to mind, hearty mashed potatoes mixed with sauerkraut, with a sausage on the side. "
+      },
+      {
+        "_displayName": "8e120cdbb59f4a7780226a50d42cbe95",
+        "_guid": "8e120cdbb59f4a7780226a50d42cbe95",
+        "_value": "Roast chicken comes to mind, juicy and sprinkled with thyme and sea salt."
+      },
+      {
+        "_displayName": "d7bcd114236f45fc963e2e2b0080255c",
+        "_guid": "d7bcd114236f45fc963e2e2b0080255c",
+        "_value": "Your mind conjures up the familiar flavor of sinangag, garlic fried rice.  "
+      },
+      {
+        "_displayName": "70797cd08d2b45109b918e3b9c38aa3e",
+        "_guid": "70797cd08d2b45109b918e3b9c38aa3e",
+        "_value": "You think of a simple but elegant salmon en papillote, cooked to perfection and topped with lemon and dill. "
+      },
+      {
+        "_displayName": "a18af5a7077741cb9d7479cb48fef037",
+        "_guid": "a18af5a7077741cb9d7479cb48fef037",
+        "_value": "The flavors of a black forest cake spring to mind, tart cherry and dark chocolate mixing in the perfect dessert."
+      },
+      {
+        "_displayName": "0d1dac9448cc4bdfbb1ce24732ea52c1",
+        "_guid": "0d1dac9448cc4bdfbb1ce24732ea52c1",
+        "_value": "An understated spanakopita comes to mind, flaky phyllo wrapped around spinach and feta to make a delicious and satisfying parcel. "
+      },
+      {
+        "_displayName": "372f16d7c0814fcb892dae4b6b3a2f57",
+        "_guid": "372f16d7c0814fcb892dae4b6b3a2f57",
+        "_value": "You can’t help but think of dal bati churma and its mix of spice, sweetness, and savouriness."
+      },
+      {
+        "_displayName": "b96e570effb546e78f065c12f2741eca",
+        "_guid": "b96e570effb546e78f065c12f2741eca",
+        "_value": "Your thoughts jump to beef rendang and its incomparable tenderness and complex spices, and the nuttiness of the coconut butter underpinning it all. "
+      },
+      {
+        "_displayName": "4e3aecb84372478b859a3edf73f72d46",
+        "_guid": "4e3aecb84372478b859a3edf73f72d46",
+        "_value": "You can’t help but think of a simple, hearty skillet of corned beef and cabbage. "
+      },
+      {
+        "_displayName": "be76e8aafb0c4ebda965df41e4926f03",
+        "_guid": "be76e8aafb0c4ebda965df41e4926f03",
+        "_value": "You think of a sumptuous Bolognese, cooked to its full depth of flavor by a relative who loves you. "
+      },
+      {
+        "_displayName": "d628b124a4934c9fbdd6aa187e7aa1a0",
+        "_guid": "d628b124a4934c9fbdd6aa187e7aa1a0",
+        "_value": "A single, perfect piece of fatty tuna sashimi that melts on the tongue comes to mind."
+      },
+      {
+        "_displayName": "6cf9dadfe0c445c0bb64ce79656053ba",
+        "_guid": "6cf9dadfe0c445c0bb64ce79656053ba",
+        "_value": "Crisp potato latkes with apple sauce on the side spring powerfully to mind. "
+      },
+      {
+        "_displayName": "4db4b771e0734f0ca07f43d701940bdc",
+        "_guid": "4db4b771e0734f0ca07f43d701940bdc",
+        "_value": "Kimchi comes to mind, specifically baechu, napa cabbage seasoned and fermented in the traditional way. "
+      },
+      {
+        "_displayName": "b26a64090ab6403fa85510560f2846c9",
+        "_guid": "b26a64090ab6403fa85510560f2846c9",
+        "_value": "A sense memory of crispy peking duck pancake dipped gently in sweet bean sauce emerges into your consciousness. "
+      },
+      {
+        "_displayName": "9a038bd5640447b794e9936bc8cf144a",
+        "_guid": "9a038bd5640447b794e9936bc8cf144a",
+        "_value": "The flavor of a mouthful of salt-cured herring with potatoes, dill, and pickled beets on a slice of dark bread seems to materialize on your tongue. "
+      },
+      {
+        "_displayName": "734bfb0e91684d548f8eb803b92c4585",
+        "_guid": "734bfb0e91684d548f8eb803b92c4585",
+        "_value": "Musakhan comes to mind, a perfect savory bite of chicken and taboon bread presided over by spices and fried pine nuts, powerfully delicious. "
+      },
+      {
+        "_displayName": "21c5bfef9d5c46e7a297d358dc1e3b79",
+        "_guid": "21c5bfef9d5c46e7a297d358dc1e3b79",
+        "_value": "The scent and texture memory of chelow kabab arises as if from nowhere, followed by its distinct meaty flavor. "
+      },
+      {
+        "_displayName": "712c9b3ae2d74fba94262401cf7fe06c",
+        "_guid": "712c9b3ae2d74fba94262401cf7fe06c",
+        "_value": "The flavor of a hunter’s stew made with sauerkraut and meat seems to fill your mouth, distinct with its salty-smokey-fermented notes.   "
+      },
+      {
+        "_displayName": "e0a20b91eacb4924a59c67f6b77083de",
+        "_guid": "e0a20b91eacb4924a59c67f6b77083de",
+        "_value": "It reminds you of feijoada, dark and potently savory from its long time stewing."
+      },
+      {
+        "_displayName": "d6c8912984b542b099b4e7a64096ee52",
+        "_guid": "d6c8912984b542b099b4e7a64096ee52",
+        "_value": "Tandoori chicken’s unique flavors enter your mind, like a sensory deja vu; you can almost taste an accompanying amritsari kulcha too, its flaky pastry baked in the heat of the same tandoor. "
+      },
+      {
+        "_displayName": "1479e1e2ef9c4cb4a58be831e62f195a",
+        "_guid": "1479e1e2ef9c4cb4a58be831e62f195a",
+        "_value": "An oaty, whisky-sprinkled, sweet creaminess peppered with fresh raspberries fills your sense memory, unmistakably cranachan. "
+      },
+      {
+        "_displayName": "4f2f2b8950a94838b2052d246e574837",
+        "_guid": "4f2f2b8950a94838b2052d246e574837",
+        "_value": "It’s like your teeth are sinking into a gilbanica, flaky pastry yielding to fluffy and savory cottage cheese and egg. "
+      },
+      {
+        "_displayName": "941be254375343d8973230f0ba98a925",
+        "_guid": "941be254375343d8973230f0ba98a925",
+        "_value": "Suddenly coconut milk comes to mind—not just coconut milk, but rice cooked in it and topped with chili paste, served with jaggery and bananas. Kiribath. "
+      },
+      {
+        "_displayName": "ea7d757397504f0c9fe48128c1e9120a",
+        "_guid": "ea7d757397504f0c9fe48128c1e9120a",
+        "_value": "It tastes familiar like bariis iskukaris, cumin-spiced and clay pot cooked camel meat and rice topped with peas and fried potatoes (but no raisins, like you prefer). "
+      },
+      {
+        "_displayName": "01c9ce5e88344bdb99bcf1f9c2f8753d",
+        "_guid": "01c9ce5e88344bdb99bcf1f9c2f8753d",
+        "_value": "A salt cod croquetas’ flavor bursts in your mouth, leaving a familiar crispy-soft textural impression along with it. "
+      },
+      {
+        "_displayName": "203bb9db33334704932a9aa1ab976094",
+        "_guid": "203bb9db33334704932a9aa1ab976094",
+        "_value": "Lingonberry jam, pork belly, and crisp potato—there’s no mistaking the flavor of a plate of raggmunk. "
+      },
+      {
+        "_displayName": "1e468012332945f3b0ffe6be4c650c30",
+        "_guid": "1e468012332945f3b0ffe6be4c650c30",
+        "_value": "Idli and sambar’s flavors and textures seem to mix in your mouth, a powerful sensory illusion that leaves only lingering tamarind. "
+      },
+      {
+        "_displayName": "ecbc904bacc0485bb3b6c7feee9675a7",
+        "_guid": "ecbc904bacc0485bb3b6c7feee9675a7",
+        "_value": "You taste kaeng khio wan, unmistakable in its mix of chicken, green chilis, Thai basil, and coconut milk. "
+      },
+      {
+        "_displayName": "a116887b4f444b7f93bc6dbe889b04c6",
+        "_guid": "a116887b4f444b7f93bc6dbe889b04c6",
+        "_value": "Bulgur, tomato paste, and parsley come to the forefront of your mind. Then pomegranate molasses, cucumber…the flavors of kisir. "
+      },
+      {
+        "_displayName": "fe0c541dedea4fca9f915ae0b2a095bc",
+        "_guid": "fe0c541dedea4fca9f915ae0b2a095bc",
+        "_value": "Varenyky’s flavors come to mind, their dough made with fermented milk, insides stuffed with cheese curds and all slathered in sour cream. "
+      },
+      {
+        "_displayName": "54362981ac8d40dca3d9521412209795",
+        "_guid": "54362981ac8d40dca3d9521412209795",
+        "_value": "There’s a burst of flavors: baby river mussels, mint, pork rind, shrimp paste, rice, starfruit. It can only be cơm hến."
+      },
+      {
+        "_displayName": "83429d2eeb8f4655b7eb6f8405b5ee4d",
+        "_guid": "83429d2eeb8f4655b7eb6f8405b5ee4d",
+        "_value": "The flavors of humble, hearty cawl fill your mouth: salted bacon, leeks, potatoes, carrots stewed together over a fire, the soup thickened with oatmeal. "
+      },
+      {
+        "_displayName": "d60041046bba44138993880a2c04daa8",
+        "_guid": "d60041046bba44138993880a2c04daa8",
+        "_value": "There’s no mistaking the earthy, nutty flavor of egusi soup with crayfish. You swear you can even taste the starchiness of fufu with it. "
+      }
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_Chapter1-2_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "c772e0f8f7cf4e7cb25bef38c70307b4",
+        "_value": "They've finally found a way through."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ca95e084e84342559f506d2f818e8f81",
+        "_value": "Your team members are there, already, as close as anyone alive has ever been to an inaccessible biome. You hurry through an unfamiliar auxiliary access tunnel, recently cleared. There are so many of these, and so many of their schematics are gone."
+      },
+      {
+        "_displayName": "",
+        "_guid": "efae7f0fa65f434b97cabfb0dcd45db6",
+        "_value": "<$RosterA:Fullname>'s voice crackles over the comms channel. \"-- almost here!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "efae7f0fa65f434b97cabfb0dcd45db6_M",
+        "_value": "<$RosterA:Fullname>'s voice crackles over the comms channel. \"-- almost here!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "efae7f0fa65f434b97cabfb0dcd45db6_F",
+        "_value": "<$RosterA:Fullname>'s voice crackles over the comms channel. \"-- almost here!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "efae7f0fa65f434b97cabfb0dcd45db6_N",
+        "_value": "<$RosterA:Fullname>'s voice crackles over the comms channel. \"-- almost here!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9bc0d94e3df94934a3ce21b2d81fa205",
+        "_value": "The signal isn't good but <$RosterB:Fullname> chimes in, \"Come on! We've almost got the door open!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9bc0d94e3df94934a3ce21b2d81fa205_M",
+        "_value": "The signal isn't good but <$RosterB:Fullname> chimes in, \"Come on! We've almost got the door open!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9bc0d94e3df94934a3ce21b2d81fa205_F",
+        "_value": "The signal isn't good but <$RosterB:Fullname> chimes in, \"Come on! We've almost got the door open!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9bc0d94e3df94934a3ce21b2d81fa205_N",
+        "_value": "The signal isn't good but <$RosterB:Fullname> chimes in, \"Come on! We've almost got the door open!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e714b2a018c645aeb0379cf18fdd294e",
+        "_value": "You shush Buddy every time it repeats \"Local coordinate data not found! Locational triangulation system inoperative!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8960c8b73a894a81b7debcb85dbedca6",
+        "_value": "You feel an open space ahead of you, echoing with the small noises of anticipation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "497e876459bc453a8820f79ea9eec0a3",
+        "_value": "The room is enormous, with many people are gathered around what looks like a blank wall."
+      },
+      {
+        "_displayName": "",
+        "_guid": "33f094516f0a44608dc284345b443d8e",
+        "_value": "<$RosterA:Firstname> crows, \"Got it!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "33f094516f0a44608dc284345b443d8e_M",
+        "_value": "<$RosterA:Firstname> crows, \"Got it!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "33f094516f0a44608dc284345b443d8e_F",
+        "_value": "<$RosterA:Firstname> crows, \"Got it!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "33f094516f0a44608dc284345b443d8e_N",
+        "_value": "<$RosterA:Firstname> crows, \"Got it!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cc3976820c464dafa1f47170e1677a19",
+        "_value": "Everyone holds their breath."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9ea1850929a44e9ab1c1a8d36bd1d7ea",
+        "_value": "The wall opens."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8389ff18201d444d9b10c8a92b6f3089",
+        "_value": "The Taiga."
+      },
+      {
+        "_displayName": "",
+        "_guid": "12147f950c35481a8dcebf86a006c015",
+        "_value": "It's beautiful."
+      },
+      {
+        "_displayName": "",
+        "_guid": "62dc6c575f4c456e8a935fd654256b81",
+        "_value": "People are already stepping through, laughing, stomping through the snow."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5c9208e02172405f8a43d6b7a9cd5148",
+        "_value": "You do too. The light is so new. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c3492c6ae63e498daa92f82d5e2b0a68",
+        "_value": "A new biome! After months and months in the Grasslands zone, the cold feels bracing and novel, sparkling, glowing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "16c8d9e4496044f5ba227190a34ce699",
+        "_value": "You watch people begin a snowball fight."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2bbce834d77e4eaaa66b5683703df6ab",
+        "_value": "Behind you!"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb5ec816fae1444db99e0232bb081d67",
+        "_value": "A wrenching metal groan. The tunnel!"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9addcc3010041e4b57d4edf8e503b17",
+        "_value": "No! There's no way back! We worked so hard to get here..."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4f5b4f497629413a84d515f7f6359d03",
+        "_value": "You and your team discuss, while an emergency tent is deployed, how to proceed."
+      },
+      {
+        "_displayName": "",
+        "_guid": "31df061d734e42f8a3b93cd3482d397a",
+        "_value": "You try to consult via patchy comms with those back in Grasslands, but you can barely get a word across."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8b666914951540d6a1865ead49157b58",
+        "_value": "Best to accept it. You're trapped here for now. Even after the others back in Grasslands figure out what's gone wrong, the tunnel collapse can't be cleared until the structural supports can be reinforced. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dadb075113f6440ba42f7472a7a2a6b2",
+        "_value": "Anything else runs the risk of a hull breach. If only so many schematics hadn't been lost."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e1853588e7ca4e03882e85337e01573c",
+        "_value": "With no other choice, you all begin to set up more tents."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fcaebdf319384eb8ba6b74d23852eca0",
+        "_value": "It's YOU: <$Player:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fcaebdf319384eb8ba6b74d23852eca0_M",
+        "_value": "It's YOU: <$Player:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fcaebdf319384eb8ba6b74d23852eca0_F",
+        "_value": "It's YOU: <$Player:Fullname>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fcaebdf319384eb8ba6b74d23852eca0_N",
+        "_value": "It's YOU: <$Player:Fullname>"
+      }
+    ]
+  }
+}

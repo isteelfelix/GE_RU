@@ -1,0 +1,1127 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_LonelyBirthday_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "65ad975439644b768e2338596796f089",
+        "_value": "Buddy reminds you you have <$NPC1:Fullname>'s birthday to attend. You're already a little late. You hurry."
+      },
+      {
+        "_displayName": "",
+        "_guid": "65ad975439644b768e2338596796f089_M",
+        "_value": "Buddy reminds you you have <$NPC1:Fullname>'s birthday to attend. You're already a little late. You hurry."
+      },
+      {
+        "_displayName": "",
+        "_guid": "65ad975439644b768e2338596796f089_F",
+        "_value": "Buddy reminds you you have <$NPC1:Fullname>'s birthday to attend. You're already a little late. You hurry."
+      },
+      {
+        "_displayName": "",
+        "_guid": "65ad975439644b768e2338596796f089_N",
+        "_value": "Buddy reminds you you have <$NPC1:Fullname>'s birthday to attend. You're already a little late. You hurry."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6f5c6786ef2a41f2b93771a24603a135",
+        "_value": "You arrive. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8d0eca2c3a6946dbabeb88af211e2366",
+        "_value": "<$NPC1:Firstname> is there alone. <$NPC1:PronounSubjectCap> looks up at you and musters a smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8d0eca2c3a6946dbabeb88af211e2366_M",
+        "_value": "<$NPC1:Firstname> is there alone. He looks up at you and musters a smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8d0eca2c3a6946dbabeb88af211e2366_F",
+        "_value": "<$NPC1:Firstname> is there alone. She looks up at you and musters a smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8d0eca2c3a6946dbabeb88af211e2366_N",
+        "_value": "<$NPC1:Firstname> is there alone. They look up at you and muster a smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c17cb255bfd94a6395ada95397c4e853",
+        "_value": "\"Everybody's probably just finishing dinner or work,\" <$NPC1:PronounSubject> says. \"It's a little early still. Come on in.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "c17cb255bfd94a6395ada95397c4e853_M",
+        "_value": "\"Everybody's probably just finishing dinner or work,\" he says. \"It's a little early still. Come on in.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "c17cb255bfd94a6395ada95397c4e853_F",
+        "_value": "\"Everybody's probably just finishing dinner or work,\" she says. \"It's a little early still. Come on in.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "c17cb255bfd94a6395ada95397c4e853_N",
+        "_value": "\"Everybody's probably just finishing dinner or work,\" they say. \"It's a little early still. Come on in.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "851197c9ea7543019995802ad328973e",
+        "_value": "You two chat about work. The ship's journey. The artificially generated weather. You loop back to work again. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "99c65366be044014ae9d1e05de5ef6ca",
+        "_value": "You realize it's getting late. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7b1490b8976f43ef8f0bf8f0d3dd804b",
+        "_value": "<$NPC1:Firstname> catches you looking at the time. <$NPC1:PronounSubjectCap> shakes <$NPC1:PronounPossAdj> head. \"Well. That's it then. Nobody else is coming.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7b1490b8976f43ef8f0bf8f0d3dd804b_M",
+        "_value": "<$NPC1:Firstname> catches you looking at the time. He shakes his head. \"Well. That's it then. Nobody else is coming.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7b1490b8976f43ef8f0bf8f0d3dd804b_F",
+        "_value": "<$NPC1:Firstname> catches you looking at the time. She shakes her head. \"Well. That's it then. Nobody else is coming.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7b1490b8976f43ef8f0bf8f0d3dd804b_N",
+        "_value": "<$NPC1:Firstname> catches you looking at the time. They shake their head. \"Well. That's it then. Nobody else is coming.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6a2500d16bfc494090122c1fafdaa39d",
+        "_value": "\"I won't keep you here any later. Have a good night.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8a7bdc7dd0c4466fa57ea8a8296db21c",
+        "_value": "You consider your options."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ba3641611a9843508398e5df0b3fa47d",
+        "_value": "[Leave: Just leave while you can.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d1de99f07b50475eb5c5339f249f2843",
+        "_value": "[Cake: Ask to try the cake at least.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f720ec8195784d2aab8da7f9915ce028",
+        "_value": "[Fun: Propose an outing to celebrate, just the two of you.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e20f1b2209114c4491e04ac813a5c4e6",
+        "_value": "You decide to take advantage of this chance to leave. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "eb69d23a366543f788912052050ebb85",
+        "_value": "The least you two can do is enjoy some cake. It wouldn't be a birthday without it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "bbfc3ad2d6b04d29a6eb55bcaecc1ba7",
+        "_value": "This is pathetic. You have a better idea. The two of you should go and do something rewarding. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2547937812634719aa73ebec069fc3e2",
+        "_value": "<$NPC1:PronounSubjectCap> looks like <$NPC1:PronounSubject> probably wants to be alone anyway, you justify to yourself. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2547937812634719aa73ebec069fc3e2_M",
+        "_value": "He looks like he probably wants to be alone anyway, you justify to yourself. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2547937812634719aa73ebec069fc3e2_F",
+        "_value": "She looks like she probably wants to be alone anyway, you justify to yourself. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2547937812634719aa73ebec069fc3e2_N",
+        "_value": "They look like they probably wants to be alone anyway, you justify to yourself. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c5301b99ba04d6382eb086b7ec5c377",
+        "_value": "People probably got busy and missed the event. It doesn't mean anything, you assure <$NPC1:PronounObject>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c5301b99ba04d6382eb086b7ec5c377_M",
+        "_value": "People probably got busy and missed the event. It doesn't mean anything, you assure him. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c5301b99ba04d6382eb086b7ec5c377_F",
+        "_value": "People probably got busy and missed the event. It doesn't mean anything, you assure her. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c5301b99ba04d6382eb086b7ec5c377_N",
+        "_value": "People probably got busy and missed the event. It doesn't mean anything, you assure them. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4f3d67fb5470474c9490ad0d6971b84b",
+        "_value": "\"You're right,\" <$NPC1:PronounSubject> says, to the tune of 'I don't believe you.' \"Thanks for coming.\" That, at least, seems sincere. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4f3d67fb5470474c9490ad0d6971b84b_M",
+        "_value": "\"You're right,\" he says, to the tune of 'I don't believe you.' \"Thanks for coming.\" That, at least, seems sincere. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4f3d67fb5470474c9490ad0d6971b84b_F",
+        "_value": "\"You're right,\" she says, to the tune of 'I don't believe you.' \"Thanks for coming.\" That, at least, seems sincere. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4f3d67fb5470474c9490ad0d6971b84b_N",
+        "_value": "\"You're right,\" they say, to the tune of 'I don't believe you.' \"Thanks for coming.\" That, at least, seems sincere. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a01f0319f9154c3ca8be634cc0d158c1",
+        "_value": "You take your cue and exit."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1fde6a161c34fd59ac353be7fb43a23",
+        "_value": "And, <$NPC1:PronounSubject> went to all the trouble of gathering these precious ingredients. It'd be a crime to waste them."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1fde6a161c34fd59ac353be7fb43a23_M",
+        "_value": "And, he went to all the trouble of gathering these precious ingredients. It'd be a crime to waste them."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1fde6a161c34fd59ac353be7fb43a23_F",
+        "_value": "And, she went to all the trouble of gathering these precious ingredients. It'd be a crime to waste them."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1fde6a161c34fd59ac353be7fb43a23_N",
+        "_value": "And, they went to all the trouble of gathering these precious ingredients. It'd be a crime to waste them."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae73086d486f4ccaacb8a0c4e337d4d3",
+        "_value": "No need for food to go to waste. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ed243f7ef6d84908a95fcae78ff48d7f",
+        "_value": "<$NPC1:Firstname> perks up a little.  Undoubtedly a lot of focus, care, and attention went into this cake. But was it all worthwhile?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ed243f7ef6d84908a95fcae78ff48d7f_M",
+        "_value": "<$NPC1:Firstname> perks up a little.  Undoubtedly a lot of focus, care, and attention went into this cake. But was it all worthwhile?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ed243f7ef6d84908a95fcae78ff48d7f_F",
+        "_value": "<$NPC1:Firstname> perks up a little.  Undoubtedly a lot of focus, care, and attention went into this cake. But was it all worthwhile?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ed243f7ef6d84908a95fcae78ff48d7f_N",
+        "_value": "<$NPC1:Firstname> perks up a little.  Undoubtedly a lot of focus, care, and attention went into this cake. But was it all worthwhile?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9b05ee74766e462486184c7abcd5b22b",
+        "_value": "<$NPC1:PronounSubjectCap> slices the cake. You take a bite. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9b05ee74766e462486184c7abcd5b22b_M",
+        "_value": "He slices the cake. You take a bite. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9b05ee74766e462486184c7abcd5b22b_F",
+        "_value": "She slices the cake. You take a bite. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9b05ee74766e462486184c7abcd5b22b_N",
+        "_value": "They slice the cake. You take a bite. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cb8bdea8a60f4d68aee7a367d9aebb0e",
+        "_value": "Gorgeous, subtle flavors ride in on exemplary texture. This cake is magnificent. The subtle nuttiness of the ube carries the cream icing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9428f89aae8440c8877af9ead1da9648",
+        "_value": "<$NPC1:Firstname> sees your expression, and <$NPC1:PronounSubject> smiles for the first time in the evening."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9428f89aae8440c8877af9ead1da9648_M",
+        "_value": "<$NPC1:Firstname> sees your expression, and he smiles for the first time in the evening."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9428f89aae8440c8877af9ead1da9648_F",
+        "_value": "<$NPC1:Firstname> sees your expression, and she smiles for the first time in the evening."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9428f89aae8440c8877af9ead1da9648_N",
+        "_value": "<$NPC1:Firstname> sees your expression, and they smile for the first time in the evening."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d0730066488940ec9af4d6f07a20ad34",
+        "_value": "Everyone else is missing out, you compliment <$NPC1:PronounObject>. This incredible cake! Say, why <i>does</i> <$NPC1:PronounSubject> think nobody came?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d0730066488940ec9af4d6f07a20ad34_M",
+        "_value": "Everyone else is missing out, you compliment him. This incredible cake! Say, why <i>does</i> he think nobody came?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d0730066488940ec9af4d6f07a20ad34_F",
+        "_value": "Everyone else is missing out, you compliment her. This incredible cake! Say, why <i>does</i> she think nobody came?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d0730066488940ec9af4d6f07a20ad34_N",
+        "_value": "Everyone else is missing out, you compliment them. This incredible cake! Say, why <i>do</i> they think nobody came?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9251d343f7b4ff5b369c27576f700fc",
+        "_value": "<$NPC1:PronounSubjectCap> says <$NPC1:PronounSubject>'s aware that <$NPC1:PronounSubject> has no friends. It's been a challenge for <$NPC1:PronounObject>. <$NPC1:PronounSubjectCap>'d hoped this party would bring in some potential friends — but it turns out that the only people that attend a birthday party are people who are already your friends. Or your boss. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9251d343f7b4ff5b369c27576f700fc_M",
+        "_value": "He says he's aware that he has no friends. It's been a challenge for him. He'd hoped this party would bring in some potential friends — but it turns out that the only people that attend a birthday party are people who are already your friends. Or your boss. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9251d343f7b4ff5b369c27576f700fc_F",
+        "_value": "She says she's aware that she has no friends. It's been a challenge for her. She'd hoped this party would bring in some potential friends — but it turns out that the only people that attend a birthday party are people who are already your friends. Or your boss. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9251d343f7b4ff5b369c27576f700fc_N",
+        "_value": "They say they're aware that they have no friends. It's been a challenge for them. They'd hoped this party would bring in some potential friends — but it turns out that the only people that attend a birthday party are people who are already your friends. Or your boss. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c34019f01ce84f72840310cdfb304658",
+        "_value": "You propose giving it another try, this whole making friends thing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "44905cde0f3c45c4b6f007ee71c06b72",
+        "_value": "Why doesn't <$NPC1:PronounSubject> invite others to bake with <$NPC1:PronounObject>? Like a baking club? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "44905cde0f3c45c4b6f007ee71c06b72_M",
+        "_value": "Why doesn't he invite others to bake with him? Like a baking club? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "44905cde0f3c45c4b6f007ee71c06b72_F",
+        "_value": "Why doesn't she invite others to bake with her? Like a baking club? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "44905cde0f3c45c4b6f007ee71c06b72_N",
+        "_value": "Why don't they invite others to bake with them? Like a baking club? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "36d6297f31864f799a6f5bb094ce24d6",
+        "_value": "It'd be great to have people working together to come up with tastier ways to use what the ship has, during this lean time. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "632550f707164c41ba4d1a8ccc4743ab",
+        "_value": "<$NPC1:PronounSubjectCap> looks a little hesitant at first, but you're able to convince <$NPC1:PronounObject>. You promise to vouch for the deliciousness of <$NPC1:PronounPossAdj> cake too: <$NPC1:PronounSubject>'s clearly a qualified teacher. People will definitely show up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "632550f707164c41ba4d1a8ccc4743ab_M",
+        "_value": "He looks a little hesitant at first, but you're able to convince him. You promise to vouch for the deliciousness of his cake too: he's clearly a qualified teacher. People will definitely show up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "632550f707164c41ba4d1a8ccc4743ab_F",
+        "_value": "She looks a little hesitant at first, but you're able to convince her. You promise to vouch for the deliciousness of her cake too: she's clearly a qualified teacher. People will definitely show up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "632550f707164c41ba4d1a8ccc4743ab_N",
+        "_value": "They look a little hesitant at first, but you're able to convince them. You promise to vouch for the deliciousness of their cake too: they're clearly a qualified teacher. People will definitely show up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a295273db01a4cddaa7e0b9c4eccc570",
+        "_value": "<$NPC1:Firstname> thanks you for the idea. After another slice of cake, you head home. You get the feeling that <$NPC1:PronounPossAdj> social life is looking up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a295273db01a4cddaa7e0b9c4eccc570_M",
+        "_value": "<$NPC1:Firstname> thanks you for the idea. After another slice of cake, you head home. You get the feeling that his social life is looking up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a295273db01a4cddaa7e0b9c4eccc570_F",
+        "_value": "<$NPC1:Firstname> thanks you for the idea. After another slice of cake, you head home. You get the feeling that her social life is looking up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a295273db01a4cddaa7e0b9c4eccc570_N",
+        "_value": "<$NPC1:Firstname> thanks you for the idea. After another slice of cake, you head home. You get the feeling that their social life is looking up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c68e9015efac4db48a2817525392076c",
+        "_value": "You direct <$NPC1:PronounObject> to give the making friends thing another try. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c68e9015efac4db48a2817525392076c_M",
+        "_value": "You direct him to give the making friends thing another try. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c68e9015efac4db48a2817525392076c_F",
+        "_value": "You direct her to give the making friends thing another try. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c68e9015efac4db48a2817525392076c_N",
+        "_value": "You direct them to give the making friends thing another try. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4d437f4648d949f7a5dd07c9bca18684",
+        "_value": "Maybe <$NPC1:PronounSubject> could start a baking club? After all, even though <$NPC1:PronounPossAdj> socializing sucks, the cake is good at least. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4d437f4648d949f7a5dd07c9bca18684_M",
+        "_value": "Maybe he could start a baking club? After all, even though his socializing sucks, the cake is good at least. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4d437f4648d949f7a5dd07c9bca18684_F",
+        "_value": "Maybe she could start a baking club? After all, even though her socializing sucks, the cake is good at least. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4d437f4648d949f7a5dd07c9bca18684_N",
+        "_value": "Maybe they could start a baking club? After all, even though their socializing sucks, the cake is good at least. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "761412fa0dda4d3abc386153ae7b0259",
+        "_value": "Your quip lands like a rolled ankle. <$NPC1:Firstname>'s expression closes off. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "761412fa0dda4d3abc386153ae7b0259_M",
+        "_value": "Your quip lands like a rolled ankle. <$NPC1:Firstname>'s expression closes off. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "761412fa0dda4d3abc386153ae7b0259_F",
+        "_value": "Your quip lands like a rolled ankle. <$NPC1:Firstname>'s expression closes off. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "761412fa0dda4d3abc386153ae7b0259_N",
+        "_value": "Your quip lands like a rolled ankle. <$NPC1:Firstname>'s expression closes off. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8901e1fd456d43028f81f0fbecf87a13",
+        "_value": "You try and course correct the conversation, but it's too late. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d0bcbaa37e24ad6b1b8a4fc6ed4d951",
+        "_value": "You end up making one of those white lie social promises to hang out with <$NPC1:PronounObject> soon."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d0bcbaa37e24ad6b1b8a4fc6ed4d951_M",
+        "_value": "You end up making one of those white lie social promises to hang out with him soon."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d0bcbaa37e24ad6b1b8a4fc6ed4d951_F",
+        "_value": "You end up making one of those white lie social promises to hang out with her soon."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d0bcbaa37e24ad6b1b8a4fc6ed4d951_N",
+        "_value": "You end up making one of those white lie social promises to hang out with them soon."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fba0adb857dc42a28c1262c9079091ea",
+        "_value": "The cake is not good. There's no other way to say it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "150159938b554c0b978c6f07d2418f8f",
+        "_value": "It tastes like it was supposed to be an ube cream cake. Every single ingredient has been wasted on this concoction. It's dense, ill-mixed, and over-salted. It dries out the inside of your mouth somehow."
+      },
+      {
+        "_displayName": "",
+        "_guid": "55297d0e3ae24e5b85bd3f74daf9b724",
+        "_value": "<$NPC1:Firstname> sees your expression. <$NPC1:PronounSubjectCap> tastes <$NPC1:PronounPossAdj> own cake."
+      },
+      {
+        "_displayName": "",
+        "_guid": "55297d0e3ae24e5b85bd3f74daf9b724_M",
+        "_value": "<$NPC1:Firstname> sees your expression. He tastes his own cake."
+      },
+      {
+        "_displayName": "",
+        "_guid": "55297d0e3ae24e5b85bd3f74daf9b724_F",
+        "_value": "<$NPC1:Firstname> sees your expression. She tastes her own cake."
+      },
+      {
+        "_displayName": "",
+        "_guid": "55297d0e3ae24e5b85bd3f74daf9b724_N",
+        "_value": "<$NPC1:Firstname> sees your expression. They taste their own cake."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8b4f4fc0d017499ba21da8b0ea9c21f3",
+        "_value": "Wordlessly <$NPC1:PronounSubject> puts the plate down. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8b4f4fc0d017499ba21da8b0ea9c21f3_M",
+        "_value": "Wordlessly he puts the plate down. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8b4f4fc0d017499ba21da8b0ea9c21f3_F",
+        "_value": "Wordlessly she puts the plate down. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8b4f4fc0d017499ba21da8b0ea9c21f3_N",
+        "_value": "Wordlessly they put the plate down. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a74eb1ad9cb64c67b1e4ecb9271ff89a",
+        "_value": "You rush to fill the silence. Maybe <$NPC1:PronounSubject> could try some other ways to make friends, so that next year's birthday celebration goes differently. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a74eb1ad9cb64c67b1e4ecb9271ff89a_M",
+        "_value": "You rush to fill the silence. Maybe he could try some other ways to make friends, so that next year's birthday celebration goes differently. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a74eb1ad9cb64c67b1e4ecb9271ff89a_F",
+        "_value": "You rush to fill the silence. Maybe she could try some other ways to make friends, so that next year's birthday celebration goes differently. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a74eb1ad9cb64c67b1e4ecb9271ff89a_N",
+        "_value": "You rush to fill the silence. Maybe they could try some other ways to make friends, so that next year's birthday celebration goes differently. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6adba1b2529644b9a255cfecc3bdd6c3",
+        "_value": "As you look at this friendless sap who can't even make a cake, an idea comes to you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "43c8402cc920437883e573ce9c65a44c",
+        "_value": "You propose starting a baking club, one where anyone who wants to learn how to bake well can come and meet new people while learning. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ddb64b627ba848bc84e3dba9ffdddbbd",
+        "_value": "It'll take some ingenuity with food supplies running low, but necessity is the mother of invention. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "23793e4844b94099a2fc0c6cb71a83ef",
+        "_value": "There's enough learning materials in the archives, and <$NPC1:PronounSubject> could probably find experienced bakers who'd be happy to volunteer with lessons. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "23793e4844b94099a2fc0c6cb71a83ef_M",
+        "_value": "There's enough learning materials in the archives, and he could probably find experienced bakers who'd be happy to volunteer with lessons. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "23793e4844b94099a2fc0c6cb71a83ef_F",
+        "_value": "There's enough learning materials in the archives, and she could probably find experienced bakers who'd be happy to volunteer with lessons. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "23793e4844b94099a2fc0c6cb71a83ef_N",
+        "_value": "There's enough learning materials in the archives, and they could probably find experienced bakers who'd be happy to volunteer with lessons. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1e30a7e618424acf90f8276a4a28aa5c",
+        "_value": "As you describe the possibilities, the depressive cloud seems to lift from <$NPC1:PronounObject>. \"We could recreate family recipes from earth,\" <$NPC1:PronounSubject> volunteers, warming to the idea."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1e30a7e618424acf90f8276a4a28aa5c_M",
+        "_value": "As you describe the possibilities, the depressive cloud seems to lift from him. \"We could recreate family recipes from earth,\" he volunteers, warming to the idea."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1e30a7e618424acf90f8276a4a28aa5c_F",
+        "_value": "As you describe the possibilities, the depressive cloud seems to lift from her. \"We could recreate family recipes from earth,\" she volunteers, warming to the idea."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1e30a7e618424acf90f8276a4a28aa5c_N",
+        "_value": "As you describe the possibilities, the depressive cloud seems to lift from them. \"We could recreate family recipes from earth,\" they volunteer, warming to the idea."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f3cee1188e83428b8c89c10e30d87218",
+        "_value": "Hopefully <$NPC1:PronounSubject> can acquire some social skills — and baking skills — before the next time <$NPC1:PronounSubject> hosts a gathering."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f3cee1188e83428b8c89c10e30d87218_M",
+        "_value": "Hopefully he can acquire some social skills — and baking skills — before the next time he hosts a gathering."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f3cee1188e83428b8c89c10e30d87218_F",
+        "_value": "Hopefully she can acquire some social skills — and baking skills — before the next time she hosts a gathering."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f3cee1188e83428b8c89c10e30d87218_N",
+        "_value": "Hopefully they can acquire some social skills — and baking skills — before the next time they host a gathering."
+      },
+      {
+        "_displayName": "",
+        "_guid": "404c7fd86ecf4aba99ea6144e34bf404",
+        "_value": "As you look at this friendless sap who can't even make a cake, an idea comes to you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "91984173bb6c499f864ca3d2c30adf5b",
+        "_value": "Why doesn't <$NPC1:PronounSubject> start a baking club? There must be plenty of people aboard who want to bake but can't, and end up wasting precious ingredients. They ought to help each other out. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "91984173bb6c499f864ca3d2c30adf5b_M",
+        "_value": "Why doesn't he start a baking club? There must be plenty of people aboard who want to bake but can't, and end up wasting precious ingredients. They ought to help each other out. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "91984173bb6c499f864ca3d2c30adf5b_F",
+        "_value": "Why doesn't she start a baking club? There must be plenty of people aboard who want to bake but can't, and end up wasting precious ingredients. They ought to help each other out. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "91984173bb6c499f864ca3d2c30adf5b_N",
+        "_value": "Why don't they start a baking club? There must be plenty of people aboard who want to bake but can't, and end up wasting precious ingredients. They ought to help each other out. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cf6d79ed1c0c43fcaf35f8b458cea01a",
+        "_value": "<$NPC1:PronounSubjectCap> doesn't look enthusiastic. You realize, a little too late, that it sounds like you want <$NPC1:PronounObject> to form some kind of bad bakers' rehabilitation group for the good of the ship, not for <$NPC1:PronounPossAdj> benefit. You try to backtrack a little, but it's too late. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cf6d79ed1c0c43fcaf35f8b458cea01a_M",
+        "_value": "He doesn't look enthusiastic. You realize, a little too late, that it sounds like you want him to form some kind of bad bakers' rehabilitation group for the good of the ship, not for his benefit. You try to backtrack a little, but it's too late. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cf6d79ed1c0c43fcaf35f8b458cea01a_F",
+        "_value": "She doesn't look enthusiastic. You realize, a little too late, that it sounds like you want her to form some kind of bad bakers' rehabilitation group for the good of the ship, not for her benefit. You try to backtrack a little, but it's too late. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cf6d79ed1c0c43fcaf35f8b458cea01a_N",
+        "_value": "They don't look enthusiastic. You realize, a little too late, that it sounds like you want them to form some kind of bad bakers' rehabilitation group for the good of the ship, not for their benefit. You try to backtrack a little, but it's too late. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "90cd007060d1491684d6283b6e86b598",
+        "_value": "<$NPC1:PronounSubjectCap> more or less invites you to leave, after that. You end up making a white lie promise to hang out with <$NPC1:PronounObject> soon, but neither of you believes it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "90cd007060d1491684d6283b6e86b598_M",
+        "_value": "He more or less invites you to leave, after that. You end up making a white lie promise to hang out with him soon, but neither of you believes it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "90cd007060d1491684d6283b6e86b598_F",
+        "_value": "She more or less invites you to leave, after that. You end up making a white lie promise to hang out with her soon, but neither of you believes it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "90cd007060d1491684d6283b6e86b598_N",
+        "_value": "They more or less invite you to leave, after that. You end up making a white lie promise to hang out with them soon, but neither of you believes it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cb353a7b2610459cab3cf4905c5a4335",
+        "_value": "<$NPC1:Firstname> deserves a proper birthday celebration, and you're going to see it through. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cb353a7b2610459cab3cf4905c5a4335_M",
+        "_value": "<$NPC1:Firstname> deserves a proper birthday celebration, and you're going to see it through. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cb353a7b2610459cab3cf4905c5a4335_F",
+        "_value": "<$NPC1:Firstname> deserves a proper birthday celebration, and you're going to see it through. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cb353a7b2610459cab3cf4905c5a4335_N",
+        "_value": "<$NPC1:Firstname> deserves a proper birthday celebration, and you're going to see it through. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "635b79f7449846adbb19832d4c54421d",
+        "_value": "You're going to make it a birthday <$NPC1:PronounSubject>'ll never forget.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "635b79f7449846adbb19832d4c54421d_M",
+        "_value": "You're going to make it a birthday he'll never forget.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "635b79f7449846adbb19832d4c54421d_F",
+        "_value": "You're going to make it a birthday she'll never forget.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "635b79f7449846adbb19832d4c54421d_N",
+        "_value": "You're going to make it a birthday they'll never forget.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d68e81baa32f4459a3a8328b4b13ea55",
+        "_value": "Your enthusiasm is clearly infectious. Despite <$NPC1:PronounReflex>, <$NPC1:PronounSubject> begins to smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d68e81baa32f4459a3a8328b4b13ea55_M",
+        "_value": "Your enthusiasm is clearly infectious. Despite himself, he begins to smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d68e81baa32f4459a3a8328b4b13ea55_F",
+        "_value": "Your enthusiasm is clearly infectious. Despite herself, she begins to smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d68e81baa32f4459a3a8328b4b13ea55_N",
+        "_value": "Your enthusiasm is clearly infectious. Despite themself, they begin to smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "56cb3d1a13784ab4946ed5a6db960047",
+        "_value": "\"Well, what would we do, exactly?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0a91ab63d9aa4b8b801939fef9a19208",
+        "_value": "[Fun: Go on a fun hike.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "354f9b7237834fe1bcb7aa8418e2157d",
+        "_value": "[Relax: Go on a relaxing picnic.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f09bdc83647439bb0d6902936f608ad",
+        "_value": "[Challenge: Go on a challenging cave exploration.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "45995bb08ff042a79c02566598a6d01f",
+        "_value": "<$NPC1:PronounSubjectCap> looks intimidated by your eagerness. Maybe it's just a little too forced. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "45995bb08ff042a79c02566598a6d01f_M",
+        "_value": "He looks intimidated by your eagerness. Maybe it's just a little too forced. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "45995bb08ff042a79c02566598a6d01f_F",
+        "_value": "She looks intimidated by your eagerness. Maybe it's just a little too forced. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "45995bb08ff042a79c02566598a6d01f_N",
+        "_value": "They look intimidated by your eagerness. Maybe it's just a little too forced. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a9be4af5bc5e41d3aa7f6d6764d19580",
+        "_value": "The more you explain how <i>fun</i> it'll be, the more <$NPC1:PronounSubject> retreats. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a9be4af5bc5e41d3aa7f6d6764d19580_M",
+        "_value": "The more you explain how <i>fun</i> it'll be, the more he retreats. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a9be4af5bc5e41d3aa7f6d6764d19580_F",
+        "_value": "The more you explain how <i>fun</i> it'll be, the more she retreats. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a9be4af5bc5e41d3aa7f6d6764d19580_N",
+        "_value": "The more you explain how <i>fun</i> it'll be, the more they retreat. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c0da4bf70a1949229a928a00a1609da0",
+        "_value": "\"I don't need to be a charity case,\" <$NPC1:PronounSubject> says finally. \"Thanks, but, let's just drop it. I'll just stay here, in case anyone turns up at the last second. You can go if you want.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "c0da4bf70a1949229a928a00a1609da0_M",
+        "_value": "\"I don't need to be a charity case,\" he says finally. \"Thanks, but, let's just drop it. I'll just stay here, in case anyone turns up at the last second. You can go if you want.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "c0da4bf70a1949229a928a00a1609da0_F",
+        "_value": "\"I don't need to be a charity case,\" she says finally. \"Thanks, but, let's just drop it. I'll just stay here, in case anyone turns up at the last second. You can go if you want.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "c0da4bf70a1949229a928a00a1609da0_N",
+        "_value": "\"I don't need to be a charity case,\" they say finally. \"Thanks, but, let's just drop it. I'll just stay here, in case anyone turns up at the last second. You can go if you want.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "a3dd63ec64b84b52a9e48995e3b603ef",
+        "_value": "What <$NPC1:Firstname> needs is a fun hike. The temperate biome has some beautiful wilderness that deserves appreciation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a3dd63ec64b84b52a9e48995e3b603ef_M",
+        "_value": "What <$NPC1:Firstname> needs is a fun hike. The temperate biome has some beautiful wilderness that deserves appreciation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a3dd63ec64b84b52a9e48995e3b603ef_F",
+        "_value": "What <$NPC1:Firstname> needs is a fun hike. The temperate biome has some beautiful wilderness that deserves appreciation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a3dd63ec64b84b52a9e48995e3b603ef_N",
+        "_value": "What <$NPC1:Firstname> needs is a fun hike. The temperate biome has some beautiful wilderness that deserves appreciation."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d7526cf180984e8aadf88923843c59ee",
+        "_value": "What <$NPC1:Firstname> needs is a relaxing picnic. You know a nice spot by the water's edge that'll be perfect."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d7526cf180984e8aadf88923843c59ee_M",
+        "_value": "What <$NPC1:Firstname> needs is a relaxing picnic. You know a nice spot by the water's edge that'll be perfect."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d7526cf180984e8aadf88923843c59ee_F",
+        "_value": "What <$NPC1:Firstname> needs is a relaxing picnic. You know a nice spot by the water's edge that'll be perfect."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d7526cf180984e8aadf88923843c59ee_N",
+        "_value": "What <$NPC1:Firstname> needs is a relaxing picnic. You know a nice spot by the water's edge that'll be perfect."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b38bcff7afc745af9af5bcf904d184c1",
+        "_value": "What <$NPC1:Firstname> needs is a challenge, maybe in the artificial caves. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b38bcff7afc745af9af5bcf904d184c1_M",
+        "_value": "What <$NPC1:Firstname> needs is a challenge, maybe in the artificial caves. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b38bcff7afc745af9af5bcf904d184c1_F",
+        "_value": "What <$NPC1:Firstname> needs is a challenge, maybe in the artificial caves. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b38bcff7afc745af9af5bcf904d184c1_N",
+        "_value": "What <$NPC1:Firstname> needs is a challenge, maybe in the artificial caves. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7bdeae2375254265809bfef4bb4e0956",
+        "_value": "You agree to meet the next day."
+      },
+      {
+        "_displayName": "",
+        "_guid": "bfb82197203f4268bb2e5bd1be1c5de1",
+        "_value": "You spend the morning hiking together."
+      },
+      {
+        "_displayName": "",
+        "_guid": "68f53a9255e24372bb143019dbf2139d",
+        "_value": "As you stroll through the biome's little valleys and modest peaks, the two of you chat about lighthearted things. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a206448729f545059a30afbbe2bf9429",
+        "_value": "You start to see that there's a subtle sense of humor in <$NPC1:Firstname>. During the hike, you try to encourage it. <$NPC1:PronounSubjectCap> even makes you laugh several times. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a206448729f545059a30afbbe2bf9429_M",
+        "_value": "You start to see that there's a subtle sense of humor in <$NPC1:Firstname>. During the hike, you try to encourage it. He even makes you laugh several times. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a206448729f545059a30afbbe2bf9429_F",
+        "_value": "You start to see that there's a subtle sense of humor in <$NPC1:Firstname>. During the hike, you try to encourage it. She even makes you laugh several times. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a206448729f545059a30afbbe2bf9429_N",
+        "_value": "You start to see that there's a subtle sense of humor in <$NPC1:Firstname>. During the hike, you try to encourage it. They even make you laugh several times. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e0d2985dedf3431a938d607e899e1e4c",
+        "_value": "You compliment <$NPC1:PronounObject>: you hadn't known <$NPC1:PronounSubject> was so much fun! As soon as this gets out, you're certain <$NPC1:PronounSubject>'ll attract friends with ease. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e0d2985dedf3431a938d607e899e1e4c_M",
+        "_value": "You compliment him: you hadn't known he was so much fun! As soon as this gets out, you're certain he'll attract friends with ease. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e0d2985dedf3431a938d607e899e1e4c_F",
+        "_value": "You compliment her: you hadn't known she was so much fun! As soon as this gets out, you're certain she'll attract friends with ease. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e0d2985dedf3431a938d607e899e1e4c_N",
+        "_value": "You compliment them: you hadn't known they were so much fun! As soon as this gets out, you're certain they'll attract friends with ease. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "04f039dd954f4f3da30947bbca029ec5",
+        "_value": "You both agree to find time to return to see the beautiful view from this little hill you found. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6071f3cb080c47e58fdbf1388d98e019",
+        "_value": "You agree to meet the next day."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7d5a5ef8c8c2414d879f692068d34c04",
+        "_value": "You spend the afternoon having a picnic by the water. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "70ea6b53221144b4a512275206566405",
+        "_value": "As you work your way through the picnic kit you picked up from the communal hall, the two of you talk about all the things on your minds. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "54410518852e409e8747716e5b546608",
+        "_value": "You can see that beneath the isolation there's a thoughtful, considerate, and grounded person who has a lot to offer others. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a6ed6214ebc441b8ad34e85a4f453d33",
+        "_value": "You tell <$NPC1:PronounObject> that if <$NPC1:PronounSubject> approaches the world calmly like this, surely <$NPC1:PronounSubject>'ll have friends in no time. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a6ed6214ebc441b8ad34e85a4f453d33_M",
+        "_value": "You tell him that if he approaches the world calmly like this, surely he'll have friends in no time. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a6ed6214ebc441b8ad34e85a4f453d33_F",
+        "_value": "You tell her that if she approaches the world calmly like this, surely she'll have friends in no time. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a6ed6214ebc441b8ad34e85a4f453d33_N",
+        "_value": "You tell them that if they approach the world calmly like this, surely they'll have friends in no time. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "45a9e36dcc384f18a3dadb2dfc402460",
+        "_value": "<$NPC1:Firstname> smiles back, a real smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "45a9e36dcc384f18a3dadb2dfc402460_M",
+        "_value": "<$NPC1:Firstname> smiles back, a real smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "45a9e36dcc384f18a3dadb2dfc402460_F",
+        "_value": "<$NPC1:Firstname> smiles back, a real smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "45a9e36dcc384f18a3dadb2dfc402460_N",
+        "_value": "<$NPC1:Firstname> smiles back, a real smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "509c9a9dd579466bb5982a487a9ce3f7",
+        "_value": "You agree to meet the next day."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a22d8d2ca774522bb9ddf7a77490802",
+        "_value": "You spend the afternoon exploring the biome's constructed cave system."
+      },
+      {
+        "_displayName": "",
+        "_guid": "985bca104a9e45af8a283f67d08596d4",
+        "_value": "There's no sign of the Scales growth that surprised you here once before."
+      },
+      {
+        "_displayName": "",
+        "_guid": "05f3b85e21bf452f9038f24879a3baa3",
+        "_value": "As the pair of you discover tight squeezes and undocumented antechambers, <$NPC1:Firstname>'s nervousness slowly fades. <$NPC1:PronounSubjectCap> starts trusting you, and you <$NPC1:PronounObject>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "05f3b85e21bf452f9038f24879a3baa3_M",
+        "_value": "As the pair of you discover tight squeezes and undocumented antechambers, <$NPC1:Firstname>'s nervousness slowly fades. He starts trusting you, and you him. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "05f3b85e21bf452f9038f24879a3baa3_F",
+        "_value": "As the pair of you discover tight squeezes and undocumented antechambers, <$NPC1:Firstname>'s nervousness slowly fades. She starts trusting you, and you her. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "05f3b85e21bf452f9038f24879a3baa3_N",
+        "_value": "As the pair of you discover tight squeezes and undocumented antechambers, <$NPC1:Firstname>'s nervousness slowly fades. They starts trusting you, and you them. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2be8b1be5ad949c1b18513b11a1dabd9",
+        "_value": "By the time you think you've charted the entire little system, a new confidence has emerged in <$NPC1:PronounObject>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2be8b1be5ad949c1b18513b11a1dabd9_M",
+        "_value": "By the time you think you've charted the entire little system, a new confidence has emerged in him. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2be8b1be5ad949c1b18513b11a1dabd9_F",
+        "_value": "By the time you think you've charted the entire little system, a new confidence has emerged in her. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2be8b1be5ad949c1b18513b11a1dabd9_N",
+        "_value": "By the time you think you've charted the entire little system, a new confidence has emerged in them. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4b92203d93ba4b19926661abe2e1fd7a",
+        "_value": "You tell <$NPC1:PronounObject> that if <$NPC1:PronounSubject> can carry this confidence back into her everyday life, <$NPC1:PronounSubject>'ll have no difficulty making friends. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4b92203d93ba4b19926661abe2e1fd7a_M",
+        "_value": "You tell him that if he can carry this confidence back into her everyday life, he'll have no difficulty making friends. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4b92203d93ba4b19926661abe2e1fd7a_F",
+        "_value": "You tell her that if she can carry this confidence back into her everyday life, she'll have no difficulty making friends. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4b92203d93ba4b19926661abe2e1fd7a_N",
+        "_value": "You tell them that if they can carry this confidence back into her everyday life, they'll have no difficulty making friends. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "05ea918917bc4d09bb8ffa601c3507d4",
+        "_value": "<$NPC1:Firstname> smiles back, a real smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "05ea918917bc4d09bb8ffa601c3507d4_M",
+        "_value": "<$NPC1:Firstname> smiles back, a real smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "05ea918917bc4d09bb8ffa601c3507d4_F",
+        "_value": "<$NPC1:Firstname> smiles back, a real smile. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "05ea918917bc4d09bb8ffa601c3507d4_N",
+        "_value": "<$NPC1:Firstname> smiles back, a real smile. "
+      }
+    ]
+  }
+}

@@ -1,0 +1,917 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "WellbeingEffectsDictionary_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "0ff7cd9aaed1453a98af32474977335b",
+        "_guid": "0ff7cd9aaed1453a98af32474977335b",
+        "_value": "Unexplained Radio Station"
+      },
+      {
+        "_displayName": "b74d353889a249499ba8dedaa411a627",
+        "_guid": "b74d353889a249499ba8dedaa411a627",
+        "_value": "People seem to be enjoying this radio station, for some reason"
+      },
+      {
+        "_displayName": "92afdfb7b6ef43f28d658962c5b92b9c",
+        "_guid": "92afdfb7b6ef43f28d658962c5b92b9c",
+        "_value": "All Rovers Operational"
+      },
+      {
+        "_displayName": "e10e350d45844c08b5579adb81b3912d",
+        "_guid": "e10e350d45844c08b5579adb81b3912d",
+        "_value": "Work is a little easier with all the rovers usable"
+      },
+      {
+        "_displayName": "d1ceeda74741adf44816432118440ea2",
+        "_guid": "d1ceeda74741adf44816432118440ea2",
+        "_value": "Verdancy"
+      },
+      {
+        "_displayName": "2963724e71443c04dab50d036f17844e",
+        "_guid": "2963724e71443c04dab50d036f17844e",
+        "_value": "The final stage in our restoration efforts returns life to the soil"
+      },
+      {
+        "_displayName": "4cf5a33bf95866a42a4058ca518b1381",
+        "_guid": "4cf5a33bf95866a42a4058ca518b1381",
+        "_value": "Fresh Water Sources"
+      },
+      {
+        "_displayName": "c29a27bc5e8dfb24c93de289c5352e64",
+        "_guid": "c29a27bc5e8dfb24c93de289c5352e64",
+        "_value": "People are drinking fresh water. It tastes a lot better than the stale water coming from tanks."
+      },
+      {
+        "_displayName": "805621c806b315649855af58ef67892d",
+        "_guid": "805621c806b315649855af58ef67892d",
+        "_value": "Real Food"
+      },
+      {
+        "_displayName": "7873fdd5e7acb6540aa41a6b7337917f",
+        "_guid": "7873fdd5e7acb6540aa41a6b7337917f",
+        "_value": "Cricket gruel is no longer the only food source"
+      },
+      {
+        "_displayName": "323a105086dc3cc438a1322b5b74f68b",
+        "_guid": "323a105086dc3cc438a1322b5b74f68b",
+        "_value": "Nicer Homes"
+      },
+      {
+        "_displayName": "f255daaaea681aa49967d7de0103044a",
+        "_guid": "f255daaaea681aa49967d7de0103044a",
+        "_value": "The comfort and stability of a real place to live are priceless "
+      },
+      {
+        "_displayName": "8d88a073d574fc14ab42feb6e4f6af51",
+        "_guid": "8d88a073d574fc14ab42feb6e4f6af51",
+        "_value": "Reservation Areas"
+      },
+      {
+        "_displayName": "15c82f40da15d3644abb0af34118be99",
+        "_guid": "15c82f40da15d3644abb0af34118be99",
+        "_value": "Reservation areas are vital to the restoration of the biome"
+      },
+      {
+        "_displayName": "ed1af4d41cf66cd4bb22a738140390b7",
+        "_guid": "ed1af4d41cf66cd4bb22a738140390b7",
+        "_value": "Nitrates Removal"
+      },
+      {
+        "_displayName": "aad19acc5cbea28489dc2ca819b866ab",
+        "_guid": "aad19acc5cbea28489dc2ca819b866ab",
+        "_value": "Nitrates are being removed, moving the biome closer to health"
+      },
+      {
+        "_displayName": "deb1435f89aca5f4eaf51c9ad2ecd69f",
+        "_guid": "deb1435f89aca5f4eaf51c9ad2ecd69f",
+        "_value": "Stabilization Efforts"
+      },
+      {
+        "_displayName": "46d1e1ef605094a47a176851a506bbcc",
+        "_guid": "46d1e1ef605094a47a176851a506bbcc",
+        "_value": "We are building infrastructure to deal with the overabundance of nitrates"
+      },
+      {
+        "_displayName": "fd60ef588b8f71e498133ddc40cec0d3",
+        "_guid": "fd60ef588b8f71e498133ddc40cec0d3",
+        "_value": "Cramped Homes"
+      },
+      {
+        "_displayName": "831742dd3d313044fb9615286654cf89",
+        "_guid": "831742dd3d313044fb9615286654cf89",
+        "_value": "People are unhappy living in cramped, temporary shelters"
+      },
+      {
+        "_displayName": "438ba8bf2b561be49b2df959b569e9cb",
+        "_guid": "438ba8bf2b561be49b2df959b569e9cb",
+        "_value": "Eating Crickets"
+      },
+      {
+        "_displayName": "6d15b49cf6c4a9d4eabfad4ddceadb05",
+        "_guid": "6d15b49cf6c4a9d4eabfad4ddceadb05",
+        "_value": "Eating only crickets is demoralizing the crew"
+      },
+      {
+        "_displayName": "384fc30d95bb5cd40b5a21480ad4a492",
+        "_guid": "384fc30d95bb5cd40b5a21480ad4a492",
+        "_value": "Energy Optimizations"
+      },
+      {
+        "_displayName": "4233043e8f3625c48a104cca14b0ca8a",
+        "_guid": "4233043e8f3625c48a104cca14b0ca8a",
+        "_value": "Powered structures: -1 power demand"
+      },
+      {
+        "_displayName": "96ca2ed84f7e64e418363e85eca42711",
+        "_guid": "96ca2ed84f7e64e418363e85eca42711",
+        "_value": "Hyper Hydration"
+      },
+      {
+        "_displayName": "5c0e812ec3bd2484a8317f197ffccef9",
+        "_guid": "5c0e812ec3bd2484a8317f197ffccef9",
+        "_value": "Water-producing structures: +10% output increase"
+      },
+      {
+        "_displayName": "6c81f8ff3a0b24c499fbc2c9c8aa5143",
+        "_guid": "6c81f8ff3a0b24c499fbc2c9c8aa5143",
+        "_value": "High Yield"
+      },
+      {
+        "_displayName": "ae7728d4497918246a596b26a5e034b8",
+        "_guid": "ae7728d4497918246a596b26a5e034b8",
+        "_value": "Food-producing structures: +10% output increase "
+      },
+      {
+        "_displayName": "012a855a2ab84dc4cb0057e74ccf224e",
+        "_guid": "012a855a2ab84dc4cb0057e74ccf224e",
+        "_value": "Public Health Programs"
+      },
+      {
+        "_displayName": "60b05aedefc3f0449a823374523ee6cd",
+        "_guid": "60b05aedefc3f0449a823374523ee6cd",
+        "_value": "All structures: -1 health demand"
+      },
+      {
+        "_displayName": "ae2af1894f4acb549b32228190100c10",
+        "_guid": "ae2af1894f4acb549b32228190100c10",
+        "_value": "Better Health Coverage"
+      },
+      {
+        "_displayName": "3ee6bcefa2eb61c4d9dc7e987fc6157f",
+        "_guid": "3ee6bcefa2eb61c4d9dc7e987fc6157f",
+        "_value": "Health structures: +1 range"
+      },
+      {
+        "_displayName": "db47fc814ddbddb499b595118c1b3d6f",
+        "_guid": "db47fc814ddbddb499b595118c1b3d6f",
+        "_value": "Efficient Healthcare"
+      },
+      {
+        "_displayName": "bce32ba2c35031346a1f5c475a00e30d",
+        "_guid": "bce32ba2c35031346a1f5c475a00e30d",
+        "_value": "Health-producing structures: +10% output increase"
+      },
+      {
+        "_displayName": "895359d50460fe5449e3ce89a7b660dd",
+        "_guid": "895359d50460fe5449e3ce89a7b660dd",
+        "_value": "Resource Optimizations"
+      },
+      {
+        "_displayName": "3e6895731957cd54f86001f417be0ab0",
+        "_guid": "3e6895731957cd54f86001f417be0ab0",
+        "_value": "Breakthroughs in resource requirements have increased sustainability "
+      },
+      {
+        "_displayName": "59f3334775b20024484175d65fbf9756",
+        "_guid": "59f3334775b20024484175d65fbf9756",
+        "_value": "Boredom"
+      },
+      {
+        "_displayName": "a4396e78dbdd0ad439806d37a321e2ef",
+        "_guid": "a4396e78dbdd0ad439806d37a321e2ef",
+        "_value": "The crew is restless and bored"
+      },
+      {
+        "_displayName": "669f94aed385b484ba9c8a3ee70f60ac",
+        "_guid": "669f94aed385b484ba9c8a3ee70f60ac",
+        "_value": "Brownouts"
+      },
+      {
+        "_displayName": "58f5e8b97756f3c47ab912322f88689e",
+        "_guid": "58f5e8b97756f3c47ab912322f88689e",
+        "_value": "Powered structures: 10% chance to become non-functional for 10 turns"
+      },
+      {
+        "_displayName": "c6f2987b41a389e4592e05370f44e428",
+        "_guid": "c6f2987b41a389e4592e05370f44e428",
+        "_value": "Power Hungry"
+      },
+      {
+        "_displayName": "5a9efa39b354a544d957112f3b5e2e64",
+        "_guid": "5a9efa39b354a544d957112f3b5e2e64",
+        "_value": "Powered structures: +1 power demand"
+      },
+      {
+        "_displayName": "03be618e2822f2d439170a11d66cb21d",
+        "_guid": "03be618e2822f2d439170a11d66cb21d",
+        "_value": "Reduced Power Efficiency"
+      },
+      {
+        "_displayName": "5dd3f75ed0b9c9949bb30f65ff0bb3f1",
+        "_guid": "5dd3f75ed0b9c9949bb30f65ff0bb3f1",
+        "_value": "Powered structures: -1 range"
+      },
+      {
+        "_displayName": "19f683be810383d41a9c17e2965b3021",
+        "_guid": "19f683be810383d41a9c17e2965b3021",
+        "_value": "Thirsty Homes"
+      },
+      {
+        "_displayName": "46612ce2b6d66b34aa7561ac063d0cbd",
+        "_guid": "46612ce2b6d66b34aa7561ac063d0cbd",
+        "_value": "Habitats: +1 water demand"
+      },
+      {
+        "_displayName": "e7e733f017054ce4ababac9a1f105a49",
+        "_guid": "e7e733f017054ce4ababac9a1f105a49",
+        "_value": "Gluttons"
+      },
+      {
+        "_displayName": "7f72e39e54b1f6b43b790467962ed0f2",
+        "_guid": "7f72e39e54b1f6b43b790467962ed0f2",
+        "_value": "Habitats: +1 food demand"
+      },
+      {
+        "_displayName": "911def626975eda499c13e3179e8fc27",
+        "_guid": "911def626975eda499c13e3179e8fc27",
+        "_value": "Housing Capacity Limits"
+      },
+      {
+        "_displayName": "3c44a978c225c064d939a495f47f8e9f",
+        "_guid": "3c44a978c225c064d939a495f47f8e9f",
+        "_value": "Habitats: -1 capacity"
+      },
+      {
+        "_displayName": "e4bd506e095a3874e99115daa2acdac6",
+        "_guid": "e4bd506e095a3874e99115daa2acdac6",
+        "_value": "Rationing"
+      },
+      {
+        "_displayName": "4d487622ffb1b124780ffec13231011e",
+        "_guid": "4d487622ffb1b124780ffec13231011e",
+        "_value": "Food-producing structures: -25% output"
+      },
+      {
+        "_displayName": "ffaa086e2838b1f44a0e78860f933f2f",
+        "_guid": "ffaa086e2838b1f44a0e78860f933f2f",
+        "_value": "Quarantine"
+      },
+      {
+        "_displayName": "ce6ee91affec31b4abb1cf7ed39d0995",
+        "_guid": "ce6ee91affec31b4abb1cf7ed39d0995",
+        "_value": "Medical facilities are overwhelmed and are struggling to provide healthcare"
+      },
+      {
+        "_displayName": "72d6ff6cbf6d1244586ad766ecbd5577",
+        "_guid": "72d6ff6cbf6d1244586ad766ecbd5577",
+        "_value": "Health Scare"
+      },
+      {
+        "_displayName": "1feed2c2a3cf1304cadf395819b1555c",
+        "_guid": "1feed2c2a3cf1304cadf395819b1555c",
+        "_value": "Healthcare: +20% demand"
+      },
+      {
+        "_displayName": "944d6d999cec1e648b8411a18d2aa0cc",
+        "_guid": "944d6d999cec1e648b8411a18d2aa0cc",
+        "_value": "Rubble"
+      },
+      {
+        "_displayName": "a8a1e5636e095404eb82cb5d42658813",
+        "_guid": "a8a1e5636e095404eb82cb5d42658813",
+        "_value": "The crew complain about the scrap pile eyesores everywhere"
+      },
+      {
+        "_displayName": "b39e017d61b41be4793e253be3cb40f4",
+        "_guid": "b39e017d61b41be4793e253be3cb40f4",
+        "_value": "Damaged Food Supply"
+      },
+      {
+        "_displayName": "15bc40b75f37cb84881eac84fa465c2b",
+        "_guid": "15bc40b75f37cb84881eac84fa465c2b",
+        "_value": "Food-producing structures: -10% output"
+      },
+      {
+        "_displayName": "557b5d66b58bedb4fbed62646118839f",
+        "_guid": "557b5d66b58bedb4fbed62646118839f",
+        "_value": "Damaged Water Supply"
+      },
+      {
+        "_displayName": "f50cb96fcf0b55c46a4e0eb68941ebec",
+        "_guid": "f50cb96fcf0b55c46a4e0eb68941ebec",
+        "_value": "Water-producing structures: -10% output"
+      },
+      {
+        "_displayName": "1365763a8cb24c6fbedccc2121839a8d",
+        "_guid": "1365763a8cb24c6fbedccc2121839a8d",
+        "_value": "Leaf Landings"
+      },
+      {
+        "_displayName": "9211ca653cb74d54be37333030f80a4c",
+        "_guid": "9211ca653cb74d54be37333030f80a4c",
+        "_value": "The young and young at heart are frolicking in the dry leaf piles at every opportunity"
+      },
+      {
+        "_displayName": "c80bee2916ff4949bc98eba70f154d6f",
+        "_guid": "c80bee2916ff4949bc98eba70f154d6f",
+        "_value": "Capybara Reduction"
+      },
+      {
+        "_displayName": "c266e65d65f141cb8e77261bc8751a61",
+        "_guid": "c266e65d65f141cb8e77261bc8751a61",
+        "_value": "Losing a significant portion of the capybara population has lessened biodiversity"
+      },
+      {
+        "_displayName": "c6a2284e86de490aaecac0729a7870f5",
+        "_guid": "c6a2284e86de490aaecac0729a7870f5",
+        "_value": "Capybara Extinction"
+      },
+      {
+        "_displayName": "aad99b91975044c5840eaf22b1256267",
+        "_guid": "aad99b91975044c5840eaf22b1256267",
+        "_value": "Losing the capybara population has sent a shockwave through the ecosystem"
+      },
+      {
+        "_displayName": "0a93c04171a1491f9956ce16cd1f355e",
+        "_guid": "0a93c04171a1491f9956ce16cd1f355e",
+        "_value": "Capybara Preservation"
+      },
+      {
+        "_displayName": "bcca3ebffb96430bb82a98a73e927c25",
+        "_guid": "bcca3ebffb96430bb82a98a73e927c25",
+        "_value": "The charming capybaras are doing their part for the ecosystem"
+      },
+      {
+        "_displayName": "accd414bfed849d9bf7098158d92c6d2",
+        "_guid": "accd414bfed849d9bf7098158d92c6d2",
+        "_value": "Sleepless Nights"
+      },
+      {
+        "_displayName": "bc695181795047c39f3debb743b7b7e9",
+        "_guid": "bc695181795047c39f3debb743b7b7e9",
+        "_value": "The people living here struggle to sleep because of noise"
+      },
+      {
+        "_displayName": "fdef164d4a0b4c64878bc60c102b89f9",
+        "_guid": "fdef164d4a0b4c64878bc60c102b89f9",
+        "_value": "Upkept Homes"
+      },
+      {
+        "_displayName": "59b244f3304c4ce79bbf7439734a0c19",
+        "_guid": "59b244f3304c4ce79bbf7439734a0c19",
+        "_value": "With overdue maintenance tasks taken care of, inhabitants find themselves in better spirits"
+      },
+      {
+        "_displayName": "1c2c1e78eba440b6a783700c600ee2c5",
+        "_guid": "1c2c1e78eba440b6a783700c600ee2c5",
+        "_value": "Alien Radio"
+      },
+      {
+        "_displayName": "c0ec0490c8d14932b0b43d7f8fbe3e73",
+        "_guid": "c0ec0490c8d14932b0b43d7f8fbe3e73",
+        "_value": "Every week the crew tune into a sci-fi radio melodrama that’s spawned discussion groups and fan clubs"
+      },
+      {
+        "_displayName": "d3f361cd43654961b80053b3d0afe642",
+        "_guid": "d3f361cd43654961b80053b3d0afe642",
+        "_value": "Abstract Masterpieces"
+      },
+      {
+        "_displayName": "f976c6e262064498a90f463567a8e652",
+        "_guid": "f976c6e262064498a90f463567a8e652",
+        "_value": "A fad for mixed media arts is in full swing thanks to a sculpture paying homage to first contact"
+      },
+      {
+        "_displayName": "0e340d8df5e146aa92593ce80fce6c48",
+        "_guid": "0e340d8df5e146aa92593ce80fce6c48",
+        "_value": "Headset De-Stress"
+      },
+      {
+        "_displayName": "b431115c4b5145929594bfeae2721034",
+        "_guid": "b431115c4b5145929594bfeae2721034",
+        "_value": "People find themselves relaxed and calm after sessions with the new headsets"
+      },
+      {
+        "_displayName": "1c3b4f4edc374af4b21bfc19ca90189d",
+        "_guid": "1c3b4f4edc374af4b21bfc19ca90189d",
+        "_value": "Housing Inequality"
+      },
+      {
+        "_displayName": "2817456cfc7c4f4ab51be080d164f974",
+        "_guid": "2817456cfc7c4f4ab51be080d164f974",
+        "_value": "Arguments are breaking out between crew members with basic housing and those with better"
+      },
+      {
+        "_displayName": "b41ead6563fa4ff3be427c6d0149ce6b",
+        "_guid": "b41ead6563fa4ff3be427c6d0149ce6b",
+        "_value": "Houses Not Homes"
+      },
+      {
+        "_displayName": "bd9d5fdeafc84c39afd8785895f45972",
+        "_guid": "bd9d5fdeafc84c39afd8785895f45972",
+        "_value": "The new housing plan’s compulsory and frequent home relocation is frustrating the crew"
+      },
+      {
+        "_displayName": "3e1046c9f24e435ab3cb44bceeff3a49",
+        "_guid": "3e1046c9f24e435ab3cb44bceeff3a49",
+        "_value": "Housing Timeshare"
+      },
+      {
+        "_displayName": "4adc2094dbbf4b62874431b5088658fd",
+        "_guid": "4adc2094dbbf4b62874431b5088658fd",
+        "_value": "Many crewmembers are pleased to get rotated into a nicer habitat, even temporarily"
+      },
+      {
+        "_displayName": "0096c9de4b2942fa8c59b5f83dabd354",
+        "_guid": "0096c9de4b2942fa8c59b5f83dabd354",
+        "_value": "Old New Medicine"
+      },
+      {
+        "_displayName": "54fd3a7973bf45759b2c2c2018356dd5",
+        "_guid": "54fd3a7973bf45759b2c2c2018356dd5",
+        "_value": "Old medical knowledge has inspired exciting new research and treatments"
+      },
+      {
+        "_displayName": "4529c9c5d097468193c84dba02a70b2b",
+        "_guid": "4529c9c5d097468193c84dba02a70b2b",
+        "_value": "New Vaccines"
+      },
+      {
+        "_displayName": "c71af9e818c04ad4b21dd77d4f64992f",
+        "_guid": "c71af9e818c04ad4b21dd77d4f64992f",
+        "_value": "A new vaccine has stopped the screaming coma outbreak in its tracks"
+      },
+      {
+        "_displayName": "50339c75f83e46d993ceed3c0397f629",
+        "_guid": "50339c75f83e46d993ceed3c0397f629",
+        "_value": "Cure-Seeking"
+      },
+      {
+        "_displayName": "81cf79cb996249c5a74b0ca253e5c129",
+        "_guid": "81cf79cb996249c5a74b0ca253e5c129",
+        "_value": "Seeking a cure for the screaming coma has healthcare staff working to exhaustion"
+      },
+      {
+        "_displayName": "dd0ecbdb81b24126b70665b83eabe79d",
+        "_guid": "dd0ecbdb81b24126b70665b83eabe79d",
+        "_value": "Teen Dancing"
+      },
+      {
+        "_displayName": "27b045a2ee254e2daf1be50b28c6d9c3",
+        "_guid": "27b045a2ee254e2daf1be50b28c6d9c3",
+        "_value": "Your participation in the airlock rave is the conversation topic of the hour"
+      },
+      {
+        "_displayName": "8b9bbc25c5dd4577946434b37cf15e62",
+        "_guid": "8b9bbc25c5dd4577946434b37cf15e62",
+        "_value": "Strange Tubers"
+      },
+      {
+        "_displayName": "dd63f74cf739478b9139716b0dde3784",
+        "_guid": "dd63f74cf739478b9139716b0dde3784",
+        "_value": "People seem to be more susceptible to nightmares"
+      },
+      {
+        "_displayName": "a0dd6c0c77824e44ac2385f20ca35c35",
+        "_guid": "a0dd6c0c77824e44ac2385f20ca35c35",
+        "_value": "Broken Rover"
+      },
+      {
+        "_displayName": "1b80bf2930fd4cf9bc2fb785fc3d5987",
+        "_guid": "1b80bf2930fd4cf9bc2fb785fc3d5987",
+        "_value": "The loss of a precious rover is stressing the garage team"
+      },
+      {
+        "_displayName": "27de354843764d018d1ad761d51aa69a",
+        "_guid": "27de354843764d018d1ad761d51aa69a",
+        "_value": "Safely Rebooted"
+      },
+      {
+        "_displayName": "faf3a99991a94084803608fda28ce934",
+        "_guid": "faf3a99991a94084803608fda28ce934",
+        "_value": "The crew feels heartened because the ship’s systems rebooted without crisis"
+      },
+      {
+        "_displayName": "e8d3514979d746dea02f5f5a30733359",
+        "_guid": "e8d3514979d746dea02f5f5a30733359",
+        "_value": "Baking Club"
+      },
+      {
+        "_displayName": "5783c4044d724790ac9aaf7717234ad1",
+        "_guid": "5783c4044d724790ac9aaf7717234ad1",
+        "_value": "A baking club is giving some crewmembers a taste of the sweet life"
+      },
+      {
+        "_displayName": "66042fd918394496a4b18ef2f88ba7fc",
+        "_guid": "66042fd918394496a4b18ef2f88ba7fc",
+        "_value": "Unending Music"
+      },
+      {
+        "_displayName": "3c7c6778469f44fc908afeb72ca0d0bb",
+        "_guid": "3c7c6778469f44fc908afeb72ca0d0bb",
+        "_value": "Perpetually broadcasted dance music is causing loss of sleep"
+      },
+      {
+        "_displayName": "662aaa717bc64b46ab2a58336c77a802",
+        "_guid": "662aaa717bc64b46ab2a58336c77a802",
+        "_value": "Energizing Music"
+      },
+      {
+        "_displayName": "8022f284051143b49fedc7d5c320df1e",
+        "_guid": "8022f284051143b49fedc7d5c320df1e",
+        "_value": "The crew is raring to go due to DJ STARPUMPER's intense dance tunes"
+      },
+      {
+        "_displayName": "90d9d2748e3e4c2ba7d7b6d9f07f4c7c",
+        "_guid": "90d9d2748e3e4c2ba7d7b6d9f07f4c7c",
+        "_value": "Anger House"
+      },
+      {
+        "_displayName": "069591b0f5854a9b93fd62397de15284",
+        "_guid": "069591b0f5854a9b93fd62397de15284",
+        "_value": "A loss of rare Earth artifacts was averted"
+      },
+      {
+        "_displayName": "fa99d0cf69972484c97687a8def141bd",
+        "_guid": "fa99d0cf69972484c97687a8def141bd",
+        "_value": "Freezers Down"
+      },
+      {
+        "_displayName": "5c4ab4b5a81804a499a1f93e6488bf5c",
+        "_guid": "5c4ab4b5a81804a499a1f93e6488bf5c",
+        "_value": "The loss of a batch of frozen food stores makes meals more difficult to plan"
+      },
+      {
+        "_displayName": "53f6746ce704db544a148e5ad72968c9",
+        "_guid": "53f6746ce704db544a148e5ad72968c9",
+        "_value": "Munchies "
+      },
+      {
+        "_displayName": "a0e47a8c60f08124ea6908a75c669c58",
+        "_guid": "a0e47a8c60f08124ea6908a75c669c58",
+        "_value": "You wasted a lot of food while high on visor vibrations, and others had to clean it up"
+      },
+      {
+        "_displayName": "1a7a4afd1b8b6ee48a19f6202aefd6d2",
+        "_guid": "1a7a4afd1b8b6ee48a19f6202aefd6d2",
+        "_value": "No More Tubers"
+      },
+      {
+        "_displayName": "77804652d724ea145944791e6c2f76a6",
+        "_guid": "77804652d724ea145944791e6c2f76a6",
+        "_value": "The high-yield tuber-generating humanoid form has been destroyed, and people have to scramble a bit to fill their plates"
+      },
+      {
+        "_displayName": "f1c131b228e450f48b96de28ced72d54",
+        "_guid": "f1c131b228e450f48b96de28ced72d54",
+        "_value": "Volunteer Tubers"
+      },
+      {
+        "_displayName": "8d8dff5f962570c49ab19b25f55794c1",
+        "_guid": "8d8dff5f962570c49ab19b25f55794c1",
+        "_value": "This farm, built next to the location of the humanoid tuber source, now produces some as well -- more food, less popular sentiment"
+      },
+      {
+        "_displayName": "ad918d9397328de41a4dfebfce580153",
+        "_guid": "ad918d9397328de41a4dfebfce580153",
+        "_value": "Appeasing the Fair Folk"
+      },
+      {
+        "_displayName": "0859622a009e66746a0d36c460f4115b",
+        "_guid": "0859622a009e66746a0d36c460f4115b",
+        "_value": "People are walking on eggshells so as not to offend the brownies in their habitat"
+      },
+      {
+        "_displayName": "c2daed99e883e454caa12b562ccb0fd2",
+        "_guid": "c2daed99e883e454caa12b562ccb0fd2",
+        "_value": "Helpful Environment"
+      },
+      {
+        "_displayName": "6ec012a88e1475747a2254e9e6d01199",
+        "_guid": "6ec012a88e1475747a2254e9e6d01199",
+        "_value": "Someone helpful increased efficiency of the environment scrubbers"
+      },
+      {
+        "_displayName": "7e966f1db1f606b43b7083b8a0249fb0",
+        "_guid": "7e966f1db1f606b43b7083b8a0249fb0",
+        "_value": "Helpful Storage"
+      },
+      {
+        "_displayName": "2ce3adb3e60865c4880bdfc680034cd2",
+        "_guid": "2ce3adb3e60865c4880bdfc680034cd2",
+        "_value": "Someone helpful increased waste storage capacity"
+      },
+      {
+        "_displayName": "88f765f90a99bb14388930e6dcc7b695",
+        "_guid": "88f765f90a99bb14388930e6dcc7b695",
+        "_value": "Stench Sweet Stench"
+      },
+      {
+        "_displayName": "c3ba63f63aead8a4486ee6fca0e41d53",
+        "_guid": "c3ba63f63aead8a4486ee6fca0e41d53",
+        "_value": "The stench of the carrion plant pervades every moment of the day for people living nearby"
+      },
+      {
+        "_displayName": "23ba887b56a69a84caa448a8928c9590",
+        "_guid": "23ba887b56a69a84caa448a8928c9590",
+        "_value": "Treated to Health"
+      },
+      {
+        "_displayName": "24636d0fa7bb68c42a6b0657fd7aa96e",
+        "_guid": "24636d0fa7bb68c42a6b0657fd7aa96e",
+        "_value": "A bake club’s treats are helping health workers go the extra mile"
+      },
+      {
+        "_displayName": "ba799f4f04ec0374ca1f7d46011560ea",
+        "_guid": "ba799f4f04ec0374ca1f7d46011560ea",
+        "_value": "Treated to Environment"
+      },
+      {
+        "_displayName": "96e8dcfd84a2deb4dba061ed86f7e0b1",
+        "_guid": "96e8dcfd84a2deb4dba061ed86f7e0b1",
+        "_value": "A bake club’s treats are helping environment workers go the extra mile"
+      },
+      {
+        "_displayName": "bf1b2d8a4c6288e4494b63be28cd1773",
+        "_guid": "bf1b2d8a4c6288e4494b63be28cd1773",
+        "_value": "Good Concert"
+      },
+      {
+        "_displayName": "ecdef8ac5494a1e41b002f39c1b01149",
+        "_guid": "ecdef8ac5494a1e41b002f39c1b01149",
+        "_value": "Hellebore put on a good concert, which has cheered people up"
+      },
+      {
+        "_displayName": "44c9f44c8ff460141b4af2204f8dc2e2",
+        "_guid": "44c9f44c8ff460141b4af2204f8dc2e2",
+        "_value": "Great Concert"
+      },
+      {
+        "_displayName": "c7f2b5c4f9a87b14cad398cc35511bf2",
+        "_guid": "c7f2b5c4f9a87b14cad398cc35511bf2",
+        "_value": "Hellebore put on an amazing concert, which has everyone energized"
+      },
+      {
+        "_displayName": "cd23a7ca2f94b674ca99c21406391086",
+        "_guid": "cd23a7ca2f94b674ca99c21406391086",
+        "_value": "Wasted Capybara Meat"
+      },
+      {
+        "_displayName": "55852d43b52e1164ba94d382d16e5c82",
+        "_guid": "55852d43b52e1164ba94d382d16e5c82",
+        "_value": "The death of cute capybaras and the fact their meat went to waste has upset some crew"
+      },
+      {
+        "_displayName": "c1576bc3dce9410469417e18e9eea8f1",
+        "_guid": "c1576bc3dce9410469417e18e9eea8f1",
+        "_value": "Capybara BBQ"
+      },
+      {
+        "_displayName": "5c595465ef3d19e4f816b6d743bfeec1",
+        "_guid": "5c595465ef3d19e4f816b6d743bfeec1",
+        "_value": "Delicious BBQ capybara meat has alleviated some hunger and made crew members happy"
+      },
+      {
+        "_displayName": "ddc1e5f4b30a0154092603d35d5d954a",
+        "_guid": "ddc1e5f4b30a0154092603d35d5d954a",
+        "_value": "Avoidable Noise"
+      },
+      {
+        "_displayName": "1c72d3939163c784b8f07082371668a1",
+        "_guid": "1c72d3939163c784b8f07082371668a1",
+        "_value": "The demolition of their DIY solution has crew almost as angry as the constant noise itself "
+      },
+      {
+        "_displayName": "6ef3980002fe64e449e426f095332083",
+        "_guid": "6ef3980002fe64e449e426f095332083",
+        "_value": "Scrappy Soundproofing"
+      },
+      {
+        "_displayName": "9ba44da4e2bf3c142a7ceb59f37c3285",
+        "_guid": "9ba44da4e2bf3c142a7ceb59f37c3285",
+        "_value": "Crew are able to sleep again with their DIY soundproofing"
+      },
+      {
+        "_displayName": "f7321875851da1947beb5accd55a6f68",
+        "_guid": "f7321875851da1947beb5accd55a6f68",
+        "_value": "Anosmia"
+      },
+      {
+        "_displayName": "a223ee22c0c6fca43b0336b73bf77475",
+        "_guid": "a223ee22c0c6fca43b0336b73bf77475",
+        "_value": "Sanitation workers are happy they can turn off their sense of smell at work "
+      },
+      {
+        "_displayName": "290766ce22d3d2846af99740590e3d7f",
+        "_guid": "290766ce22d3d2846af99740590e3d7f",
+        "_value": "Good Stink"
+      },
+      {
+        "_displayName": "0f0c58617384d7340935a1f57862d02f",
+        "_guid": "0f0c58617384d7340935a1f57862d02f",
+        "_value": "A new compound makes foul smells delightful and sanitation jobs popular"
+      },
+      {
+        "_displayName": "a9ed457d791c8854c8d4f3367dccb2f6",
+        "_guid": "a9ed457d791c8854c8d4f3367dccb2f6",
+        "_value": "Tree Problems"
+      },
+      {
+        "_displayName": "ea53d84f0ab8efa4fb2f265527ac5c6a",
+        "_guid": "ea53d84f0ab8efa4fb2f265527ac5c6a",
+        "_value": "There's something wrong with the trees..."
+      },
+      {
+        "_displayName": "6ba5367440352cf4c9bef37b9559c1f2",
+        "_guid": "6ba5367440352cf4c9bef37b9559c1f2",
+        "_value": "Cold Houses"
+      },
+      {
+        "_displayName": "01fe43077e4a14f4a8665769eff0dd91",
+        "_guid": "01fe43077e4a14f4a8665769eff0dd91",
+        "_value": "The people are cold in their homes."
+      },
+      {
+        "_displayName": "116074d56dfb2f74183127dfe3bea856",
+        "_guid": "116074d56dfb2f74183127dfe3bea856",
+        "_value": "Graffitied"
+      },
+      {
+        "_displayName": "142d591ebf14c5147a411e94062144ac",
+        "_guid": "142d591ebf14c5147a411e94062144ac",
+        "_value": "Busybodies, control freaks, and those who aren't interested in street art don't like the graffitied habitat"
+      },
+      {
+        "_displayName": "2c2bb104491d690498c05326c6de86a9",
+        "_guid": "2c2bb104491d690498c05326c6de86a9",
+        "_value": "Residents of a habitat are VERY upset about noise levels"
+      },
+      {
+        "_displayName": "5f50d40fb04452b47ae63ec16a3eba07",
+        "_guid": "5f50d40fb04452b47ae63ec16a3eba07",
+        "_value": "Too Much Noise"
+      },
+      {
+        "_displayName": "019b624ae84d3a647a883b33e71b7bc3",
+        "_guid": "019b624ae84d3a647a883b33e71b7bc3",
+        "_value": "Lost Children"
+      },
+      {
+        "_displayName": "a42fd5d2b97376040ba0f26673d7f154",
+        "_guid": "a42fd5d2b97376040ba0f26673d7f154",
+        "_value": "The crew are shaken after children vanished under strange circumstances"
+      },
+      {
+        "_displayName": "26e55542e96d285449608bff6c2d19ee",
+        "_guid": "26e55542e96d285449608bff6c2d19ee",
+        "_value": "Play Censor "
+      },
+      {
+        "_displayName": "8d673ed522bcf5e4dba6b1c431381ad8",
+        "_guid": "8d673ed522bcf5e4dba6b1c431381ad8",
+        "_value": "The crew is openly disgruntled you used your position to cancel a play "
+      },
+      {
+        "_displayName": "7f20bb7f8bc23ea4687c89159009c154",
+        "_guid": "7f20bb7f8bc23ea4687c89159009c154",
+        "_value": "Play Lampoon"
+      },
+      {
+        "_displayName": "f6c0fe0f0265e534090fa605e541f58e",
+        "_guid": "f6c0fe0f0265e534090fa605e541f58e",
+        "_value": "Your meddling in the arts has been made clear by a playwright, and the crew isn’t happy"
+      },
+      {
+        "_displayName": "8765833ccf68eef4b8f88274db32f1b4",
+        "_guid": "8765833ccf68eef4b8f88274db32f1b4",
+        "_value": "Generations of Entertainment"
+      },
+      {
+        "_displayName": "9937ffd1be8a30245929e85f74101a8f",
+        "_guid": "9937ffd1be8a30245929e85f74101a8f",
+        "_value": "A new ship-focused soap opera smash hit is delighting the crew"
+      },
+      {
+        "_displayName": "93c130bd7fdb8e64fbc9b909633dba5e",
+        "_guid": "93c130bd7fdb8e64fbc9b909633dba5e",
+        "_value": "Trapped!"
+      },
+      {
+        "_displayName": "6e2f5e51c74b89643b583cf31944a497",
+        "_guid": "6e2f5e51c74b89643b583cf31944a497",
+        "_value": "Being cut off from the Grasslands biome is causing anxiety amongst the crew "
+      },
+      {
+        "_displayName": "4b8dbe836244e864dba46b4f695301ef",
+        "_guid": "4b8dbe836244e864dba46b4f695301ef",
+        "_value": "Beetles"
+      },
+      {
+        "_displayName": "fd4c1fda37456834998f6102ca4c1835",
+        "_guid": "fd4c1fda37456834998f6102ca4c1835",
+        "_value": "Swarms of beetles are eating the taiga's trees"
+      },
+      {
+        "_displayName": "4c908232f9ba83545a994f2e8c7d73ca",
+        "_guid": "4c908232f9ba83545a994f2e8c7d73ca",
+        "_value": "Research Bonus"
+      },
+      {
+        "_displayName": "6d53b6dc4127a3b41b0aaacbe8b607dc",
+        "_guid": "6d53b6dc4127a3b41b0aaacbe8b607dc",
+        "_value": "We can start performing research and figuring out what's happening in the biome."
+      },
+      {
+        "_displayName": "5ac132cf020c00d41a8cdeee6d23ab8f",
+        "_guid": "5ac132cf020c00d41a8cdeee6d23ab8f",
+        "_value": "Resonance Relay"
+      },
+      {
+        "_displayName": "842b90d0a29fe8e409fd4b51f460efd3",
+        "_guid": "842b90d0a29fe8e409fd4b51f460efd3",
+        "_value": "The crew is relieved there's a way to slow the progress of the swarms"
+      },
+      {
+        "_displayName": "575ab140179cb2e4fb738aa92b22e4cc",
+        "_guid": "575ab140179cb2e4fb738aa92b22e4cc",
+        "_value": "Research Expeditions"
+      },
+      {
+        "_displayName": "d451b5a2afe20d643967ba58f889c9bf",
+        "_guid": "d451b5a2afe20d643967ba58f889c9bf",
+        "_value": "We've performed a number of successful research expeditions and are learning more about the biome."
+      },
+      {
+        "_displayName": "c2e6d5e84a772c740a8e873e1a1dc0f8",
+        "_guid": "c2e6d5e84a772c740a8e873e1a1dc0f8",
+        "_value": "Third Spaces"
+      },
+      {
+        "_displayName": "f91d7a702e94ef64bb9425f508bf0373",
+        "_guid": "f91d7a702e94ef64bb9425f508bf0373",
+        "_value": "We're providing sources of entertainment and community to inhabitants."
+      },
+      {
+        "_displayName": "22b89fdda62f0ec488f628ef88267fe8",
+        "_guid": "22b89fdda62f0ec488f628ef88267fe8",
+        "_value": "Dead Trees"
+      },
+      {
+        "_displayName": "f5ec7e2f6fe112648b94f93ea6c5ab63",
+        "_guid": "f5ec7e2f6fe112648b94f93ea6c5ab63",
+        "_value": "The environmental integrity of the biome is increasingly at risk as more and more trees die "
+      },
+      {
+        "_displayName": "29620d118bb1f3d439264daec06f6da1",
+        "_guid": "29620d118bb1f3d439264daec06f6da1",
+        "_value": "Work Structure Issues"
+      },
+      {
+        "_displayName": "8220b7f381c29c2418b30af596f79ac4",
+        "_guid": "8220b7f381c29c2418b30af596f79ac4",
+        "_value": "Work Structures are undersupplied or understaffed and cannot efficiently perform.\n\n(Stacks for each unsatisfied work structure)"
+      },
+      {
+        "_displayName": "f696a3115a8ef054ebed07d3e292eff6",
+        "_guid": "f696a3115a8ef054ebed07d3e292eff6",
+        "_value": "Satisfied Workers"
+      },
+      {
+        "_displayName": "2d84820e8d4f9354a93e4a28c027f8bd",
+        "_guid": "2d84820e8d4f9354a93e4a28c027f8bd",
+        "_value": "Workers are satisfied with their current conditions."
+      },
+      {
+        "_displayName": "73b328c6892970440ace466e9d845b56",
+        "_guid": "73b328c6892970440ace466e9d845b56",
+        "_value": "Traumatised To Death"
+      },
+      {
+        "_displayName": "17139cea85d384d43b67d136b935d505",
+        "_guid": "17139cea85d384d43b67d136b935d505",
+        "_value": "Loss of a valuable Steward is having a significant impact on morale."
+      }
+    ]
+  }
+}

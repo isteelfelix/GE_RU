@@ -1,0 +1,42 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_Chandelier_Journey_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "d409192a0c7e4fabb1abc5fc1d84923f",
+        "_value": "Your eyes open and a familiar feeling of warmth washes over you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f6353c2442a24ab3a8c51b834fd0ec5b",
+        "_value": "The brightness is almost blinding… yet you can't help but stare.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "52aa8122207a45b6b27a719795afd037",
+        "_value": "And then, just like that, it's gone."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9b5909fc65254fc49ab84fc42f560ef3",
+        "_value": "You are left in darkness."
+      },
+      {
+        "_displayName": "",
+        "_guid": "71407d2d1c6144ff9613ca1db5b221ea",
+        "_value": "You continue to feel yourself carrying a glow within you. An echo. An echo of possibilities not yet come to pass."
+      }
+    ]
+  }
+}

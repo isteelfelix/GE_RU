@@ -1,0 +1,657 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_HauntingSoundsPart01_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "2a68f18c45344321b2aee5fefd58acce",
+        "_guid": "2a68f18c45344321b2aee5fefd58acce",
+        "_value": "Buddy stops you on your way to bed."
+      },
+      {
+        "_displayName": "1356542508d74b898a3a1de2f5a72ed1",
+        "_guid": "1356542508d74b898a3a1de2f5a72ed1",
+        "_value": "\"I’m so sorry, but your presence is requested in the meeting room! There’s a dispute over an incident report. Your perspective would be most valuable.\""
+      },
+      {
+        "_displayName": "2926318b4caa4ef7bf441da93b7711a9",
+        "_guid": "2926318b4caa4ef7bf441da93b7711a9",
+        "_value": "Sleep must wait."
+      },
+      {
+        "_displayName": "e30a99bb57fb4a5cbbc6e620246f77bf",
+        "_guid": "e30a99bb57fb4a5cbbc6e620246f77bf",
+        "_value": "You make your way to the meeting room, fighting back a yawn."
+      },
+      {
+        "_displayName": "8f44af8503934d0eb30c656e64580d67",
+        "_guid": "8f44af8503934d0eb30c656e64580d67",
+        "_value": "A civil but frustrated argument halts as you enter the room."
+      },
+      {
+        "_displayName": "c9c7027e271743d8ac50ba5152fc242e",
+        "_guid": "c9c7027e271743d8ac50ba5152fc242e",
+        "_value": "<$NPC3:Fullname> clears <$NPC3:PronounPossAdj> throat. \"Now that they’re here, let’s get back to the agenda.\""
+      },
+      {
+        "_displayName": "c9c7027e271743d8ac50ba5152fc242e_M",
+        "_guid": "c9c7027e271743d8ac50ba5152fc242e_M",
+        "_value": "<$NPC3:Fullname> clears his throat. \"Now that they’re here, let’s get back to the agenda.\""
+      },
+      {
+        "_displayName": "c9c7027e271743d8ac50ba5152fc242e_F",
+        "_guid": "c9c7027e271743d8ac50ba5152fc242e_F",
+        "_value": "<$NPC3:Fullname> clears her throat. \"Now that they’re here, let’s get back to the agenda.\""
+      },
+      {
+        "_displayName": "c9c7027e271743d8ac50ba5152fc242e_N",
+        "_guid": "c9c7027e271743d8ac50ba5152fc242e_N",
+        "_value": "<$NPC3:Fullname> clears their throat. \"Now that they’re here, let’s get back to the agenda.\""
+      },
+      {
+        "_displayName": "6c1edb3bb06c456c84d9b5e5d5013cd2",
+        "_guid": "6c1edb3bb06c456c84d9b5e5d5013cd2",
+        "_value": "Buddy chimes in. \"Explain the situation with a minimum of conjecture right now please!\""
+      },
+      {
+        "_displayName": "898348cec24c40c8a7b9224cd4be7228",
+        "_guid": "898348cec24c40c8a7b9224cd4be7228",
+        "_value": "<$NPC1:Firstname> jumps in."
+      },
+      {
+        "_displayName": "898348cec24c40c8a7b9224cd4be7228_M",
+        "_guid": "898348cec24c40c8a7b9224cd4be7228_M",
+        "_value": "<$NPC1:Firstname> jumps in."
+      },
+      {
+        "_displayName": "898348cec24c40c8a7b9224cd4be7228_F",
+        "_guid": "898348cec24c40c8a7b9224cd4be7228_F",
+        "_value": "<$NPC1:Firstname> jumps in."
+      },
+      {
+        "_displayName": "898348cec24c40c8a7b9224cd4be7228_N",
+        "_guid": "898348cec24c40c8a7b9224cd4be7228_N",
+        "_value": "<$NPC1:Firstname> jumps in."
+      },
+      {
+        "_displayName": "4dc7eaf6875d4a1da004be67b6bc0673",
+        "_guid": "4dc7eaf6875d4a1da004be67b6bc0673",
+        "_value": "\"Let me summarize. This seems pretty cut-and-dry to me, though these three will have you believing otherwise.\" <$NPC1:PronounSubjectCap> begins listing on <$NPC1:PronounPossAdj> fingers as <$NPC1:PronounSubject> speaks."
+      },
+      {
+        "_displayName": "4dc7eaf6875d4a1da004be67b6bc0673_M",
+        "_guid": "4dc7eaf6875d4a1da004be67b6bc0673_M",
+        "_value": "\"Let me summarize. This seems pretty cut-and-dry to me, though these three will have you believing otherwise.\" He begins listing on his fingers as he speaks."
+      },
+      {
+        "_displayName": "4dc7eaf6875d4a1da004be67b6bc0673_F",
+        "_guid": "4dc7eaf6875d4a1da004be67b6bc0673_F",
+        "_value": "\"Let me summarize. This seems pretty cut-and-dry to me, though these three will have you believing otherwise.\" She begins listing on her fingers as she speaks."
+      },
+      {
+        "_displayName": "4dc7eaf6875d4a1da004be67b6bc0673_N",
+        "_guid": "4dc7eaf6875d4a1da004be67b6bc0673_N",
+        "_value": "\"Let me summarize. This seems pretty cut-and-dry to me, though these three will have you believing otherwise.\" They begins listing on their fingers as they speaks."
+      },
+      {
+        "_displayName": "27ec472496f94a9198809db4ba724d29",
+        "_guid": "27ec472496f94a9198809db4ba724d29",
+        "_value": "\"First thing to know: The community’s compiled a report for investigation after a few unsubstantiated incidents led to a panic. You know how these things snowball."
+      },
+      {
+        "_displayName": "21a774a5857d431d8788e8d5366ae6e9",
+        "_guid": "21a774a5857d431d8788e8d5366ae6e9",
+        "_value": "Secondly, people say they’re hearing voices they recognize. Dead people’s voices.\""
+      },
+      {
+        "_displayName": "f77be2bfbd2f4d54a7940c759aab46a9",
+        "_guid": "f77be2bfbd2f4d54a7940c759aab46a9",
+        "_value": "<$NPC1:PronounSubjectCap> gives you a significant and skeptical look."
+      },
+      {
+        "_displayName": "f77be2bfbd2f4d54a7940c759aab46a9_M",
+        "_guid": "f77be2bfbd2f4d54a7940c759aab46a9_M",
+        "_value": "He gives you a significant and skeptical look."
+      },
+      {
+        "_displayName": "f77be2bfbd2f4d54a7940c759aab46a9_F",
+        "_guid": "f77be2bfbd2f4d54a7940c759aab46a9_F",
+        "_value": "She gives you a significant and skeptical look."
+      },
+      {
+        "_displayName": "f77be2bfbd2f4d54a7940c759aab46a9_N",
+        "_guid": "f77be2bfbd2f4d54a7940c759aab46a9_N",
+        "_value": "They gives you a significant and skeptical look."
+      },
+      {
+        "_displayName": "165abed0028b4f8ca995586dafdef1b0",
+        "_guid": "165abed0028b4f8ca995586dafdef1b0",
+        "_value": "\"Thirdly, a<i>pparently</i> people have been hearing these voices just about anywhere, any time of day.\""
+      },
+      {
+        "_displayName": "11caa10ac0e748e58d0331b28bf2532e",
+        "_guid": "11caa10ac0e748e58d0331b28bf2532e",
+        "_value": "\"Imagine just trying to sleep or look for food or provide medical care and you hear your dead brother or something,\" <$NPC2:Fullname> interjects. \"It happened to me, and it’s messed up, and the pranksters gotta pay.\""
+      },
+      {
+        "_displayName": "11caa10ac0e748e58d0331b28bf2532e_M",
+        "_guid": "11caa10ac0e748e58d0331b28bf2532e_M",
+        "_value": "\"Imagine just trying to sleep or look for food or provide medical care and you hear your dead brother or something,\" <$NPC2:Fullname> interjects. \"It happened to me, and it’s messed up, and the pranksters gotta pay.\""
+      },
+      {
+        "_displayName": "11caa10ac0e748e58d0331b28bf2532e_F",
+        "_guid": "11caa10ac0e748e58d0331b28bf2532e_F",
+        "_value": "\"Imagine just trying to sleep or look for food or provide medical care and you hear your dead brother or something,\" <$NPC2:Fullname> interjects. \"It happened to me, and it’s messed up, and the pranksters gotta pay.\""
+      },
+      {
+        "_displayName": "11caa10ac0e748e58d0331b28bf2532e_N",
+        "_guid": "11caa10ac0e748e58d0331b28bf2532e_N",
+        "_value": "\"Imagine just trying to sleep or look for food or provide medical care and you hear your dead brother or something,\" <$NPC2:Fullname> interjects. \"It happened to me, and it’s messed up, and the pranksters gotta pay.\""
+      },
+      {
+        "_displayName": "03485d2f1a584fefb6e51c3c1f40d615",
+        "_guid": "03485d2f1a584fefb6e51c3c1f40d615",
+        "_value": "\"It’s not a prankster because it’s not conscious in the way you or I think of it,\" <$NPC3:Fullname> says, only to be cut off by <$NPC4:Fullname>."
+      },
+      {
+        "_displayName": "03485d2f1a584fefb6e51c3c1f40d615_MM",
+        "_guid": "03485d2f1a584fefb6e51c3c1f40d615_MM",
+        "_value": "\"It’s not a prankster because it’s not conscious in the way you or I think of it,\" <$NPC3:Fullname> says, only to be cut off by <$NPC4:Fullname>."
+      },
+      {
+        "_displayName": "03485d2f1a584fefb6e51c3c1f40d615_FM",
+        "_guid": "03485d2f1a584fefb6e51c3c1f40d615_FM",
+        "_value": "\"It’s not a prankster because it’s not conscious in the way you or I think of it,\" <$NPC3:Fullname> says, only to be cut off by <$NPC4:Fullname>."
+      },
+      {
+        "_displayName": "03485d2f1a584fefb6e51c3c1f40d615_NM",
+        "_guid": "03485d2f1a584fefb6e51c3c1f40d615_NM",
+        "_value": "\"It’s not a prankster because it’s not conscious in the way you or I think of it,\" <$NPC3:Fullname> says, only to be cut off by <$NPC4:Fullname>."
+      },
+      {
+        "_displayName": "03485d2f1a584fefb6e51c3c1f40d615_MF",
+        "_guid": "03485d2f1a584fefb6e51c3c1f40d615_MF",
+        "_value": "\"It’s not a prankster because it’s not conscious in the way you or I think of it,\" <$NPC3:Fullname> says, only to be cut off by <$NPC4:Fullname>."
+      },
+      {
+        "_displayName": "03485d2f1a584fefb6e51c3c1f40d615_FF",
+        "_guid": "03485d2f1a584fefb6e51c3c1f40d615_FF",
+        "_value": "\"It’s not a prankster because it’s not conscious in the way you or I think of it,\" <$NPC3:Fullname> says, only to be cut off by <$NPC4:Fullname>."
+      },
+      {
+        "_displayName": "03485d2f1a584fefb6e51c3c1f40d615_NF",
+        "_guid": "03485d2f1a584fefb6e51c3c1f40d615_NF",
+        "_value": "\"It’s not a prankster because it’s not conscious in the way you or I think of it,\" <$NPC3:Fullname> says, only to be cut off by <$NPC4:Fullname>."
+      },
+      {
+        "_displayName": "03485d2f1a584fefb6e51c3c1f40d615_MN",
+        "_guid": "03485d2f1a584fefb6e51c3c1f40d615_MN",
+        "_value": "\"It’s not a prankster because it’s not conscious in the way you or I think of it,\" <$NPC3:Fullname> says, only to be cut off by <$NPC4:Fullname>."
+      },
+      {
+        "_displayName": "03485d2f1a584fefb6e51c3c1f40d615_FN",
+        "_guid": "03485d2f1a584fefb6e51c3c1f40d615_FN",
+        "_value": "\"It’s not a prankster because it’s not conscious in the way you or I think of it,\" <$NPC3:Fullname> says, only to be cut off by <$NPC4:Fullname>."
+      },
+      {
+        "_displayName": "03485d2f1a584fefb6e51c3c1f40d615_NN",
+        "_guid": "03485d2f1a584fefb6e51c3c1f40d615_NN",
+        "_value": "\"It’s not a prankster because it’s not conscious in the way you or I think of it,\" <$NPC3:Fullname> says, only to be cut off by <$NPC4:Fullname>."
+      },
+      {
+        "_displayName": "0926eaf282b140079074d250c7469892",
+        "_guid": "0926eaf282b140079074d250c7469892",
+        "_value": "\"<i>They</i> ARE conscious,\" <$NPC4:Fullname> insists. \"Just on another plane. You can’t—\""
+      },
+      {
+        "_displayName": "0926eaf282b140079074d250c7469892_M",
+        "_guid": "0926eaf282b140079074d250c7469892_M",
+        "_value": "\"<i>They</i> ARE conscious,\" <$NPC4:Fullname> insists. \"Just on another plane. You can’t—\""
+      },
+      {
+        "_displayName": "0926eaf282b140079074d250c7469892_F",
+        "_guid": "0926eaf282b140079074d250c7469892_F",
+        "_value": "\"<i>They</i> ARE conscious,\" <$NPC4:Fullname> insists. \"Just on another plane. You can’t—\""
+      },
+      {
+        "_displayName": "0926eaf282b140079074d250c7469892_N",
+        "_guid": "0926eaf282b140079074d250c7469892_N",
+        "_value": "\"<i>They</i> ARE conscious,\" <$NPC4:Fullname> insists. \"Just on another plane. You can’t—\""
+      },
+      {
+        "_displayName": "268dfec78e3a4a6fbe181394595c499d",
+        "_guid": "268dfec78e3a4a6fbe181394595c499d",
+        "_value": "Buddy waves its arms and beeps once, a high-pitched shrill note that stops the argument in its tracks. \"I said no conjecture please,\" it singsongs."
+      },
+      {
+        "_displayName": "7d6451424f584ca894844ef3c2881383",
+        "_guid": "7d6451424f584ca894844ef3c2881383",
+        "_value": "\"But we have to make some conjecture, little guy,\" <$NPC3:Fullname> says. \"To move ahead we have to agree on what aboard could be causing this.\""
+      },
+      {
+        "_displayName": "7d6451424f584ca894844ef3c2881383_M",
+        "_guid": "7d6451424f584ca894844ef3c2881383_M",
+        "_value": "\"But we have to make some conjecture, little guy,\" <$NPC3:Fullname> says. \"To move ahead we have to agree on what aboard could be causing this.\""
+      },
+      {
+        "_displayName": "7d6451424f584ca894844ef3c2881383_F",
+        "_guid": "7d6451424f584ca894844ef3c2881383_F",
+        "_value": "\"But we have to make some conjecture, little guy,\" <$NPC3:Fullname> says. \"To move ahead we have to agree on what aboard could be causing this.\""
+      },
+      {
+        "_displayName": "7d6451424f584ca894844ef3c2881383_N",
+        "_guid": "7d6451424f584ca894844ef3c2881383_N",
+        "_value": "\"But we have to make some conjecture, little guy,\" <$NPC3:Fullname> says. \"To move ahead we have to agree on what aboard could be causing this.\""
+      },
+      {
+        "_displayName": "bf29f39628874b66b34f4d1d41c2bc5f",
+        "_guid": "bf29f39628874b66b34f4d1d41c2bc5f",
+        "_value": "\"You’re sure going to tell them, aren’t you, <$NPC3:Firstname>.\" <$NPC2:Firstname> sighs."
+      },
+      {
+        "_displayName": "bf29f39628874b66b34f4d1d41c2bc5f_MM",
+        "_guid": "bf29f39628874b66b34f4d1d41c2bc5f_MM",
+        "_value": "\"You’re sure going to tell them, aren’t you, <$NPC3:Firstname>.\" <$NPC2:Firstname> sighs."
+      },
+      {
+        "_displayName": "bf29f39628874b66b34f4d1d41c2bc5f_FM",
+        "_guid": "bf29f39628874b66b34f4d1d41c2bc5f_FM",
+        "_value": "\"You’re sure going to tell them, aren’t you, <$NPC3:Firstname>.\" <$NPC2:Firstname> sighs."
+      },
+      {
+        "_displayName": "bf29f39628874b66b34f4d1d41c2bc5f_NM",
+        "_guid": "bf29f39628874b66b34f4d1d41c2bc5f_NM",
+        "_value": "\"You’re sure going to tell them, aren’t you, <$NPC3:Firstname>.\" <$NPC2:Firstname> sighs."
+      },
+      {
+        "_displayName": "bf29f39628874b66b34f4d1d41c2bc5f_MF",
+        "_guid": "bf29f39628874b66b34f4d1d41c2bc5f_MF",
+        "_value": "\"You’re sure going to tell them, aren’t you, <$NPC3:Firstname>.\" <$NPC2:Firstname> sighs."
+      },
+      {
+        "_displayName": "bf29f39628874b66b34f4d1d41c2bc5f_FF",
+        "_guid": "bf29f39628874b66b34f4d1d41c2bc5f_FF",
+        "_value": "\"You’re sure going to tell them, aren’t you, <$NPC3:Firstname>.\" <$NPC2:Firstname> sighs."
+      },
+      {
+        "_displayName": "bf29f39628874b66b34f4d1d41c2bc5f_NF",
+        "_guid": "bf29f39628874b66b34f4d1d41c2bc5f_NF",
+        "_value": "\"You’re sure going to tell them, aren’t you, <$NPC3:Firstname>.\" <$NPC2:Firstname> sighs."
+      },
+      {
+        "_displayName": "bf29f39628874b66b34f4d1d41c2bc5f_MN",
+        "_guid": "bf29f39628874b66b34f4d1d41c2bc5f_MN",
+        "_value": "\"You’re sure going to tell them, aren’t you, <$NPC3:Firstname>.\" <$NPC2:Firstname> sighs."
+      },
+      {
+        "_displayName": "bf29f39628874b66b34f4d1d41c2bc5f_FN",
+        "_guid": "bf29f39628874b66b34f4d1d41c2bc5f_FN",
+        "_value": "\"You’re sure going to tell them, aren’t you, <$NPC3:Firstname>.\" <$NPC2:Firstname> sighs."
+      },
+      {
+        "_displayName": "bf29f39628874b66b34f4d1d41c2bc5f_NN",
+        "_guid": "bf29f39628874b66b34f4d1d41c2bc5f_NN",
+        "_value": "\"You’re sure going to tell them, aren’t you, <$NPC3:Firstname>.\" <$NPC2:Firstname> sighs."
+      },
+      {
+        "_displayName": "27b50408873e45eaa672771561ad7e11",
+        "_guid": "27b50408873e45eaa672771561ad7e11",
+        "_value": "\"It’s clear to me that the stress and grief of our situation has led to widespread mental illness, and as a result, auditory hallucinations,\" <$NPC1:Firstname> says."
+      },
+      {
+        "_displayName": "27b50408873e45eaa672771561ad7e11_M",
+        "_guid": "27b50408873e45eaa672771561ad7e11_M",
+        "_value": "\"It’s clear to me that the stress and grief of our situation has led to widespread mental illness, and as a result, auditory hallucinations,\" <$NPC1:Firstname> says."
+      },
+      {
+        "_displayName": "27b50408873e45eaa672771561ad7e11_F",
+        "_guid": "27b50408873e45eaa672771561ad7e11_F",
+        "_value": "\"It’s clear to me that the stress and grief of our situation has led to widespread mental illness, and as a result, auditory hallucinations,\" <$NPC1:Firstname> says."
+      },
+      {
+        "_displayName": "27b50408873e45eaa672771561ad7e11_N",
+        "_guid": "27b50408873e45eaa672771561ad7e11_N",
+        "_value": "\"It’s clear to me that the stress and grief of our situation has led to widespread mental illness, and as a result, auditory hallucinations,\" <$NPC1:Firstname> says."
+      },
+      {
+        "_displayName": "0741eac8d96b46eab63367d0c0f786dc",
+        "_guid": "0741eac8d96b46eab63367d0c0f786dc",
+        "_value": "\"Look, we have a bunch of bored kids aboard who have plenty of free time to spend on causing trouble,\" <$NPC2:Firstname> says."
+      },
+      {
+        "_displayName": "0741eac8d96b46eab63367d0c0f786dc_M",
+        "_guid": "0741eac8d96b46eab63367d0c0f786dc_M",
+        "_value": "\"Look, we have a bunch of bored kids aboard who have plenty of free time to spend on causing trouble,\" <$NPC2:Firstname> says."
+      },
+      {
+        "_displayName": "0741eac8d96b46eab63367d0c0f786dc_F",
+        "_guid": "0741eac8d96b46eab63367d0c0f786dc_F",
+        "_value": "\"Look, we have a bunch of bored kids aboard who have plenty of free time to spend on causing trouble,\" <$NPC2:Firstname> says."
+      },
+      {
+        "_displayName": "0741eac8d96b46eab63367d0c0f786dc_N",
+        "_guid": "0741eac8d96b46eab63367d0c0f786dc_N",
+        "_value": "\"Look, we have a bunch of bored kids aboard who have plenty of free time to spend on causing trouble,\" <$NPC2:Firstname> says."
+      },
+      {
+        "_displayName": "53f221f7e950410584052fbdbc0528e6",
+        "_guid": "53f221f7e950410584052fbdbc0528e6",
+        "_value": "\"You both need to wake up to our new reality,\" <$NPC3:Firstname> says. \"We’ve got an unknown, uncontained… superorganism aboard this ship. The Scales is the first place we need to look whenever something strange happens.\""
+      },
+      {
+        "_displayName": "53f221f7e950410584052fbdbc0528e6_M",
+        "_guid": "53f221f7e950410584052fbdbc0528e6_M",
+        "_value": "\"You both need to wake up to our new reality,\" <$NPC3:Firstname> says. \"We’ve got an unknown, uncontained… superorganism aboard this ship. The Scales is the first place we need to look whenever something strange happens.\""
+      },
+      {
+        "_displayName": "53f221f7e950410584052fbdbc0528e6_F",
+        "_guid": "53f221f7e950410584052fbdbc0528e6_F",
+        "_value": "\"You both need to wake up to our new reality,\" <$NPC3:Firstname> says. \"We’ve got an unknown, uncontained… superorganism aboard this ship. The Scales is the first place we need to look whenever something strange happens.\""
+      },
+      {
+        "_displayName": "53f221f7e950410584052fbdbc0528e6_N",
+        "_guid": "53f221f7e950410584052fbdbc0528e6_N",
+        "_value": "\"You both need to wake up to our new reality,\" <$NPC3:Firstname> says. \"We’ve got an unknown, uncontained… superorganism aboard this ship. The Scales is the first place we need to look whenever something strange happens.\""
+      },
+      {
+        "_displayName": "040ab035fe3746ffba103c6b76d64fa5",
+        "_guid": "040ab035fe3746ffba103c6b76d64fa5",
+        "_value": "\"What my pedestrian friends here fail to consider is that there is more to the world than what meets the eye,\" <$NPC4:Firstname> says. \"We just had a rash of deaths aboard. Where are all those spirits supposed to go?\""
+      },
+      {
+        "_displayName": "040ab035fe3746ffba103c6b76d64fa5_M",
+        "_guid": "040ab035fe3746ffba103c6b76d64fa5_M",
+        "_value": "\"What my pedestrian friends here fail to consider is that there is more to the world than what meets the eye,\" <$NPC4:Firstname> says. \"We just had a rash of deaths aboard. Where are all those spirits supposed to go?\""
+      },
+      {
+        "_displayName": "040ab035fe3746ffba103c6b76d64fa5_F",
+        "_guid": "040ab035fe3746ffba103c6b76d64fa5_F",
+        "_value": "\"What my pedestrian friends here fail to consider is that there is more to the world than what meets the eye,\" <$NPC4:Firstname> says. \"We just had a rash of deaths aboard. Where are all those spirits supposed to go?\""
+      },
+      {
+        "_displayName": "040ab035fe3746ffba103c6b76d64fa5_N",
+        "_guid": "040ab035fe3746ffba103c6b76d64fa5_N",
+        "_value": "\"What my pedestrian friends here fail to consider is that there is more to the world than what meets the eye,\" <$NPC4:Firstname> says. \"We just had a rash of deaths aboard. Where are all those spirits supposed to go?\""
+      },
+      {
+        "_displayName": "be1e397e5e7f4322baae976fc1990b5e",
+        "_guid": "be1e397e5e7f4322baae976fc1990b5e",
+        "_value": "You realize <$NPC4:Firstname> is insinuating that the sounds are ghosts."
+      },
+      {
+        "_displayName": "be1e397e5e7f4322baae976fc1990b5e_M",
+        "_guid": "be1e397e5e7f4322baae976fc1990b5e_M",
+        "_value": "You realize <$NPC4:Firstname> is insinuating that the sounds are ghosts."
+      },
+      {
+        "_displayName": "be1e397e5e7f4322baae976fc1990b5e_F",
+        "_guid": "be1e397e5e7f4322baae976fc1990b5e_F",
+        "_value": "You realize <$NPC4:Firstname> is insinuating that the sounds are ghosts."
+      },
+      {
+        "_displayName": "be1e397e5e7f4322baae976fc1990b5e_N",
+        "_guid": "be1e397e5e7f4322baae976fc1990b5e_N",
+        "_value": "You realize <$NPC4:Firstname> is insinuating that the sounds are ghosts."
+      },
+      {
+        "_displayName": "473f47aceaae4d2981202c1f8c1a5abe",
+        "_guid": "473f47aceaae4d2981202c1f8c1a5abe",
+        "_value": "You close your eyes to listen and to think."
+      },
+      {
+        "_displayName": "dc298da0185c4702997e3707e0f1e65e",
+        "_guid": "dc298da0185c4702997e3707e0f1e65e",
+        "_value": "Minutes slip by as each person argues their perspective. Buddy interrupts frequently to maintain politeness."
+      },
+      {
+        "_displayName": "88b0ece6a6a34b50865ccb42a45a55da",
+        "_guid": "88b0ece6a6a34b50865ccb42a45a55da",
+        "_value": "You can agree with <$NPC1:Firstname>, and address the widespread mental illness by mandating increased rest for everyone."
+      },
+      {
+        "_displayName": "88b0ece6a6a34b50865ccb42a45a55da_M",
+        "_guid": "88b0ece6a6a34b50865ccb42a45a55da_M",
+        "_value": "You can agree with <$NPC1:Firstname>, and address the widespread mental illness by mandating increased rest for everyone."
+      },
+      {
+        "_displayName": "88b0ece6a6a34b50865ccb42a45a55da_F",
+        "_guid": "88b0ece6a6a34b50865ccb42a45a55da_F",
+        "_value": "You can agree with <$NPC1:Firstname>, and address the widespread mental illness by mandating increased rest for everyone."
+      },
+      {
+        "_displayName": "88b0ece6a6a34b50865ccb42a45a55da_N",
+        "_guid": "88b0ece6a6a34b50865ccb42a45a55da_N",
+        "_value": "You can agree with <$NPC1:Firstname>, and address the widespread mental illness by mandating increased rest for everyone."
+      },
+      {
+        "_displayName": "79bc036d59294aff8ee33c1019088e8e",
+        "_guid": "79bc036d59294aff8ee33c1019088e8e",
+        "_value": "You can agree with <$NPC2:Firstname>, and make sure any youths aboard are too busy with community service to be pulling insensitive pranks."
+      },
+      {
+        "_displayName": "79bc036d59294aff8ee33c1019088e8e_M",
+        "_guid": "79bc036d59294aff8ee33c1019088e8e_M",
+        "_value": "You can agree with <$NPC2:Firstname>, and make sure any youths aboard are too busy with community service to be pulling insensitive pranks."
+      },
+      {
+        "_displayName": "79bc036d59294aff8ee33c1019088e8e_F",
+        "_guid": "79bc036d59294aff8ee33c1019088e8e_F",
+        "_value": "You can agree with <$NPC2:Firstname>, and make sure any youths aboard are too busy with community service to be pulling insensitive pranks."
+      },
+      {
+        "_displayName": "79bc036d59294aff8ee33c1019088e8e_N",
+        "_guid": "79bc036d59294aff8ee33c1019088e8e_N",
+        "_value": "You can agree with <$NPC2:Firstname>, and make sure any youths aboard are too busy with community service to be pulling insensitive pranks."
+      },
+      {
+        "_displayName": "20dfca1384b942e9bdad81e48036934e",
+        "_guid": "20dfca1384b942e9bdad81e48036934e",
+        "_value": "You can agree with <$NPC3:Firstname>, and accept the Scales is likely the cause and mandate that everyone do their best to ignore it and move on."
+      },
+      {
+        "_displayName": "20dfca1384b942e9bdad81e48036934e_M",
+        "_guid": "20dfca1384b942e9bdad81e48036934e_M",
+        "_value": "You can agree with <$NPC3:Firstname>, and accept the Scales is likely the cause and mandate that everyone do their best to ignore it and move on."
+      },
+      {
+        "_displayName": "20dfca1384b942e9bdad81e48036934e_F",
+        "_guid": "20dfca1384b942e9bdad81e48036934e_F",
+        "_value": "You can agree with <$NPC3:Firstname>, and accept the Scales is likely the cause and mandate that everyone do their best to ignore it and move on."
+      },
+      {
+        "_displayName": "20dfca1384b942e9bdad81e48036934e_N",
+        "_guid": "20dfca1384b942e9bdad81e48036934e_N",
+        "_value": "You can agree with <$NPC3:Firstname>, and accept the Scales is likely the cause and mandate that everyone do their best to ignore it and move on."
+      },
+      {
+        "_displayName": "e0b3c29772e249489669d23eb8a4cbdf",
+        "_guid": "e0b3c29772e249489669d23eb8a4cbdf",
+        "_value": "You can agree with <$NPC4:Firstname>, and try some exorcisms of various cultural stripes aboard in the hopes it settles the ghosts and the living alike."
+      },
+      {
+        "_displayName": "e0b3c29772e249489669d23eb8a4cbdf_M",
+        "_guid": "e0b3c29772e249489669d23eb8a4cbdf_M",
+        "_value": "You can agree with <$NPC4:Firstname>, and try some exorcisms of various cultural stripes aboard in the hopes it settles the ghosts and the living alike."
+      },
+      {
+        "_displayName": "e0b3c29772e249489669d23eb8a4cbdf_F",
+        "_guid": "e0b3c29772e249489669d23eb8a4cbdf_F",
+        "_value": "You can agree with <$NPC4:Firstname>, and try some exorcisms of various cultural stripes aboard in the hopes it settles the ghosts and the living alike."
+      },
+      {
+        "_displayName": "e0b3c29772e249489669d23eb8a4cbdf_N",
+        "_guid": "e0b3c29772e249489669d23eb8a4cbdf_N",
+        "_value": "You can agree with <$NPC4:Firstname>, and try some exorcisms of various cultural stripes aboard in the hopes it settles the ghosts and the living alike."
+      },
+      {
+        "_displayName": "66ed8f7d7e134ecfb9c5d54e239f5f51",
+        "_guid": "66ed8f7d7e134ecfb9c5d54e239f5f51",
+        "_value": "You open your eyes."
+      },
+      {
+        "_displayName": "710e66de255240b99a4ad2ec02db92e9",
+        "_guid": "710e66de255240b99a4ad2ec02db92e9",
+        "_value": "Everyone assembled looks to you for your decision."
+      },
+      {
+        "_displayName": "ada7c94f6671402e926abf5e381005be",
+        "_guid": "ada7c94f6671402e926abf5e381005be",
+        "_value": "[Mental: It’s a psychological phenomenon. Enforce rest. (A percentage of the population will be unable to work for X Turns. Some people will dislike this decision.)]"
+      },
+      {
+        "_displayName": "df30fc5129ad47d2946fb4cf7081af7d",
+        "_guid": "df30fc5129ad47d2946fb4cf7081af7d",
+        "_value": "[Teens:  It’s clearly teen pranks. Enforce teen community service. (Some teenagers will be provided for your work roster. Teenagers will not like this decision.)]"
+      },
+      {
+        "_displayName": "b525aafd8b304efb9b3c43ee3e49400e",
+        "_guid": "b525aafd8b304efb9b3c43ee3e49400e",
+        "_value": "[Scales: It has to be the Scales. Spread the word. (More people may become afraid of the Scales. Feeling helpless may cause a decrease in morale.)]"
+      },
+      {
+        "_displayName": "b34a4885dfac467d98e9bdff27bfe1de",
+        "_guid": "b34a4885dfac467d98e9bdff27bfe1de",
+        "_value": "[Ghosts: This sounds like ghosts. Let’s have an exorcism. (Some people may become Superstitious, or Judgmental from witnessing the exorcism.)]"
+      },
+      {
+        "_displayName": "021d41f0dbc24fb8a61e544deab243ff",
+        "_guid": "021d41f0dbc24fb8a61e544deab243ff",
+        "_value": "<$NPC1:Fullname> smiles smugly when <$NPC1:PronounPossAdj> assessment is endorsed."
+      },
+      {
+        "_displayName": "021d41f0dbc24fb8a61e544deab243ff_M",
+        "_guid": "021d41f0dbc24fb8a61e544deab243ff_M",
+        "_value": "<$NPC1:Fullname> smiles smugly when his assessment is endorsed."
+      },
+      {
+        "_displayName": "021d41f0dbc24fb8a61e544deab243ff_F",
+        "_guid": "021d41f0dbc24fb8a61e544deab243ff_F",
+        "_value": "<$NPC1:Fullname> smiles smugly when her assessment is endorsed."
+      },
+      {
+        "_displayName": "021d41f0dbc24fb8a61e544deab243ff_N",
+        "_guid": "021d41f0dbc24fb8a61e544deab243ff_N",
+        "_value": "<$NPC1:Fullname> smiles smugly when their assessment is endorsed."
+      },
+      {
+        "_displayName": "efe4ae435a7e4c93a8009219d7050b2c",
+        "_guid": "efe4ae435a7e4c93a8009219d7050b2c",
+        "_value": "You sense the other three are less pleased with you, and <$NPC1:PronounObject>."
+      },
+      {
+        "_displayName": "efe4ae435a7e4c93a8009219d7050b2c_M",
+        "_guid": "efe4ae435a7e4c93a8009219d7050b2c_M",
+        "_value": "You sense the other three are less pleased with you, and him."
+      },
+      {
+        "_displayName": "efe4ae435a7e4c93a8009219d7050b2c_F",
+        "_guid": "efe4ae435a7e4c93a8009219d7050b2c_F",
+        "_value": "You sense the other three are less pleased with you, and her."
+      },
+      {
+        "_displayName": "efe4ae435a7e4c93a8009219d7050b2c_N",
+        "_guid": "efe4ae435a7e4c93a8009219d7050b2c_N",
+        "_value": "You sense the other three are less pleased with you, and them."
+      },
+      {
+        "_displayName": "84251d0065b4453d8c1950b1ebe87f60",
+        "_guid": "84251d0065b4453d8c1950b1ebe87f60",
+        "_value": "The rest cure goes into effect immediately. Surely the voices will vanish into the wind."
+      },
+      {
+        "_displayName": "b5b69f3130f74ca99b05f0c218733a13",
+        "_guid": "b5b69f3130f74ca99b05f0c218733a13",
+        "_value": "<$NPC2:Fullname> nods and folds <$NPC2:PronounPossAdj> arms when <$NPC2:PronounPossAdj> assessment is accepted."
+      },
+      {
+        "_displayName": "b5b69f3130f74ca99b05f0c218733a13_M",
+        "_guid": "b5b69f3130f74ca99b05f0c218733a13_M",
+        "_value": "<$NPC2:Fullname> nods and folds his arms when his assessment is accepted."
+      },
+      {
+        "_displayName": "b5b69f3130f74ca99b05f0c218733a13_F",
+        "_guid": "b5b69f3130f74ca99b05f0c218733a13_F",
+        "_value": "<$NPC2:Fullname> nods and folds her arms when her assessment is accepted."
+      },
+      {
+        "_displayName": "b5b69f3130f74ca99b05f0c218733a13_N",
+        "_guid": "b5b69f3130f74ca99b05f0c218733a13_N",
+        "_value": "<$NPC2:Fullname> nods and folds their arms when their assessment is accepted."
+      },
+      {
+        "_displayName": "fbeee1aeb75741cc9198174369f6cab7",
+        "_guid": "fbeee1aeb75741cc9198174369f6cab7",
+        "_value": "You sense some chagrin from the others, whose propositions were rejected."
+      },
+      {
+        "_displayName": "dab5e91ec51b48adbfde4411767da656",
+        "_guid": "dab5e91ec51b48adbfde4411767da656",
+        "_value": "The community service mandate for teens will go into effect immediately."
+      },
+      {
+        "_displayName": "413d4ac184d14276a0c638a7902b01a9",
+        "_guid": "413d4ac184d14276a0c638a7902b01a9",
+        "_value": "<$NPC3:Fullname> lets out a triumphant \"ha!\" at your verdict, while the others give <$NPC3:PronounObject> the stink eye, with various degrees of discretion."
+      },
+      {
+        "_displayName": "413d4ac184d14276a0c638a7902b01a9_M",
+        "_guid": "413d4ac184d14276a0c638a7902b01a9_M",
+        "_value": "<$NPC3:Fullname> lets out a triumphant \"ha!\" at your verdict, while the others give him the stink eye, with various degrees of discretion."
+      },
+      {
+        "_displayName": "413d4ac184d14276a0c638a7902b01a9_F",
+        "_guid": "413d4ac184d14276a0c638a7902b01a9_F",
+        "_value": "<$NPC3:Fullname> lets out a triumphant \"ha!\" at your verdict, while the others give her the stink eye, with various degrees of discretion."
+      },
+      {
+        "_displayName": "413d4ac184d14276a0c638a7902b01a9_N",
+        "_guid": "413d4ac184d14276a0c638a7902b01a9_N",
+        "_value": "<$NPC3:Fullname> lets out a triumphant \"ha!\" at your verdict, while the others give them the stink eye, with various degrees of discretion."
+      },
+      {
+        "_displayName": "a2bced15f2a0492c8d1b8b767165d702",
+        "_guid": "a2bced15f2a0492c8d1b8b767165d702",
+        "_value": "If something unexplainable happens, it has to be the Scales. Whether or not people will readily accept this uncomfortable reality is a separate problem."
+      },
+      {
+        "_displayName": "9013421b957643ba8a0a103fd1c6a3a5",
+        "_guid": "9013421b957643ba8a0a103fd1c6a3a5",
+        "_value": "<$NPC4:Fullname> looks surprised for a split second that you’ve actually agreed with <$NPC4:PronounObject>, then <$NPC4:PronounSubject> grins."
+      },
+      {
+        "_displayName": "9013421b957643ba8a0a103fd1c6a3a5_M",
+        "_guid": "9013421b957643ba8a0a103fd1c6a3a5_M",
+        "_value": "<$NPC4:Fullname> looks surprised for a split second that you’ve actually agreed with him, then he grins."
+      },
+      {
+        "_displayName": "9013421b957643ba8a0a103fd1c6a3a5_F",
+        "_guid": "9013421b957643ba8a0a103fd1c6a3a5_F",
+        "_value": "<$NPC4:Fullname> looks surprised for a split second that you’ve actually agreed with her, then she grins."
+      },
+      {
+        "_displayName": "9013421b957643ba8a0a103fd1c6a3a5_N",
+        "_guid": "9013421b957643ba8a0a103fd1c6a3a5_N",
+        "_value": "<$NPC4:Fullname> looks surprised for a split second that you’ve actually agreed with them, then they grins."
+      },
+      {
+        "_displayName": "1efc046f4f14429f9a447ce5b59d34c2",
+        "_guid": "1efc046f4f14429f9a447ce5b59d34c2",
+        "_value": "The disdain from the other three can’t be overstated."
+      },
+      {
+        "_displayName": "7738fef1ba8d47f788f856c775a8725a",
+        "_guid": "7738fef1ba8d47f788f856c775a8725a",
+        "_value": "It’s as good an explanation as any, and maybe with an exorcism there’ll be some closure, at least in the minds and hearts of the living."
+      }
+    ]
+  }
+}

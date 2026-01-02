@@ -1,0 +1,507 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "DevLevTable_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "17ffd3bceedf2514ebf1d64d2fc64714",
+        "_guid": "17ffd3bceedf2514ebf1d64d2fc64714",
+        "_value": "Provide Entertainment"
+      },
+      {
+        "_displayName": "6da427cf881d5ef4290a0caab43184cf",
+        "_guid": "6da427cf881d5ef4290a0caab43184cf",
+        "_value": "Build A Community Hall"
+      },
+      {
+        "_displayName": "19476804c123cea4db65271b3287ce73",
+        "_guid": "19476804c123cea4db65271b3287ce73",
+        "_value": "Build A Supply Depot"
+      },
+      {
+        "_displayName": "56d8fce41004eac408d1b6db94ceef2f",
+        "_guid": "56d8fce41004eac408d1b6db94ceef2f",
+        "_value": "Supply Community Hall"
+      },
+      {
+        "_displayName": "ed30c70ec02f12a4baf7115986f9bc1a",
+        "_guid": "ed30c70ec02f12a4baf7115986f9bc1a",
+        "_value": "Entertainment Demand Met"
+      },
+      {
+        "_displayName": "281816ff0ee0ff043aaedcb3a71a1741",
+        "_guid": "281816ff0ee0ff043aaedcb3a71a1741",
+        "_value": "Research The Trees"
+      },
+      {
+        "_displayName": "c94f875d1c8f35441b2d26ede0fe2bef",
+        "_guid": "c94f875d1c8f35441b2d26ede0fe2bef",
+        "_value": "Research Center Active"
+      },
+      {
+        "_displayName": "0da596b01750918449800b947a896c95",
+        "_guid": "0da596b01750918449800b947a896c95",
+        "_value": "Provide Ecologists"
+      },
+      {
+        "_displayName": "0b14c4b3d7da9e54bbceac84b829a4e2",
+        "_guid": "0b14c4b3d7da9e54bbceac84b829a4e2",
+        "_value": "Perform Research Expedition"
+      },
+      {
+        "_displayName": "b951a45d1a0690345acd606f7b53dc83",
+        "_guid": "b951a45d1a0690345acd606f7b53dc83",
+        "_value": "On a Damaged Forest"
+      },
+      {
+        "_displayName": "e00f3a107a282ef42a3a7df218c3e11b",
+        "_guid": "e00f3a107a282ef42a3a7df218c3e11b",
+        "_value": "Investigate The Swarm"
+      },
+      {
+        "_displayName": "7fe6d9519b6d75e4dbc07637556a3732",
+        "_guid": "7fe6d9519b6d75e4dbc07637556a3732",
+        "_value": "Perform A Research Expedition"
+      },
+      {
+        "_displayName": "904d68b824eb319409e6a15e0b09bc22",
+        "_guid": "904d68b824eb319409e6a15e0b09bc22",
+        "_value": "On a Beetle Swarm"
+      },
+      {
+        "_displayName": "352d3f547cf94f74187d865e2e4f8052",
+        "_guid": "352d3f547cf94f74187d865e2e4f8052",
+        "_value": "Repel The Swarm"
+      },
+      {
+        "_displayName": "83bc826aa1e5a294d8c22f4e26d679f8",
+        "_guid": "83bc826aa1e5a294d8c22f4e26d679f8",
+        "_value": "Research: Resonance Relay"
+      },
+      {
+        "_displayName": "dcd88f6d52b7d614b9adfcd871c24fa4",
+        "_guid": "dcd88f6d52b7d614b9adfcd871c24fa4",
+        "_value": "Resonance Relay Active"
+      },
+      {
+        "_displayName": "d470c46ef7482754db4029dc37e4331e",
+        "_guid": "d470c46ef7482754db4029dc37e4331e",
+        "_value": "Use Relay on a Beetle Swarm"
+      },
+      {
+        "_displayName": "d65ccb649a75211489948bd7a7f22f7c",
+        "_guid": "d65ccb649a75211489948bd7a7f22f7c",
+        "_value": "Arboreal Research"
+      },
+      {
+        "_displayName": "b28fa2346cbcab340857d395770f5b2d",
+        "_guid": "b28fa2346cbcab340857d395770f5b2d",
+        "_value": "Redolent Measures"
+      },
+      {
+        "_displayName": "44132b82cf3da2946b1ef8c745dfc680",
+        "_guid": "44132b82cf3da2946b1ef8c745dfc680",
+        "_value": "The Swarm Cometh"
+      },
+      {
+        "_displayName": "e78522039d829314db76bfeacc1e17a4",
+        "_guid": "e78522039d829314db76bfeacc1e17a4",
+        "_value": "Swarm Containment"
+      },
+      {
+        "_displayName": "8d7d96b61ae566d4fa6d03df3e06e5b7",
+        "_guid": "8d7d96b61ae566d4fa6d03df3e06e5b7",
+        "_value": "Bug Off!"
+      },
+      {
+        "_displayName": "bbee0ac0ff5c2fa458faeacf6b0ad56e",
+        "_guid": "bbee0ac0ff5c2fa458faeacf6b0ad56e",
+        "_value": "Gather More Info"
+      },
+      {
+        "_displayName": "28c98584fc1ccc34cb083ad1b62141f5",
+        "_guid": "28c98584fc1ccc34cb083ad1b62141f5",
+        "_value": "On [Dead] Trees"
+      },
+      {
+        "_displayName": "542a71868dc0f60458a083b7d9baa9f3",
+        "_guid": "542a71868dc0f60458a083b7d9baa9f3",
+        "_value": "Build A Culture Lab"
+      },
+      {
+        "_displayName": "f291e3d58a6e51d4d91340c27f378911",
+        "_guid": "f291e3d58a6e51d4d91340c27f378911",
+        "_value": "Build A Vaccination Station"
+      },
+      {
+        "_displayName": "a9aa6df4559f08340975d473dac19eae",
+        "_guid": "a9aa6df4559f08340975d473dac19eae",
+        "_value": "Provide With Cultures"
+      },
+      {
+        "_displayName": "6a762cb2eba941c4db99dc0f6b863120",
+        "_guid": "6a762cb2eba941c4db99dc0f6b863120",
+        "_value": "Vaccinate Healthy Trees"
+      },
+      {
+        "_displayName": "004e2490c0430344ba4ba855e7945f55",
+        "_guid": "004e2490c0430344ba4ba855e7945f55",
+        "_value": "That is Damaged"
+      },
+      {
+        "_displayName": "7f1958c0586e3744889efc34af59e6ea",
+        "_guid": "7f1958c0586e3744889efc34af59e6ea",
+        "_value": "Biome Complete"
+      },
+      {
+        "_displayName": "2362296e4f7a7674d8c4bc07d06155d9",
+        "_guid": "2362296e4f7a7674d8c4bc07d06155d9",
+        "_value": "Vaccinate Trees"
+      },
+      {
+        "_displayName": "d8b7e34cd5e173c46961bbc48966e4e1",
+        "_guid": "d8b7e34cd5e173c46961bbc48966e4e1",
+        "_value": "Vaccinate The Dying Trees"
+      },
+      {
+        "_displayName": "08ef7b9d73f30fe4496e100d50006a9d",
+        "_guid": "08ef7b9d73f30fe4496e100d50006a9d",
+        "_value": "Attract The Swarm"
+      },
+      {
+        "_displayName": "71d945eeb8121e0428d5a30d10db98c4",
+        "_guid": "71d945eeb8121e0428d5a30d10db98c4",
+        "_value": "Activate Pheromone Trap"
+      },
+      {
+        "_displayName": "1bb7a452f345e5c47b1d43334c8200ef",
+        "_guid": "1bb7a452f345e5c47b1d43334c8200ef",
+        "_value": "Provided With Drinking Water"
+      },
+      {
+        "_displayName": "620f14a05e6287d439561ec7c016dadb",
+        "_guid": "620f14a05e6287d439561ec7c016dadb",
+        "_value": "Swarm Near Trap"
+      },
+      {
+        "_displayName": "edbd4ba9eaccc3446996dbe58baa8991",
+        "_guid": "edbd4ba9eaccc3446996dbe58baa8991",
+        "_value": "Contain The Swarm"
+      },
+      {
+        "_displayName": "5e481e2c4f730124fad1650265d610b9",
+        "_guid": "5e481e2c4f730124fad1650265d610b9",
+        "_value": "Have Pheromone Traps"
+      },
+      {
+        "_displayName": "bd6e6f9f594e66347a297eae88a206c5",
+        "_guid": "bd6e6f9f594e66347a297eae88a206c5",
+        "_value": "Swarms In Traps"
+      },
+      {
+        "_displayName": "f9f01bb775a7481498f8b860551d528a",
+        "_guid": "f9f01bb775a7481498f8b860551d528a",
+        "_value": "Perform [Contain] On Swarm"
+      },
+      {
+        "_displayName": "38f01bdba6370564392ecaf466b4d16c",
+        "_guid": "38f01bdba6370564392ecaf466b4d16c",
+        "_value": "With [Dead]"
+      },
+      {
+        "_displayName": "f91754f48481f444eaa8c8e9b3442ff7",
+        "_guid": "f91754f48481f444eaa8c8e9b3442ff7",
+        "_value": "Train Ecologists"
+      },
+      {
+        "_displayName": "69d47ac34c8f47a4e92ebc8164416a1a",
+        "_guid": "69d47ac34c8f47a4e92ebc8164416a1a",
+        "_value": "Damaged Forest In Signal Range"
+      },
+      {
+        "_displayName": "f43041100c4a469459718e2e29646ff1",
+        "_guid": "f43041100c4a469459718e2e29646ff1",
+        "_value": "Bootstrap Production"
+      },
+      {
+        "_displayName": "721610687b5dbfc47b931a1e2b798b3f",
+        "_guid": "721610687b5dbfc47b931a1e2b798b3f",
+        "_value": "Have {0} Technicians"
+      },
+      {
+        "_displayName": "c092877dcff23ca46a917e817cfe0aab",
+        "_guid": "c092877dcff23ca46a917e817cfe0aab",
+        "_value": "Technicians' Depot Satisfied"
+      },
+      {
+        "_displayName": "daaa194a799e3d64ab16f69cadc5bff5",
+        "_guid": "daaa194a799e3d64ab16f69cadc5bff5",
+        "_value": "Waste Stored"
+      },
+      {
+        "_displayName": "2521b7e8d04907b45beb8d1b0caeb247",
+        "_guid": "2521b7e8d04907b45beb8d1b0caeb247",
+        "_value": "Build An Ecology Lab"
+      },
+      {
+        "_displayName": "df689ba1df30cfd45bc34961ff10f97a",
+        "_guid": "df689ba1df30cfd45bc34961ff10f97a",
+        "_value": "Ecologists Satisfied"
+      },
+      {
+        "_displayName": "e884b02f167c0484da23e6576d8f6d13",
+        "_guid": "e884b02f167c0484da23e6576d8f6d13",
+        "_value": "Build a Cricket Farm"
+      },
+      {
+        "_displayName": "a58b6d3073984b94e905d96129094542",
+        "_guid": "a58b6d3073984b94e905d96129094542",
+        "_value": "Build a Technicians’ Depot"
+      },
+      {
+        "_displayName": "164ce9531d1e1c246860121e9abf7a0f",
+        "_guid": "164ce9531d1e1c246860121e9abf7a0f",
+        "_value": "Perform More Research Expeditions"
+      },
+      {
+        "_displayName": "0be00292eda2a264d8cf06c812a2489e",
+        "_guid": "0be00292eda2a264d8cf06c812a2489e",
+        "_value": "Research: Pheremone Traps"
+      },
+      {
+        "_displayName": "182cb3c65d9348741b6248f71eea6ccf",
+        "_guid": "182cb3c65d9348741b6248f71eea6ccf",
+        "_value": "Supply Technicians’ Depot with nearby Crew"
+      },
+      {
+        "_displayName": "168cfca8864442844bec9a861474f2c1",
+        "_guid": "168cfca8864442844bec9a861474f2c1",
+        "_value": "Ensure Adquate Workforce"
+      },
+      {
+        "_displayName": "7c4afe8e147e5bf4ca988674cbbdc760",
+        "_guid": "7c4afe8e147e5bf4ca988674cbbdc760",
+        "_value": "Inhabitants Satisfied"
+      },
+      {
+        "_displayName": "d38570888a7c9c54ab75a83ce6cbe8da",
+        "_guid": "d38570888a7c9c54ab75a83ce6cbe8da",
+        "_value": "No Infestations"
+      },
+      {
+        "_displayName": "7e8dccc6f4215374d91a07f6a24d427a",
+        "_guid": "7e8dccc6f4215374d91a07f6a24d427a",
+        "_value": "{0} Active Ecology Labs"
+      },
+      {
+        "_displayName": "d4fc1d4fffda164448ef94311939610b",
+        "_guid": "d4fc1d4fffda164448ef94311939610b",
+        "_value": "All Swarms Trapped"
+      },
+      {
+        "_displayName": "0626c5c7fc403404997731844a96bb86",
+        "_guid": "0626c5c7fc403404997731844a96bb86",
+        "_value": "Begin The Biome Bridge"
+      },
+      {
+        "_displayName": "c987f15b3a0d4124284b9f8fff0185bf",
+        "_guid": "c987f15b3a0d4124284b9f8fff0185bf",
+        "_value": "Activate Bridge Project"
+      },
+      {
+        "_displayName": "b3de6ed83f9dea54ba8e1a021fb207c1",
+        "_guid": "b3de6ed83f9dea54ba8e1a021fb207c1",
+        "_value": "Bridge Project Fully Supplied"
+      },
+      {
+        "_displayName": "beb8d6d459186684f9d348aab2504415",
+        "_guid": "beb8d6d459186684f9d348aab2504415",
+        "_value": "Waste Not, Want Not"
+      },
+      {
+        "_displayName": "d87140308aa24064dae6d79c9d8c4350",
+        "_guid": "d87140308aa24064dae6d79c9d8c4350",
+        "_value": "Conservation Stations"
+      },
+      {
+        "_displayName": "eca09203ff4ca3a4ab09111c1d48aaa7",
+        "_guid": "eca09203ff4ca3a4ab09111c1d48aaa7",
+        "_value": "Transfer Stations Active"
+      },
+      {
+        "_displayName": "0a22f501c185f504bb27f2e2a1ef53f3",
+        "_guid": "0a22f501c185f504bb27f2e2a1ef53f3",
+        "_value": "Handle Excess Waste"
+      },
+      {
+        "_displayName": "b58e07a44f529c347a963cb123c1dac4",
+        "_guid": "b58e07a44f529c347a963cb123c1dac4",
+        "_value": "Satisfy Crew"
+      },
+      {
+        "_displayName": "112108c176e31154ebecb2c70ab013e9",
+        "_guid": "112108c176e31154ebecb2c70ab013e9",
+        "_value": "Transfer Station Enabled"
+      },
+      {
+        "_displayName": "687dfa6db5e5568488e689915b46b441",
+        "_guid": "687dfa6db5e5568488e689915b46b441",
+        "_value": "Crew Satisfied"
+      },
+      {
+        "_displayName": "7c6479745e4244940b1f5052ebce2391",
+        "_guid": "7c6479745e4244940b1f5052ebce2391",
+        "_value": "Process Stored Organic Waste"
+      },
+      {
+        "_displayName": "9324924114b112244955a159ee91ed67",
+        "_guid": "9324924114b112244955a159ee91ed67",
+        "_value": "No Rubble Present"
+      },
+      {
+        "_displayName": "a3cce565c85669f4c91710c4a2ac023d",
+        "_guid": "a3cce565c85669f4c91710c4a2ac023d",
+        "_value": "{0} Remaining"
+      },
+      {
+        "_displayName": "f6303183a17487e4eaeeabee6136aa27",
+        "_guid": "f6303183a17487e4eaeeabee6136aa27",
+        "_value": "Ensure Wellbeing is Positive"
+      },
+      {
+        "_displayName": "50edd17b723271f4ca859d8a8a549536",
+        "_guid": "50edd17b723271f4ca859d8a8a549536",
+        "_value": "Societal Resilience"
+      },
+      {
+        "_displayName": "df8779ba2c91f18449272b6a627d2109",
+        "_guid": "df8779ba2c91f18449272b6a627d2109",
+        "_value": "{1} Active"
+      },
+      {
+        "_displayName": "c5a573d3994c7334b9b2b7a2bda01612",
+        "_guid": "c5a573d3994c7334b9b2b7a2bda01612",
+        "_value": "Transport Waste {0} Times"
+      },
+      {
+        "_displayName": "9305fd05621bf4d4d9f507743b0f8055",
+        "_guid": "9305fd05621bf4d4d9f507743b0f8055",
+        "_value": "Text"
+      },
+      {
+        "_displayName": "d88ddd7e512a1db42a40cb8494a8736f",
+        "_guid": "d88ddd7e512a1db42a40cb8494a8736f",
+        "_value": "Provide Enough Heat"
+      },
+      {
+        "_displayName": "ef68f6f245699054cbdf83cf8ed5ee78",
+        "_guid": "ef68f6f245699054cbdf83cf8ed5ee78",
+        "_value": "Activate Waste Export"
+      },
+      {
+        "_displayName": "7c94dbd26b8973a4087872b60c1ac9a5",
+        "_guid": "7c94dbd26b8973a4087872b60c1ac9a5",
+        "_value": "Activate Waste Import"
+      },
+      {
+        "_displayName": "efcf9aeaa9eb1c444a9ceddf3c2220b3",
+        "_guid": "efcf9aeaa9eb1c444a9ceddf3c2220b3",
+        "_value": "\"Allow Transfer\" On Waste Storage"
+      },
+      {
+        "_displayName": "1357dc3953241c64a9b6f46e8875c8ac",
+        "_guid": "1357dc3953241c64a9b6f46e8875c8ac",
+        "_value": "In Grasslands"
+      },
+      {
+        "_displayName": "db0de198fa6ce854bace491959e0ab07",
+        "_guid": "db0de198fa6ce854bace491959e0ab07",
+        "_value": "In Taiga"
+      },
+      {
+        "_displayName": "9b239066ceb87f14abd007643a606b42",
+        "_guid": "9b239066ceb87f14abd007643a606b42",
+        "_value": "Seeding The Soil"
+      },
+      {
+        "_displayName": "4980b3a5a080cb7419584cea008d3167",
+        "_guid": "4980b3a5a080cb7419584cea008d3167",
+        "_value": "???"
+      },
+      {
+        "_displayName": "dd7343e2c27f3b944a16776576041e7f",
+        "_guid": "dd7343e2c27f3b944a16776576041e7f",
+        "_value": "{0} {1}s Active"
+      },
+      {
+        "_displayName": "6a0df66a74abc724aa9130b8ac450a46",
+        "_guid": "6a0df66a74abc724aa9130b8ac450a46",
+        "_value": "Restoration Efforts"
+      },
+      {
+        "_displayName": "36ac689df5ae9a344b28ecbd6df13ffc",
+        "_guid": "36ac689df5ae9a344b28ecbd6df13ffc",
+        "_value": "Branching Outward"
+      },
+      {
+        "_displayName": "c3260f40d954d9e4faab43170e01c121",
+        "_guid": "c3260f40d954d9e4faab43170e01c121",
+        "_value": "Build Material Waste Storage"
+      },
+      {
+        "_displayName": "85f03da4d12b5d74bbc8a7c65162fc29",
+        "_guid": "85f03da4d12b5d74bbc8a7c65162fc29",
+        "_value": "Progress is being made toward support more crewmates."
+      },
+      {
+        "_displayName": "901dfb690269b8b4391db5fd9cc39f71",
+        "_guid": "901dfb690269b8b4391db5fd9cc39f71",
+        "_value": "A solid foundation means a new phase of restoration can begin."
+      },
+      {
+        "_displayName": "01d5df215e99e0c43a54d4185e1dce12",
+        "_guid": "01d5df215e99e0c43a54d4185e1dce12",
+        "_value": "The Grasslands biome is moving closer toward stability and recovery."
+      },
+      {
+        "_displayName": "e47f815e11e5aee439706851c501259e",
+        "_guid": "e47f815e11e5aee439706851c501259e",
+        "_value": "With soil and water returning to balance, now the rest of the ecosystem can follow."
+      },
+      {
+        "_displayName": "793bf94708b7fef4ba5040770dfc9bd3",
+        "_guid": "793bf94708b7fef4ba5040770dfc9bd3",
+        "_value": "Pulled back from the brink, the Grassland biome can now provide for its flora, fauna and people."
+      },
+      {
+        "_displayName": "82ab9ce962ec2b24bb59f15d85ff08f7",
+        "_guid": "82ab9ce962ec2b24bb59f15d85ff08f7",
+        "_value": "The biome has continued to develop in your absence. "
+      },
+      {
+        "_displayName": "459898544c930dc46b4f36a10163a305",
+        "_guid": "459898544c930dc46b4f36a10163a305",
+        "_value": "Build Algal Bioreactor to treat Waste Water"
+      },
+      {
+        "_displayName": "7992eec26876014478f2a804ee523d63",
+        "_guid": "7992eec26876014478f2a804ee523d63",
+        "_value": "Build a Conservation Outpost"
+      },
+      {
+        "_displayName": "1e74ea840a47c794e8670b5d9b0767a1",
+        "_guid": "1e74ea840a47c794e8670b5d9b0767a1",
+        "_value": "Text"
+      }
+    ]
+  }
+}

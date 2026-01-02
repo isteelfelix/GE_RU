@@ -1,0 +1,907 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_EdwardNorton_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "27b267c74c3341d8b10c6c0f524ece8c",
+        "_value": "Buddy tells you there have been sightings of people breaking into a manufacturing facility late at night. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf976476f34e413ca1c8a5ac029ba65e",
+        "_value": "One sleepless night, you've taken the initiative to investigate."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae394a3eae4e425e96ad1019fd4c6ee3",
+        "_value": "You make your way through the factory's winding metal gangplanks, on edge, unsure of what you might find."
+      },
+      {
+        "_displayName": "",
+        "_guid": "41aa071821d54534b1557d62dfdaf819",
+        "_value": "The heat makes you sweat through your shirt."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ced297a869d048b08a4ea6fcbe510f98",
+        "_value": "Grunts of exertion and dull thwacks of fists striking bodies meet your ears. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "209cc9b37fe545139e3f7b785c41e366",
+        "_value": "You see the source: a small group gathered on the factory floor in pairs, beating each other. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c1b86842c774a529ebb4cf01651d86a",
+        "_value": "Seeing you racing down the stairs toward them, <$NPC2_Leader:Fullname> claps <$NPC2_Leader:PronounPossAdj> hands. \"Okay, break it up!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c1b86842c774a529ebb4cf01651d86a_M",
+        "_value": "Seeing you racing down the stairs toward them, <$NPC2_Leader:Fullname> claps his hands. \"Okay, break it up!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c1b86842c774a529ebb4cf01651d86a_F",
+        "_value": "Seeing you racing down the stairs toward them, <$NPC2_Leader:Fullname> claps her hands. \"Okay, break it up!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c1b86842c774a529ebb4cf01651d86a_N",
+        "_value": "Seeing you racing down the stairs toward them, <$NPC2_Leader:Fullname> claps their hands. \"Okay, break it up!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "227d46fdafc84220b5aa6345867f4511",
+        "_value": "The fight stops just as you reach them, the combatants slowly lowering their fists."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d99724ca2105442f80565ef641996ac8",
+        "_value": "\"Oh, hey Caretaker.\" Your team member <$NPC1_TTM:Fullname> greets you hastily. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d99724ca2105442f80565ef641996ac8_M",
+        "_value": "\"Oh, hey Caretaker.\" Your team member <$NPC1_TTM:Fullname> greets you hastily. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d99724ca2105442f80565ef641996ac8_F",
+        "_value": "\"Oh, hey Caretaker.\" Your team member <$NPC1_TTM:Fullname> greets you hastily. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d99724ca2105442f80565ef641996ac8_N",
+        "_value": "\"Oh, hey Caretaker.\" Your team member <$NPC1_TTM:Fullname> greets you hastily. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fe441655ab5848c8bf3deb58b84b84de",
+        "_value": "<$NPC1_TTM:PronounPossAdjCap> eyes dart from you to <$NPC2_Leader:Fullname>, who shifts from foot to foot.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fe441655ab5848c8bf3deb58b84b84de_MM",
+        "_value": "His eyes dart from you to <$NPC2_Leader:Fullname>, who shifts from foot to foot.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fe441655ab5848c8bf3deb58b84b84de_FM",
+        "_value": "Her eyes dart from you to <$NPC2_Leader:Fullname>, who shifts from foot to foot.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fe441655ab5848c8bf3deb58b84b84de_NM",
+        "_value": "Their eyes dart from you to <$NPC2_Leader:Fullname>, who shifts from foot to foot.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fe441655ab5848c8bf3deb58b84b84de_MF",
+        "_value": "His eyes dart from you to <$NPC2_Leader:Fullname>, who shifts from foot to foot.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fe441655ab5848c8bf3deb58b84b84de_FF",
+        "_value": "Her eyes dart from you to <$NPC2_Leader:Fullname>, who shifts from foot to foot.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fe441655ab5848c8bf3deb58b84b84de_NF",
+        "_value": "Their eyes dart from you to <$NPC2_Leader:Fullname>, who shifts from foot to foot.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fe441655ab5848c8bf3deb58b84b84de_MN",
+        "_value": "His eyes dart from you to <$NPC2_Leader:Fullname>, who shifts from foot to foot.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fe441655ab5848c8bf3deb58b84b84de_FN",
+        "_value": "Her eyes dart from you to <$NPC2_Leader:Fullname>, who shifts from foot to foot.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fe441655ab5848c8bf3deb58b84b84de_NN",
+        "_value": "Their eyes dart from you to <$NPC2_Leader:Fullname>, who shifts from foot to foot.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1855b2de2e2842f5a570e18780c003c6",
+        "_value": "\"Don't let us get shut down, boss,\" <$NPC4_Fighter:Fullname> hisses under <$NPC4_Fighter:PronounPossAdj> breath. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1855b2de2e2842f5a570e18780c003c6_M",
+        "_value": "\"Don't let us get shut down, boss,\" <$NPC4_Fighter:Fullname> hisses under his breath. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1855b2de2e2842f5a570e18780c003c6_F",
+        "_value": "\"Don't let us get shut down, boss,\" <$NPC4_Fighter:Fullname> hisses under her breath. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1855b2de2e2842f5a570e18780c003c6_N",
+        "_value": "\"Don't let us get shut down, boss,\" <$NPC4_Fighter:Fullname> hisses under their breath. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b77bf8632504fc7bd23357b6424003f",
+        "_value": "<$NPC2_Leader:Firstname> puts on a big smile. \"We're just blowing off some steam with a little boxing club, Caretaker.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b77bf8632504fc7bd23357b6424003f_M",
+        "_value": "<$NPC2_Leader:Firstname> puts on a big smile. \"We're just blowing off some steam with a little boxing club, Caretaker.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b77bf8632504fc7bd23357b6424003f_F",
+        "_value": "<$NPC2_Leader:Firstname> puts on a big smile. \"We're just blowing off some steam with a little boxing club, Caretaker.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b77bf8632504fc7bd23357b6424003f_N",
+        "_value": "<$NPC2_Leader:Firstname> puts on a big smile. \"We're just blowing off some steam with a little boxing club, Caretaker.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f97ae105f38b45fdb013430c7c645901",
+        "_value": "\"You know how it gets,\" <$NPC2_Leader:Firstname> says, with all the solicitude of someone trying to cover for themself. \"Sleepless night, eh?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f97ae105f38b45fdb013430c7c645901_M",
+        "_value": "\"You know how it gets,\" <$NPC2_Leader:Firstname> says, with all the solicitude of someone trying to cover for himself. \"Sleepless night, eh?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f97ae105f38b45fdb013430c7c645901_F",
+        "_value": "\"You know how it gets,\" <$NPC2_Leader:Firstname> says, with all the solicitude of someone trying to cover for herself. \"Sleepless night, eh?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f97ae105f38b45fdb013430c7c645901_N",
+        "_value": "\"You know how it gets,\" <$NPC2_Leader:Firstname> says, with all the solicitude of someone trying to cover for themself. \"Sleepless night, eh?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "902d8edadcd04094b2f10d6924130f20",
+        "_value": "\"Yeah! Why don't you try it?\" <$NPC1_TTM:Firstname> quickly adds. \"Club's open to you.\" <$NPC1_TTM:PronounSubjectCap> glances at <$NPC2_Leader:Firstname>, who nods once. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "902d8edadcd04094b2f10d6924130f20_MM",
+        "_value": "\"Yeah! Why don't you try it?\" <$NPC1_TTM:Firstname> quickly adds. \"Club's open to you.\" He glances at <$NPC2_Leader:Firstname>, who nods once. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "902d8edadcd04094b2f10d6924130f20_FM",
+        "_value": "\"Yeah! Why don't you try it?\" <$NPC1_TTM:Firstname> quickly adds. \"Club's open to you.\" She glances at <$NPC2_Leader:Firstname>, who nods once. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "902d8edadcd04094b2f10d6924130f20_NM",
+        "_value": "\"Yeah! Why don't you try it?\" <$NPC1_TTM:Firstname> quickly adds. \"Club's open to you.\" They glance at <$NPC2_Leader:Firstname>, who nods once. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "902d8edadcd04094b2f10d6924130f20_MF",
+        "_value": "\"Yeah! Why don't you try it?\" <$NPC1_TTM:Firstname> quickly adds. \"Club's open to you.\" He glances at <$NPC2_Leader:Firstname>, who nods once. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "902d8edadcd04094b2f10d6924130f20_FF",
+        "_value": "\"Yeah! Why don't you try it?\" <$NPC1_TTM:Firstname> quickly adds. \"Club's open to you.\" She glances at <$NPC2_Leader:Firstname>, who nods once. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "902d8edadcd04094b2f10d6924130f20_NF",
+        "_value": "\"Yeah! Why don't you try it?\" <$NPC1_TTM:Firstname> quickly adds. \"Club's open to you.\" They glance at <$NPC2_Leader:Firstname>, who nods once. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "902d8edadcd04094b2f10d6924130f20_MN",
+        "_value": "\"Yeah! Why don't you try it?\" <$NPC1_TTM:Firstname> quickly adds. \"Club's open to you.\" He glances at <$NPC2_Leader:Firstname>, who nods once. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "902d8edadcd04094b2f10d6924130f20_FN",
+        "_value": "\"Yeah! Why don't you try it?\" <$NPC1_TTM:Firstname> quickly adds. \"Club's open to you.\" She glances at <$NPC2_Leader:Firstname>, who nods once. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "902d8edadcd04094b2f10d6924130f20_NN",
+        "_value": "\"Yeah! Why don't you try it?\" <$NPC1_TTM:Firstname> quickly adds. \"Club's open to you.\" They glance at <$NPC2_Leader:Firstname>, who nods once. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "39ca789633e54ab597cb78891fad1858",
+        "_value": "[Leave: Decline and let the fight club continue.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d5ca2e6f4124b2ab90a089f005f9afd",
+        "_value": "[Sway: Decline and direct the fight club toward something healthier.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ce412f53d30e400580daa36c90c53090",
+        "_value": "[FightStudy: Fight strategically.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "35a61e66aaad4c6c861ffc8200fbc2bf",
+        "_value": "[FightSpark: Fight unpredictably.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9825d295b114fecb3ad71db92fedb78",
+        "_value": "Everyone exchanges nervous glances when you decline. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d9c78ab6e33841bbb7950722738fb017",
+        "_value": "You look over these bruised bruisers, considering their dedication to making a hash of one another."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9462bff69abe4a90a0883405c3a23a1e",
+        "_value": "There was a sport back on Earth, you venture. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d93fd47435fa4afaad81b2a57f2d5145",
+        "_value": "\"We tried some sports before,\" <$NPC4_Fighter:Firstname> interjects. \"They're no good.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "d93fd47435fa4afaad81b2a57f2d5145_M",
+        "_value": "\"We tried some sports before,\" <$NPC4_Fighter:Firstname> interjects. \"They're no good.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "d93fd47435fa4afaad81b2a57f2d5145_F",
+        "_value": "\"We tried some sports before,\" <$NPC4_Fighter:Firstname> interjects. \"They're no good.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "d93fd47435fa4afaad81b2a57f2d5145_N",
+        "_value": "\"We tried some sports before,\" <$NPC4_Fighter:Firstname> interjects. \"They're no good.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "74e5381c9a434f43b10e618903b39436",
+        "_value": "But have they tried…"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd8b0965a58949628920daf6603522a6",
+        "_value": "Rugby? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e8d9f7d3151a469fb85554dd978e9573",
+        "_value": "Full-speed collision with other players is probably 80% of the game, you estimate. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "005fa711e29b4b32b1fc59967374dd3d",
+        "_value": "The boxers watch you more closely. Is this for real?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1bfea899545e498f8d9328c76f3a7bf4",
+        "_value": "\"That… could work,\" <$NPC1_TTM:Firstname> says, <$NPC1_TTM:PronounPossAdj> face hopeful."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1bfea899545e498f8d9328c76f3a7bf4_M",
+        "_value": "\"That… could work,\" <$NPC1_TTM:Firstname> says, his face hopeful."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1bfea899545e498f8d9328c76f3a7bf4_F",
+        "_value": "\"That… could work,\" <$NPC1_TTM:Firstname> says, her face hopeful."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1bfea899545e498f8d9328c76f3a7bf4_N",
+        "_value": "\"That… could work,\" <$NPC1_TTM:Firstname> says, their face hopeful."
+      },
+      {
+        "_displayName": "",
+        "_guid": "91b83e3ab9fe4c0fb24df20a15a396a5",
+        "_value": "<$NPC2_Leader:Firstname> rubs <$NPC2_Leader:PronounPossAdj> chin. \"I could be a rugby coach,\" <$NPC2_Leader:PronounSubject> muses. \"I'll find a rulebook in the data archive…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "91b83e3ab9fe4c0fb24df20a15a396a5_M",
+        "_value": "<$NPC2_Leader:Firstname> rubs his chin. \"I could be a rugby coach,\" he muses. \"I'll find a rulebook in the data archive…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "91b83e3ab9fe4c0fb24df20a15a396a5_F",
+        "_value": "<$NPC2_Leader:Firstname> rubs her chin. \"I could be a rugby coach,\" she muses. \"I'll find a rulebook in the data archive…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "91b83e3ab9fe4c0fb24df20a15a396a5_N",
+        "_value": "<$NPC2_Leader:Firstname> rubs their chin. \"I could be a rugby coach,\" they muse. \"I'll find a rulebook in the data archive…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "2ecdd3ed68fc4c75b5ef832c06ce06c6",
+        "_value": "You watch the group's enthusiasm grow as they warm up to the new idea. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7ff9ddd761124c1ca4dd81dbee813746",
+        "_value": "Surely there's a way to get those boxing endorphins without having to punch another person. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "35ab2de204e24e4e9e833068c3921ed9",
+        "_value": "You ask them how they'd like to blow off steam <i>and</i> help out more. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d2d2582cb5e48c5988a3eef308948cb",
+        "_value": "\"We're listening,\" <$NPC2_Leader:Firstname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d2d2582cb5e48c5988a3eef308948cb_M",
+        "_value": "\"We're listening,\" <$NPC2_Leader:Firstname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d2d2582cb5e48c5988a3eef308948cb_F",
+        "_value": "\"We're listening,\" <$NPC2_Leader:Firstname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d2d2582cb5e48c5988a3eef308948cb_N",
+        "_value": "\"We're listening,\" <$NPC2_Leader:Firstname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4eb9e47a29f048f29e27948c77c878e0",
+        "_value": "A lot of fuel is needed to move material through the concrete cycle. Rocks must be broken down to gravel, and so must concrete that needs to be recycled. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "62ab33bfceae42fd97a6fa1c31447e2e",
+        "_value": "Our need for concrete is always ratcheting up. There's always a need to break those rocks. And saving fuel is a virtue."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5f88716a06604542a9e93ae10e1d6b60",
+        "_value": "Think how satisfying it will be to personally wield the hammer, the chisel, that renders a concrete block into the raw material for a new concrete block!"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0e2d7c31f22245ba80f026fbc22a1745",
+        "_value": "There's a marked silence after you've finished pitching the club's new identity."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dfaf4c9360924481826ee927405ca1cf",
+        "_value": "<$NPC3_Fighter:Firstname> tentatively speaks. \"Like a… chain gang… club?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dfaf4c9360924481826ee927405ca1cf_M",
+        "_value": "<$NPC3_Fighter:Firstname> tentatively speaks. \"Like a… chain gang… club?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dfaf4c9360924481826ee927405ca1cf_F",
+        "_value": "<$NPC3_Fighter:Firstname> tentatively speaks. \"Like a… chain gang… club?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dfaf4c9360924481826ee927405ca1cf_N",
+        "_value": "<$NPC3_Fighter:Firstname> tentatively speaks. \"Like a… chain gang… club?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "521901a0412348a5ab5df10eb7f66104",
+        "_value": "<$NPC1_TTM:Firstname> grimaces. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "521901a0412348a5ab5df10eb7f66104_M",
+        "_value": "<$NPC1_TTM:Firstname> grimaces. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "521901a0412348a5ab5df10eb7f66104_F",
+        "_value": "<$NPC1_TTM:Firstname> grimaces. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "521901a0412348a5ab5df10eb7f66104_N",
+        "_value": "<$NPC1_TTM:Firstname> grimaces. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b3549ad78dfb4f81b224e4fb7a347a8e",
+        "_value": "Eager to escape both, you quickly leave. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "77a875f4020b4d8c9e73be3f5dbf4978",
+        "_value": "Buddy reports, some time later, that the former fight club members have not been doing well. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "676badac110a47f8960a29c21c510bb2",
+        "_value": "They have been found responsible for a certain amount of property damage, and not a few minor assaults. It seems that they weren't able to channel their rage into a new pursuit after all — none of them even showed up to break rocks. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2d2f18a28f004f7db73d7588269302c5",
+        "_value": "You square up against <$NPC1_TTM:Fullname> and study <$NPC1_TTM:PronounPossAdj> movements, trying to determine the perfect time to strike."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2d2f18a28f004f7db73d7588269302c5_M",
+        "_value": "You square up against <$NPC1_TTM:Fullname> and study his movements, trying to determine the perfect time to strike."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2d2f18a28f004f7db73d7588269302c5_F",
+        "_value": "You square up against <$NPC1_TTM:Fullname> and study her movements, trying to determine the perfect time to strike."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2d2f18a28f004f7db73d7588269302c5_N",
+        "_value": "You square up against <$NPC1_TTM:Fullname> and study their movements, trying to determine the perfect time to strike."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e35e93bcbb584075acb589439c67cea0",
+        "_value": "You rush at <$NPC1_TTM:Fullname>, throwing punches with abandon."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e35e93bcbb584075acb589439c67cea0_M",
+        "_value": "You rush at <$NPC1_TTM:Fullname>, throwing punches with abandon."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e35e93bcbb584075acb589439c67cea0_F",
+        "_value": "You rush at <$NPC1_TTM:Fullname>, throwing punches with abandon."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e35e93bcbb584075acb589439c67cea0_N",
+        "_value": "You rush at <$NPC1_TTM:Fullname>, throwing punches with abandon."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdeeb236ac614a7d92ea3acb000b7c82",
+        "_value": "\"It's safe, I swear,\" <$NPC1_TTM:Firstname> says. \"We can use newbie rules, no head strikes.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdeeb236ac614a7d92ea3acb000b7c82_M",
+        "_value": "\"It's safe, I swear,\" <$NPC1_TTM:Firstname> says. \"We can use newbie rules, no head strikes.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdeeb236ac614a7d92ea3acb000b7c82_F",
+        "_value": "\"It's safe, I swear,\" <$NPC1_TTM:Firstname> says. \"We can use newbie rules, no head strikes.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdeeb236ac614a7d92ea3acb000b7c82_N",
+        "_value": "\"It's safe, I swear,\" <$NPC1_TTM:Firstname> says. \"We can use newbie rules, no head strikes.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b98a0c449f4e45ba96cba1b52b196c2d",
+        "_value": "\"Are you shutting us down?\" <$NPC2_Leader:Firstname> asks, cutting to the chase."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b98a0c449f4e45ba96cba1b52b196c2d_M",
+        "_value": "\"Are you shutting us down?\" <$NPC2_Leader:Firstname> asks, cutting to the chase."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b98a0c449f4e45ba96cba1b52b196c2d_F",
+        "_value": "\"Are you shutting us down?\" <$NPC2_Leader:Firstname> asks, cutting to the chase."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b98a0c449f4e45ba96cba1b52b196c2d_N",
+        "_value": "\"Are you shutting us down?\" <$NPC2_Leader:Firstname> asks, cutting to the chase."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cd305d7206714e39a1b2afaab1f60032",
+        "_value": "You tell them their club can continue to exist. There's a collective sigh of relief. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "52f09d6481b946a6a6689b6c52b51186",
+        "_value": "But, you add, it can only exist so long as no one gets badly hurt, and you keep it quiet. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e17e109d877d4ce09cdd42d2b68fe3ab",
+        "_value": "<$NPC2_Leader:Firstname> says \"Don't worry. We've got a good thing going here, and we want to keep it that way.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e17e109d877d4ce09cdd42d2b68fe3ab_M",
+        "_value": "<$NPC2_Leader:Firstname> says \"Don't worry. We've got a good thing going here, and we want to keep it that way.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e17e109d877d4ce09cdd42d2b68fe3ab_F",
+        "_value": "<$NPC2_Leader:Firstname> says \"Don't worry. We've got a good thing going here, and we want to keep it that way.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e17e109d877d4ce09cdd42d2b68fe3ab_N",
+        "_value": "<$NPC2_Leader:Firstname> says \"Don't worry. We've got a good thing going here, and we want to keep it that way.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "afb4dd0d66ea49ed8ff59962ec27887f",
+        "_value": "You nod, and leave the fighters to their fighting. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f568f6ac00ca4d729df7bd9dd13dee4d",
+        "_value": "A few days later, you wake up to an emergency report. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "489c6ab1fbc84585826e0c7cb6f3b8ec",
+        "_value": "<$NPC1_TTM:Firstname> is in the infirmary. <$NPC1_TTM:PronounSubjectCap> took a hard punch to the jaw and hit <$NPC1_TTM:PronounPossAdj> head on the stairs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "489c6ab1fbc84585826e0c7cb6f3b8ec_M",
+        "_value": "<$NPC1_TTM:Firstname> is in the infirmary. He took a hard punch to the jaw and hit his head on the stairs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "489c6ab1fbc84585826e0c7cb6f3b8ec_F",
+        "_value": "<$NPC1_TTM:Firstname> is in the infirmary. She took a hard punch to the jaw and hit her head on the stairs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "489c6ab1fbc84585826e0c7cb6f3b8ec_N",
+        "_value": "<$NPC1_TTM:Firstname> is in the infirmary. They took a hard punch to the jaw and hit their head on the stairs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3aa1d4be04994b778cea848da45326a6",
+        "_value": "The doctor says <$NPC1_TTM:PronounSubject> will recover, eventually, but <$NPC1_TTM:PronounSubject> absolutely cannot work for the immediate future. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3aa1d4be04994b778cea848da45326a6_M",
+        "_value": "The doctor says he will recover, eventually, but he absolutely cannot work for the immediate future. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3aa1d4be04994b778cea848da45326a6_F",
+        "_value": "The doctor says she will recover, eventually, but she absolutely cannot work for the immediate future. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3aa1d4be04994b778cea848da45326a6_N",
+        "_value": "The doctor says they will recover, eventually, but they absolutely cannot work for the immediate future. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e83b8045874144368843a599cc4284cb",
+        "_value": "<$NPC1_TTM:Firstname> isn't expecting your strategy. <$NPC1_TTM:PronounSubjectCap> laughs in surprise at first, but a little pop on <$NPC1_TTM:PronounPossAdj> jaw with your left hook gets <$NPC1_TTM:PronounObject> head in the game. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e83b8045874144368843a599cc4284cb_M",
+        "_value": "<$NPC1_TTM:Firstname> isn't expecting your strategy. He laughs in surprise at first, but a little pop on his jaw with your left hook gets him head in the game. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e83b8045874144368843a599cc4284cb_F",
+        "_value": "<$NPC1_TTM:Firstname> isn't expecting your strategy. She laughs in surprise at first, but a little pop on her jaw with your left hook gets her head in the game. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e83b8045874144368843a599cc4284cb_N",
+        "_value": "<$NPC1_TTM:Firstname> isn't expecting your strategy. They laugh in surprise at first, but a little pop on their jaw with your left hook gets their head in the game. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6615bda53784e06803325cff8732ff8",
+        "_value": "You exchange blows, feints, dodges. Feeling the whiff of knuckles just missing the tip of your nose is exhilarating. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e6c9921965c44c596bef031fb797be5",
+        "_value": "<$NPC2_Leader:Firstname> calls the bout when you've struck <$NPC1_TTM:Firstname> ten fair times."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e6c9921965c44c596bef031fb797be5_MM",
+        "_value": "<$NPC2_Leader:Firstname> calls the bout when you've struck <$NPC1_TTM:Firstname> ten fair times."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e6c9921965c44c596bef031fb797be5_FM",
+        "_value": "<$NPC2_Leader:Firstname> calls the bout when you've struck <$NPC1_TTM:Firstname> ten fair times."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e6c9921965c44c596bef031fb797be5_NM",
+        "_value": "<$NPC2_Leader:Firstname> calls the bout when you've struck <$NPC1_TTM:Firstname> ten fair times."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e6c9921965c44c596bef031fb797be5_MF",
+        "_value": "<$NPC2_Leader:Firstname> calls the bout when you've struck <$NPC1_TTM:Firstname> ten fair times."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e6c9921965c44c596bef031fb797be5_FF",
+        "_value": "<$NPC2_Leader:Firstname> calls the bout when you've struck <$NPC1_TTM:Firstname> ten fair times."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e6c9921965c44c596bef031fb797be5_NF",
+        "_value": "<$NPC2_Leader:Firstname> calls the bout when you've struck <$NPC1_TTM:Firstname> ten fair times."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e6c9921965c44c596bef031fb797be5_MN",
+        "_value": "<$NPC2_Leader:Firstname> calls the bout when you've struck <$NPC1_TTM:Firstname> ten fair times."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e6c9921965c44c596bef031fb797be5_FN",
+        "_value": "<$NPC2_Leader:Firstname> calls the bout when you've struck <$NPC1_TTM:Firstname> ten fair times."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e6c9921965c44c596bef031fb797be5_NN",
+        "_value": "<$NPC2_Leader:Firstname> calls the bout when you've struck <$NPC1_TTM:Firstname> ten fair times."
+      },
+      {
+        "_displayName": "",
+        "_guid": "417f0a6c4d39462b9a7276d68ee38264",
+        "_value": "You win. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f924c9bda5304cee805f78fa55b9b464",
+        "_value": "High on painkilling endorphins, you and your teammate shake hands, laughing. The club members shout their approval."
+      },
+      {
+        "_displayName": "",
+        "_guid": "90e63e35ea55401bb7a2a474eae10903",
+        "_value": "\"Welcome to the club,\" <$NPC2_Leader:Firstname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "90e63e35ea55401bb7a2a474eae10903_M",
+        "_value": "\"Welcome to the club,\" <$NPC2_Leader:Firstname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "90e63e35ea55401bb7a2a474eae10903_F",
+        "_value": "\"Welcome to the club,\" <$NPC2_Leader:Firstname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "90e63e35ea55401bb7a2a474eae10903_N",
+        "_value": "\"Welcome to the club,\" <$NPC2_Leader:Firstname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a339240f95b342d2ac2ef3da987b248b",
+        "_value": "<$NPC1_TTM:Firstname> gasps and jerks back from your windmilling fists. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a339240f95b342d2ac2ef3da987b248b_M",
+        "_value": "<$NPC1_TTM:Firstname> gasps and jerks back from your windmilling fists. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a339240f95b342d2ac2ef3da987b248b_F",
+        "_value": "<$NPC1_TTM:Firstname> gasps and jerks back from your windmilling fists. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a339240f95b342d2ac2ef3da987b248b_N",
+        "_value": "<$NPC1_TTM:Firstname> gasps and jerks back from your windmilling fists. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "53c7b56bb1c345b3a82962cf8948387d",
+        "_value": "You press the advantage, confidence swelling. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "71e17ae810c248248943f72033c4a839",
+        "_value": "You hit <$NPC1_TTM:PronounObject> with a left hook, and before <$NPC1_TTM:PronounSubject> recovers, a strong right uppercut."
+      },
+      {
+        "_displayName": "",
+        "_guid": "71e17ae810c248248943f72033c4a839_M",
+        "_value": "You hit him with a left hook, and before he recovers, a strong right uppercut."
+      },
+      {
+        "_displayName": "",
+        "_guid": "71e17ae810c248248943f72033c4a839_F",
+        "_value": "You hit her with a left hook, and before she recovers, a strong right uppercut."
+      },
+      {
+        "_displayName": "",
+        "_guid": "71e17ae810c248248943f72033c4a839_N",
+        "_value": "You hit them with a left hook, and before they recover, a strong right uppercut."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a35061d351d4c589d109a704238e75e",
+        "_value": "<$NPC1_TTM:PronounPossAdjCap> head snaps backward and <$NPC1_TTM:PronounSubject> crumples. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a35061d351d4c589d109a704238e75e_M",
+        "_value": "His head snaps backward and he crumples. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a35061d351d4c589d109a704238e75e_F",
+        "_value": "Her head snaps backward and she crumples. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a35061d351d4c589d109a704238e75e_N",
+        "_value": "Their head snaps backward and they crumple. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "36af76181b15495f8a67333619f695b3",
+        "_value": "It looks like someone flipped a switch and simply deactivated <$NPC1_TTM:PronounObject>, or cut <$NPC1_TTM:PronounPossAdj> strings."
+      },
+      {
+        "_displayName": "",
+        "_guid": "36af76181b15495f8a67333619f695b3_M",
+        "_value": "It looks like someone flipped a switch and simply deactivated him, or cut his strings."
+      },
+      {
+        "_displayName": "",
+        "_guid": "36af76181b15495f8a67333619f695b3_F",
+        "_value": "It looks like someone flipped a switch and simply deactivated her, or cut her strings."
+      },
+      {
+        "_displayName": "",
+        "_guid": "36af76181b15495f8a67333619f695b3_N",
+        "_value": "It looks like someone flipped a switch and simply deactivated them, or cut their strings."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f5ca16bcf0c646108d6d1e6b9467e798",
+        "_value": "\"Call emergency.\" You hear <$NPC2_Leader:Firstname>'s voice from far away. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f5ca16bcf0c646108d6d1e6b9467e798_M",
+        "_value": "\"Call emergency.\" You hear <$NPC2_Leader:Firstname>'s voice from far away. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f5ca16bcf0c646108d6d1e6b9467e798_F",
+        "_value": "\"Call emergency.\" You hear <$NPC2_Leader:Firstname>'s voice from far away. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f5ca16bcf0c646108d6d1e6b9467e798_N",
+        "_value": "\"Call emergency.\" You hear <$NPC2_Leader:Firstname>'s voice from far away. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ca1d80a9eccb45edae32f3f9d8704098",
+        "_value": "<$NPC1_TTM:Firstname> still isn't moving. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ca1d80a9eccb45edae32f3f9d8704098_M",
+        "_value": "<$NPC1_TTM:Firstname> still isn't moving. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ca1d80a9eccb45edae32f3f9d8704098_F",
+        "_value": "<$NPC1_TTM:Firstname> still isn't moving. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ca1d80a9eccb45edae32f3f9d8704098_N",
+        "_value": "<$NPC1_TTM:Firstname> still isn't moving. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7a7c7d195ef349ab9917bf9de468e564",
+        "_value": "Everything else that night happens slowly, your body numb throughout.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cbcdedadedc4ef1add95772344aec92",
+        "_value": "<$NPC1_TTM:Firstname> dies before <$NPC1_TTM:PronounSubject> gets to the infirmary. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cbcdedadedc4ef1add95772344aec92_M",
+        "_value": "<$NPC1_TTM:Firstname> dies before he gets to the infirmary. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cbcdedadedc4ef1add95772344aec92_F",
+        "_value": "<$NPC1_TTM:Firstname> dies before she gets to the infirmary. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cbcdedadedc4ef1add95772344aec92_N",
+        "_value": "<$NPC1_TTM:Firstname> dies before they get to the infirmary. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6733f05d9e984b9197183d8767c920b8",
+        "_value": "An autopsy confirms your punch crushed an artery in the brain. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c5248e60e012450691415fca41edff62",
+        "_value": "An investigation concludes it was an accident, and your name is cleared."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3db3858e07d451395a58e1a47488d3a",
+        "_value": "Buddy warns you that some people aboard won't believe it was an accident, and that others won't care whether the death was accidental or not, only that you killed someone."
+      }
+    ]
+  }
+}

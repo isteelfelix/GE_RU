@@ -1,0 +1,1152 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_OldPeopleFlower_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "f42d955d31154761a635d3d623a2e36f",
+        "_value": "Buddy nudges you awake. \"There's a time-sensitive meeting request,\" it whispers. \"Put on your outdoor shoes.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdb0e0adaa324f25ad63ffa9b1e87754",
+        "_value": "You follow Buddy through the quiet habitation hub and, eventually, into the woods."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f41571580c9745be85fab1f41f3c914e",
+        "_value": "You find <$NPC_Main:Fullname>, expecting you.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f41571580c9745be85fab1f41f3c914e_M",
+        "_value": "You find <$NPC_Main:Fullname>, expecting you.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f41571580c9745be85fab1f41f3c914e_F",
+        "_value": "You find <$NPC_Main:Fullname>, expecting you.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f41571580c9745be85fab1f41f3c914e_N",
+        "_value": "You find <$NPC_Main:Fullname>, expecting you.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c2ec3ef1fa474deab601a3cd7f03ecbe",
+        "_value": "<$NPC_Main:Firstname> looks up as you and Buddy arrive. \"Thank you for coming,\" <$NPC_Main:PronounSubject> says. \"I know it's late. I just woke up here.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "c2ec3ef1fa474deab601a3cd7f03ecbe_M",
+        "_value": "<$NPC_Main:Firstname> looks up as you and Buddy arrive. \"Thank you for coming,\" he says. \"I know it's late. I just woke up here.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "c2ec3ef1fa474deab601a3cd7f03ecbe_F",
+        "_value": "<$NPC_Main:Firstname> looks up as you and Buddy arrive. \"Thank you for coming,\" she says. \"I know it's late. I just woke up here.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "c2ec3ef1fa474deab601a3cd7f03ecbe_N",
+        "_value": "<$NPC_Main:Firstname> looks up as you and Buddy arrive. \"Thank you for coming,\" they say. \"I know it's late. I just woke up here.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "db05ba6ac7904b7d87d72aa513dbccb4",
+        "_value": "<$NPC_Main:PronounSubjectCap> points at the flower. \"I think <$NPC_Died:Firstname> was trying to come see this. <$NPC_Died:Fullname>. <$NPC_Died:PronounSubjectCap>'s been missing for a day. <$NPC_Died:PronounSubjectCap>'s the first one to act out the dream to the end.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "db05ba6ac7904b7d87d72aa513dbccb4_MM",
+        "_value": "He points at the flower. \"I think <$NPC_Died:Firstname> was trying to come see this. <$NPC_Died:Fullname>. He's been missing for a day. He's the first one to act out the dream to the end.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "db05ba6ac7904b7d87d72aa513dbccb4_FM",
+        "_value": "She points at the flower. \"I think <$NPC_Died:Firstname> was trying to come see this. <$NPC_Died:Fullname>. He's been missing for a day. He's the first one to act out the dream to the end.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "db05ba6ac7904b7d87d72aa513dbccb4_NM",
+        "_value": "They point at the flower. \"I think <$NPC_Died:Firstname> was trying to come see this. <$NPC_Died:Fullname>. He's been missing for a day. He's the first one to act out the dream to the end.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "db05ba6ac7904b7d87d72aa513dbccb4_MF",
+        "_value": "He points at the flower. \"I think <$NPC_Died:Firstname> was trying to come see this. <$NPC_Died:Fullname>. She's been missing for a day. She's the first one to act out the dream to the end.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "db05ba6ac7904b7d87d72aa513dbccb4_FF",
+        "_value": "She points at the flower. \"I think <$NPC_Died:Firstname> was trying to come see this. <$NPC_Died:Fullname>. She's been missing for a day. She's the first one to act out the dream to the end.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "db05ba6ac7904b7d87d72aa513dbccb4_NF",
+        "_value": "They point at the flower. \"I think <$NPC_Died:Firstname> was trying to come see this. <$NPC_Died:Fullname>. She's been missing for a day. She's the first one to act out the dream to the end.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "db05ba6ac7904b7d87d72aa513dbccb4_MN",
+        "_value": "He points at the flower. \"I think <$NPC_Died:Firstname> was trying to come see this. <$NPC_Died:Fullname>. They've been missing for a day. They're the first one to act out the dream to the end.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "db05ba6ac7904b7d87d72aa513dbccb4_FN",
+        "_value": "She points at the flower. \"I think <$NPC_Died:Firstname> was trying to come see this. <$NPC_Died:Fullname>. They've been missing for a day. They're the first one to act out the dream to the end.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "db05ba6ac7904b7d87d72aa513dbccb4_NN",
+        "_value": "They point at the flower. \"I think <$NPC_Died:Firstname> was trying to come see this. <$NPC_Died:Fullname>. They've been missing for a day. They're the first one to act out the dream to the end.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "eb8da6e712884d338f8ec370e5b580b9",
+        "_value": "\"The dream we've been having.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "593a579a46218074b9c4e634bfe36bce",
+        "_value": "\"<$NPC_OldA:Fullname> was the first to have it.\"   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "593a579a46218074b9c4e634bfe36bce_M",
+        "_value": "\"<$NPC_OldA:Fullname> was the first to have it.\"   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "593a579a46218074b9c4e634bfe36bce_F",
+        "_value": "\"<$NPC_OldA:Fullname> was the first to have it.\"   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "593a579a46218074b9c4e634bfe36bce_N",
+        "_value": "\"<$NPC_OldA:Fullname> was the first to have it.\"   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f87cc78771aa91409f2b4f0bdbdd235",
+        "_value": "\"<$NPC_OldB:Fullname> was the first to realize we were all sharing the same one.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f87cc78771aa91409f2b4f0bdbdd235_M",
+        "_value": "\"<$NPC_OldB:Fullname> was the first to realize we were all sharing the same one.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f87cc78771aa91409f2b4f0bdbdd235_F",
+        "_value": "\"<$NPC_OldB:Fullname> was the first to realize we were all sharing the same one.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f87cc78771aa91409f2b4f0bdbdd235_N",
+        "_value": "\"<$NPC_OldB:Fullname> was the first to realize we were all sharing the same one.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5230f8e7166d4570920819ac23b69624",
+        "_value": "\"We'd dream about flowers. Just like this one. And we felt a… a pull, I guess you'd call it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5c247f63b8f54a64aecc779dbee4edf2",
+        "_value": "Couple of us woke up in the middle of these woods, once or twice. Sleepwalking. Like we we'd been looking for something.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "79805174a2de474da3b3296b623f499c",
+        "_value": "\"We didn't want to raise a fuss. There's plenty aboard to worry about. We're older, we thought, but we can pull our own weight. Well…\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc4d0f0d624347d4bfe59760ba1de8f6",
+        "_value": "<$NPC_Main:Firstname> goes silent for a few moments. \"Sorry. <$NPC_Died:Firstname>. I'm sorry.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc4d0f0d624347d4bfe59760ba1de8f6_MM",
+        "_value": "<$NPC_Main:Firstname> goes silent for a few moments. \"Sorry. <$NPC_Died:Firstname>. I'm sorry.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc4d0f0d624347d4bfe59760ba1de8f6_FM",
+        "_value": "<$NPC_Main:Firstname> goes silent for a few moments. \"Sorry. <$NPC_Died:Firstname>. I'm sorry.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc4d0f0d624347d4bfe59760ba1de8f6_NM",
+        "_value": "<$NPC_Main:Firstname> goes silent for a few moments. \"Sorry. <$NPC_Died:Firstname>. I'm sorry.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc4d0f0d624347d4bfe59760ba1de8f6_MF",
+        "_value": "<$NPC_Main:Firstname> goes silent for a few moments. \"Sorry. <$NPC_Died:Firstname>. I'm sorry.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc4d0f0d624347d4bfe59760ba1de8f6_FF",
+        "_value": "<$NPC_Main:Firstname> goes silent for a few moments. \"Sorry. <$NPC_Died:Firstname>. I'm sorry.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc4d0f0d624347d4bfe59760ba1de8f6_NF",
+        "_value": "<$NPC_Main:Firstname> goes silent for a few moments. \"Sorry. <$NPC_Died:Firstname>. I'm sorry.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc4d0f0d624347d4bfe59760ba1de8f6_MN",
+        "_value": "<$NPC_Main:Firstname> goes silent for a few moments. \"Sorry. <$NPC_Died:Firstname>. I'm sorry.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc4d0f0d624347d4bfe59760ba1de8f6_FN",
+        "_value": "<$NPC_Main:Firstname> goes silent for a few moments. \"Sorry. <$NPC_Died:Firstname>. I'm sorry.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc4d0f0d624347d4bfe59760ba1de8f6_NN",
+        "_value": "<$NPC_Main:Firstname> goes silent for a few moments. \"Sorry. <$NPC_Died:Firstname>. I'm sorry.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ca5c5c9e1a9a448daf65fbc62cadc1f1",
+        "_value": "You open your mouth to speak, but <$NPC_Main:Firstname>'s dry whisper cuts you off. \"I… need to eat it.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ca5c5c9e1a9a448daf65fbc62cadc1f1_M",
+        "_value": "You open your mouth to speak, but <$NPC_Main:Firstname>'s dry whisper cuts you off. \"I… need to eat it.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ca5c5c9e1a9a448daf65fbc62cadc1f1_F",
+        "_value": "You open your mouth to speak, but <$NPC_Main:Firstname>'s dry whisper cuts you off. \"I… need to eat it.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ca5c5c9e1a9a448daf65fbc62cadc1f1_N",
+        "_value": "You open your mouth to speak, but <$NPC_Main:Firstname>'s dry whisper cuts you off. \"I… need to eat it.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9db28a15c2394ab0a5788e6d01626c14",
+        "_value": "\"The flower. It wants to be eaten.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "05f157d334444aa4b98723d6a8e1b1ec",
+        "_value": "Even as your hairs stand on end, you understand. The thin soil of the ship is a lonely resting place for a seed. A belly would be so much warmer. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "02c384e7fce7486eb7d66e908d7ce0c1",
+        "_value": "A belly would be just right."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a84ad442858d4f36aa9c9e77b70548b2",
+        "_value": "[Allow: Let <$NPC_Main:PronounObject> eat the flower.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a84ad442858d4f36aa9c9e77b70548b2_M",
+        "_value": "[Allow: Let him eat the flower.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a84ad442858d4f36aa9c9e77b70548b2_F",
+        "_value": "[Allow: Let her eat the flower.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a84ad442858d4f36aa9c9e77b70548b2_N",
+        "_value": "[Allow: Let them eat the flower.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7d7fbe22ce5e45aa85a8e52e4bd4eca2",
+        "_value": "[Eat: Eat the flower yourself.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "465b8e27760e490989cf341c772a7253",
+        "_value": "[Study: Study the flower.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9c56cacc28f349199057a02b0283fb46",
+        "_value": "You tell <$NPC_Main:Firstname> that you won't stop <$NPC_Main:PronounObject> from eating it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9c56cacc28f349199057a02b0283fb46_M",
+        "_value": "You tell <$NPC_Main:Firstname> that you won't stop him from eating it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9c56cacc28f349199057a02b0283fb46_F",
+        "_value": "You tell <$NPC_Main:Firstname> that you won't stop her from eating it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9c56cacc28f349199057a02b0283fb46_N",
+        "_value": "You tell <$NPC_Main:Firstname> that you won't stop them from eating it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fe4ee5aed82b45a4932e646fc7f45462",
+        "_value": "It just seems right to take a bite yourself."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8159780a5acb469b94fae2619c98dcea",
+        "_value": "You draw closer to the flower to examine it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e28d11bf888c4cc2b376d9ef329e90fc",
+        "_value": "<$NPC_Main:Firstname> wastes no time in beginning to eat the flower. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e28d11bf888c4cc2b376d9ef329e90fc_M",
+        "_value": "<$NPC_Main:Firstname> wastes no time in beginning to eat the flower. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e28d11bf888c4cc2b376d9ef329e90fc_F",
+        "_value": "<$NPC_Main:Firstname> wastes no time in beginning to eat the flower. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e28d11bf888c4cc2b376d9ef329e90fc_N",
+        "_value": "<$NPC_Main:Firstname> wastes no time in beginning to eat the flower. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d47b84739aff4154923e6c880d5b1265",
+        "_value": "\"It tastes so familiar,\" <$NPC_Main:PronounSubject> says."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d47b84739aff4154923e6c880d5b1265_M",
+        "_value": "\"It tastes so familiar,\" he says."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d47b84739aff4154923e6c880d5b1265_F",
+        "_value": "\"It tastes so familiar,\" she says."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d47b84739aff4154923e6c880d5b1265_N",
+        "_value": "\"It tastes so familiar,\" they say."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cbaaffb510f4bc6b1575dbfbd33b49e",
+        "_value": "Moments after <$NPC_Main:PronounSubject> swallows, you see <$NPC_Main:PronounObject> shudder and fall."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cbaaffb510f4bc6b1575dbfbd33b49e_M",
+        "_value": "Moments after he swallows, you see him shudder and fall."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cbaaffb510f4bc6b1575dbfbd33b49e_F",
+        "_value": "Moments after she swallows, you see her shudder and fall."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0cbaaffb510f4bc6b1575dbfbd33b49e_N",
+        "_value": "Moments after they swallow, you see them shudder and fall."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b6d8601a15fc4dc9bc40c2b95591bb0c",
+        "_value": "<$NPC_Main:PronounPossAdjCap> back arches and you hear ripe fruit splitting open. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b6d8601a15fc4dc9bc40c2b95591bb0c_M",
+        "_value": "His back arches and you hear ripe fruit splitting open. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b6d8601a15fc4dc9bc40c2b95591bb0c_F",
+        "_value": "Her back arches and you hear ripe fruit splitting open. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b6d8601a15fc4dc9bc40c2b95591bb0c_N",
+        "_value": "Their back arches and you hear ripe fruit splitting open. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "16ad7d5482614d9f8bc15fb3e802696b",
+        "_value": "It's already too late."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e788460512b64056a8b4a4039886260f",
+        "_value": "\"It's safe to open your eyes now,\" Buddy says, some time later. \"The horrible part is over.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "59b6050e2602499fb7f204ff00220588",
+        "_value": "You open your eyes.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cd0b7bb0f431420a9d5389a23c1e8fe3",
+        "_value": "It's unfortunately easy to imagine just how <$NPC_Main:PronounPossAdj> veins might have left <$NPC_Main:PronounPossAdj> flesh to burrow into the ground and take root.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cd0b7bb0f431420a9d5389a23c1e8fe3_M",
+        "_value": "It's unfortunately easy to imagine just how his veins might have left his flesh to burrow into the ground and take root.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cd0b7bb0f431420a9d5389a23c1e8fe3_F",
+        "_value": "It's unfortunately easy to imagine just how her veins might have left her flesh to burrow into the ground and take root.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cd0b7bb0f431420a9d5389a23c1e8fe3_N",
+        "_value": "It's unfortunately easy to imagine just how their veins might have left their flesh to burrow into the ground and take root.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1997ef39b3644ebeb29e485f72992377",
+        "_value": "How <$NPC_Main:PronounPossAdj> muscles might have folded back into those petals. How <$NPC_Main:PronounPossAdj> spine…"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1997ef39b3644ebeb29e485f72992377_M",
+        "_value": "How his muscles might have folded back into those petals. How his spine…"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1997ef39b3644ebeb29e485f72992377_F",
+        "_value": "How her muscles might have folded back into those petals. How her spine…"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1997ef39b3644ebeb29e485f72992377_N",
+        "_value": "How their muscles might have folded back into those petals. How their spine…"
+      },
+      {
+        "_displayName": "",
+        "_guid": "20590db3aad64680953856bea7f2401e",
+        "_value": "You can only hope the fact that <$NPC_Main:PronounSubject> didn't cry out means it didn't hurt. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "20590db3aad64680953856bea7f2401e_M",
+        "_value": "You can only hope the fact that he didn't cry out means it didn't hurt. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "20590db3aad64680953856bea7f2401e_F",
+        "_value": "You can only hope the fact that she didn't cry out means it didn't hurt. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "20590db3aad64680953856bea7f2401e_N",
+        "_value": "You can only hope the fact that they didn't cry out means it didn't hurt. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b0cd14d32b084deea72335231ea151aa",
+        "_value": "Buddy touches your leg. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab8c5a720dca44808eecdc7598b5fc7d",
+        "_value": "You hear it suggest putting the area on lockdown, so no one else might come and meet the same fate. In shock, you don't disagree."
+      },
+      {
+        "_displayName": "",
+        "_guid": "22b97782197446bb8fcdfbd0779663f2",
+        "_value": "Several weeks later, a biodiversity survey report catches your eye: The new, unidentified flower is attracting and feeding a wide variety of pollinators. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "62cd0f0c6651493cb687e69043189d0b",
+        "_value": "You take a bite of the succulent-looking petals.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "93ecc6dfdfe6487bb55835dd085e13f1",
+        "_value": "As you chew, your intuition gets louder. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac439502d8bb48479a8ac210e951af7f",
+        "_value": "Maybe it's the way it squeaks between your molars, or the iron note in the vegetal juices, or something else ineffable, but you suddenly know this isn't purely plant material. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0343667661fa4312a661d023a3a47ce9",
+        "_value": "This is something inviting you to join its life cycle. Just like <$NPC_Died:Fullname> already has. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0343667661fa4312a661d023a3a47ce9_M",
+        "_value": "This is something inviting you to join its life cycle. Just like <$NPC_Died:Fullname> already has. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0343667661fa4312a661d023a3a47ce9_F",
+        "_value": "This is something inviting you to join its life cycle. Just like <$NPC_Died:Fullname> already has. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0343667661fa4312a661d023a3a47ce9_N",
+        "_value": "This is something inviting you to join its life cycle. Just like <$NPC_Died:Fullname> already has. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8a1470f1b30d4f61905c0019ae521f66",
+        "_value": "You tell <$NPC_Main:Firstname> it's time to go. Buddy cheerfully receives your order to set up a perimeter around the flower and monitor anyone over middle age for signs of sleepwalking. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8a1470f1b30d4f61905c0019ae521f66_M",
+        "_value": "You tell <$NPC_Main:Firstname> it's time to go. Buddy cheerfully receives your order to set up a perimeter around the flower and monitor anyone over middle age for signs of sleepwalking. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8a1470f1b30d4f61905c0019ae521f66_F",
+        "_value": "You tell <$NPC_Main:Firstname> it's time to go. Buddy cheerfully receives your order to set up a perimeter around the flower and monitor anyone over middle age for signs of sleepwalking. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8a1470f1b30d4f61905c0019ae521f66_N",
+        "_value": "You tell <$NPC_Main:Firstname> it's time to go. Buddy cheerfully receives your order to set up a perimeter around the flower and monitor anyone over middle age for signs of sleepwalking. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d7d80c3772f4b6ab2d2c858ea729bda",
+        "_value": "You take a bite of the succulent-looking petals.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "171d14bf117e479a902651c35fe0a216",
+        "_value": "As you chew, your thoughts begin to pass just out of your reach. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9fc73e8a7c994e5ca463ec27af1aade2",
+        "_value": "There's a strange iron taste in the plant's juices. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9b0abb04d04b4311ab531c59d7ee8461",
+        "_value": "Your consciousness fades."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c0a36064cce048a4a09e266fda1ce205",
+        "_value": "There's only a dream of being in this very field, half-sensed and half-seen. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "982ab8be22d2481798f6cc170daec411",
+        "_value": "\"Wake up, Caretaker <$Player:Lastname>.\" Buddy's voice brings you back to reality."
+      },
+      {
+        "_displayName": "",
+        "_guid": "982ab8be22d2481798f6cc170daec411_M",
+        "_value": "\"Wake up, Caretaker <$Player:Lastname>.\" Buddy's voice brings you back to reality."
+      },
+      {
+        "_displayName": "",
+        "_guid": "982ab8be22d2481798f6cc170daec411_F",
+        "_value": "\"Wake up, Caretaker <$Player:Lastname>.\" Buddy's voice brings you back to reality."
+      },
+      {
+        "_displayName": "",
+        "_guid": "982ab8be22d2481798f6cc170daec411_N",
+        "_value": "\"Wake up, Caretaker <$Player:Lastname>.\" Buddy's voice brings you back to reality."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a0899568c64c4289a6ce014fc46d625c",
+        "_value": "You come to your senses again with no idea of how much time has passed. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f63bcd65482446c1aa19817e281a87d9",
+        "_value": "The flowers around you fill you with dread, a sense of having failed. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9052ae82660d45ff96e61c004a6435e5",
+        "_value": "As you watch them, they seem to lose their vitality. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "690c2cdded8e4a6db85c21419b7a87fc",
+        "_value": "Soon there are only wilted remains. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "47b336c6290f45719edd36a34564e000",
+        "_value": "Shortly after this incident, you receive word that the four newly missing and presumed dead are:   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MMMM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FMMM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NMMM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MFMM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FFMM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NFMM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MNMM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FNMM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NNMM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MMFM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FMFM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NMFM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MFFM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FFFM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NFFM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MNFM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FNFM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NNFM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MMNM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FMNM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NMNM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MFNM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FFNM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NFNM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MNNM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FNNM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NNNM",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MMMF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FMMF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NMMF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MFMF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FFMF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NFMF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MNMF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FNMF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NNMF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MMFF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FMFF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NMFF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MFFF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FFFF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NFFF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MNFF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FNFF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NNFF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MMNF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FMNF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NMNF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MFNF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FFNF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NFNF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MNNF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FNNF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NNNF",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MMMN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FMMN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NMMN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MFMN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FFMN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NFMN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MNMN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FNMN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NNMN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MMFN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FMFN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NMFN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MFFN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FFFN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NFFN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MNFN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FNFN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NNFN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MMNN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FMNN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NMNN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MFNN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FFNN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NFNN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_MNNN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_FNNN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5ef08f1545f4776906eb0028fe01959_NNNN",
+        "_value": "<$NPC_Main:Fullname>\n<$NPC_OldA:Fullname>\n<$NPC_OldB:Fullname>\nAnd <$NPC_OldC:Fullname>.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "127096582ab780c4eb2c6f908070f0c5",
+        "_value": "You're not looking forward to notifying their families. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab372a89e6a94654a711033a2cea04f6",
+        "_value": "You examine the flower. <$NPC_Main:Firstname> watches you intently.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab372a89e6a94654a711033a2cea04f6_M",
+        "_value": "You examine the flower. <$NPC_Main:Firstname> watches you intently.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab372a89e6a94654a711033a2cea04f6_F",
+        "_value": "You examine the flower. <$NPC_Main:Firstname> watches you intently.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab372a89e6a94654a711033a2cea04f6_N",
+        "_value": "You examine the flower. <$NPC_Main:Firstname> watches you intently.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "620f9f78e50f40d9b7df06fba50fd85c",
+        "_value": "After a while, you think you can recognize strange echoes of human physiology in the plant's structure and arrangement.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0be2e752939844a490a6b6a10d47fb53",
+        "_value": "It's unfortunately easy to imagine just how <$NPC_Main:PronounPossAdj> veins might have left <$NPC_Main:PronounPossAdj> flesh to burrow into the ground and take root. How <$NPC_Main:PronounPossAdj> muscles might have folded back into those petals. How <$NPC_Main:PronounPossAdj> spine…"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0be2e752939844a490a6b6a10d47fb53_M",
+        "_value": "It's unfortunately easy to imagine just how his veins might have left his flesh to burrow into the ground and take root. How his muscles might have folded back into those petals. How his spine…"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0be2e752939844a490a6b6a10d47fb53_F",
+        "_value": "It's unfortunately easy to imagine just how her veins might have left her flesh to burrow into the ground and take root. How her muscles might have folded back into those petals. How her spine…"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0be2e752939844a490a6b6a10d47fb53_N",
+        "_value": "It's unfortunately easy to imagine just how their veins might have left their flesh to burrow into the ground and take root. How their muscles might have folded back into those petals. How their spine…"
+      },
+      {
+        "_displayName": "",
+        "_guid": "549d3358beac476baed48e0892fb18f8",
+        "_value": "You believe this plant is <$NPC_Died:Fullname>, their flesh reconfigured in grotesque ways. Something like that, something drawing humans into its own life cycle, is probably best left alone."
+      },
+      {
+        "_displayName": "",
+        "_guid": "549d3358beac476baed48e0892fb18f8_M",
+        "_value": "You believe this plant is <$NPC_Died:Fullname>, their flesh reconfigured in grotesque ways. Something like that, something drawing humans into its own life cycle, is probably best left alone."
+      },
+      {
+        "_displayName": "",
+        "_guid": "549d3358beac476baed48e0892fb18f8_F",
+        "_value": "You believe this plant is <$NPC_Died:Fullname>, their flesh reconfigured in grotesque ways. Something like that, something drawing humans into its own life cycle, is probably best left alone."
+      },
+      {
+        "_displayName": "",
+        "_guid": "549d3358beac476baed48e0892fb18f8_N",
+        "_value": "You believe this plant is <$NPC_Died:Fullname>, their flesh reconfigured in grotesque ways. Something like that, something drawing humans into its own life cycle, is probably best left alone."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0003cf7d903f4a57980b165d8373ad13",
+        "_value": "You tell <$NPC_Main:Firstname> it's time to go. Buddy cheerfully receives your order to set up a perimeter around the flower and monitor anyone over middle age for signs of sleepwalking.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0003cf7d903f4a57980b165d8373ad13_M",
+        "_value": "You tell <$NPC_Main:Firstname> it's time to go. Buddy cheerfully receives your order to set up a perimeter around the flower and monitor anyone over middle age for signs of sleepwalking.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0003cf7d903f4a57980b165d8373ad13_F",
+        "_value": "You tell <$NPC_Main:Firstname> it's time to go. Buddy cheerfully receives your order to set up a perimeter around the flower and monitor anyone over middle age for signs of sleepwalking.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0003cf7d903f4a57980b165d8373ad13_N",
+        "_value": "You tell <$NPC_Main:Firstname> it's time to go. Buddy cheerfully receives your order to set up a perimeter around the flower and monitor anyone over middle age for signs of sleepwalking.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "10743dbdeff5459087790f41053fd819",
+        "_value": "You examine the flower for a while. <$NPC_Main:Firstname> watches you intently.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "10743dbdeff5459087790f41053fd819_M",
+        "_value": "You examine the flower for a while. <$NPC_Main:Firstname> watches you intently.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "10743dbdeff5459087790f41053fd819_F",
+        "_value": "You examine the flower for a while. <$NPC_Main:Firstname> watches you intently.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "10743dbdeff5459087790f41053fd819_N",
+        "_value": "You examine the flower for a while. <$NPC_Main:Firstname> watches you intently.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2fdea2eeb78843998996cb4583d6ac02",
+        "_value": "Nothing especially comes to mind. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "257211cbbbda4c7e86ecaea057e8dab6",
+        "_value": "So you get closer. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f0f2c5b972c431284ad3aa7e0f679cf",
+        "_value": "You think you smell something like iron, but the darkness closes in before you can think much longer."
+      }
+    ]
+  }
+}

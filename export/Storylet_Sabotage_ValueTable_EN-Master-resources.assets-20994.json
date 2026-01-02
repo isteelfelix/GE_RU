@@ -1,0 +1,1722 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_Sabotage_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "073a04c0ec1242cb970f54800ce20833",
+        "_value": "You enter a room in an otherwise quiet wing of the infirmary. <$NPC_Coma:Fullname> lies in a bed within, unconscious. <$NPC_Coma:PronounPossAdjCap> partner, <$NPC_Partner:Fullname>, stands at <$NPC_Coma:PronounPossAdj> bedside."
+      },
+      {
+        "_displayName": "",
+        "_guid": "073a04c0ec1242cb970f54800ce20833_MM",
+        "_value": "You enter a room in an otherwise quiet wing of the infirmary. <$NPC_Coma:Fullname> lies in a bed within, unconscious. His partner, <$NPC_Partner:Fullname>, stands at his bedside."
+      },
+      {
+        "_displayName": "",
+        "_guid": "073a04c0ec1242cb970f54800ce20833_FM",
+        "_value": "You enter a room in an otherwise quiet wing of the infirmary. <$NPC_Coma:Fullname> lies in a bed within, unconscious. Her partner, <$NPC_Partner:Fullname>, stands at her bedside."
+      },
+      {
+        "_displayName": "",
+        "_guid": "073a04c0ec1242cb970f54800ce20833_NM",
+        "_value": "You enter a room in an otherwise quiet wing of the infirmary. <$NPC_Coma:Fullname> lies in a bed within, unconscious. Their partner, <$NPC_Partner:Fullname>, stands at their bedside."
+      },
+      {
+        "_displayName": "",
+        "_guid": "073a04c0ec1242cb970f54800ce20833_MF",
+        "_value": "You enter a room in an otherwise quiet wing of the infirmary. <$NPC_Coma:Fullname> lies in a bed within, unconscious. His partner, <$NPC_Partner:Fullname>, stands at his bedside."
+      },
+      {
+        "_displayName": "",
+        "_guid": "073a04c0ec1242cb970f54800ce20833_FF",
+        "_value": "You enter a room in an otherwise quiet wing of the infirmary. <$NPC_Coma:Fullname> lies in a bed within, unconscious. Her partner, <$NPC_Partner:Fullname>, stands at her bedside."
+      },
+      {
+        "_displayName": "",
+        "_guid": "073a04c0ec1242cb970f54800ce20833_NF",
+        "_value": "You enter a room in an otherwise quiet wing of the infirmary. <$NPC_Coma:Fullname> lies in a bed within, unconscious. Their partner, <$NPC_Partner:Fullname>, stands at their bedside."
+      },
+      {
+        "_displayName": "",
+        "_guid": "073a04c0ec1242cb970f54800ce20833_MN",
+        "_value": "You enter a room in an otherwise quiet wing of the infirmary. <$NPC_Coma:Fullname> lies in a bed within, unconscious. His partner, <$NPC_Partner:Fullname>, stands at his bedside."
+      },
+      {
+        "_displayName": "",
+        "_guid": "073a04c0ec1242cb970f54800ce20833_FN",
+        "_value": "You enter a room in an otherwise quiet wing of the infirmary. <$NPC_Coma:Fullname> lies in a bed within, unconscious. Her partner, <$NPC_Partner:Fullname>, stands at her bedside."
+      },
+      {
+        "_displayName": "",
+        "_guid": "073a04c0ec1242cb970f54800ce20833_NN",
+        "_value": "You enter a room in an otherwise quiet wing of the infirmary. <$NPC_Coma:Fullname> lies in a bed within, unconscious. Their partner, <$NPC_Partner:Fullname>, stands at their bedside."
+      },
+      {
+        "_displayName": "",
+        "_guid": "78d2a3e21c4c4a05a2f24abd486323c6",
+        "_value": "(Look around the room. When you're ready to continue, talk to <$NPC_Partner:Fullname>.)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "78d2a3e21c4c4a05a2f24abd486323c6_M",
+        "_value": "(Look around the room. When you're ready to continue, talk to <$NPC_Partner:Fullname>.)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "78d2a3e21c4c4a05a2f24abd486323c6_F",
+        "_value": "(Look around the room. When you're ready to continue, talk to <$NPC_Partner:Fullname>.)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "78d2a3e21c4c4a05a2f24abd486323c6_N",
+        "_value": "(Look around the room. When you're ready to continue, talk to <$NPC_Partner:Fullname>.)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0edb6d2004944b199d971e568cf6f6a5",
+        "_value": "<$NPC_Coma:Firstname> is in stable but critical condition.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0edb6d2004944b199d971e568cf6f6a5_M",
+        "_value": "<$NPC_Coma:Firstname> is in stable but critical condition.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0edb6d2004944b199d971e568cf6f6a5_F",
+        "_value": "<$NPC_Coma:Firstname> is in stable but critical condition.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0edb6d2004944b199d971e568cf6f6a5_N",
+        "_value": "<$NPC_Coma:Firstname> is in stable but critical condition.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c9e3c5a51154d9fa681ea63a0d0f840",
+        "_value": "The monitor beeps irregularly."
+      },
+      {
+        "_displayName": "",
+        "_guid": "18b9ed17ca0997f4e9aed9920e44e62a",
+        "_value": "(Continue: Talk to <$NPC_Partner:Fullname>)  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "18b9ed17ca0997f4e9aed9920e44e62a_M",
+        "_value": "(Continue: Talk to <$NPC_Partner:Fullname>)  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "18b9ed17ca0997f4e9aed9920e44e62a_F",
+        "_value": "(Continue: Talk to <$NPC_Partner:Fullname>)  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "18b9ed17ca0997f4e9aed9920e44e62a_N",
+        "_value": "(Continue: Talk to <$NPC_Partner:Fullname>)  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9c848e7817d480c95f8540829f001be",
+        "_value": "<$NPC_Partner:Firstname> greets you with an apprehensive nod."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9c848e7817d480c95f8540829f001be_M",
+        "_value": "<$NPC_Partner:Firstname> greets you with an apprehensive nod."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9c848e7817d480c95f8540829f001be_F",
+        "_value": "<$NPC_Partner:Firstname> greets you with an apprehensive nod."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9c848e7817d480c95f8540829f001be_N",
+        "_value": "<$NPC_Partner:Firstname> greets you with an apprehensive nod."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8ac6997a014040e9b2f70f21bfa19209",
+        "_value": "\"Thanks for coming,\" <$NPC_Partner:PronounSubject> says. \"How much do you know?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8ac6997a014040e9b2f70f21bfa19209_M",
+        "_value": "\"Thanks for coming,\" he says. \"How much do you know?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8ac6997a014040e9b2f70f21bfa19209_F",
+        "_value": "\"Thanks for coming,\" she says. \"How much do you know?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8ac6997a014040e9b2f70f21bfa19209_N",
+        "_value": "\"Thanks for coming,\" they say. \"How much do you know?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "85e2f2b8a45d481ab824566ef2d96197",
+        "_value": "You tell <$NPC_Partner:PronounObject> what Buddy told you: <$NPC_Coma:Firstname> was thrown from a rover after a mechanical failure. The accident put <$NPC_Coma:PronounObject> into a coma."
+      },
+      {
+        "_displayName": "",
+        "_guid": "85e2f2b8a45d481ab824566ef2d96197_MM",
+        "_value": "You tell him what Buddy told you: <$NPC_Coma:Firstname> was thrown from a rover after a mechanical failure. The accident put him into a coma."
+      },
+      {
+        "_displayName": "",
+        "_guid": "85e2f2b8a45d481ab824566ef2d96197_FM",
+        "_value": "You tell her what Buddy told you: <$NPC_Coma:Firstname> was thrown from a rover after a mechanical failure. The accident put him into a coma."
+      },
+      {
+        "_displayName": "",
+        "_guid": "85e2f2b8a45d481ab824566ef2d96197_NM",
+        "_value": "You tell them what Buddy told you: <$NPC_Coma:Firstname> was thrown from a rover after a mechanical failure. The accident put him into a coma."
+      },
+      {
+        "_displayName": "",
+        "_guid": "85e2f2b8a45d481ab824566ef2d96197_MF",
+        "_value": "You tell him what Buddy told you: <$NPC_Coma:Firstname> was thrown from a rover after a mechanical failure. The accident put her into a coma."
+      },
+      {
+        "_displayName": "",
+        "_guid": "85e2f2b8a45d481ab824566ef2d96197_FF",
+        "_value": "You tell her what Buddy told you: <$NPC_Coma:Firstname> was thrown from a rover after a mechanical failure. The accident put her into a coma."
+      },
+      {
+        "_displayName": "",
+        "_guid": "85e2f2b8a45d481ab824566ef2d96197_NF",
+        "_value": "You tell them what Buddy told you: <$NPC_Coma:Firstname> was thrown from a rover after a mechanical failure. The accident put her into a coma."
+      },
+      {
+        "_displayName": "",
+        "_guid": "85e2f2b8a45d481ab824566ef2d96197_MN",
+        "_value": "You tell him what Buddy told you: <$NPC_Coma:Firstname> was thrown from a rover after a mechanical failure. The accident put them into a coma."
+      },
+      {
+        "_displayName": "",
+        "_guid": "85e2f2b8a45d481ab824566ef2d96197_FN",
+        "_value": "You tell her what Buddy told you: <$NPC_Coma:Firstname> was thrown from a rover after a mechanical failure. The accident put them into a coma."
+      },
+      {
+        "_displayName": "",
+        "_guid": "85e2f2b8a45d481ab824566ef2d96197_NN",
+        "_value": "You tell them what Buddy told you: <$NPC_Coma:Firstname> was thrown from a rover after a mechanical failure. The accident put them into a coma."
+      },
+      {
+        "_displayName": "",
+        "_guid": "925804194ffa4039941af6c4e966cbfc",
+        "_value": "\"It wasn't an accident,\" <$NPC_Partner:Firstname> snaps. \"Somebody did this to <$NPC_Coma:PronounObject>, and I know <i>exactly</i> who it was.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "925804194ffa4039941af6c4e966cbfc_MM",
+        "_value": "\"It wasn't an accident,\" <$NPC_Partner:Firstname> snaps. \"Somebody did this to him, and I know <i>exactly</i> who it was.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "925804194ffa4039941af6c4e966cbfc_FM",
+        "_value": "\"It wasn't an accident,\" <$NPC_Partner:Firstname> snaps. \"Somebody did this to him, and I know <i>exactly</i> who it was.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "925804194ffa4039941af6c4e966cbfc_NM",
+        "_value": "\"It wasn't an accident,\" <$NPC_Partner:Firstname> snaps. \"Somebody did this to him, and I know <i>exactly</i> who it was.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "925804194ffa4039941af6c4e966cbfc_MF",
+        "_value": "\"It wasn't an accident,\" <$NPC_Partner:Firstname> snaps. \"Somebody did this to her, and I know <i>exactly</i> who it was.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "925804194ffa4039941af6c4e966cbfc_FF",
+        "_value": "\"It wasn't an accident,\" <$NPC_Partner:Firstname> snaps. \"Somebody did this to her, and I know <i>exactly</i> who it was.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "925804194ffa4039941af6c4e966cbfc_NF",
+        "_value": "\"It wasn't an accident,\" <$NPC_Partner:Firstname> snaps. \"Somebody did this to her, and I know <i>exactly</i> who it was.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "925804194ffa4039941af6c4e966cbfc_MN",
+        "_value": "\"It wasn't an accident,\" <$NPC_Partner:Firstname> snaps. \"Somebody did this to them, and I know <i>exactly</i> who it was.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "925804194ffa4039941af6c4e966cbfc_FN",
+        "_value": "\"It wasn't an accident,\" <$NPC_Partner:Firstname> snaps. \"Somebody did this to them, and I know <i>exactly</i> who it was.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "925804194ffa4039941af6c4e966cbfc_NN",
+        "_value": "\"It wasn't an accident,\" <$NPC_Partner:Firstname> snaps. \"Somebody did this to them, and I know <i>exactly</i> who it was.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a",
+        "_value": "After a steadying breath, <$NPC_Partner:PronounSubject> continues. \"It was <$NPC_Mechanic:Fullname>. <$NPC_Mechanic:PronounSubjectCap>'s had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_MMM",
+        "_value": "After a steadying breath, he continues. \"It was <$NPC_Mechanic:Fullname>. He's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_FMM",
+        "_value": "After a steadying breath, she continues. \"It was <$NPC_Mechanic:Fullname>. He's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_NMM",
+        "_value": "After a steadying breath, they continues. \"It was <$NPC_Mechanic:Fullname>. He's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_MFM",
+        "_value": "After a steadying breath, he continues. \"It was <$NPC_Mechanic:Fullname>. She's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_FFM",
+        "_value": "After a steadying breath, she continues. \"It was <$NPC_Mechanic:Fullname>. She's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_NFM",
+        "_value": "After a steadying breath, they continues. \"It was <$NPC_Mechanic:Fullname>. She's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_MNM",
+        "_value": "After a steadying breath, he continues. \"It was <$NPC_Mechanic:Fullname>. They's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_FNM",
+        "_value": "After a steadying breath, she continues. \"It was <$NPC_Mechanic:Fullname>. They's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_NNM",
+        "_value": "After a steadying breath, they continues. \"It was <$NPC_Mechanic:Fullname>. They's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_MMF",
+        "_value": "After a steadying breath, he continues. \"It was <$NPC_Mechanic:Fullname>. He's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_FMF",
+        "_value": "After a steadying breath, she continues. \"It was <$NPC_Mechanic:Fullname>. He's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_NMF",
+        "_value": "After a steadying breath, they continues. \"It was <$NPC_Mechanic:Fullname>. He's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_MFF",
+        "_value": "After a steadying breath, he continues. \"It was <$NPC_Mechanic:Fullname>. She's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_FFF",
+        "_value": "After a steadying breath, she continues. \"It was <$NPC_Mechanic:Fullname>. She's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_NFF",
+        "_value": "After a steadying breath, they continues. \"It was <$NPC_Mechanic:Fullname>. She's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_MNF",
+        "_value": "After a steadying breath, he continues. \"It was <$NPC_Mechanic:Fullname>. They's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_FNF",
+        "_value": "After a steadying breath, she continues. \"It was <$NPC_Mechanic:Fullname>. They's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_NNF",
+        "_value": "After a steadying breath, they continues. \"It was <$NPC_Mechanic:Fullname>. They's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_MMN",
+        "_value": "After a steadying breath, he continues. \"It was <$NPC_Mechanic:Fullname>. He's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_FMN",
+        "_value": "After a steadying breath, she continues. \"It was <$NPC_Mechanic:Fullname>. He's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_NMN",
+        "_value": "After a steadying breath, they continues. \"It was <$NPC_Mechanic:Fullname>. He's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_MFN",
+        "_value": "After a steadying breath, he continues. \"It was <$NPC_Mechanic:Fullname>. She's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_FFN",
+        "_value": "After a steadying breath, she continues. \"It was <$NPC_Mechanic:Fullname>. She's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_NFN",
+        "_value": "After a steadying breath, they continues. \"It was <$NPC_Mechanic:Fullname>. She's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_MNN",
+        "_value": "After a steadying breath, he continues. \"It was <$NPC_Mechanic:Fullname>. They's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_FNN",
+        "_value": "After a steadying breath, she continues. \"It was <$NPC_Mechanic:Fullname>. They's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fa10abd8beb14f97bde2319c1107b59a_NNN",
+        "_value": "After a steadying breath, they continues. \"It was <$NPC_Mechanic:Fullname>. They's had it out for <$NPC_Coma:Firstname> for months. Last week, they had a fight. Then… this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e8afa7f32914f2682b3941d22a40e36",
+        "_value": "<$NPC_Partner:PronounPossAdjCap> eyes flash bright with rage. \"I want justice. You can make sure I get it.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e8afa7f32914f2682b3941d22a40e36_M",
+        "_value": "His eyes flash bright with rage. \"I want justice. You can make sure I get it.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e8afa7f32914f2682b3941d22a40e36_F",
+        "_value": "Her eyes flash bright with rage. \"I want justice. You can make sure I get it.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e8afa7f32914f2682b3941d22a40e36_N",
+        "_value": "Their eyes flash bright with rage. \"I want justice. You can make sure I get it.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b115fb6c77b847caa0363ee7852520df",
+        "_value": "You tell <$NPC_Partner:PronounObject> that you can't do anything without evidence."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b115fb6c77b847caa0363ee7852520df_M",
+        "_value": "You tell him that you can't do anything without evidence."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b115fb6c77b847caa0363ee7852520df_F",
+        "_value": "You tell her that you can't do anything without evidence."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b115fb6c77b847caa0363ee7852520df_N",
+        "_value": "You tell them that you can't do anything without evidence."
+      },
+      {
+        "_displayName": "",
+        "_guid": "991bace0ac98473d93e4b7f461a336e6",
+        "_value": "\"Then you better find some, and fast,\" <$NPC_Partner:PronounSubject> warns. \"I'm not the only one who's angry.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "991bace0ac98473d93e4b7f461a336e6_M",
+        "_value": "\"Then you better find some, and fast,\" he warns. \"I'm not the only one who's angry.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "991bace0ac98473d93e4b7f461a336e6_F",
+        "_value": "\"Then you better find some, and fast,\" she warns. \"I'm not the only one who's angry.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "991bace0ac98473d93e4b7f461a336e6_N",
+        "_value": "\"Then you better find some, and fast,\" they warn. \"I'm not the only one who's angry.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4d56763dc55f461c9ca38e4b6ebb4ee9",
+        "_value": "You notice the sound of shouting coming through the infirmary window. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f532cef4aa6e4cb98ea28ba3eed7a946",
+        "_value": "<$NPC_Partner:PronounSubjectCap> nods to the door. \"I'm sure <$NPC_Mechanic:Lastname> is in the rover garage.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f532cef4aa6e4cb98ea28ba3eed7a946_MM",
+        "_value": "He nods to the door. \"I'm sure <$NPC_Mechanic:Lastname> is in the rover garage.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f532cef4aa6e4cb98ea28ba3eed7a946_FM",
+        "_value": "She nods to the door. \"I'm sure <$NPC_Mechanic:Lastname> is in the rover garage.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f532cef4aa6e4cb98ea28ba3eed7a946_NM",
+        "_value": "They nod to the door. \"I'm sure <$NPC_Mechanic:Lastname> is in the rover garage.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f532cef4aa6e4cb98ea28ba3eed7a946_MF",
+        "_value": "He nods to the door. \"I'm sure <$NPC_Mechanic:Lastname> is in the rover garage.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f532cef4aa6e4cb98ea28ba3eed7a946_FF",
+        "_value": "She nods to the door. \"I'm sure <$NPC_Mechanic:Lastname> is in the rover garage.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f532cef4aa6e4cb98ea28ba3eed7a946_NF",
+        "_value": "They nod to the door. \"I'm sure <$NPC_Mechanic:Lastname> is in the rover garage.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f532cef4aa6e4cb98ea28ba3eed7a946_MN",
+        "_value": "He nods to the door. \"I'm sure <$NPC_Mechanic:Lastname> is in the rover garage.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f532cef4aa6e4cb98ea28ba3eed7a946_FN",
+        "_value": "She nods to the door. \"I'm sure <$NPC_Mechanic:Lastname> is in the rover garage.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f532cef4aa6e4cb98ea28ba3eed7a946_NN",
+        "_value": "They nod to the door. \"I'm sure <$NPC_Mechanic:Lastname> is in the rover garage.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b2473d302cde48e190b0570b443616b5",
+        "_value": "The garage is loud, hot. It smells of solder and burnt motor oil."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5826d22b0af46de96dc630661cb2f3c",
+        "_value": "You spot <$NPC_Mechanic:Fullname> on the floor. You suspect <$NPC_Mechanic:PronounSubject> is waiting for you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5826d22b0af46de96dc630661cb2f3c_M",
+        "_value": "You spot <$NPC_Mechanic:Fullname> on the floor. You suspect he is waiting for you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5826d22b0af46de96dc630661cb2f3c_F",
+        "_value": "You spot <$NPC_Mechanic:Fullname> on the floor. You suspect she is waiting for you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5826d22b0af46de96dc630661cb2f3c_N",
+        "_value": "You spot <$NPC_Mechanic:Fullname> on the floor. You suspect they are waiting for you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c3fd8d0d8ace41e2a5d5cd78618d9ecf",
+        "_value": "(Look around. When you're ready to continue, talk to <$NPC_Mechanic:Fullname>.)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c3fd8d0d8ace41e2a5d5cd78618d9ecf_M",
+        "_value": "(Look around. When you're ready to continue, talk to <$NPC_Mechanic:Fullname>.)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c3fd8d0d8ace41e2a5d5cd78618d9ecf_F",
+        "_value": "(Look around. When you're ready to continue, talk to <$NPC_Mechanic:Fullname>.)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c3fd8d0d8ace41e2a5d5cd78618d9ecf_N",
+        "_value": "(Look around. When you're ready to continue, talk to <$NPC_Mechanic:Fullname>.)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3a9637ebc157413c95cb7bc9f6629313",
+        "_value": "Barrels of biofuel. Not a drop of crude on the ship."
+      },
+      {
+        "_displayName": "",
+        "_guid": "636a12cbad5c4db7938610a884548bba",
+        "_value": "Rovers are stored inside these containers. There's a limited supply."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c38f199c9f1f4d42b210498e5763b584",
+        "_value": "(Continue: Talk to <$NPC_Mechanic:Fullname>)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c38f199c9f1f4d42b210498e5763b584_M",
+        "_value": "(Continue: Talk to <$NPC_Mechanic:Fullname>)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c38f199c9f1f4d42b210498e5763b584_F",
+        "_value": "(Continue: Talk to <$NPC_Mechanic:Fullname>)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c38f199c9f1f4d42b210498e5763b584_N",
+        "_value": "(Continue: Talk to <$NPC_Mechanic:Fullname>)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cae9ef41be0e41aaae9681953efce477",
+        "_value": "<$NPC_Mechanic:Firstname> smiles nervously. \"I was wondering when you'd come. I guess you've heard <$NPC_Partner:Firstname>'s side of the story.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cae9ef41be0e41aaae9681953efce477_MM",
+        "_value": "<$NPC_Mechanic:Firstname> smiles nervously. \"I was wondering when you'd come. I guess you've heard <$NPC_Partner:Firstname>'s side of the story.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cae9ef41be0e41aaae9681953efce477_FM",
+        "_value": "<$NPC_Mechanic:Firstname> smiles nervously. \"I was wondering when you'd come. I guess you've heard <$NPC_Partner:Firstname>'s side of the story.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cae9ef41be0e41aaae9681953efce477_NM",
+        "_value": "<$NPC_Mechanic:Firstname> smiles nervously. \"I was wondering when you'd come. I guess you've heard <$NPC_Partner:Firstname>'s side of the story.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cae9ef41be0e41aaae9681953efce477_MF",
+        "_value": "<$NPC_Mechanic:Firstname> smiles nervously. \"I was wondering when you'd come. I guess you've heard <$NPC_Partner:Firstname>'s side of the story.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cae9ef41be0e41aaae9681953efce477_FF",
+        "_value": "<$NPC_Mechanic:Firstname> smiles nervously. \"I was wondering when you'd come. I guess you've heard <$NPC_Partner:Firstname>'s side of the story.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cae9ef41be0e41aaae9681953efce477_NF",
+        "_value": "<$NPC_Mechanic:Firstname> smiles nervously. \"I was wondering when you'd come. I guess you've heard <$NPC_Partner:Firstname>'s side of the story.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cae9ef41be0e41aaae9681953efce477_MN",
+        "_value": "<$NPC_Mechanic:Firstname> smiles nervously. \"I was wondering when you'd come. I guess you've heard <$NPC_Partner:Firstname>'s side of the story.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cae9ef41be0e41aaae9681953efce477_FN",
+        "_value": "<$NPC_Mechanic:Firstname> smiles nervously. \"I was wondering when you'd come. I guess you've heard <$NPC_Partner:Firstname>'s side of the story.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cae9ef41be0e41aaae9681953efce477_NN",
+        "_value": "<$NPC_Mechanic:Firstname> smiles nervously. \"I was wondering when you'd come. I guess you've heard <$NPC_Partner:Firstname>'s side of the story.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9a03e1e172a4317a5529eb1633bf11c",
+        "_value": "You convey the accusation against <$NPC_Mechanic:PronounObject>."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9a03e1e172a4317a5529eb1633bf11c_M",
+        "_value": "You convey the accusation against him."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9a03e1e172a4317a5529eb1633bf11c_F",
+        "_value": "You convey the accusation against her."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9a03e1e172a4317a5529eb1633bf11c_N",
+        "_value": "You convey the accusation against them."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f715e54ef594a998eb257ef56d8e8c7",
+        "_value": "\"It's not true,\" <$NPC_Mechanic:PronounSubject> says, emphatic. \"Me and <$NPC_Coma:Lastname> didn't always get along, but sabotaging <$NPC_Coma:PronounPossAdj> rover?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f715e54ef594a998eb257ef56d8e8c7_MM",
+        "_value": "\"It's not true,\" he says, emphatic. \"Me and <$NPC_Coma:Lastname> didn't always get along, but sabotaging his rover?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f715e54ef594a998eb257ef56d8e8c7_FM",
+        "_value": "\"It's not true,\" she says, emphatic. \"Me and <$NPC_Coma:Lastname> didn't always get along, but sabotaging his rover?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f715e54ef594a998eb257ef56d8e8c7_NM",
+        "_value": "\"It's not true,\" they say, emphatic. \"Me and <$NPC_Coma:Lastname> didn't always get along, but sabotaging his rover?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f715e54ef594a998eb257ef56d8e8c7_MF",
+        "_value": "\"It's not true,\" he says, emphatic. \"Me and <$NPC_Coma:Lastname> didn't always get along, but sabotaging her rover?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f715e54ef594a998eb257ef56d8e8c7_FF",
+        "_value": "\"It's not true,\" she says, emphatic. \"Me and <$NPC_Coma:Lastname> didn't always get along, but sabotaging her rover?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f715e54ef594a998eb257ef56d8e8c7_NF",
+        "_value": "\"It's not true,\" they say, emphatic. \"Me and <$NPC_Coma:Lastname> didn't always get along, but sabotaging her rover?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f715e54ef594a998eb257ef56d8e8c7_MN",
+        "_value": "\"It's not true,\" he says, emphatic. \"Me and <$NPC_Coma:Lastname> didn't always get along, but sabotaging their rover?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f715e54ef594a998eb257ef56d8e8c7_FN",
+        "_value": "\"It's not true,\" she says, emphatic. \"Me and <$NPC_Coma:Lastname> didn't always get along, but sabotaging their rover?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f715e54ef594a998eb257ef56d8e8c7_NN",
+        "_value": "\"It's not true,\" they say, emphatic. \"Me and <$NPC_Coma:Lastname> didn't always get along, but sabotaging their rover?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ba844b0d979c472ba21a3ae10b9e30ba",
+        "_value": "<$NPC_Mechanic:PronounSubjectCap> shakes <$NPC_Mechanic:PronounPossAdj> head. \"I wouldn't do that. Not in a million years. I'll answer your questions, but there's not much more to say.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ba844b0d979c472ba21a3ae10b9e30ba_M",
+        "_value": "He shakes his head. \"I wouldn't do that. Not in a million years. I'll answer your questions, but there's not much more to say.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ba844b0d979c472ba21a3ae10b9e30ba_F",
+        "_value": "She shakes her head. \"I wouldn't do that. Not in a million years. I'll answer your questions, but there's not much more to say.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ba844b0d979c472ba21a3ae10b9e30ba_N",
+        "_value": "They shake their head. \"I wouldn't do that. Not in a million years. I'll answer your questions, but there's not much more to say.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6f536fd659c2438585067c0d6ebb6855",
+        "_value": "You look around the garage."
+      },
+      {
+        "_displayName": "",
+        "_guid": "738518d68c944ad2b7f7f6ac1b568280",
+        "_value": "(Inspect the items in the garage. When you're ready to leave, click the Exit sign.)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8fa4774874d84761b0188cbf8eb057f0",
+        "_value": "(Inspect Computer)\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5dd84d61858a468190dc53f66716aec7",
+        "_value": "A computer displays the rover fleet's service history. Closer inspection reveals that <$NPC_Coma:Lastname>'s vehicle required frequent repairs."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5dd84d61858a468190dc53f66716aec7_M",
+        "_value": "A computer displays the rover fleet's service history. Closer inspection reveals that <$NPC_Coma:Lastname>'s vehicle required frequent repairs."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5dd84d61858a468190dc53f66716aec7_F",
+        "_value": "A computer displays the rover fleet's service history. Closer inspection reveals that <$NPC_Coma:Lastname>'s vehicle required frequent repairs."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5dd84d61858a468190dc53f66716aec7_N",
+        "_value": "A computer displays the rover fleet's service history. Closer inspection reveals that <$NPC_Coma:Lastname>'s vehicle required frequent repairs."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7deb22a8b50e45c7b9a185c27a4fbad5",
+        "_value": "\"<$NPC_Coma:PronounSubjectCap> drove <$NPC_Coma:PronounPossAdj> rover hard,\" <$NPC_Mechanic:Firstname> says. \"Suspension blowouts, snapped axles, dented batteries. All those repairs cost time and resources, and we don't have a lot of either to spare.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7deb22a8b50e45c7b9a185c27a4fbad5_MM",
+        "_value": "\"He drove his rover hard,\" <$NPC_Mechanic:Firstname> says. \"Suspension blowouts, snapped axles, dented batteries. All those repairs cost time and resources, and we don't have a lot of either to spare.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7deb22a8b50e45c7b9a185c27a4fbad5_FM",
+        "_value": "\"She drove her rover hard,\" <$NPC_Mechanic:Firstname> says. \"Suspension blowouts, snapped axles, dented batteries. All those repairs cost time and resources, and we don't have a lot of either to spare.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7deb22a8b50e45c7b9a185c27a4fbad5_NM",
+        "_value": "\"They drove their rover hard,\" <$NPC_Mechanic:Firstname> says. \"Suspension blowouts, snapped axles, dented batteries. All those repairs cost time and resources, and we don't have a lot of either to spare.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7deb22a8b50e45c7b9a185c27a4fbad5_MF",
+        "_value": "\"He drove his rover hard,\" <$NPC_Mechanic:Firstname> says. \"Suspension blowouts, snapped axles, dented batteries. All those repairs cost time and resources, and we don't have a lot of either to spare.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7deb22a8b50e45c7b9a185c27a4fbad5_FF",
+        "_value": "\"She drove her rover hard,\" <$NPC_Mechanic:Firstname> says. \"Suspension blowouts, snapped axles, dented batteries. All those repairs cost time and resources, and we don't have a lot of either to spare.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7deb22a8b50e45c7b9a185c27a4fbad5_NF",
+        "_value": "\"They drove their rover hard,\" <$NPC_Mechanic:Firstname> says. \"Suspension blowouts, snapped axles, dented batteries. All those repairs cost time and resources, and we don't have a lot of either to spare.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7deb22a8b50e45c7b9a185c27a4fbad5_MN",
+        "_value": "\"He drove his rover hard,\" <$NPC_Mechanic:Firstname> says. \"Suspension blowouts, snapped axles, dented batteries. All those repairs cost time and resources, and we don't have a lot of either to spare.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7deb22a8b50e45c7b9a185c27a4fbad5_FN",
+        "_value": "\"She drove her rover hard,\" <$NPC_Mechanic:Firstname> says. \"Suspension blowouts, snapped axles, dented batteries. All those repairs cost time and resources, and we don't have a lot of either to spare.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7deb22a8b50e45c7b9a185c27a4fbad5_NN",
+        "_value": "\"They drove their rover hard,\" <$NPC_Mechanic:Firstname> says. \"Suspension blowouts, snapped axles, dented batteries. All those repairs cost time and resources, and we don't have a lot of either to spare.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7d1f1ece807c4233a541a0c377a1e9b0",
+        "_value": "You ask if <$NPC_Coma:Firstname>'s reckless driving was the cause of their recent argument."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7d1f1ece807c4233a541a0c377a1e9b0_M",
+        "_value": "You ask if <$NPC_Coma:Firstname>'s reckless driving was the cause of their recent argument."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7d1f1ece807c4233a541a0c377a1e9b0_F",
+        "_value": "You ask if <$NPC_Coma:Firstname>'s reckless driving was the cause of their recent argument."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7d1f1ece807c4233a541a0c377a1e9b0_N",
+        "_value": "You ask if <$NPC_Coma:Firstname>'s reckless driving was the cause of their recent argument."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c2ba8748c354f92b43a0784f7091a5a",
+        "_value": "\"It was the cause of every argument,\" <$NPC_Mechanic:Firstname> confirms. \"And it's probably the reason <$NPC_Coma:PronounSubject>'s in the infirmary.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c2ba8748c354f92b43a0784f7091a5a_MM",
+        "_value": "\"It was the cause of every argument,\" <$NPC_Mechanic:Firstname> confirms. \"And it's probably the reason he's in the infirmary.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c2ba8748c354f92b43a0784f7091a5a_FM",
+        "_value": "\"It was the cause of every argument,\" <$NPC_Mechanic:Firstname> confirms. \"And it's probably the reason he's in the infirmary.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c2ba8748c354f92b43a0784f7091a5a_NM",
+        "_value": "\"It was the cause of every argument,\" <$NPC_Mechanic:Firstname> confirms. \"And it's probably the reason he's in the infirmary.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c2ba8748c354f92b43a0784f7091a5a_MF",
+        "_value": "\"It was the cause of every argument,\" <$NPC_Mechanic:Firstname> confirms. \"And it's probably the reason she's in the infirmary.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c2ba8748c354f92b43a0784f7091a5a_FF",
+        "_value": "\"It was the cause of every argument,\" <$NPC_Mechanic:Firstname> confirms. \"And it's probably the reason she's in the infirmary.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c2ba8748c354f92b43a0784f7091a5a_NF",
+        "_value": "\"It was the cause of every argument,\" <$NPC_Mechanic:Firstname> confirms. \"And it's probably the reason she's in the infirmary.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c2ba8748c354f92b43a0784f7091a5a_MN",
+        "_value": "\"It was the cause of every argument,\" <$NPC_Mechanic:Firstname> confirms. \"And it's probably the reason they're in the infirmary.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c2ba8748c354f92b43a0784f7091a5a_FN",
+        "_value": "\"It was the cause of every argument,\" <$NPC_Mechanic:Firstname> confirms. \"And it's probably the reason they're in the infirmary.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c2ba8748c354f92b43a0784f7091a5a_NN",
+        "_value": "\"It was the cause of every argument,\" <$NPC_Mechanic:Firstname> confirms. \"And it's probably the reason they're in the infirmary.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "46ba671c86e844d8ba8626f7ad7f7c67",
+        "_value": "(Inspect Parts)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6a5a6ea7311e4461bbceda953636b472",
+        "_value": "<$NPC_Mechanic:Firstname> follows your gaze to a pile of half-melted steel and plastic."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6a5a6ea7311e4461bbceda953636b472_M",
+        "_value": "<$NPC_Mechanic:Firstname> follows your gaze to a pile of half-melted steel and plastic."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6a5a6ea7311e4461bbceda953636b472_F",
+        "_value": "<$NPC_Mechanic:Firstname> follows your gaze to a pile of half-melted steel and plastic."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6a5a6ea7311e4461bbceda953636b472_N",
+        "_value": "<$NPC_Mechanic:Firstname> follows your gaze to a pile of half-melted steel and plastic."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f6229fb13d0464bb73390b4bb9b1074",
+        "_value": "\"That's <$NPC_Coma:Lastname>'s rover,\" <$NPC_Mechanic:PronounSubject> volunteers. \"The team dismantled it to salvage its spare parts, like we always do.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f6229fb13d0464bb73390b4bb9b1074_MM",
+        "_value": "\"That's <$NPC_Coma:Lastname>'s rover,\" he volunteers. \"The team dismantled it to salvage its spare parts, like we always do.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f6229fb13d0464bb73390b4bb9b1074_FM",
+        "_value": "\"That's <$NPC_Coma:Lastname>'s rover,\" he volunteers. \"The team dismantled it to salvage its spare parts, like we always do.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f6229fb13d0464bb73390b4bb9b1074_NM",
+        "_value": "\"That's <$NPC_Coma:Lastname>'s rover,\" he volunteers. \"The team dismantled it to salvage its spare parts, like we always do.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f6229fb13d0464bb73390b4bb9b1074_MF",
+        "_value": "\"That's <$NPC_Coma:Lastname>'s rover,\" she volunteers. \"The team dismantled it to salvage its spare parts, like we always do.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f6229fb13d0464bb73390b4bb9b1074_FF",
+        "_value": "\"That's <$NPC_Coma:Lastname>'s rover,\" she volunteers. \"The team dismantled it to salvage its spare parts, like we always do.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f6229fb13d0464bb73390b4bb9b1074_NF",
+        "_value": "\"That's <$NPC_Coma:Lastname>'s rover,\" she volunteers. \"The team dismantled it to salvage its spare parts, like we always do.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f6229fb13d0464bb73390b4bb9b1074_MN",
+        "_value": "\"That's <$NPC_Coma:Lastname>'s rover,\" they volunteers. \"The team dismantled it to salvage its spare parts, like we always do.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f6229fb13d0464bb73390b4bb9b1074_FN",
+        "_value": "\"That's <$NPC_Coma:Lastname>'s rover,\" they volunteers. \"The team dismantled it to salvage its spare parts, like we always do.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f6229fb13d0464bb73390b4bb9b1074_NN",
+        "_value": "\"That's <$NPC_Coma:Lastname>'s rover,\" they volunteers. \"The team dismantled it to salvage its spare parts, like we always do.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ffb69605bc334016b3d646d405f01b6d",
+        "_value": "You wonder if any evidence of tampering could have survived the disassembly."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6bcaa1cc5d54ac0b9dff97fbd8f2416",
+        "_value": "\"There wasn't any to begin with,\" <$NPC_Mechanic:Firstname> insists. \"Not that we found. But I guess you'd have a hard time proving that now.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6bcaa1cc5d54ac0b9dff97fbd8f2416_M",
+        "_value": "\"There wasn't any to begin with,\" <$NPC_Mechanic:Firstname> insists. \"Not that we found. But I guess you'd have a hard time proving that now.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6bcaa1cc5d54ac0b9dff97fbd8f2416_F",
+        "_value": "\"There wasn't any to begin with,\" <$NPC_Mechanic:Firstname> insists. \"Not that we found. But I guess you'd have a hard time proving that now.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6bcaa1cc5d54ac0b9dff97fbd8f2416_N",
+        "_value": "\"There wasn't any to begin with,\" <$NPC_Mechanic:Firstname> insists. \"Not that we found. But I guess you'd have a hard time proving that now.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e4140c25a7a4181b9dc460791df3f06",
+        "_value": "(Inspect Rover)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6990795ba1a54f9cb19fca492ff3f270",
+        "_value": "You watch a pair of mechanics inspecting a rover at the far end of the garage."
+      },
+      {
+        "_displayName": "",
+        "_guid": "43e1eec34e4742ee8b6e9ea92b9f7145",
+        "_value": "\"That one's about ready to head back out,\" <$NPC_Mechanic:Firstname> explains. \"Every rover is checked over twice. Nothing gets past us.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "43e1eec34e4742ee8b6e9ea92b9f7145_M",
+        "_value": "\"That one's about ready to head back out,\" <$NPC_Mechanic:Firstname> explains. \"Every rover is checked over twice. Nothing gets past us.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "43e1eec34e4742ee8b6e9ea92b9f7145_F",
+        "_value": "\"That one's about ready to head back out,\" <$NPC_Mechanic:Firstname> explains. \"Every rover is checked over twice. Nothing gets past us.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "43e1eec34e4742ee8b6e9ea92b9f7145_N",
+        "_value": "\"That one's about ready to head back out,\" <$NPC_Mechanic:Firstname> explains. \"Every rover is checked over twice. Nothing gets past us.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5c6b3bef36f44dba3a7fe122cc5f131",
+        "_value": "You ask who gave final approval on <$NPC_Coma:Firstname>'s rover."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5c6b3bef36f44dba3a7fe122cc5f131_M",
+        "_value": "You ask who gave final approval on <$NPC_Coma:Firstname>'s rover."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5c6b3bef36f44dba3a7fe122cc5f131_F",
+        "_value": "You ask who gave final approval on <$NPC_Coma:Firstname>'s rover."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d5c6b3bef36f44dba3a7fe122cc5f131_N",
+        "_value": "You ask who gave final approval on <$NPC_Coma:Firstname>'s rover."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4dd9d18cee8d422ca3afd12f77c938fd",
+        "_value": "\"Nobody has <i>final</i> sign-off, technically,\" <$NPC_Mechanic:PronounSubject> says. \"But if you're asking who did the last inspection...\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4dd9d18cee8d422ca3afd12f77c938fd_M",
+        "_value": "\"Nobody has <i>final</i> sign-off, technically,\" he says. \"But if you're asking who did the last inspection...\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4dd9d18cee8d422ca3afd12f77c938fd_F",
+        "_value": "\"Nobody has <i>final</i> sign-off, technically,\" she says. \"But if you're asking who did the last inspection...\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4dd9d18cee8d422ca3afd12f77c938fd_N",
+        "_value": "\"Nobody has <i>final</i> sign-off, technically,\" they says. \"But if you're asking who did the last inspection...\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "04d82158d933481ebea33335095452ab",
+        "_value": "<$NPC_Mechanic:PronounSubjectCap> hesitates."
+      },
+      {
+        "_displayName": "",
+        "_guid": "04d82158d933481ebea33335095452ab_M",
+        "_value": "He hesitates."
+      },
+      {
+        "_displayName": "",
+        "_guid": "04d82158d933481ebea33335095452ab_F",
+        "_value": "She hesitates."
+      },
+      {
+        "_displayName": "",
+        "_guid": "04d82158d933481ebea33335095452ab_N",
+        "_value": "They hesitate."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b92e3d4fd61c41d7891163f293cd7e9d",
+        "_value": "\"That was me.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8cb1bc50ab874e9cb292e37f1bf8798f",
+        "_value": "(Continue: Finish gathering evidence — return to Infirmary)\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3eea4d2ad1874ca380a9f56d7702ebed",
+        "_value": "You've heard everything you need."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac0c8e8205dd4d79ae86281b7e66985f",
+        "_value": "\"Good talking to you,\" <$NPC_Mechanic:Firstname> says, the concern on <$NPC_Mechanic:PronounPossAdj> face suggesting the opposite."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac0c8e8205dd4d79ae86281b7e66985f_M",
+        "_value": "\"Good talking to you,\" <$NPC_Mechanic:Firstname> says, the concern on his face suggesting the opposite."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac0c8e8205dd4d79ae86281b7e66985f_F",
+        "_value": "\"Good talking to you,\" <$NPC_Mechanic:Firstname> says, the concern on her face suggesting the opposite."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac0c8e8205dd4d79ae86281b7e66985f_N",
+        "_value": "\"Good talking to you,\" <$NPC_Mechanic:Firstname> says, the concern on their face suggesting the opposite."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b752bb44f2424f7a8d02e74edb6fe5d2",
+        "_value": "You return to the infirmary.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "95fc111002db40b8a55bbf7d9bc151d5",
+        "_value": "<$NPC_Partner:Firstname> eyes you grimly."
+      },
+      {
+        "_displayName": "",
+        "_guid": "95fc111002db40b8a55bbf7d9bc151d5_M",
+        "_value": "<$NPC_Partner:Firstname> eyes you grimly."
+      },
+      {
+        "_displayName": "",
+        "_guid": "95fc111002db40b8a55bbf7d9bc151d5_F",
+        "_value": "<$NPC_Partner:Firstname> eyes you grimly."
+      },
+      {
+        "_displayName": "",
+        "_guid": "95fc111002db40b8a55bbf7d9bc151d5_N",
+        "_value": "<$NPC_Partner:Firstname> eyes you grimly."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6067be6d8d574522acb96f133a594d4e",
+        "_value": "\"Do you hear them?\" <$NPC_Partner:PronounSubjectCap> asks."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6067be6d8d574522acb96f133a594d4e_M",
+        "_value": "\"Do you hear them?\" He asks."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6067be6d8d574522acb96f133a594d4e_F",
+        "_value": "\"Do you hear them?\" She asks."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6067be6d8d574522acb96f133a594d4e_N",
+        "_value": "\"Do you hear them?\" They ask."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a45801530dec4fbe9cb01879ad6b057d",
+        "_value": "You can't help but hear the crowd through the open window:"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f400216d69de472eb10ac37e770d9db1",
+        "_value": "\"Justice! For! <$NPC_Coma:Lastname>!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f400216d69de472eb10ac37e770d9db1_M",
+        "_value": "\"Justice! For! <$NPC_Coma:Lastname>!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f400216d69de472eb10ac37e770d9db1_F",
+        "_value": "\"Justice! For! <$NPC_Coma:Lastname>!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f400216d69de472eb10ac37e770d9db1_N",
+        "_value": "\"Justice! For! <$NPC_Coma:Lastname>!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d308ff51e2d41c89ca3bfc8a39e65b1",
+        "_value": "The crowd from before has gotten organized, angrier, louder.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8d3961f3b3a1421f9807e307d548a6e0",
+        "_value": "<$NPC_Partner:Firstname> gestures toward the window. \"None of them needs convincing. What about you? Are you convinced?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8d3961f3b3a1421f9807e307d548a6e0_M",
+        "_value": "<$NPC_Partner:Firstname> gestures toward the window. \"None of them needs convincing. What about you? Are you convinced?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8d3961f3b3a1421f9807e307d548a6e0_F",
+        "_value": "<$NPC_Partner:Firstname> gestures toward the window. \"None of them needs convincing. What about you? Are you convinced?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8d3961f3b3a1421f9807e307d548a6e0_N",
+        "_value": "<$NPC_Partner:Firstname> gestures toward the window. \"None of them needs convincing. What about you? Are you convinced?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "318af9e1adbe471eb7ebce44a148ec28",
+        "_value": "You tell <$NPC_Partner:PronounObject> that you've made a decision."
+      },
+      {
+        "_displayName": "",
+        "_guid": "318af9e1adbe471eb7ebce44a148ec28_M",
+        "_value": "You tell him that you've made a decision."
+      },
+      {
+        "_displayName": "",
+        "_guid": "318af9e1adbe471eb7ebce44a148ec28_F",
+        "_value": "You tell her that you've made a decision."
+      },
+      {
+        "_displayName": "",
+        "_guid": "318af9e1adbe471eb7ebce44a148ec28_N",
+        "_value": "You tell them that you've made a decision."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fbaf911a00fd4930824f1c8ef36aa4aa",
+        "_value": "[Mob: Leave justice to the mob.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2c15e9bb134048f2aa369de12de907c1",
+        "_value": "[Guilty: Place the mechanic under house arrest.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2e6c197625e44f078436058458b9dba3",
+        "_value": "[NotGuilty: Defend the mechanic.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "97185d3d346a4288b0c89e5957ffd49b",
+        "_value": "The truth of <$NPC_Mechanic:Firstname>'s guilt will never be known, but fact is secondary to outcome. The crowd outside has made its hunger for something it calls justice clear. Better to sate that hunger than let it devour the ship."
+      },
+      {
+        "_displayName": "",
+        "_guid": "97185d3d346a4288b0c89e5957ffd49b_M",
+        "_value": "The truth of <$NPC_Mechanic:Firstname>'s guilt will never be known, but fact is secondary to outcome. The crowd outside has made its hunger for something it calls justice clear. Better to sate that hunger than let it devour the ship."
+      },
+      {
+        "_displayName": "",
+        "_guid": "97185d3d346a4288b0c89e5957ffd49b_F",
+        "_value": "The truth of <$NPC_Mechanic:Firstname>'s guilt will never be known, but fact is secondary to outcome. The crowd outside has made its hunger for something it calls justice clear. Better to sate that hunger than let it devour the ship."
+      },
+      {
+        "_displayName": "",
+        "_guid": "97185d3d346a4288b0c89e5957ffd49b_N",
+        "_value": "The truth of <$NPC_Mechanic:Firstname>'s guilt will never be known, but fact is secondary to outcome. The crowd outside has made its hunger for something it calls justice clear. Better to sate that hunger than let it devour the ship."
+      },
+      {
+        "_displayName": "",
+        "_guid": "621a27938a84482bb36a89228236bfab",
+        "_value": "Any reasonable person would put the blame at <$NPC_Mechanic:Firstname>'s feet. Still, <$NPC_Mechanic:PronounSubject> is a crewmember of this ship, and that entitles <$NPC_Mechanic:PronounObject> to certain rights."
+      },
+      {
+        "_displayName": "",
+        "_guid": "621a27938a84482bb36a89228236bfab_M",
+        "_value": "Any reasonable person would put the blame at <$NPC_Mechanic:Firstname>'s feet. Still, he is a crewmember of this ship, and that entitles him to certain rights."
+      },
+      {
+        "_displayName": "",
+        "_guid": "621a27938a84482bb36a89228236bfab_F",
+        "_value": "Any reasonable person would put the blame at <$NPC_Mechanic:Firstname>'s feet. Still, she is a crewmember of this ship, and that entitles her to certain rights."
+      },
+      {
+        "_displayName": "",
+        "_guid": "621a27938a84482bb36a89228236bfab_N",
+        "_value": "Any reasonable person would put the blame at <$NPC_Mechanic:Firstname>'s feet. Still, they are a crewmember of this ship, and that entitles them to certain rights."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2b99d502b694e6ba5c969bd5cee3422",
+        "_value": "While you understand <$NPC_Partner:Firstname>'s suspicions, the evidence is circumstantial at best."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2b99d502b694e6ba5c969bd5cee3422_M",
+        "_value": "While you understand <$NPC_Partner:Firstname>'s suspicions, the evidence is circumstantial at best."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2b99d502b694e6ba5c969bd5cee3422_F",
+        "_value": "While you understand <$NPC_Partner:Firstname>'s suspicions, the evidence is circumstantial at best."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2b99d502b694e6ba5c969bd5cee3422_N",
+        "_value": "While you understand <$NPC_Partner:Firstname>'s suspicions, the evidence is circumstantial at best."
+      },
+      {
+        "_displayName": "",
+        "_guid": "36c4328c7f1748b38162e57d7724a399",
+        "_value": "<$NPC_Mechanic:Firstname> will not be arrested or harmed."
+      },
+      {
+        "_displayName": "",
+        "_guid": "36c4328c7f1748b38162e57d7724a399_M",
+        "_value": "<$NPC_Mechanic:Firstname> will not be arrested or harmed."
+      },
+      {
+        "_displayName": "",
+        "_guid": "36c4328c7f1748b38162e57d7724a399_F",
+        "_value": "<$NPC_Mechanic:Firstname> will not be arrested or harmed."
+      },
+      {
+        "_displayName": "",
+        "_guid": "36c4328c7f1748b38162e57d7724a399_N",
+        "_value": "<$NPC_Mechanic:Firstname> will not be arrested or harmed."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d3baf10203394dd192526f208bd0e606",
+        "_value": "You tell <$NPC_Partner:Firstname> that you're leaving justice to the mob.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d3baf10203394dd192526f208bd0e606_M",
+        "_value": "You tell <$NPC_Partner:Firstname> that you're leaving justice to the mob.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d3baf10203394dd192526f208bd0e606_F",
+        "_value": "You tell <$NPC_Partner:Firstname> that you're leaving justice to the mob.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d3baf10203394dd192526f208bd0e606_N",
+        "_value": "You tell <$NPC_Partner:Firstname> that you're leaving justice to the mob.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4cb885e82a5b4e97b7712f03c518f0ea",
+        "_value": "\"So be it,\" <$NPC_Partner:PronounSubject> says. \"I'd prefer to go through official channels, but at least <$NPC_Mechanic:Lastname> will get what's coming to <$NPC_Mechanic:PronounObject>.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4cb885e82a5b4e97b7712f03c518f0ea_MM",
+        "_value": "\"So be it,\" he says. \"I'd prefer to go through official channels, but at least <$NPC_Mechanic:Lastname> will get what's coming to him.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4cb885e82a5b4e97b7712f03c518f0ea_FM",
+        "_value": "\"So be it,\" she says. \"I'd prefer to go through official channels, but at least <$NPC_Mechanic:Lastname> will get what's coming to him.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4cb885e82a5b4e97b7712f03c518f0ea_NM",
+        "_value": "\"So be it,\" they say. \"I'd prefer to go through official channels, but at least <$NPC_Mechanic:Lastname> will get what's coming to him.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4cb885e82a5b4e97b7712f03c518f0ea_MF",
+        "_value": "\"So be it,\" he says. \"I'd prefer to go through official channels, but at least <$NPC_Mechanic:Lastname> will get what's coming to her.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4cb885e82a5b4e97b7712f03c518f0ea_FF",
+        "_value": "\"So be it,\" she says. \"I'd prefer to go through official channels, but at least <$NPC_Mechanic:Lastname> will get what's coming to her.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4cb885e82a5b4e97b7712f03c518f0ea_NF",
+        "_value": "\"So be it,\" they say. \"I'd prefer to go through official channels, but at least <$NPC_Mechanic:Lastname> will get what's coming to her.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4cb885e82a5b4e97b7712f03c518f0ea_MN",
+        "_value": "\"So be it,\" he says. \"I'd prefer to go through official channels, but at least <$NPC_Mechanic:Lastname> will get what's coming to them.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4cb885e82a5b4e97b7712f03c518f0ea_FN",
+        "_value": "\"So be it,\" she says. \"I'd prefer to go through official channels, but at least <$NPC_Mechanic:Lastname> will get what's coming to them.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4cb885e82a5b4e97b7712f03c518f0ea_NN",
+        "_value": "\"So be it,\" they say. \"I'd prefer to go through official channels, but at least <$NPC_Mechanic:Lastname> will get what's coming to them.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "0220c2b029e44033a424a29e8f73b64f",
+        "_value": "<$NPC_Mechanic:Firstname> disappears shortly after a violent confrontation between <$NPC_Mechanic:PronounObject> and the protestors. You can only imagine <$NPC_Mechanic:PronounSubject>'s very clear on the reason this happened to <$NPC_Mechanic:PronounObject>.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0220c2b029e44033a424a29e8f73b64f_M",
+        "_value": "<$NPC_Mechanic:Firstname> disappears shortly after a violent confrontation between him and the protestors. You can only imagine he's very clear on the reason this happened to him.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0220c2b029e44033a424a29e8f73b64f_F",
+        "_value": "<$NPC_Mechanic:Firstname> disappears shortly after a violent confrontation between her and the protestors. You can only imagine she's very clear on the reason this happened to her.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0220c2b029e44033a424a29e8f73b64f_N",
+        "_value": "<$NPC_Mechanic:Firstname> disappears shortly after a violent confrontation between them and the protestors. You can only imagine they're very clear on the reason this happened to them.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "42ee874844f44ccb8d1f8ef13a73fc1a",
+        "_value": "<$NPC_Partner:Firstname> is grateful that you took action, but is still bothered by the way you did so.\t  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "42ee874844f44ccb8d1f8ef13a73fc1a_M",
+        "_value": "<$NPC_Partner:Firstname> is grateful that you took action, but is still bothered by the way you did so.\t  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "42ee874844f44ccb8d1f8ef13a73fc1a_F",
+        "_value": "<$NPC_Partner:Firstname> is grateful that you took action, but is still bothered by the way you did so.\t  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "42ee874844f44ccb8d1f8ef13a73fc1a_N",
+        "_value": "<$NPC_Partner:Firstname> is grateful that you took action, but is still bothered by the way you did so.\t  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d8c3e70d23840fdaf1528a29a9300fe",
+        "_value": "<$NPC_Coma:Firstname> remains comatose."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d8c3e70d23840fdaf1528a29a9300fe_M",
+        "_value": "<$NPC_Coma:Firstname> remains comatose."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d8c3e70d23840fdaf1528a29a9300fe_F",
+        "_value": "<$NPC_Coma:Firstname> remains comatose."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d8c3e70d23840fdaf1528a29a9300fe_N",
+        "_value": "<$NPC_Coma:Firstname> remains comatose."
+      },
+      {
+        "_displayName": "",
+        "_guid": "08c64999d6264daf94b63654d33f9ea5",
+        "_value": "You tell <$NPC_Partner:Firstname> that <$NPC_Mechanic:Firstname> will be placed under house arrest."
+      },
+      {
+        "_displayName": "",
+        "_guid": "08c64999d6264daf94b63654d33f9ea5_MM",
+        "_value": "You tell <$NPC_Partner:Firstname> that <$NPC_Mechanic:Firstname> will be placed under house arrest."
+      },
+      {
+        "_displayName": "",
+        "_guid": "08c64999d6264daf94b63654d33f9ea5_FM",
+        "_value": "You tell <$NPC_Partner:Firstname> that <$NPC_Mechanic:Firstname> will be placed under house arrest."
+      },
+      {
+        "_displayName": "",
+        "_guid": "08c64999d6264daf94b63654d33f9ea5_NM",
+        "_value": "You tell <$NPC_Partner:Firstname> that <$NPC_Mechanic:Firstname> will be placed under house arrest."
+      },
+      {
+        "_displayName": "",
+        "_guid": "08c64999d6264daf94b63654d33f9ea5_MF",
+        "_value": "You tell <$NPC_Partner:Firstname> that <$NPC_Mechanic:Firstname> will be placed under house arrest."
+      },
+      {
+        "_displayName": "",
+        "_guid": "08c64999d6264daf94b63654d33f9ea5_FF",
+        "_value": "You tell <$NPC_Partner:Firstname> that <$NPC_Mechanic:Firstname> will be placed under house arrest."
+      },
+      {
+        "_displayName": "",
+        "_guid": "08c64999d6264daf94b63654d33f9ea5_NF",
+        "_value": "You tell <$NPC_Partner:Firstname> that <$NPC_Mechanic:Firstname> will be placed under house arrest."
+      },
+      {
+        "_displayName": "",
+        "_guid": "08c64999d6264daf94b63654d33f9ea5_MN",
+        "_value": "You tell <$NPC_Partner:Firstname> that <$NPC_Mechanic:Firstname> will be placed under house arrest."
+      },
+      {
+        "_displayName": "",
+        "_guid": "08c64999d6264daf94b63654d33f9ea5_FN",
+        "_value": "You tell <$NPC_Partner:Firstname> that <$NPC_Mechanic:Firstname> will be placed under house arrest."
+      },
+      {
+        "_displayName": "",
+        "_guid": "08c64999d6264daf94b63654d33f9ea5_NN",
+        "_value": "You tell <$NPC_Partner:Firstname> that <$NPC_Mechanic:Firstname> will be placed under house arrest."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0062df1a31184b0d96483dd581638a94",
+        "_value": "\"Good,\" <$NPC_Partner:PronounSubject> says. \"If <$NPC_Coma:Firstname> ever wakes up, at least <$NPC_Coma:PronounSubject>'ll feel safe knowing the person who nearly killed <$NPC_Coma:PronounObject> is being watched.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0062df1a31184b0d96483dd581638a94_MM",
+        "_value": "\"Good,\" he says. \"If <$NPC_Coma:Firstname> ever wakes up, at least he'll feel safe knowing the person who nearly killed him is being watched.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0062df1a31184b0d96483dd581638a94_FM",
+        "_value": "\"Good,\" she says. \"If <$NPC_Coma:Firstname> ever wakes up, at least he'll feel safe knowing the person who nearly killed him is being watched.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0062df1a31184b0d96483dd581638a94_NM",
+        "_value": "\"Good,\" they say. \"If <$NPC_Coma:Firstname> ever wakes up, at least he'll feel safe knowing the person who nearly killed him is being watched.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0062df1a31184b0d96483dd581638a94_MF",
+        "_value": "\"Good,\" he says. \"If <$NPC_Coma:Firstname> ever wakes up, at least she'll feel safe knowing the person who nearly killed her is being watched.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0062df1a31184b0d96483dd581638a94_FF",
+        "_value": "\"Good,\" she says. \"If <$NPC_Coma:Firstname> ever wakes up, at least she'll feel safe knowing the person who nearly killed her is being watched.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0062df1a31184b0d96483dd581638a94_NF",
+        "_value": "\"Good,\" they say. \"If <$NPC_Coma:Firstname> ever wakes up, at least she'll feel safe knowing the person who nearly killed her is being watched.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0062df1a31184b0d96483dd581638a94_MN",
+        "_value": "\"Good,\" he says. \"If <$NPC_Coma:Firstname> ever wakes up, at least they'll feel safe knowing the person who nearly killed them is being watched.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0062df1a31184b0d96483dd581638a94_FN",
+        "_value": "\"Good,\" she says. \"If <$NPC_Coma:Firstname> ever wakes up, at least they'll feel safe knowing the person who nearly killed them is being watched.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0062df1a31184b0d96483dd581638a94_NN",
+        "_value": "\"Good,\" they say. \"If <$NPC_Coma:Firstname> ever wakes up, at least they'll feel safe knowing the person who nearly killed them is being watched.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6d191a20092d4c318ff8e8917b5b196b",
+        "_value": "<$NPC_Mechanic:Firstname> is detained at <$NPC_Mechanic:PronounPossAdj> home. <$NPC_Mechanic:PronounSubjectCap> resents your decision, but doesn't resist. <$NPC_Mechanic:PronounSubjectCap> knows <$NPC_Mechanic:PronounSubject> might have been thrown to the angry mob.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6d191a20092d4c318ff8e8917b5b196b_M",
+        "_value": "<$NPC_Mechanic:Firstname> is detained at his home. He resents your decision, but doesn't resist. He knows he might have been thrown to the angry mob.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6d191a20092d4c318ff8e8917b5b196b_F",
+        "_value": "<$NPC_Mechanic:Firstname> is detained at her home. She resents your decision, but doesn't resist. She knows she might have been thrown to the angry mob.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6d191a20092d4c318ff8e8917b5b196b_N",
+        "_value": "<$NPC_Mechanic:Firstname> is detained at their home. They resent your decision, but don't resist. They know they might have been thrown to the angry mob.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "581daffbb5b541be857c9605558b21a7",
+        "_value": "According to <$NPC_Partner:Firstname>, you made the correct decision. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "581daffbb5b541be857c9605558b21a7_M",
+        "_value": "According to <$NPC_Partner:Firstname>, you made the correct decision. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "581daffbb5b541be857c9605558b21a7_F",
+        "_value": "According to <$NPC_Partner:Firstname>, you made the correct decision. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "581daffbb5b541be857c9605558b21a7_N",
+        "_value": "According to <$NPC_Partner:Firstname>, you made the correct decision. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0c4269655a9c4a799a9315d14fc4e008",
+        "_value": "\"You're standing up for that monster?\" <$NPC_Partner:Firstname> asks through a venomous sneer."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0c4269655a9c4a799a9315d14fc4e008_M",
+        "_value": "\"You're standing up for that monster?\" <$NPC_Partner:Firstname> asks through a venomous sneer."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0c4269655a9c4a799a9315d14fc4e008_F",
+        "_value": "\"You're standing up for that monster?\" <$NPC_Partner:Firstname> asks through a venomous sneer."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0c4269655a9c4a799a9315d14fc4e008_N",
+        "_value": "\"You're standing up for that monster?\" <$NPC_Partner:Firstname> asks through a venomous sneer."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d999a9b99d6c4e3e82f0c1db70054779",
+        "_value": "You tell <$NPC_Partner:PronounObject> that you're protecting a crewmember. You'd do the same for anyone else, including <$NPC_Partner:PronounObject>."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d999a9b99d6c4e3e82f0c1db70054779_M",
+        "_value": "You tell him that you're protecting a crewmember. You'd do the same for anyone else, including him."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d999a9b99d6c4e3e82f0c1db70054779_F",
+        "_value": "You tell her that you're protecting a crewmember. You'd do the same for anyone else, including her."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d999a9b99d6c4e3e82f0c1db70054779_N",
+        "_value": "You tell them that you're protecting a crewmember. You'd do the same for anyone else, including them."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f036f0e6a4e34d3180cdb4482d7c8153",
+        "_value": "\"There's a difference,\" <$NPC_Partner:PronounSubject> says. \"<i>I</i> didn't try to kill anyone.\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f036f0e6a4e34d3180cdb4482d7c8153_M",
+        "_value": "\"There's a difference,\" he says. \"<i>I</i> didn't try to kill anyone.\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f036f0e6a4e34d3180cdb4482d7c8153_F",
+        "_value": "\"There's a difference,\" she says. \"<i>I</i> didn't try to kill anyone.\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f036f0e6a4e34d3180cdb4482d7c8153_N",
+        "_value": "\"There's a difference,\" they say. \"<i>I</i> didn't try to kill anyone.\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "92aa202b49314640b5f16785167edafb",
+        "_value": "<$NPC_Partner:Firstname> motions toward the door. You are no longer welcome."
+      },
+      {
+        "_displayName": "",
+        "_guid": "92aa202b49314640b5f16785167edafb_M",
+        "_value": "<$NPC_Partner:Firstname> motions toward the door. You are no longer welcome."
+      },
+      {
+        "_displayName": "",
+        "_guid": "92aa202b49314640b5f16785167edafb_F",
+        "_value": "<$NPC_Partner:Firstname> motions toward the door. You are no longer welcome."
+      },
+      {
+        "_displayName": "",
+        "_guid": "92aa202b49314640b5f16785167edafb_N",
+        "_value": "<$NPC_Partner:Firstname> motions toward the door. You are no longer welcome."
+      },
+      {
+        "_displayName": "",
+        "_guid": "57b9e5d68e28417089a08c6476150654",
+        "_value": "<$NPC_Mechanic:Firstname> is overwhelmingly grateful that you protected <$NPC_Mechanic:PronounObject> from unfounded accusations. <$NPC_Mechanic:PronounSubjectCap> remains free."
+      },
+      {
+        "_displayName": "",
+        "_guid": "57b9e5d68e28417089a08c6476150654_M",
+        "_value": "<$NPC_Mechanic:Firstname> is overwhelmingly grateful that you protected him from unfounded accusations. He remains free."
+      },
+      {
+        "_displayName": "",
+        "_guid": "57b9e5d68e28417089a08c6476150654_F",
+        "_value": "<$NPC_Mechanic:Firstname> is overwhelmingly grateful that you protected her from unfounded accusations. She remains free."
+      },
+      {
+        "_displayName": "",
+        "_guid": "57b9e5d68e28417089a08c6476150654_N",
+        "_value": "<$NPC_Mechanic:Firstname> is overwhelmingly grateful that you protected them from unfounded accusations. They remain free."
+      },
+      {
+        "_displayName": "",
+        "_guid": "787cfc3348f24071b35f6f8c38e28997",
+        "_value": "<$NPC_Partner:Firstname> despises you for what <$NPC_Partner:PronounSubject> believes to be a gross miscarriage of justice.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "787cfc3348f24071b35f6f8c38e28997_M",
+        "_value": "<$NPC_Partner:Firstname> despises you for what he believes to be a gross miscarriage of justice.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "787cfc3348f24071b35f6f8c38e28997_F",
+        "_value": "<$NPC_Partner:Firstname> despises you for what she believes to be a gross miscarriage of justice.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "787cfc3348f24071b35f6f8c38e28997_N",
+        "_value": "<$NPC_Partner:Firstname> despises you for what they believe to be a gross miscarriage of justice.  "
+      }
+    ]
+  }
+}

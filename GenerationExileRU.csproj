@@ -1,0 +1,73 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>GenerationExileRU</AssemblyName>
+    <Description>Русская локализация для Generation Exile</Description>
+    <Version>0.1.0</Version>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>GenerationExileRU</RootNamespace>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <!-- Путь к игре для автокопирования DLL -->
+    <GameFolder>D:\Steam\steamapps\common\GenerationExile</GameFolder>
+    <ModsFolder>$(GameFolder)\Mods</ModsFolder>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- MelonLoader -->
+    <Reference Include="MelonLoader">
+      <HintPath>$(GameFolder)\MelonLoader\MelonLoader.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    
+    <!-- Unity Engine -->
+    <Reference Include="UnityEngine">
+      <HintPath>$(GameFolder)\MelonLoader\Managed\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(GameFolder)\MelonLoader\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    
+    <!-- Unity Localization -->
+    <Reference Include="Unity.Localization">
+      <HintPath>$(GameFolder)\MelonLoader\Managed\Unity.Localization.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    
+    <Reference Include="Unity.ResourceManager">
+      <HintPath>$(GameFolder)\MelonLoader\Managed\Unity.ResourceManager.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    
+    <!-- Harmony для патчинга -->
+    <Reference Include="0Harmony">
+      <HintPath>$(GameFolder)\MelonLoader\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    
+    <!-- Newtonsoft.Json для работы с переводами -->
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Файл перевода для копирования -->
+    <None Include="translations\ru.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <!-- Автокопирование DLL и ru.json в папку Mods после сборки -->
+  <Target Name="CopyToMods" AfterTargets="Build" Condition="Exists('$(ModsFolder)')">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModsFolder)" />
+    <Copy SourceFiles="$(ProjectDir)translations\ru.json" DestinationFolder="$(ModsFolder)" />
+    <Message Text="Мод скопирован в: $(ModsFolder)" Importance="high" />
+    <Message Text="ru.json скопирован в: $(ModsFolder)" Importance="high" />
+  </Target>
+
+</Project>

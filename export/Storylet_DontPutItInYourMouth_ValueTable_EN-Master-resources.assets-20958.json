@@ -1,0 +1,287 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_DontPutItInYourMouth_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "91ce985afdc0463e82eb4e129cb1552a",
+        "_guid": "91ce985afdc0463e82eb4e129cb1552a",
+        "_value": "Buddy brought you to the site where some mushrooms were spotted. You see some familiar faces from your task team. "
+      },
+      {
+        "_displayName": "da8b2f8cfdb4488ea70e880eafc8338a",
+        "_guid": "da8b2f8cfdb4488ea70e880eafc8338a",
+        "_value": "The scent of the mushrooms hits you before you can say much. They smell way too good. Not like regular mushrooms at all. It’s so easy to vividly imagine eating one. Your mouth waters and your stomach clenches."
+      },
+      {
+        "_displayName": "9d8685557431458394b83683cad96611",
+        "_guid": "9d8685557431458394b83683cad96611",
+        "_value": "That explains the craven looks on everyone’s faces. "
+      },
+      {
+        "_displayName": "b4e14b46193c45ad88f646ab5438bf97",
+        "_guid": "b4e14b46193c45ad88f646ab5438bf97",
+        "_value": "\"Glad you’re here. You can smell them too, right? What’s your call?\" asks <$NPC2:Fullname>. "
+      },
+      {
+        "_displayName": "b4e14b46193c45ad88f646ab5438bf97_M",
+        "_guid": "b4e14b46193c45ad88f646ab5438bf97_M",
+        "_value": "\"Glad you’re here. You can smell them too, right? What’s your call?\" asks <$NPC2:Fullname>. "
+      },
+      {
+        "_displayName": "b4e14b46193c45ad88f646ab5438bf97_F",
+        "_guid": "b4e14b46193c45ad88f646ab5438bf97_F",
+        "_value": "\"Glad you’re here. You can smell them too, right? What’s your call?\" asks <$NPC2:Fullname>. "
+      },
+      {
+        "_displayName": "b4e14b46193c45ad88f646ab5438bf97_N",
+        "_guid": "b4e14b46193c45ad88f646ab5438bf97_N",
+        "_value": "\"Glad you’re here. You can smell them too, right? What’s your call?\" asks <$NPC2:Fullname>. "
+      },
+      {
+        "_displayName": "113b12865ea3418cb117f0828a173ef8",
+        "_guid": "113b12865ea3418cb117f0828a173ef8",
+        "_value": "\"Now you’re here to tell us hungry people what to do about these mushrooms I guess,\" says <$NPC7:Fullname>. "
+      },
+      {
+        "_displayName": "113b12865ea3418cb117f0828a173ef8_M",
+        "_guid": "113b12865ea3418cb117f0828a173ef8_M",
+        "_value": "\"Now you’re here to tell us hungry people what to do about these mushrooms I guess,\" says <$NPC7:Fullname>. "
+      },
+      {
+        "_displayName": "113b12865ea3418cb117f0828a173ef8_F",
+        "_guid": "113b12865ea3418cb117f0828a173ef8_F",
+        "_value": "\"Now you’re here to tell us hungry people what to do about these mushrooms I guess,\" says <$NPC7:Fullname>. "
+      },
+      {
+        "_displayName": "113b12865ea3418cb117f0828a173ef8_N",
+        "_guid": "113b12865ea3418cb117f0828a173ef8_N",
+        "_value": "\"Now you’re here to tell us hungry people what to do about these mushrooms I guess,\" says <$NPC7:Fullname>. "
+      },
+      {
+        "_displayName": "168388bf537040aba5e923553f43376f",
+        "_guid": "168388bf537040aba5e923553f43376f",
+        "_value": "There’s no denying they smell delicious. But there’s also no denying that mushrooms pose risks, and that the ship’s biomes are infected with something even stranger than that."
+      },
+      {
+        "_displayName": "0d099608766b418d8308d8e1f1a358d5",
+        "_guid": "0d099608766b418d8308d8e1f1a358d5",
+        "_value": "The mushrooms don’t look immediately like any poisonous species you know. In fact, they resemble the benign MUSHROOM SPECIES ONCE YOU SEE THE ART ASSET. "
+      },
+      {
+        "_displayName": "999723bf05b141d0a1629448aaa55430",
+        "_guid": "999723bf05b141d0a1629448aaa55430",
+        "_value": "<$ScalesOpinion:Fullname> shakes <$ScalesOpinion:PronounPossAdj> head. \"Seems like some Scales stuff. I don’t like this.\" Yet you can see <$ScalesOpinion:PronounObject> ogling the mushrooms with as much hunger as anyone else.  "
+      },
+      {
+        "_displayName": "999723bf05b141d0a1629448aaa55430_M",
+        "_guid": "999723bf05b141d0a1629448aaa55430_M",
+        "_value": "<$ScalesOpinion:Fullname> shakes his head. \"Seems like some Scales stuff. I don’t like this.\" Yet you can see him ogling the mushrooms with as much hunger as anyone else.  "
+      },
+      {
+        "_displayName": "999723bf05b141d0a1629448aaa55430_F",
+        "_guid": "999723bf05b141d0a1629448aaa55430_F",
+        "_value": "<$ScalesOpinion:Fullname> shakes her head. \"Seems like some Scales stuff. I don’t like this.\" Yet you can see her ogling the mushrooms with as much hunger as anyone else.  "
+      },
+      {
+        "_displayName": "999723bf05b141d0a1629448aaa55430_N",
+        "_guid": "999723bf05b141d0a1629448aaa55430_N",
+        "_value": "<$ScalesOpinion:Fullname> shakes their head. \"Seems like some Scales stuff. I don’t like this.\" Yet you can see them ogling the mushrooms with as much hunger as anyone else.  "
+      },
+      {
+        "_displayName": "ad9a4cd673074d1c93752abb83e7b0cf",
+        "_guid": "ad9a4cd673074d1c93752abb83e7b0cf",
+        "_value": "<$ScalesOpinion:Fullname> shakes <$ScalesOpinion:PronounPossAdj> head. \"I think this is good. I think this is maybe nature’s gift to us.\" You can’t help but feel like ‘nature’ is a coded word for Scales here. "
+      },
+      {
+        "_displayName": "ad9a4cd673074d1c93752abb83e7b0cf_M",
+        "_guid": "ad9a4cd673074d1c93752abb83e7b0cf_M",
+        "_value": "<$ScalesOpinion:Fullname> shakes his head. \"I think this is good. I think this is maybe nature’s gift to us.\" You can’t help but feel like ‘nature’ is a coded word for Scales here. "
+      },
+      {
+        "_displayName": "ad9a4cd673074d1c93752abb83e7b0cf_F",
+        "_guid": "ad9a4cd673074d1c93752abb83e7b0cf_F",
+        "_value": "<$ScalesOpinion:Fullname> shakes her head. \"I think this is good. I think this is maybe nature’s gift to us.\" You can’t help but feel like ‘nature’ is a coded word for Scales here. "
+      },
+      {
+        "_displayName": "ad9a4cd673074d1c93752abb83e7b0cf_N",
+        "_guid": "ad9a4cd673074d1c93752abb83e7b0cf_N",
+        "_value": "<$ScalesOpinion:Fullname> shakes their head. \"I think this is good. I think this is maybe nature’s gift to us.\" You can’t help but feel like ‘nature’ is a coded word for Scales here. "
+      },
+      {
+        "_displayName": "74266d4144114ab8b9f06d80c6c66fcc",
+        "_guid": "74266d4144114ab8b9f06d80c6c66fcc",
+        "_value": "The longer you think about the mushrooms, the more you catch your mind slipping. Would something harmful smell so good? It makes no sense, but it feels very real. You’re hungry. They’re hungry. It would be so easy to have a meal, right now. "
+      },
+      {
+        "_displayName": "53056e0c0b5d4ddbaa5e26a65eb88c47",
+        "_guid": "53056e0c0b5d4ddbaa5e26a65eb88c47",
+        "_value": "You shake your head to clear it. Focus."
+      },
+      {
+        "_displayName": "98a3a9e7128f495fb03be2f2ff19a4af",
+        "_guid": "98a3a9e7128f495fb03be2f2ff19a4af",
+        "_value": "You can’t actually think of a sound reason not to take advantage of this windfall. "
+      },
+      {
+        "_displayName": "27f5490d39b744bbb489cebca8ecf767",
+        "_guid": "27f5490d39b744bbb489cebca8ecf767",
+        "_value": "You have to decide what to do."
+      },
+      {
+        "_displayName": "141cf79037e34126bb7a5a2f5f3849d3",
+        "_guid": "141cf79037e34126bb7a5a2f5f3849d3",
+        "_value": "[Chow: Eat the mushrooms, leading by example.]"
+      },
+      {
+        "_displayName": "35285e9c98a24a61bf99f090b26ceb51",
+        "_guid": "35285e9c98a24a61bf99f090b26ceb51",
+        "_value": "[<$OpinionHigh:True>: Try to convince everyone not to eat the mushrooms. (Medium and up opinion, easy)] "
+      },
+      {
+        "_displayName": "c5ce4d3636d341a991b8ffad429a034a",
+        "_guid": "c5ce4d3636d341a991b8ffad429a034a",
+        "_value": "[<$OpinionLow:True>: Try to convince everyone not to eat the mushrooms. (Low opinion, difficult)] "
+      },
+      {
+        "_displayName": "ad301c52a9f14deaaa6d42484b405fb1",
+        "_guid": "ad301c52a9f14deaaa6d42484b405fb1",
+        "_value": "You decide to dig in."
+      },
+      {
+        "_displayName": "b25deae1ba8e4d22b0e15323c32a47b9",
+        "_guid": "b25deae1ba8e4d22b0e15323c32a47b9",
+        "_value": "It seems like the people would listen to you; you’ll lean into their goodwill and steer them away from this risk."
+      },
+      {
+        "_displayName": "7ca32f8895fc492897f82d258a9857e4",
+        "_guid": "7ca32f8895fc492897f82d258a9857e4",
+        "_value": "It seems like the people are disinclined to listen to you, but you have to try to steer them away from this risk anyway."
+      },
+      {
+        "_displayName": "55fcdc1ec5d341719d494f5cd584f098",
+        "_guid": "55fcdc1ec5d341719d494f5cd584f098",
+        "_value": "You pick up a mushroom. Its aromas overwhelm you. Before you know it your teeth are sinking into its flesh."
+      },
+      {
+        "_displayName": "7086e1a88a9a42978f6bf0b9039a4668",
+        "_guid": "7086e1a88a9a42978f6bf0b9039a4668",
+        "_value": "TEMP TEXT - FLAVOR GOES HERE"
+      },
+      {
+        "_displayName": "2e19e0ed45af4546a23f5a88be968992",
+        "_guid": "2e19e0ed45af4546a23f5a88be968992",
+        "_value": "This feeling reminds you of the Chandelier moment"
+      },
+      {
+        "_displayName": "346053dc4eff455187ec03024448492f",
+        "_guid": "346053dc4eff455187ec03024448492f",
+        "_value": "This feeling reminds you of falling into bigsleep "
+      },
+      {
+        "_displayName": "21e815c47e6440de9cbd69be94a22439",
+        "_guid": "21e815c47e6440de9cbd69be94a22439",
+        "_value": "This feeling is new, like something rapidly spreading in your veins and then tiredness comes over you. "
+      },
+      {
+        "_displayName": "1d7d7ac929864735bc0028cbf0de93f5",
+        "_guid": "1d7d7ac929864735bc0028cbf0de93f5",
+        "_value": "Even while saliva fills your mouth you try and tell people why eating unknown mushrooms in a field, given the presence of a demi-fungal engineered organism on the ship, is a bad idea. "
+      },
+      {
+        "_displayName": "16a35079e1d94d5f9e67dce34fac6be3",
+        "_guid": "16a35079e1d94d5f9e67dce34fac6be3",
+        "_value": "While you’re talking, <$NPC6:Fullname> looks you dead in the eye and picks up a mushroom and bites it. They chew while still staring."
+      },
+      {
+        "_displayName": "16a35079e1d94d5f9e67dce34fac6be3_M",
+        "_guid": "16a35079e1d94d5f9e67dce34fac6be3_M",
+        "_value": "While you’re talking, <$NPC6:Fullname> looks you dead in the eye and picks up a mushroom and bites it. They chew while still staring."
+      },
+      {
+        "_displayName": "16a35079e1d94d5f9e67dce34fac6be3_F",
+        "_guid": "16a35079e1d94d5f9e67dce34fac6be3_F",
+        "_value": "While you’re talking, <$NPC6:Fullname> looks you dead in the eye and picks up a mushroom and bites it. They chew while still staring."
+      },
+      {
+        "_displayName": "16a35079e1d94d5f9e67dce34fac6be3_N",
+        "_guid": "16a35079e1d94d5f9e67dce34fac6be3_N",
+        "_value": "While you’re talking, <$NPC6:Fullname> looks you dead in the eye and picks up a mushroom and bites it. They chew while still staring."
+      },
+      {
+        "_displayName": "73d31be5445c4b76a81ffb71467e93b1",
+        "_guid": "73d31be5445c4b76a81ffb71467e93b1",
+        "_value": "Soon everyone is eating the mushrooms. You failed to convince them. "
+      },
+      {
+        "_displayName": "6ec4c6291f354fa2b000352b38a8c38b",
+        "_guid": "6ec4c6291f354fa2b000352b38a8c38b",
+        "_value": "As you watch, people slowly begin passing out."
+      },
+      {
+        "_displayName": "4f4b1c67d00a4af5bb8d7ad8243bf7f9",
+        "_guid": "4f4b1c67d00a4af5bb8d7ad8243bf7f9",
+        "_value": "Buddy goes to one of them and checks their vitals. They are still alive and not in any distress, Buddy tells you. "
+      },
+      {
+        "_displayName": "a3cbed30beb4457dada44fe8e12f1146",
+        "_guid": "a3cbed30beb4457dada44fe8e12f1146",
+        "_value": "But as you watch, people’s hair turns white. Surely that can’t be the only thing that changed."
+      },
+      {
+        "_displayName": "6cc5bc2c67e1468fac29e3806d736ff0",
+        "_guid": "6cc5bc2c67e1468fac29e3806d736ff0",
+        "_value": "You call for assistance. Everyone is taken to get looked at. Their DNA shows clear changes. "
+      },
+      {
+        "_displayName": "e3b861bb60bb43c39eeb0053e0533921",
+        "_guid": "e3b861bb60bb43c39eeb0053e0533921",
+        "_value": "The good sense of your persuasion gets through to everyone. Slowly they start to move away from the mushrooms."
+      },
+      {
+        "_displayName": "5a5681b15335493da215ed3b92addd2c",
+        "_guid": "5a5681b15335493da215ed3b92addd2c",
+        "_value": "While you’re talking, <$NPC6:Fullname> suddenly starts stomping on the mushrooms. Even more delicious aromas fill the air. \"We can’t leave them here for other people to come across and eat,\" <$NPC6:PronounSubject> says. "
+      },
+      {
+        "_displayName": "5a5681b15335493da215ed3b92addd2c_M",
+        "_guid": "5a5681b15335493da215ed3b92addd2c_M",
+        "_value": "While you’re talking, <$NPC6:Fullname> suddenly starts stomping on the mushrooms. Even more delicious aromas fill the air. \"We can’t leave them here for other people to come across and eat,\" he says. "
+      },
+      {
+        "_displayName": "5a5681b15335493da215ed3b92addd2c_F",
+        "_guid": "5a5681b15335493da215ed3b92addd2c_F",
+        "_value": "While you’re talking, <$NPC6:Fullname> suddenly starts stomping on the mushrooms. Even more delicious aromas fill the air. \"We can’t leave them here for other people to come across and eat,\" she says. "
+      },
+      {
+        "_displayName": "5a5681b15335493da215ed3b92addd2c_N",
+        "_guid": "5a5681b15335493da215ed3b92addd2c_N",
+        "_value": "While you’re talking, <$NPC6:Fullname> suddenly starts stomping on the mushrooms. Even more delicious aromas fill the air. \"We can’t leave them here for other people to come across and eat,\" they says. "
+      },
+      {
+        "_displayName": "35b196e527864ee7929f74d999606e81",
+        "_guid": "35b196e527864ee7929f74d999606e81",
+        "_value": "Everyone joins in in squishing the mushrooms. "
+      },
+      {
+        "_displayName": "f50b1ae488094dc18fd563410ca8d5c2",
+        "_guid": "f50b1ae488094dc18fd563410ca8d5c2",
+        "_value": "Everyone walks away talking about what a weird moment that was."
+      },
+      {
+        "_displayName": "e7548800d2cd492089ff72881c57f2ec",
+        "_guid": "e7548800d2cd492089ff72881c57f2ec",
+        "_value": "A few days later, Buddy sends you a report. Sounds like some little creature was found dead near where you all stomped the mushrooms. All of its fur had turned white. A dissection revealed it had eaten some of the goo. Its digestive system was all messed up. It’s probably a good thing nobody ate them. The soil is a bit weird where you mashed them, too. "
+      }
+    ]
+  }
+}

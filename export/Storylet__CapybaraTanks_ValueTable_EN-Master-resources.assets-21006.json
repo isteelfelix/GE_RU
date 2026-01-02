@@ -1,0 +1,702 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet__CapybaraTanks_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "0412d391d1e64bb6ab5dea082c6801a1",
+        "_value": "On a routine survey, Buddy has taken you to the open-air water recapture tanks."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cc160ced463d463a938979a2c1354de1",
+        "_value": "You find <$NPC1:Fullname> there, frowning at what at first looks to be a crop of large fuzzy potatoes bobbing in the water."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cc160ced463d463a938979a2c1354de1_M",
+        "_value": "You find <$NPC1:Fullname> there, frowning at what at first looks to be a crop of large fuzzy potatoes bobbing in the water."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cc160ced463d463a938979a2c1354de1_F",
+        "_value": "You find <$NPC1:Fullname> there, frowning at what at first looks to be a crop of large fuzzy potatoes bobbing in the water."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cc160ced463d463a938979a2c1354de1_N",
+        "_value": "You find <$NPC1:Fullname> there, frowning at what at first looks to be a crop of large fuzzy potatoes bobbing in the water."
+      },
+      {
+        "_displayName": "",
+        "_guid": "79b946559e384439a159225432849c90",
+        "_value": "As you draw closer, you realize they're capybaras."
+      },
+      {
+        "_displayName": "",
+        "_guid": "784edaf3c0464865b849c1960f3d9e63",
+        "_value": "Capybara on a bench. Can't be mad at that."
+      },
+      {
+        "_displayName": "",
+        "_guid": "184545b8c20a4e1f84c3b51e25b591a6",
+        "_value": "Just a capybara in a wheelbarrow. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "81e1cbf9fdb7483f9124592b05a15b57",
+        "_value": "They're chowing down on some grass. Nothing wrong here."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e313fce5d3d410f926283eb21bbdf46",
+        "_value": "(Empty water barrels...)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "97ffb9a5440942f2a30e6c50db84cc65",
+        "_value": "A pile of water barrels sits empty, unused."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5f906cc16e424fd9bf6e52da27cc69b7",
+        "_value": "<$NPC1:Firstname> throws up <$NPC1:PronounPossAdj> hands in frustration. \"A month of rain collection and nothing to show for it,\" <$NPC1:PronounSubject> laments, by way of greeting. \"All thanks to these overgrown potatoes.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5f906cc16e424fd9bf6e52da27cc69b7_M",
+        "_value": "<$NPC1:Firstname> throws up his hands in frustration. \"A month of rain collection and nothing to show for it,\" he laments, by way of greeting. \"All thanks to these overgrown potatoes.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5f906cc16e424fd9bf6e52da27cc69b7_F",
+        "_value": "<$NPC1:Firstname> throws up her hands in frustration. \"A month of rain collection and nothing to show for it,\" she laments, by way of greeting. \"All thanks to these overgrown potatoes.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5f906cc16e424fd9bf6e52da27cc69b7_N",
+        "_value": "<$NPC1:Firstname> throws up their hands in frustration. \"A month of rain collection and nothing to show for it,\" they lament, by way of greeting. \"All thanks to these overgrown potatoes.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "dd34c09ba8574d7780b76d02e22ec62d",
+        "_value": "These 'potatoes' appear to be a herd of very wet, and very content, capybaras."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ec021231794c402b8a97b576fad9cbd5",
+        "_value": "(Swimming capybaras...)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "745731e6274b4b11aafa1f79f5074016",
+        "_value": "A number of capybaras splash about in the rain barrels like they own them. This particular trio looks content. <$NPC1:Firstname> looks anything but."
+      },
+      {
+        "_displayName": "",
+        "_guid": "745731e6274b4b11aafa1f79f5074016_M",
+        "_value": "A number of capybaras splash about in the rain barrels like they own them. This particular trio looks content. <$NPC1:Firstname> looks anything but."
+      },
+      {
+        "_displayName": "",
+        "_guid": "745731e6274b4b11aafa1f79f5074016_F",
+        "_value": "A number of capybaras splash about in the rain barrels like they own them. This particular trio looks content. <$NPC1:Firstname> looks anything but."
+      },
+      {
+        "_displayName": "",
+        "_guid": "745731e6274b4b11aafa1f79f5074016_N",
+        "_value": "A number of capybaras splash about in the rain barrels like they own them. This particular trio looks content. <$NPC1:Firstname> looks anything but."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9597b6f407b0411fbe5d73106b7f4927",
+        "_value": "\"This is a problem,\" <$NPC1:PronounSubject> says, eyeing the large, fuzzy rodents."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9597b6f407b0411fbe5d73106b7f4927_M",
+        "_value": "\"This is a problem,\" he says, eyeing the large, fuzzy rodents."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9597b6f407b0411fbe5d73106b7f4927_F",
+        "_value": "\"This is a problem,\" she says, eyeing the large, fuzzy rodents."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9597b6f407b0411fbe5d73106b7f4927_N",
+        "_value": "\"This is a problem,\" they say, eyeing the large, fuzzy rodents."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb48bc79f341428c9dccbd5b020ec9c5",
+        "_value": "(Conspicuous ramp...)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c2e99dd288cc4a4c96d597e20b27e0f9",
+        "_value": "You eye a wooden ramp leading up to a rain collection barrel. It is covered in tiny, muddy pawprints."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cb6674c6c7d482fbc0bfa19d14b8fa7",
+        "_value": "\"I'm going to kick whoever left the access ramps installed,\" <$NPC1:Firstname> sighs."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cb6674c6c7d482fbc0bfa19d14b8fa7_M",
+        "_value": "\"I'm going to kick whoever left the access ramps installed,\" <$NPC1:Firstname> sighs."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cb6674c6c7d482fbc0bfa19d14b8fa7_F",
+        "_value": "\"I'm going to kick whoever left the access ramps installed,\" <$NPC1:Firstname> sighs."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cb6674c6c7d482fbc0bfa19d14b8fa7_N",
+        "_value": "\"I'm going to kick whoever left the access ramps installed,\" <$NPC1:Firstname> sighs."
+      },
+      {
+        "_displayName": "",
+        "_guid": "206eada297dc410f98ebed1fb2c895f0",
+        "_value": "The capybaras stare back blankly."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d76f685b6e249b4b0f95c9889b10f41",
+        "_value": "A memory bubbles up to the surface: you had the opportunity to serve these creatures up to the crew, not long ago.  You decided they'd be better off in the ecosystem than in people's bellies. They lived on thanks to your benevolence."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9a24c99ce1f443df8dbc9f02f2bd0d5d",
+        "_value": "They look content, splashing about in the rain barrels like they own them."
+      },
+      {
+        "_displayName": "",
+        "_guid": "964e3c621453407593b97d758646e531",
+        "_value": "<$NPC1:Firstname> says, \"I hope you know how to handle these things. I know we're supposed to treat every animal like it's precious and the last of its kind in the universe and all that but, well…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "964e3c621453407593b97d758646e531_M",
+        "_value": "<$NPC1:Firstname> says, \"I hope you know how to handle these things. I know we're supposed to treat every animal like it's precious and the last of its kind in the universe and all that but, well…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "964e3c621453407593b97d758646e531_F",
+        "_value": "<$NPC1:Firstname> says, \"I hope you know how to handle these things. I know we're supposed to treat every animal like it's precious and the last of its kind in the universe and all that but, well…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "964e3c621453407593b97d758646e531_N",
+        "_value": "<$NPC1:Firstname> says, \"I hope you know how to handle these things. I know we're supposed to treat every animal like it's precious and the last of its kind in the universe and all that but, well…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b7925f15d5440128597113700349201",
+        "_value": "\"They moved in basically overnight,\" <$NPC1:PronounSubject> explains. \"I'm guessing they're too stupid to know this isn't an ideal habitat for them. They definitely don't realize they're splashing away some percentage of water and clogging up our filters with fur and probably all kinds of parasites.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b7925f15d5440128597113700349201_M",
+        "_value": "\"They moved in basically overnight,\" he explains. \"I'm guessing they're too stupid to know this isn't an ideal habitat for them. They definitely don't realize they're splashing away some percentage of water and clogging up our filters with fur and probably all kinds of parasites.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b7925f15d5440128597113700349201_F",
+        "_value": "\"They moved in basically overnight,\" she explains. \"I'm guessing they're too stupid to know this isn't an ideal habitat for them. They definitely don't realize they're splashing away some percentage of water and clogging up our filters with fur and probably all kinds of parasites.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b7925f15d5440128597113700349201_N",
+        "_value": "\"They moved in basically overnight,\" they explain. \"I'm guessing they're too stupid to know this isn't an ideal habitat for them. They definitely don't realize they're splashing away some percentage of water and clogging up our filters with fur and probably all kinds of parasites.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3d40c56d2c74bf09ecd9943a17051fd",
+        "_value": "<$NPC1:PronounSubjectCap> looks at you. \"What's your call?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3d40c56d2c74bf09ecd9943a17051fd_M",
+        "_value": "He looks at you. \"What's your call?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3d40c56d2c74bf09ecd9943a17051fd_F",
+        "_value": "She looks at you. \"What's your call?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3d40c56d2c74bf09ecd9943a17051fd_N",
+        "_value": "They look at you. \"What's your call?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "399403bae04045ad862cd0366d45dd0b",
+        "_value": "You could remove them, ensuring a secure and plentiful water supply but possibly risking the capybara population's health."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6d65ed4eb04a4d99a386a3105b7e1dfe",
+        "_value": "You could leave them in place, sacrificing the water supply for precious biodiversity."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5638d4b821ea48a09a3edaa0f422ca38",
+        "_value": "You could also dig deep into your ecological knowledge and try to think of alternative solutions."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c1ff2924fb634afbbd004d2cd12b5c19",
+        "_value": "[Remove: You decide to remove the capybaras to secure the water supply.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c6984ca822ac40cda389c19d9649351f",
+        "_value": "[Leave: You decide to leave the capybaras and sacrifice the water supply.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ed712483cbd2434f92816776ab92771a",
+        "_value": "[Tend: You decide to try and think of other options.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b9f304d75404d92af603e256e03abe3",
+        "_value": "You decide to remove the capybaras to secure the water supply."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e85fe8397174152b942fffc08790ffa",
+        "_value": "<$NPC1:Firstname> nods. \"Alright. I'll shoo them out of here and seal up the barrels for a while. They'll get the message. If they have any survival instincts they'll find some other habitat.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e85fe8397174152b942fffc08790ffa_M",
+        "_value": "<$NPC1:Firstname> nods. \"Alright. I'll shoo them out of here and seal up the barrels for a while. They'll get the message. If they have any survival instincts they'll find some other habitat.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e85fe8397174152b942fffc08790ffa_F",
+        "_value": "<$NPC1:Firstname> nods. \"Alright. I'll shoo them out of here and seal up the barrels for a while. They'll get the message. If they have any survival instincts they'll find some other habitat.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e85fe8397174152b942fffc08790ffa_N",
+        "_value": "<$NPC1:Firstname> nods. \"Alright. I'll shoo them out of here and seal up the barrels for a while. They'll get the message. If they have any survival instincts they'll find some other habitat.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd50d8b8fefe4d6283998cf5d3611c66",
+        "_value": "You later hear of an attempt to find a new living space for the capybaras. The details of the plan aren't made known to you, but the unfortunate outcome is."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d0d9d67f66324a3e968ff4996d058b0c",
+        "_value": "Over 70% of the capybaras died in the resulting struggle for social equilibrium in the new habitat."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6d0e9f1d703b47dd8c194016f2eef65a",
+        "_value": "The breeding population that remains isn't sufficient to survive long-term."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6a3a8c0e6c99414c812c1842e34ddce4",
+        "_value": "Eventually, there will be no more capybaras."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b63e177e5bc64159944da3c7e3261cca",
+        "_value": "At the very least, you were able to regain access to an important water supply."
+      },
+      {
+        "_displayName": "",
+        "_guid": "099cd7c8b5e249f4a6bfa2eddb5e1dcb",
+        "_value": "You decide to leave the capybaras and sacrifice the water supply."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cd496b67d76945628e6896ff05e4ca7c",
+        "_value": "The likelihood of securing another water source is higher than solving a species loss, if the worst comes to pass. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e87d7a174e364e59bb82e948746659a1",
+        "_value": "You decide to try and think of other options."
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb5e60c4d51e4b4a9af79d4fd58cf324",
+        "_value": "<$NPC1:Firstname> shrugs. \"All right then. If I get any complaints from folks with dirty clothes or thirsty throats, I'll be sure to let them know it's all for the sake of these chirping kiwi fruits.\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb5e60c4d51e4b4a9af79d4fd58cf324_M",
+        "_value": "<$NPC1:Firstname> shrugs. \"All right then. If I get any complaints from folks with dirty clothes or thirsty throats, I'll be sure to let them know it's all for the sake of these chirping kiwi fruits.\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb5e60c4d51e4b4a9af79d4fd58cf324_F",
+        "_value": "<$NPC1:Firstname> shrugs. \"All right then. If I get any complaints from folks with dirty clothes or thirsty throats, I'll be sure to let them know it's all for the sake of these chirping kiwi fruits.\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb5e60c4d51e4b4a9af79d4fd58cf324_N",
+        "_value": "<$NPC1:Firstname> shrugs. \"All right then. If I get any complaints from folks with dirty clothes or thirsty throats, I'll be sure to let them know it's all for the sake of these chirping kiwi fruits.\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e951ea2736f14786af39efe9b43a32cb",
+        "_value": "Gazing at the creatures, hearing their happy chirps and splashes, you're confident you've made the right decision. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c8379616431340079aa5b278da6030ff",
+        "_value": "You think for some time, reaching back into your memory for every time you've ever had to think about capybaras."
+      },
+      {
+        "_displayName": "",
+        "_guid": "73790e55e66843329a0e3228612cd6e0",
+        "_value": "You remember a biome test run report back on Earth, in which a capybara herd was disrupted by nearby terraforming. The habitat loss stressed the capybaras too much. The hierarchical and sensitive creatures fought each other to the death in the attempt to reconfigure their society to fit a changed environment."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f43bd2a818748d89b5f3325dfc89520",
+        "_value": "The paper's recommendation was to move any capybara population slowly and attentively to a habitat that offers at least as much space and access to food as the one they've come from. Transitioned into abundance and with an awareness of their hierarchy, they might make it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "58494475a49a49fd9cf87f8a17a6dfc2",
+        "_value": "You tell <$NPC1:Firstname> this and they sigh. \"Don't get what business such creatures have on a ship like this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "58494475a49a49fd9cf87f8a17a6dfc2_M",
+        "_value": "You tell <$NPC1:Firstname> this and they sigh. \"Don't get what business such creatures have on a ship like this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "58494475a49a49fd9cf87f8a17a6dfc2_F",
+        "_value": "You tell <$NPC1:Firstname> this and they sigh. \"Don't get what business such creatures have on a ship like this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "58494475a49a49fd9cf87f8a17a6dfc2_N",
+        "_value": "You tell <$NPC1:Firstname> this and they sigh. \"Don't get what business such creatures have on a ship like this.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdeb2d13b3504502919c4fca51075fa9",
+        "_value": "You open your mouth to explain ecological niches and co-evolutionary symbiosis, but <$NPC1:Firstname> isn't listening. <$NPC1:PronounSubjectCap>'s already asking about the logistics of the plan."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdeb2d13b3504502919c4fca51075fa9_M",
+        "_value": "You open your mouth to explain ecological niches and co-evolutionary symbiosis, but <$NPC1:Firstname> isn't listening. He's already asking about the logistics of the plan."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdeb2d13b3504502919c4fca51075fa9_F",
+        "_value": "You open your mouth to explain ecological niches and co-evolutionary symbiosis, but <$NPC1:Firstname> isn't listening. She's already asking about the logistics of the plan."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdeb2d13b3504502919c4fca51075fa9_N",
+        "_value": "You open your mouth to explain ecological niches and co-evolutionary symbiosis, but <$NPC1:Firstname> isn't listening. They're already asking about the logistics of the plan."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f0461a46e11f427fbd2ce7df3b78ad3d",
+        "_value": "Soon, drinking water for the humans, and a new place to splash for the capybaras."
+      },
+      {
+        "_displayName": "",
+        "_guid": "521eaae99e4f4a4fab5dd09a25195cb7",
+        "_value": "You think on what you know about capybaras."
+      },
+      {
+        "_displayName": "",
+        "_guid": "976392cdd4f5425a9345f77fbbf9ee2c",
+        "_value": "You know they're hierarchical and sensitive, prone to infighting if there are sudden changes in their environments."
+      },
+      {
+        "_displayName": "",
+        "_guid": "16ba9a43c32d47a6a3cf78961dd138bc",
+        "_value": "You also know that their litter precocity and high survivorship of weaned young means that their population could possibly bounce back from a reduction in numbers."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d30c7110a404507ad9ac31cbe8164e7",
+        "_value": "If you left the basic hierarchy intact and, say, culled the pups, you could reclaim some water habitat now and the capybaras could be managed more effectively in the near future."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4244f78d38774724a4805be93b0b676b",
+        "_value": "The question is whether a pup cull is acceptable to you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a3267c23b53a4aa8998a99c9bbecbd26",
+        "_value": "[Cull: Decide to cull the pups and reclaim some water now.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7b4346df54c47a3981d0ef975d2d2de",
+        "_value": "[Nocull: Decide not to cull the pups; no water will be reclaimed.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "591ddbd45cbf4109b4ddc49882d951ea",
+        "_value": "You tell <$NPC1:Firstname> that you can retake some habitat — in other words, some potable water — with a pup cull now, and manage the capybaras' location later."
+      },
+      {
+        "_displayName": "",
+        "_guid": "591ddbd45cbf4109b4ddc49882d951ea_M",
+        "_value": "You tell <$NPC1:Firstname> that you can retake some habitat — in other words, some potable water — with a pup cull now, and manage the capybaras' location later."
+      },
+      {
+        "_displayName": "",
+        "_guid": "591ddbd45cbf4109b4ddc49882d951ea_F",
+        "_value": "You tell <$NPC1:Firstname> that you can retake some habitat — in other words, some potable water — with a pup cull now, and manage the capybaras' location later."
+      },
+      {
+        "_displayName": "",
+        "_guid": "591ddbd45cbf4109b4ddc49882d951ea_N",
+        "_value": "You tell <$NPC1:Firstname> that you can retake some habitat — in other words, some potable water — with a pup cull now, and manage the capybaras' location later."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dfcbc47be73b41129537e2b85ff4794c",
+        "_value": "<$NPC1:PronounSubjectCap> presses <$NPC1:PronounPossAdj> lips together. \"Well, I'll give the order but I'm not going to be the one to do that.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "dfcbc47be73b41129537e2b85ff4794c_M",
+        "_value": "He presses his lips together. \"Well, I'll give the order but I'm not going to be the one to do that.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "dfcbc47be73b41129537e2b85ff4794c_F",
+        "_value": "She presses her lips together. \"Well, I'll give the order but I'm not going to be the one to do that.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "dfcbc47be73b41129537e2b85ff4794c_N",
+        "_value": "They press their lips together. \"Well, I'll give the order but I'm not going to be the one to do that.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ce7b341c69f24e55a17af1a6ef2ddb46",
+        "_value": "\"I am prepared to perform job functions of moral distaste,\" Buddy happily says."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e8a183b586fb490aa40caf3fbd9cc262",
+        "_value": "You decide that no pups will be culled, no water reclaimed."
+      },
+      {
+        "_displayName": "",
+        "_guid": "050bf94ad6c44d7398c82e5161bd9f68",
+        "_value": "You'll need to find some other solutions for the water supply if it remains a concern."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2944337ce4614d409cd323c42a148f70",
+        "_value": "<$NPC1:Firstname> sighs and makes a helpless gesture. \"Whatever you say. Guess it's a lucky day for these little coconuts.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "2944337ce4614d409cd323c42a148f70_M",
+        "_value": "<$NPC1:Firstname> sighs and makes a helpless gesture. \"Whatever you say. Guess it's a lucky day for these little coconuts.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "2944337ce4614d409cd323c42a148f70_F",
+        "_value": "<$NPC1:Firstname> sighs and makes a helpless gesture. \"Whatever you say. Guess it's a lucky day for these little coconuts.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "2944337ce4614d409cd323c42a148f70_N",
+        "_value": "<$NPC1:Firstname> sighs and makes a helpless gesture. \"Whatever you say. Guess it's a lucky day for these little coconuts.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "851d6ae6ed4646ce942ab36c7768413c",
+        "_value": "\"But make no mistake, if thirsty people start complaining, I'll tell them this was your choice, not mine,\" <$NPC1:Firstname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "851d6ae6ed4646ce942ab36c7768413c_M",
+        "_value": "\"But make no mistake, if thirsty people start complaining, I'll tell them this was your choice, not mine,\" <$NPC1:Firstname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "851d6ae6ed4646ce942ab36c7768413c_F",
+        "_value": "\"But make no mistake, if thirsty people start complaining, I'll tell them this was your choice, not mine,\" <$NPC1:Firstname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "851d6ae6ed4646ce942ab36c7768413c_N",
+        "_value": "\"But make no mistake, if thirsty people start complaining, I'll tell them this was your choice, not mine,\" <$NPC1:Firstname> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "505bab18b76445cfbe690ebac60989b8",
+        "_value": "Watching the pups splash around happily, somehow you feel like if it comes to that, that'll be just fine.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8829e8ae27c48c6bcb2f9746e092416",
+        "_value": "[Nobuddy: You tell Buddy you don't want it doing that.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "035973d8450544ee841eac33e3858040",
+        "_value": "[Yesbuddy: You thank Buddy for volunteering.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f23ad758629547cf948c189a938122b6",
+        "_value": "You tell Buddy you don't want it doing that."
+      },
+      {
+        "_displayName": "",
+        "_guid": "537c1eb3af764f95ac31947dec921dd1",
+        "_value": "\"I am programmed with the most humane dispatch methods,\" it says, \"but I understand!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1fd2d65a9d8647199890d92435d75025",
+        "_value": "<$NPC1:Firstname> shoots a look of concern at Buddy, and then at you. <$NPC1:PronounSubjectCap> shakes <$NPC1:PronounPossAdj> head."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1fd2d65a9d8647199890d92435d75025_M",
+        "_value": "<$NPC1:Firstname> shoots a look of concern at Buddy, and then at you. He shakes his head."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1fd2d65a9d8647199890d92435d75025_F",
+        "_value": "<$NPC1:Firstname> shoots a look of concern at Buddy, and then at you. She shakes her head."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1fd2d65a9d8647199890d92435d75025_N",
+        "_value": "<$NPC1:Firstname> shoots a look of concern at Buddy, and then at you. They shake their head."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1260b0bd48a548ffb6dc862e0111558c",
+        "_value": "Someone else will do the job. Maybe even you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "166a02f0c9f442baa94bef42bd77dc6f",
+        "_value": "Hopefully the situation in the biome changes and, after the water situation is more favorable, the remaining capybaras can be allowed to remain, recover, and thrive."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2b4a626944c245fba24b9cbf239f26c5",
+        "_value": "You thank Buddy for volunteering."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0bd4950a02b64312958cda6cfc827657",
+        "_value": "\"Do not worry,\" it says. \"I am programmed with the most humane dispatch methods!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b91377375a3a46c698cb30146de331df",
+        "_value": "So Buddy will humanely dispatch the pups, reclaiming some of the tanks in the unpleasant process."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5fff574c64f34299b78ba6cd84f56b2b",
+        "_value": "You think on your reading about capybaras."
+      },
+      {
+        "_displayName": "",
+        "_guid": "daea2bb1393240ddaf1ddbe5cd1a8da1",
+        "_value": "You recall that they're gregarious, friendly and social creatures. They reproduce relatively easily, and their pups are likely to survive past weaning."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1de4305e256240d484025e24844eac4b",
+        "_value": "Come to think of it, this isn't a problem at all. If any animal is fine to simply relocate to another habitat, it's capybaras."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a4c63c9432c34887b73250a2e82576fc",
+        "_value": "You tell <$NPC1:Firstname> that they can simply be moved to another habitat at the earliest convenience, and the water reclaimed soon after."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a4c63c9432c34887b73250a2e82576fc_M",
+        "_value": "You tell <$NPC1:Firstname> that they can simply be moved to another habitat at the earliest convenience, and the water reclaimed soon after."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a4c63c9432c34887b73250a2e82576fc_F",
+        "_value": "You tell <$NPC1:Firstname> that they can simply be moved to another habitat at the earliest convenience, and the water reclaimed soon after."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a4c63c9432c34887b73250a2e82576fc_N",
+        "_value": "You tell <$NPC1:Firstname> that they can simply be moved to another habitat at the earliest convenience, and the water reclaimed soon after."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5fb978b2307647a2be696ec8e8e5c4ef",
+        "_value": "<$NPC1:Firstname> has no reason to doubt you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5fb978b2307647a2be696ec8e8e5c4ef_M",
+        "_value": "<$NPC1:Firstname> has no reason to doubt you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5fb978b2307647a2be696ec8e8e5c4ef_F",
+        "_value": "<$NPC1:Firstname> has no reason to doubt you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5fb978b2307647a2be696ec8e8e5c4ef_N",
+        "_value": "<$NPC1:Firstname> has no reason to doubt you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "14df4f5dd7b94247a5ae4f7d6c93166f",
+        "_value": "The plan is put into motion. Unfortunately, you must have forgotten something about capybaras, as the herd quickly devolves into fighting."
+      },
+      {
+        "_displayName": "",
+        "_guid": "87096fb016264291b498b16d788c66b3",
+        "_value": "Despite the best attempts of a few dedicated people, the population does not survive its social implosion and the infected wounds from skirmishes. Of the few that survive, none are viable breeding pairs."
+      },
+      {
+        "_displayName": "",
+        "_guid": "861b95490c8e4fc19a084c195add8a49",
+        "_value": "Capybaras may cease to exist in the universe once these are gone."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d0a1a7b9425d42f09a06b5d8e7bb1c2a",
+        "_value": "You are, at least, able to reclaim the water."
+      }
+    ]
+  }
+}

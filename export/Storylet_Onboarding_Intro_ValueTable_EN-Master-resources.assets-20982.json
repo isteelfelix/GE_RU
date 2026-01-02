@@ -1,0 +1,462 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_Onboarding_Intro_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "1e5a0fb9abd9416fa39a87ce933259b9",
+        "_value": "We didn't get very far from Earth before strange things started happening. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1f741cd38f9a49a6a1afa753a4357bad",
+        "_value": "It's two years after launch. Last year, you would have said things were going well. This year the compost worms hummed, and at least five people were lost to sudden sinkholes."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e422ddd561c04c74ad1148afe1fe83b3",
+        "_value": "<$NPC1:Fullname> taps you on the shoulder."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e422ddd561c04c74ad1148afe1fe83b3_M",
+        "_value": "<$NPC1:Fullname> taps you on the shoulder."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e422ddd561c04c74ad1148afe1fe83b3_F",
+        "_value": "<$NPC1:Fullname> taps you on the shoulder."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e422ddd561c04c74ad1148afe1fe83b3_N",
+        "_value": "<$NPC1:Fullname> taps you on the shoulder."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7d947409a15f4706b2b47111c729406d",
+        "_value": "You've known <$NPC1:Firstname> since years before the Generation Ship mission. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7d947409a15f4706b2b47111c729406d_M",
+        "_value": "You've known <$NPC1:Firstname> since years before the Generation Ship mission. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7d947409a15f4706b2b47111c729406d_F",
+        "_value": "You've known <$NPC1:Firstname> since years before the Generation Ship mission. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7d947409a15f4706b2b47111c729406d_N",
+        "_value": "You've known <$NPC1:Firstname> since years before the Generation Ship mission. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d3c0ea9eca824f45ac8a20148b303697",
+        "_value": "[Specialist: <$NPC1:PronounSubjectCap>'s the last living agricultural disease specialist.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d3c0ea9eca824f45ac8a20148b303697_M",
+        "_value": "[Specialist: He's the last living agricultural disease specialist.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d3c0ea9eca824f45ac8a20148b303697_F",
+        "_value": "[Specialist: She's the last living agricultural disease specialist.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d3c0ea9eca824f45ac8a20148b303697_N",
+        "_value": "[Specialist: They're the last living agricultural disease specialist.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7fecaa21d30412ab4ceefa103ef2a4c",
+        "_value": "[Cleaner: <$NPC1:PronounSubjectCap> helped you clean up the mess and nobody ever found out.] "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7fecaa21d30412ab4ceefa103ef2a4c_M",
+        "_value": "[Cleaner: He helped you clean up the mess and nobody ever found out.] "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7fecaa21d30412ab4ceefa103ef2a4c_F",
+        "_value": "[Cleaner: She helped you clean up the mess and nobody ever found out.] "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7fecaa21d30412ab4ceefa103ef2a4c_N",
+        "_value": "[Cleaner: They helped you clean up the mess and nobody ever found out.] "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8d46b94f4c47494294a37d6635968c33",
+        "_value": "[Remover: <$NPC1:PronounSubjectCap> removed your Earth ID chip.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8d46b94f4c47494294a37d6635968c33_M",
+        "_value": "[Remover: He removed your Earth ID chip.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8d46b94f4c47494294a37d6635968c33_F",
+        "_value": "[Remover: She removed your Earth ID chip.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8d46b94f4c47494294a37d6635968c33_N",
+        "_value": "[Remover: They removed your Earth ID chip.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b236c26e79004b4ab543eb9907d96d45",
+        "_value": "You're going to need <$NPC1:PronounObject>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b236c26e79004b4ab543eb9907d96d45_M",
+        "_value": "You're going to need him. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b236c26e79004b4ab543eb9907d96d45_F",
+        "_value": "You're going to need her. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b236c26e79004b4ab543eb9907d96d45_N",
+        "_value": "You're going to need them. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9a69b94f29a942f0af1dead9f3913a59",
+        "_value": "You think back to that after-hours warehouse, back on Earth. <$NPC1:Firstname> looked at you not with horror, but with determination. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9a69b94f29a942f0af1dead9f3913a59_M",
+        "_value": "You think back to that after-hours warehouse, back on Earth. <$NPC1:Firstname> looked at you not with horror, but with determination. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9a69b94f29a942f0af1dead9f3913a59_F",
+        "_value": "You think back to that after-hours warehouse, back on Earth. <$NPC1:Firstname> looked at you not with horror, but with determination. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9a69b94f29a942f0af1dead9f3913a59_N",
+        "_value": "You think back to that after-hours warehouse, back on Earth. <$NPC1:Firstname> looked at you not with horror, but with determination. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3a1c8cf4c874c5f9235f18e67988341",
+        "_value": "Digging out your chip was a horrible process, but a triumphant one. You're not on Earth anymore. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab855832c34e4a24a99840816cda8d33",
+        "_value": "<$NPC1:Firstname>'s toting a huge duffel bag. \"It's time,\" <$NPC1:PronounSubject> says, intensely. \"This is only getting worse.  Back on Earth, the Scales had periods of inactivity. We can hope that one of those is coming, but who knows when? We need to hole up.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab855832c34e4a24a99840816cda8d33_M",
+        "_value": "<$NPC1:Firstname>'s toting a huge duffel bag. \"It's time,\" he says, intensely. \"This is only getting worse.  Back on Earth, the Scales had periods of inactivity. We can hope that one of those is coming, but who knows when? We need to hole up.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab855832c34e4a24a99840816cda8d33_F",
+        "_value": "<$NPC1:Firstname>'s toting a huge duffel bag. \"It's time,\" she says, intensely. \"This is only getting worse.  Back on Earth, the Scales had periods of inactivity. We can hope that one of those is coming, but who knows when? We need to hole up.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab855832c34e4a24a99840816cda8d33_N",
+        "_value": "<$NPC1:Firstname>'s toting a huge duffel bag. \"It's time,\" they say, intensely. \"This is only getting worse.  Back on Earth, the Scales had periods of inactivity. We can hope that one of those is coming, but who knows when? We need to hole up.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e1e07f9dc350433d828a3670ac51cee2",
+        "_value": "You curse under your breath in ever-present chagrin. We'd tried so hard to keep the Scales off the ship."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f89f1d79fbb4c3ebfc3ddf755df50b7",
+        "_value": "\"We think it's all over the surface. Well, the inside surface of the rotating biome module. You know what I mean. Will you come?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9376eef40cf741ed9c3ef291317bc895",
+        "_value": "[GoNow: Yes, you trust <$NPC1:Firstname>.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9376eef40cf741ed9c3ef291317bc895_M",
+        "_value": "[GoNow: Yes, you trust <$NPC1:Firstname>.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9376eef40cf741ed9c3ef291317bc895_F",
+        "_value": "[GoNow: Yes, you trust <$NPC1:Firstname>.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9376eef40cf741ed9c3ef291317bc895_N",
+        "_value": "[GoNow: Yes, you trust <$NPC1:Firstname>.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4e3471c9256d4561ac7861dbddcfdc39",
+        "_value": "[GoSoon: You need to pack.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b030b4e0b354c4f8d2b6b8cef926ee0",
+        "_value": "You grab what you can and follow <$NPC1:PronounObject>."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b030b4e0b354c4f8d2b6b8cef926ee0_M",
+        "_value": "You grab what you can and follow him."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b030b4e0b354c4f8d2b6b8cef926ee0_F",
+        "_value": "You grab what you can and follow her."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b030b4e0b354c4f8d2b6b8cef926ee0_N",
+        "_value": "You grab what you can and follow them."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dc36eec70a5647729e8f3eaf854589b9",
+        "_value": "You run back to your quarters, and throw everything you can into a bag. <$NPC1:Firstname> is waiting outside your door when you're ready."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dc36eec70a5647729e8f3eaf854589b9_M",
+        "_value": "You run back to your quarters, and throw everything you can into a bag. <$NPC1:Firstname> is waiting outside your door when you're ready."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dc36eec70a5647729e8f3eaf854589b9_F",
+        "_value": "You run back to your quarters, and throw everything you can into a bag. <$NPC1:Firstname> is waiting outside your door when you're ready."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dc36eec70a5647729e8f3eaf854589b9_N",
+        "_value": "You run back to your quarters, and throw everything you can into a bag. <$NPC1:Firstname> is waiting outside your door when you're ready."
+      },
+      {
+        "_displayName": "",
+        "_guid": "60686ac32ba74830a0b0485aeb729039",
+        "_value": "In the subsurface, made up of artificial cave passages and cabled access tunnels, a few hundred people form your group. You occasionally radio with other parties, scattered in other underground spaces. You live on the rations intended as planetfall supplies. At first, people make brief returns to the biome's surface. Not all come back."
+      },
+      {
+        "_displayName": "",
+        "_guid": "552ab51259c94cfe92cd73c1e3468fe3",
+        "_value": "You stay below."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5c1c7e01d3774322a13d2731a4d88cb0",
+        "_value": "You've been down here for months, you calculate. You and <$NPC1:Firstname> are once again bemoaning the hubris of Earth's ruling class, consuming Earth in their greed, and then paying for a quick environmental fix — which turned out, of course, to be the Scales. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5c1c7e01d3774322a13d2731a4d88cb0_M",
+        "_value": "You've been down here for months, you calculate. You and <$NPC1:Firstname> are once again bemoaning the hubris of Earth's ruling class, consuming Earth in their greed, and then paying for a quick environmental fix — which turned out, of course, to be the Scales. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5c1c7e01d3774322a13d2731a4d88cb0_F",
+        "_value": "You've been down here for months, you calculate. You and <$NPC1:Firstname> are once again bemoaning the hubris of Earth's ruling class, consuming Earth in their greed, and then paying for a quick environmental fix — which turned out, of course, to be the Scales. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5c1c7e01d3774322a13d2731a4d88cb0_N",
+        "_value": "You've been down here for months, you calculate. You and <$NPC1:Firstname> are once again bemoaning the hubris of Earth's ruling class, consuming Earth in their greed, and then paying for a quick environmental fix — which turned out, of course, to be the Scales. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5870307b93a4255a8830e88faaf9213",
+        "_value": "\"They had no idea what they were doing!\" <$NPC1:Firstname> is half yelling for the umpteenth time, when there's a commotion around one of the tents. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5870307b93a4255a8830e88faaf9213_M",
+        "_value": "\"They had no idea what they were doing!\" <$NPC1:Firstname> is half yelling for the umpteenth time, when there's a commotion around one of the tents. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5870307b93a4255a8830e88faaf9213_F",
+        "_value": "\"They had no idea what they were doing!\" <$NPC1:Firstname> is half yelling for the umpteenth time, when there's a commotion around one of the tents. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5870307b93a4255a8830e88faaf9213_N",
+        "_value": "\"They had no idea what they were doing!\" <$NPC1:Firstname> is half yelling for the umpteenth time, when there's a commotion around one of the tents. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf24cedec38a4bfea482afd6e4eceb5e",
+        "_value": "You join the crowd clustered at the entrance of <$NPC2:Fullname>'s tent. Inside, <$NPC2:Firstname>'s belongings have been pushed aside, revealing something sprouting from the dense earth of the cave floor. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf24cedec38a4bfea482afd6e4eceb5e_M",
+        "_value": "You join the crowd clustered at the entrance of <$NPC2:Fullname>'s tent. Inside, <$NPC2:Firstname>'s belongings have been pushed aside, revealing something sprouting from the dense earth of the cave floor. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf24cedec38a4bfea482afd6e4eceb5e_F",
+        "_value": "You join the crowd clustered at the entrance of <$NPC2:Fullname>'s tent. Inside, <$NPC2:Firstname>'s belongings have been pushed aside, revealing something sprouting from the dense earth of the cave floor. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf24cedec38a4bfea482afd6e4eceb5e_N",
+        "_value": "You join the crowd clustered at the entrance of <$NPC2:Fullname>'s tent. Inside, <$NPC2:Firstname>'s belongings have been pushed aside, revealing something sprouting from the dense earth of the cave floor. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "beef6117908b464bb325a4767fdf5b0b",
+        "_value": "You focus on it as it begins to move — it looks like a human hand, formed from roots and tendrils."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3582da30b93147819b6a766d1c17e173",
+        "_value": "Someone behind you whispers \"It's signing letters… I'm sure of it. But it's nonsense. It's not words.\" Fear echoes through the cave."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4fe147ddadf442aca92da41a02d7c4f7",
+        "_value": "[GetOut: We have to leave. The Scales has made its way inside.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5338f47edd9847bf8743bca9a326aa97",
+        "_value": "[Burn: Burn it.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d646ba8e8b1049c9ae8835e1a954aafd",
+        "_value": "It's not safe here anymore. Maybe the surface has cleared enough to restart food production. You consider how few supplies remain.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2b0209919db74fb18ddf7c6aac069d4b",
+        "_value": "You start a small fire, and burn the thing. The ashes drift. People look at one another, too close to panic. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "00eb1861870e4d0abe24870c81ac9bc1",
+        "_value": "Supplies have dwindled over the months. Years? You know we need to restart food production on the surface, or humanity is doomed to starvation long before it has a chance at a new home. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7d4359c46bc8401bb7c0ac6ea68da3bf",
+        "_value": "There's no other choice!"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f10b82fd162f47b0905ddb0506e35363",
+        "_value": "In the last supply cache, preparing your group to make its way upward, you stumble across a toroidal support robot, which according to its packaging was intended to help with settlement after planetfall."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7761464c3e2248e6b299055ada768a8a",
+        "_value": "You switch it on, a few hundred years early. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ffb6c97253734c4fb43480ab5b64d77d",
+        "_value": "As an indicator light blinks on, a synthetic voice peeps, \"Ship data connection established. Oxygen use shows a smaller living population than even the most conservative projection models.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "28dec8622f5d40cbb38ee090f977f9bf",
+        "_value": "The robot rotates to face you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa1edaf203e64b69aee31796d60bf0d2",
+        "_value": "\"My crew roster indicates that you are the most experienced and qualified individual to serve as the settlement's Caretaker. Congratulations!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "4d182ef40c95485c9b5261c2cf5f41a9",
+        "_value": "\"You are more disheveled than your profile indicates, please allow me a moment to update it.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "fdbda7eb6d0546a09ad51f39ba9ce402",
+        "_value": "Buddy is waiting for its turn to return to the surface. Its lights flicker complacently."
+      },
+      {
+        "_displayName": "",
+        "_guid": "92f399ea2eb64541bb18ac624f92d993",
+        "_value": "<$NPC1:Firstname> watches you as you enter the elevator. <$NPC1:PronounSubjectCap>'s exhausted from helping haul in the remaining supplies. There's little remaining, but <$NPC1:PronounSubject> smiles at you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "92f399ea2eb64541bb18ac624f92d993_M",
+        "_value": "<$NPC1:Firstname> watches you as you enter the elevator. He's exhausted from helping haul in the remaining supplies. There's little remaining, but he smiles at you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "92f399ea2eb64541bb18ac624f92d993_F",
+        "_value": "<$NPC1:Firstname> watches you as you enter the elevator. She's exhausted from helping haul in the remaining supplies. There's little remaining, but she smiles at you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "92f399ea2eb64541bb18ac624f92d993_N",
+        "_value": "<$NPC1:Firstname> watches you as you enter the elevator. They're exhausted from helping haul in the remaining supplies. There's little remaining, but they smile at you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "55902cf1365a4fe29fbe0229c4c948df",
+        "_value": "<$NPC2:Firstname> is ready to go, and has been ever since the elevator was located. <$NPC2:PronounSubjectCap> fidgets absently."
+      },
+      {
+        "_displayName": "",
+        "_guid": "55902cf1365a4fe29fbe0229c4c948df_M",
+        "_value": "<$NPC2:Firstname> is ready to go, and has been ever since the elevator was located. He fidgets absently."
+      },
+      {
+        "_displayName": "",
+        "_guid": "55902cf1365a4fe29fbe0229c4c948df_F",
+        "_value": "<$NPC2:Firstname> is ready to go, and has been ever since the elevator was located. She fidgets absently."
+      },
+      {
+        "_displayName": "",
+        "_guid": "55902cf1365a4fe29fbe0229c4c948df_N",
+        "_value": "<$NPC2:Firstname> is ready to go, and has been ever since the elevator was located. They fidget absently."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d4c95537ad8d47b58c80bf42888c5119",
+        "_value": "The rest of the people down here are scraping together everything they can to give us a better start. We have no idea what we'll find on the surface. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4f009eaab5eb43ba9c75f70d6a6e6bb1",
+        "_value": "The moment of truth. This freight elevator, abandoned, as we abandoned everything on the ship, is in good enough shape to ferry us up."
+      }
+    ]
+  }
+}

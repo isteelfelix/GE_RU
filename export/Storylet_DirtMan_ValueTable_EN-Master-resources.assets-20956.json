@@ -1,0 +1,1027 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_DirtMan_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "1b5ce14703aa42cb9fe2a40597f9e2b2",
+        "_value": "<$NPC1_Dreamer:Fullname> has asked you to come to the agricultural tower where <$NPC1_Dreamer:PronounSubject> works. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b5ce14703aa42cb9fe2a40597f9e2b2_M",
+        "_value": "<$NPC1_Dreamer:Fullname> has asked you to come to the agricultural tower where he works. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b5ce14703aa42cb9fe2a40597f9e2b2_F",
+        "_value": "<$NPC1_Dreamer:Fullname> has asked you to come to the agricultural tower where she works. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b5ce14703aa42cb9fe2a40597f9e2b2_N",
+        "_value": "<$NPC1_Dreamer:Fullname> has asked you to come to the agricultural tower where they work. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2888f89b19e54bb6a37594601bdc6e42",
+        "_value": "One part of <$NPC1_Dreamer:PronounPossAdj> request stood out — <$NPC1_Dreamer:PronounSubject> asked you to come quietly, alone, and told you to head directly to the central elevator."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2888f89b19e54bb6a37594601bdc6e42_M",
+        "_value": "One part of his request stood out — he asked you to come quietly, alone, and told you to head directly to the central elevator."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2888f89b19e54bb6a37594601bdc6e42_F",
+        "_value": "One part of her request stood out — she asked you to come quietly, alone, and told you to head directly to the central elevator."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2888f89b19e54bb6a37594601bdc6e42_N",
+        "_value": "One part of their request stood out — they asked you to come quietly, alone, and told you to head directly to the central elevator."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7feb551986ff4099ba0cd83c9b4de0ee",
+        "_value": "You leave Buddy behind, and make your way to the tower.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "55cba28430084e76a89746c0472cebf0",
+        "_value": "You enter the germination stacks warehouse. As <$NPC1_Dreamer:Firstname> asked, you quickly head for the elevator doors.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "55cba28430084e76a89746c0472cebf0_M",
+        "_value": "You enter the germination stacks warehouse. As <$NPC1_Dreamer:Firstname> asked, you quickly head for the elevator doors.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "55cba28430084e76a89746c0472cebf0_F",
+        "_value": "You enter the germination stacks warehouse. As <$NPC1_Dreamer:Firstname> asked, you quickly head for the elevator doors.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "55cba28430084e76a89746c0472cebf0_N",
+        "_value": "You enter the germination stacks warehouse. As <$NPC1_Dreamer:Firstname> asked, you quickly head for the elevator doors.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "025be451ea7448e58806177640dfc3eb",
+        "_value": "You find <$NPC1_Dreamer:PronounObject> waiting for you there, and <$NPC1_Dreamer:PronounSubject> shuts the doors behind you the moment you step inside."
+      },
+      {
+        "_displayName": "",
+        "_guid": "025be451ea7448e58806177640dfc3eb_M",
+        "_value": "You find him waiting for you there, and he shuts the doors behind you the moment you step inside."
+      },
+      {
+        "_displayName": "",
+        "_guid": "025be451ea7448e58806177640dfc3eb_F",
+        "_value": "You find her waiting for you there, and she shuts the doors behind you the moment you step inside."
+      },
+      {
+        "_displayName": "",
+        "_guid": "025be451ea7448e58806177640dfc3eb_N",
+        "_value": "You find them waiting for you there, and they shut the doors behind you the moment you step inside."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3cd0751194fc4b6994f14a4689f74e38",
+        "_value": "\"Thanks for coming, <$Player:Firstname>.\" <$NPC1_Dreamer:PronounSubjectCap> sounds only slightly relieved. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3cd0751194fc4b6994f14a4689f74e38_MM",
+        "_value": "\"Thanks for coming, <$Player:Firstname>.\" He sounds only slightly relieved. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3cd0751194fc4b6994f14a4689f74e38_FM",
+        "_value": "\"Thanks for coming, <$Player:Firstname>.\" He sounds only slightly relieved. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3cd0751194fc4b6994f14a4689f74e38_NM",
+        "_value": "\"Thanks for coming, <$Player:Firstname>.\" He sounds only slightly relieved. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3cd0751194fc4b6994f14a4689f74e38_MF",
+        "_value": "\"Thanks for coming, <$Player:Firstname>.\" She sounds only slightly relieved. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3cd0751194fc4b6994f14a4689f74e38_FF",
+        "_value": "\"Thanks for coming, <$Player:Firstname>.\" She sounds only slightly relieved. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3cd0751194fc4b6994f14a4689f74e38_NF",
+        "_value": "\"Thanks for coming, <$Player:Firstname>.\" She sounds only slightly relieved. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3cd0751194fc4b6994f14a4689f74e38_MN",
+        "_value": "\"Thanks for coming, <$Player:Firstname>.\" They sound only slightly relieved. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3cd0751194fc4b6994f14a4689f74e38_FN",
+        "_value": "\"Thanks for coming, <$Player:Firstname>.\" They sound only slightly relieved. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3cd0751194fc4b6994f14a4689f74e38_NN",
+        "_value": "\"Thanks for coming, <$Player:Firstname>.\" They sound only slightly relieved. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8275aa954eea4b2d9c83e786b128de30",
+        "_value": "<$NPC1_Dreamer:PronounSubjectCap> activates the elevator's ascent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8275aa954eea4b2d9c83e786b128de30_M",
+        "_value": "He activates the elevator's ascent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8275aa954eea4b2d9c83e786b128de30_F",
+        "_value": "She activates the elevator's ascent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8275aa954eea4b2d9c83e786b128de30_N",
+        "_value": "They activate the elevator's ascent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9552df727b154d7d976c252e63d64970",
+        "_value": "\"When we get to the top, I need you to hurry and unlock the door to the R&D offices.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e1b4942ef84e446d8fa7bff39c5fedfd",
+        "_value": "You ask <$NPC1_Dreamer:PronounObject> to explain what's going on."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e1b4942ef84e446d8fa7bff39c5fedfd_M",
+        "_value": "You ask him to explain what's going on."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e1b4942ef84e446d8fa7bff39c5fedfd_F",
+        "_value": "You ask her to explain what's going on."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e1b4942ef84e446d8fa7bff39c5fedfd_N",
+        "_value": "You ask them to explain what's going on."
+      },
+      {
+        "_displayName": "",
+        "_guid": "130e0b3340ac40eeb512e3a2e95ddadb",
+        "_value": "\"<$NPC2_Farmer:Fullname>'s up to something. <$NPC2_Farmer:PronounPossAdjCap> farming plot in the grow tower out-produces everyone on <$NPC2_Farmer:PronounPossAdj> floor combined. <$NPC2_Farmer:PronounSubjectCap> keeps saying <$NPC2_Farmer:PronounSubject> just has a green thumb, but we're all following the same guidelines, using the same nutrients. And then —\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "130e0b3340ac40eeb512e3a2e95ddadb_M",
+        "_value": "\"<$NPC2_Farmer:Fullname>'s up to something. His farming plot in the grow tower out-produces everyone on his floor combined. He keeps saying he just has a green thumb, but we're all following the same guidelines, using the same nutrients. And then —\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "130e0b3340ac40eeb512e3a2e95ddadb_F",
+        "_value": "\"<$NPC2_Farmer:Fullname>'s up to something. Her farming plot in the grow tower out-produces everyone on her floor combined. She keeps saying she just has a green thumb, but we're all following the same guidelines, using the same nutrients. And then —\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "130e0b3340ac40eeb512e3a2e95ddadb_N",
+        "_value": "\"<$NPC2_Farmer:Fullname>'s up to something. Their farming plot in the grow tower out-produces everyone on their floor combined. They keeps saying they just has a green thumb, but we're all following the same guidelines, using the same nutrients. And then —\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd71ccf2807a4adda3e9371d55ac06b8",
+        "_value": "<$NPC1_Dreamer:Firstname> leans in closer, gaze intense."
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd71ccf2807a4adda3e9371d55ac06b8_M",
+        "_value": "<$NPC1_Dreamer:Firstname> leans in closer, gaze intense."
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd71ccf2807a4adda3e9371d55ac06b8_F",
+        "_value": "<$NPC1_Dreamer:Firstname> leans in closer, gaze intense."
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd71ccf2807a4adda3e9371d55ac06b8_N",
+        "_value": "<$NPC1_Dreamer:Firstname> leans in closer, gaze intense."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8c9bb17762545fc888250beb5c489fa",
+        "_value": "\"I started following <$NPC2_Farmer:PronounObject> after <$NPC2_Farmer:PronounPossAdj> shifts. Instead of clocking out, <$NPC2_Farmer:PronounSubject> always goes up here and locks the door behind <$NPC2_Farmer:PronounObject>. I want to know what <$NPC2_Farmer:PronounSubject>'s doing in there.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8c9bb17762545fc888250beb5c489fa_M",
+        "_value": "\"I started following him after his shifts. Instead of clocking out, he always goes up here and locks the door behind him. I want to know what he's doing in there.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8c9bb17762545fc888250beb5c489fa_F",
+        "_value": "\"I started following her after her shifts. Instead of clocking out, she always goes up here and locks the door behind her. I want to know what she's doing in there.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8c9bb17762545fc888250beb5c489fa_N",
+        "_value": "\"I started following them after their shifts. Instead of clocking out, they always go up here and lock the door behind them. I want to know what they're doing in there.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3826fd7872c446249d19185cffbd700c",
+        "_value": "The elevator reaches the top floor. You enter an override code on the door."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c60ac3d4d0104aa4b14051889e9f54a5",
+        "_value": "The scent of rich, fertile soil washes over you and roots you to reality while your eyes struggle to catch up and make sense of what you're seeing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "223c79cbf098496b918bb550a102ae1e",
+        "_value": "<i>Is that a corpse?</i>"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f43b770aa58440abb23f4707359816b9",
+        "_value": "<$NPC1_Dreamer:Firstname> gags loudly next to you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f43b770aa58440abb23f4707359816b9_M",
+        "_value": "<$NPC1_Dreamer:Firstname> gags loudly next to you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f43b770aa58440abb23f4707359816b9_F",
+        "_value": "<$NPC1_Dreamer:Firstname> gags loudly next to you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f43b770aa58440abb23f4707359816b9_N",
+        "_value": "<$NPC1_Dreamer:Firstname> gags loudly next to you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e5a6b0405a54faeab9d4b30d38f11bf",
+        "_value": "\"I ate those!\" <$NPC1_Dreamer:PronounSubject> cries. \"I ate —\" Another retch subsumes <$NPC1_Dreamer:PronounPossAdj> words."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e5a6b0405a54faeab9d4b30d38f11bf_M",
+        "_value": "\"I ate those!\" he cries. \"I ate —\" Another retch subsumes his words."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e5a6b0405a54faeab9d4b30d38f11bf_F",
+        "_value": "\"I ate those!\" she cries. \"I ate —\" Another retch subsumes her words."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e5a6b0405a54faeab9d4b30d38f11bf_N",
+        "_value": "\"I ate those!\" they cry. \"I ate —\" Another retch subsumes their words."
+      },
+      {
+        "_displayName": "",
+        "_guid": "58549f90ed894011866ab3d986590318",
+        "_value": "Your brain registers what <$NPC1_Dreamer:PronounSubject> means. Those tubers, growing alongside that thing, surely an extension of its strange body. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "58549f90ed894011866ab3d986590318_M",
+        "_value": "Your brain registers what he means. Those tubers, growing alongside that thing, surely an extension of its strange body. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "58549f90ed894011866ab3d986590318_F",
+        "_value": "Your brain registers what she means. Those tubers, growing alongside that thing, surely an extension of its strange body. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "58549f90ed894011866ab3d986590318_N",
+        "_value": "Your brain registers what they mean. Those tubers, growing alongside that thing, surely an extension of its strange body. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "948e24d8a6fa4ca696e63d084cd56b0d",
+        "_value": "It's not clear if it's flesh or vegetable. Or both."
+      },
+      {
+        "_displayName": "",
+        "_guid": "eac22d1581354088b39a0b3e8b9c1496",
+        "_value": "\"We <i>all</i> ate those,\" <$NPC1_Dreamer:Firstname> finally finishes, <$NPC1_Dreamer:PronounPossAdj> words undulating with nausea. \"Baked tuber. Our daily lunchboxes. And- and the nightmares!\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "eac22d1581354088b39a0b3e8b9c1496_M",
+        "_value": "\"We <i>all</i> ate those,\" <$NPC1_Dreamer:Firstname> finally finishes, his words undulating with nausea. \"Baked tuber. Our daily lunchboxes. And- and the nightmares!\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "eac22d1581354088b39a0b3e8b9c1496_F",
+        "_value": "\"We <i>all</i> ate those,\" <$NPC1_Dreamer:Firstname> finally finishes, her words undulating with nausea. \"Baked tuber. Our daily lunchboxes. And- and the nightmares!\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "eac22d1581354088b39a0b3e8b9c1496_N",
+        "_value": "\"We <i>all</i> ate those,\" <$NPC1_Dreamer:Firstname> finally finishes, their words undulating with nausea. \"Baked tuber. Our daily lunchboxes. And- and the nightmares!\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ac62920b40d486dba161023b8474fd7",
+        "_value": "You look at <$NPC1_Dreamer:PronounObject>, confused. Nightmares?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ac62920b40d486dba161023b8474fd7_M",
+        "_value": "You look at him, confused. Nightmares?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ac62920b40d486dba161023b8474fd7_F",
+        "_value": "You look at her, confused. Nightmares?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ac62920b40d486dba161023b8474fd7_N",
+        "_value": "You look at them, confused. Nightmares?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "104c699bbdef4f2a88df8abaec286539",
+        "_value": "\"I keep dreaming my toes turn into roots and bury themselves deep into the ground. It's been getting harder and harder to wake up. Haven't you had them?\" Struggling to find words in the middle of <$NPC1_Dreamer:PronounPossAdj> revulsion, <$NPC1_Dreamer:PronounSubject> points accusingly at the half-buried humanoid thing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "104c699bbdef4f2a88df8abaec286539_M",
+        "_value": "\"I keep dreaming my toes turn into roots and bury themselves deep into the ground. It's been getting harder and harder to wake up. Haven't you had them?\" Struggling to find words in the middle of his revulsion, he points accusingly at the half-buried humanoid thing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "104c699bbdef4f2a88df8abaec286539_F",
+        "_value": "\"I keep dreaming my toes turn into roots and bury themselves deep into the ground. It's been getting harder and harder to wake up. Haven't you had them?\" Struggling to find words in the middle of her revulsion, she points accusingly at the half-buried humanoid thing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "104c699bbdef4f2a88df8abaec286539_N",
+        "_value": "\"I keep dreaming my toes turn into roots and bury themselves deep into the ground. It's been getting harder and harder to wake up. Haven't you had them?\" Struggling to find words in the middle of their revulsion, they point accusingly at the half-buried humanoid thing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "db76a28cb1a24fd8b79e7b3dc8647948",
+        "_value": "\"Wh-why did <$NPC2_Farmer:Lastname> do this?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "db76a28cb1a24fd8b79e7b3dc8647948_M",
+        "_value": "\"Wh-why did <$NPC2_Farmer:Lastname> do this?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "db76a28cb1a24fd8b79e7b3dc8647948_F",
+        "_value": "\"Wh-why did <$NPC2_Farmer:Lastname> do this?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "db76a28cb1a24fd8b79e7b3dc8647948_N",
+        "_value": "\"Wh-why did <$NPC2_Farmer:Lastname> do this?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb2fae0f9a2f46c18a2d287bc9a6ff5d",
+        "_value": "\"To stave off starvation,\" <$NPC2_Farmer:Lastname> says. <$NPC2_Farmer:PronounPossAdjCap> voice is taut, and <$NPC2_Farmer:PronounPossAdj> eyes dart between the two of you. \"It's very simple.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb2fae0f9a2f46c18a2d287bc9a6ff5d_M",
+        "_value": "\"To stave off starvation,\" <$NPC2_Farmer:Lastname> says. His voice is taut, and his eyes dart between the two of you. \"It's very simple.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb2fae0f9a2f46c18a2d287bc9a6ff5d_F",
+        "_value": "\"To stave off starvation,\" <$NPC2_Farmer:Lastname> says. Her voice is taut, and her eyes dart between the two of you. \"It's very simple.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb2fae0f9a2f46c18a2d287bc9a6ff5d_N",
+        "_value": "\"To stave off starvation,\" <$NPC2_Farmer:Lastname> says. Their voice is taut, and their eyes dart between the two of you. \"It's very simple.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "0210ffdad12f408d84c6d1278b238da7",
+        "_value": "\"You asked for creative food solutions. I delivered.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b47d0057f8814c32a1ba37f4f66e0ffb",
+        "_value": "[Tubers: Waste not want not. This weird food can keep people alive.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f848e9623ff34f27894a7e1e29cced58",
+        "_value": "[Destroy: No way. That thing needs to be destroyed.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "91aae3821e5c49959231533ba0619edb",
+        "_value": "[Watch: Isolate that thing and maybe we can use it someday.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "02addedd70bc487db5c5ecc08986ea2d",
+        "_value": "\"No!\" <$NPC1_Dreamer:Firstname> shakes <$NPC1_Dreamer:PronounPossAdj> head. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "02addedd70bc487db5c5ecc08986ea2d_M",
+        "_value": "\"No!\" <$NPC1_Dreamer:Firstname> shakes his head. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "02addedd70bc487db5c5ecc08986ea2d_F",
+        "_value": "\"No!\" <$NPC1_Dreamer:Firstname> shakes her head. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "02addedd70bc487db5c5ecc08986ea2d_N",
+        "_value": "\"No!\" <$NPC1_Dreamer:Firstname> shakes their head. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ff3838068364aa7b247965d494c1737",
+        "_value": "<$NPC2_Farmer:Firstname> shakes <$NPC2_Farmer:PronounPossAdj> head. \"That's so closed-minded,\" <$NPC2_Farmer:PronounSubject> mutters. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ff3838068364aa7b247965d494c1737_M",
+        "_value": "<$NPC2_Farmer:Firstname> shakes his head. \"That's so closed-minded,\" he mutters. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ff3838068364aa7b247965d494c1737_F",
+        "_value": "<$NPC2_Farmer:Firstname> shakes her head. \"That's so closed-minded,\" she mutters. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ff3838068364aa7b247965d494c1737_N",
+        "_value": "<$NPC2_Farmer:Firstname> shakes their head. \"That's so closed-minded,\" they mutter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "01106fb8d5984e9b8f5359a0ea85872d",
+        "_value": "\"What more's there to learn? It makes tubers, they're delicious, the end,\" <$NPC2_Farmer:Firstname> says, exasperated. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "01106fb8d5984e9b8f5359a0ea85872d_M",
+        "_value": "\"What more's there to learn? It makes tubers, they're delicious, the end,\" <$NPC2_Farmer:Firstname> says, exasperated. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "01106fb8d5984e9b8f5359a0ea85872d_F",
+        "_value": "\"What more's there to learn? It makes tubers, they're delicious, the end,\" <$NPC2_Farmer:Firstname> says, exasperated. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "01106fb8d5984e9b8f5359a0ea85872d_N",
+        "_value": "\"What more's there to learn? It makes tubers, they're delicious, the end,\" <$NPC2_Farmer:Firstname> says, exasperated. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "53dfd9f0629f40e8bbb7d4e97c65b7c6",
+        "_value": "\"I keep dreaming about becoming like that thing. It feels more and more comfortable every night.\" <$NPC1_Dreamer:Firstname> is agitated. \"It can't just be me, can it? Are you dreaming too?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "53dfd9f0629f40e8bbb7d4e97c65b7c6_M",
+        "_value": "\"I keep dreaming about becoming like that thing. It feels more and more comfortable every night.\" <$NPC1_Dreamer:Firstname> is agitated. \"It can't just be me, can it? Are you dreaming too?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "53dfd9f0629f40e8bbb7d4e97c65b7c6_F",
+        "_value": "\"I keep dreaming about becoming like that thing. It feels more and more comfortable every night.\" <$NPC1_Dreamer:Firstname> is agitated. \"It can't just be me, can it? Are you dreaming too?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "53dfd9f0629f40e8bbb7d4e97c65b7c6_N",
+        "_value": "\"I keep dreaming about becoming like that thing. It feels more and more comfortable every night.\" <$NPC1_Dreamer:Firstname> is agitated. \"It can't just be me, can it? Are you dreaming too?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8481bc1dbd54917aa66d513056cd936",
+        "_value": "\"The nightmares! The dreams! I know I'm not the only one having them. People must be scared to talk about them! They don't know they've been poisoned by that abomination!\" <$NPC1_Dreamer:Firstname> is frantic. \"You can't hide this!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8481bc1dbd54917aa66d513056cd936_M",
+        "_value": "\"The nightmares! The dreams! I know I'm not the only one having them. People must be scared to talk about them! They don't know they've been poisoned by that abomination!\" <$NPC1_Dreamer:Firstname> is frantic. \"You can't hide this!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8481bc1dbd54917aa66d513056cd936_F",
+        "_value": "\"The nightmares! The dreams! I know I'm not the only one having them. People must be scared to talk about them! They don't know they've been poisoned by that abomination!\" <$NPC1_Dreamer:Firstname> is frantic. \"You can't hide this!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b8481bc1dbd54917aa66d513056cd936_N",
+        "_value": "\"The nightmares! The dreams! I know I'm not the only one having them. People must be scared to talk about them! They don't know they've been poisoned by that abomination!\" <$NPC1_Dreamer:Firstname> is frantic. \"You can't hide this!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3db6b9d2253740ea990874a269fa701b",
+        "_value": "<$NPC2_Farmer:Firstname> exhales slowly, spreading <$NPC2_Farmer:PronounPossAdj> hands in front of <$NPC2_Farmer:PronounObject>. \"What's a couple bad dreams when you have a full belly?\" <$NPC2_Farmer:PronounSubjectCap> says. \"You can get nightmares from eating cheese too close to bedtime.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3db6b9d2253740ea990874a269fa701b_M",
+        "_value": "<$NPC2_Farmer:Firstname> exhales slowly, spreading his hands in front of him. \"What's a couple bad dreams when you have a full belly?\" He says. \"You can get nightmares from eating cheese too close to bedtime.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3db6b9d2253740ea990874a269fa701b_F",
+        "_value": "<$NPC2_Farmer:Firstname> exhales slowly, spreading her hands in front of her. \"What's a couple bad dreams when you have a full belly?\" She says. \"You can get nightmares from eating cheese too close to bedtime.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3db6b9d2253740ea990874a269fa701b_N",
+        "_value": "<$NPC2_Farmer:Firstname> exhales slowly, spreading their hands in front of them. \"What's a couple bad dreams when you have a full belly?\" They say. \"You can get nightmares from eating cheese too close to bedtime.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "56560f42526546a79a11cdefb7cd3131",
+        "_value": "You nod.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b17c285eb8bc411faecc5595f7a14f6f",
+        "_value": "\"Anyway, I really think it's a human-shaped potato thing rather than a potato-like human thing,\" <$NPC2_Farmer:Firstname> muses. \"People really seem to like the tubers. It seems to make the soil more nutriti— \" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b17c285eb8bc411faecc5595f7a14f6f_M",
+        "_value": "\"Anyway, I really think it's a human-shaped potato thing rather than a potato-like human thing,\" <$NPC2_Farmer:Firstname> muses. \"People really seem to like the tubers. It seems to make the soil more nutriti— \" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b17c285eb8bc411faecc5595f7a14f6f_F",
+        "_value": "\"Anyway, I really think it's a human-shaped potato thing rather than a potato-like human thing,\" <$NPC2_Farmer:Firstname> muses. \"People really seem to like the tubers. It seems to make the soil more nutriti— \" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b17c285eb8bc411faecc5595f7a14f6f_N",
+        "_value": "\"Anyway, I really think it's a human-shaped potato thing rather than a potato-like human thing,\" <$NPC2_Farmer:Firstname> muses. \"People really seem to like the tubers. It seems to make the soil more nutriti— \" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "30db9bee5e3e4b49a35e0d8c6aca1c14",
+        "_value": "<$NPC1_Dreamer:Firstname>'s shout bursts out of <$NPC1_Dreamer:PronounObject>. \"I can't believe this bullshit!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "30db9bee5e3e4b49a35e0d8c6aca1c14_M",
+        "_value": "<$NPC1_Dreamer:Firstname>'s shout bursts out of him. \"I can't believe this bullshit!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "30db9bee5e3e4b49a35e0d8c6aca1c14_F",
+        "_value": "<$NPC1_Dreamer:Firstname>'s shout bursts out of her. \"I can't believe this bullshit!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "30db9bee5e3e4b49a35e0d8c6aca1c14_N",
+        "_value": "<$NPC1_Dreamer:Firstname>'s shout bursts out of them. \"I can't believe this bullshit!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "55db6ed031ac48408a1ad2fe683089e0",
+        "_value": "<$NPC1_Dreamer:PronounSubjectCap>'s out the door before anyone can think of anything to say."
+      },
+      {
+        "_displayName": "",
+        "_guid": "55db6ed031ac48408a1ad2fe683089e0_M",
+        "_value": "He's out the door before anyone can think of anything to say."
+      },
+      {
+        "_displayName": "",
+        "_guid": "55db6ed031ac48408a1ad2fe683089e0_F",
+        "_value": "She's out the door before anyone can think of anything to say."
+      },
+      {
+        "_displayName": "",
+        "_guid": "55db6ed031ac48408a1ad2fe683089e0_N",
+        "_value": "They're out the door before anyone can think of anything to say."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5813f65a742e4cbabc1145c8392a48bf",
+        "_value": "<$NPC2_Farmer:Firstname> shakes <$NPC2_Farmer:PronounPossAdj> head. \"Sure hope those nightmares clear up for <$NPC1_Dreamer:PronounObject>.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5813f65a742e4cbabc1145c8392a48bf_MM",
+        "_value": "<$NPC2_Farmer:Firstname> shakes his head. \"Sure hope those nightmares clear up for him.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5813f65a742e4cbabc1145c8392a48bf_FM",
+        "_value": "<$NPC2_Farmer:Firstname> shakes her head. \"Sure hope those nightmares clear up for him.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5813f65a742e4cbabc1145c8392a48bf_NM",
+        "_value": "<$NPC2_Farmer:Firstname> shakes their head. \"Sure hope those nightmares clear up for him.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5813f65a742e4cbabc1145c8392a48bf_MF",
+        "_value": "<$NPC2_Farmer:Firstname> shakes his head. \"Sure hope those nightmares clear up for her.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5813f65a742e4cbabc1145c8392a48bf_FF",
+        "_value": "<$NPC2_Farmer:Firstname> shakes her head. \"Sure hope those nightmares clear up for her.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5813f65a742e4cbabc1145c8392a48bf_NF",
+        "_value": "<$NPC2_Farmer:Firstname> shakes their head. \"Sure hope those nightmares clear up for her.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5813f65a742e4cbabc1145c8392a48bf_MN",
+        "_value": "<$NPC2_Farmer:Firstname> shakes his head. \"Sure hope those nightmares clear up for them.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5813f65a742e4cbabc1145c8392a48bf_FN",
+        "_value": "<$NPC2_Farmer:Firstname> shakes her head. \"Sure hope those nightmares clear up for them.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5813f65a742e4cbabc1145c8392a48bf_NN",
+        "_value": "<$NPC2_Farmer:Firstname> shakes their head. \"Sure hope those nightmares clear up for them.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "66d39d8b658e49d1a9a0af2cc764eadb",
+        "_value": "You thank <$NPC2_Farmer:PronounObject> for <$NPC2_Farmer:PronounPossAdj> understanding, and innovation. It's such a relief to have some of the pressure off when it comes to feeding the populace. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "66d39d8b658e49d1a9a0af2cc764eadb_M",
+        "_value": "You thank him for his understanding, and innovation. It's such a relief to have some of the pressure off when it comes to feeding the populace. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "66d39d8b658e49d1a9a0af2cc764eadb_F",
+        "_value": "You thank her for her understanding, and innovation. It's such a relief to have some of the pressure off when it comes to feeding the populace. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "66d39d8b658e49d1a9a0af2cc764eadb_N",
+        "_value": "You thank them for their understanding, and innovation. It's such a relief to have some of the pressure off when it comes to feeding the populace. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7f6414d8d0a485689f49a3080f80f18",
+        "_value": "A few days later, you hear an argument in the community hall. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "14d67013e4da4e528e6949652faa5e4e",
+        "_value": "Competing rumors have led to a simmering panic. Some rumors suggest somebody's been growing crops in human remains. Another claims some root vegetables being sent to kitchens are hybridized genetically with human DNA."
+      },
+      {
+        "_displayName": "",
+        "_guid": "85d5c13745b7412eac4e1ee0481d0d04",
+        "_value": "You know the truth is far less sensational — the source of the previously popular root vegetables isn't human at all — just <i>human-looking</i>.  These people are worrying about nothing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "707dd29f748c498d9e4131bbb3c95dd3",
+        "_value": "<$NPC1_Dreamer:Firstname> must have been spreading the word about <$NPC1_Dreamer:PronounPossAdj> discovery. You shake your head at <$NPC1_Dreamer:PronounPossAdj> shortsightedness. Buddy informs you of a spike in complaints about nightmares, as well, but there's no data on whether this indicates more nightmares or merely more nightmare reporting.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "707dd29f748c498d9e4131bbb3c95dd3_M",
+        "_value": "<$NPC1_Dreamer:Firstname> must have been spreading the word about his discovery. You shake your head at his shortsightedness. Buddy informs you of a spike in complaints about nightmares, as well, but there's no data on whether this indicates more nightmares or merely more nightmare reporting.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "707dd29f748c498d9e4131bbb3c95dd3_F",
+        "_value": "<$NPC1_Dreamer:Firstname> must have been spreading the word about her discovery. You shake your head at her shortsightedness. Buddy informs you of a spike in complaints about nightmares, as well, but there's no data on whether this indicates more nightmares or merely more nightmare reporting.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "707dd29f748c498d9e4131bbb3c95dd3_N",
+        "_value": "<$NPC1_Dreamer:Firstname> must have been spreading the word about their discovery. You shake your head at their shortsightedness. Buddy informs you of a spike in complaints about nightmares, as well, but there's no data on whether this indicates more nightmares or merely more nightmare reporting.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2cd3047fc2934a6e9c1ec55be2ff596c",
+        "_value": "But it seems the crew is out of sorts. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d0b6e9d8125d4b37b176d1e407126edc",
+        "_value": "<$NPC1_Dreamer:Firstname> sighs, and then laughs, in nervous relief. \"Thank you. God, thank you.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d0b6e9d8125d4b37b176d1e407126edc_M",
+        "_value": "<$NPC1_Dreamer:Firstname> sighs, and then laughs, in nervous relief. \"Thank you. God, thank you.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d0b6e9d8125d4b37b176d1e407126edc_F",
+        "_value": "<$NPC1_Dreamer:Firstname> sighs, and then laughs, in nervous relief. \"Thank you. God, thank you.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d0b6e9d8125d4b37b176d1e407126edc_N",
+        "_value": "<$NPC1_Dreamer:Firstname> sighs, and then laughs, in nervous relief. \"Thank you. God, thank you.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "421c15b33f054d44bd5ff1ed83a62581",
+        "_value": "<$NPC2_Farmer:Firstname>'s face turns red. \"This is a mistake. This thing is so productive. Do you know how many people we're feeding per day? Singlehanded? Imagine if we propagated it! We could feed the whole ship!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "421c15b33f054d44bd5ff1ed83a62581_M",
+        "_value": "<$NPC2_Farmer:Firstname>'s face turns red. \"This is a mistake. This thing is so productive. Do you know how many people we're feeding per day? Singlehanded? Imagine if we propagated it! We could feed the whole ship!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "421c15b33f054d44bd5ff1ed83a62581_F",
+        "_value": "<$NPC2_Farmer:Firstname>'s face turns red. \"This is a mistake. This thing is so productive. Do you know how many people we're feeding per day? Singlehanded? Imagine if we propagated it! We could feed the whole ship!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "421c15b33f054d44bd5ff1ed83a62581_N",
+        "_value": "<$NPC2_Farmer:Firstname>'s face turns red. \"This is a mistake. This thing is so productive. Do you know how many people we're feeding per day? Singlehanded? Imagine if we propagated it! We could feed the whole ship!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b47331a42544e9f9d1c24acc2ed4315",
+        "_value": "You're taken aback by the force of <$NPC2_Farmer:PronounPossAdj> exasperation, but your concern still stands.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b47331a42544e9f9d1c24acc2ed4315_M",
+        "_value": "You're taken aback by the force of his exasperation, but your concern still stands.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b47331a42544e9f9d1c24acc2ed4315_F",
+        "_value": "You're taken aback by the force of her exasperation, but your concern still stands.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b47331a42544e9f9d1c24acc2ed4315_N",
+        "_value": "You're taken aback by the force of their exasperation, but your concern still stands.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d6ed40e1efc4c90b139b839875e1308",
+        "_value": "\"I'll chop it up and get it into the mulcher right away,\" <$NPC1_Dreamer:Firstname> says, a little too gamely."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d6ed40e1efc4c90b139b839875e1308_M",
+        "_value": "\"I'll chop it up and get it into the mulcher right away,\" <$NPC1_Dreamer:Firstname> says, a little too gamely."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d6ed40e1efc4c90b139b839875e1308_F",
+        "_value": "\"I'll chop it up and get it into the mulcher right away,\" <$NPC1_Dreamer:Firstname> says, a little too gamely."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d6ed40e1efc4c90b139b839875e1308_N",
+        "_value": "\"I'll chop it up and get it into the mulcher right away,\" <$NPC1_Dreamer:Firstname> says, a little too gamely."
+      },
+      {
+        "_displayName": "",
+        "_guid": "54614147cce140babd28189a5e73b3d7",
+        "_value": "You ask <$NPC2_Farmer:Firstname> to leave with you.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "54614147cce140babd28189a5e73b3d7_M",
+        "_value": "You ask <$NPC2_Farmer:Firstname> to leave with you.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "54614147cce140babd28189a5e73b3d7_F",
+        "_value": "You ask <$NPC2_Farmer:Firstname> to leave with you.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "54614147cce140babd28189a5e73b3d7_N",
+        "_value": "You ask <$NPC2_Farmer:Firstname> to leave with you.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8a4426d4218142548194bd926e41a9f5",
+        "_value": "As you step in to the elevator, you hear the first <i>thunk</i> of an axehead chopping into dense woody matter."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8077e7166ce34a8e82867272a15ddc0e",
+        "_value": "<$NPC2_Farmer:Firstname> mumbles sadly to <$NPC2_Farmer:PronounReflex>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8077e7166ce34a8e82867272a15ddc0e_M",
+        "_value": "<$NPC2_Farmer:Firstname> mumbles sadly to himself. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8077e7166ce34a8e82867272a15ddc0e_F",
+        "_value": "<$NPC2_Farmer:Firstname> mumbles sadly to herself. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8077e7166ce34a8e82867272a15ddc0e_N",
+        "_value": "<$NPC2_Farmer:Firstname> mumbles sadly to themself. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d49c0dcc4a649e5b498f8ac373a4c28",
+        "_value": "\"We coulda fed everyone. Everyone.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "501185fe36f241938d3687fa7aa3adda",
+        "_value": "<$NPC2_Farmer:Firstname> shrugs. \"Lots of reasons for bad dreams,\" <$NPC2_Farmer:PronounSubject> says ambiguously. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "501185fe36f241938d3687fa7aa3adda_M",
+        "_value": "<$NPC2_Farmer:Firstname> shrugs. \"Lots of reasons for bad dreams,\" he says ambiguously. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "501185fe36f241938d3687fa7aa3adda_F",
+        "_value": "<$NPC2_Farmer:Firstname> shrugs. \"Lots of reasons for bad dreams,\" she says ambiguously. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "501185fe36f241938d3687fa7aa3adda_N",
+        "_value": "<$NPC2_Farmer:Firstname> shrugs. \"Lots of reasons for bad dreams,\" they say ambiguously. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1562e59af425449698c7ca0d68114ed6",
+        "_value": "Here's the plan, you say. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "41df26fe400946968d12839f83d371ef",
+        "_value": "They'll work together to take the tuber… man… thing… somewhere isolated but visible, safely separate from other crops. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c5665e299cca42c4b12560b96a3076c1",
+        "_value": "<$NPC2_Farmer:Firstname> will continue to look after it, since <$NPC2_Farmer:PronounSubject>'s already successfully done so. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c5665e299cca42c4b12560b96a3076c1_M",
+        "_value": "<$NPC2_Farmer:Firstname> will continue to look after it, since he's already successfully done so. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c5665e299cca42c4b12560b96a3076c1_F",
+        "_value": "<$NPC2_Farmer:Firstname> will continue to look after it, since she's already successfully done so. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c5665e299cca42c4b12560b96a3076c1_N",
+        "_value": "<$NPC2_Farmer:Firstname> will continue to look after it, since they've already successfully done so. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a648f634efc24a44a38a547f4bff1a60",
+        "_value": "\"There's no room,\" <$NPC2_Farmer:Firstname> disagrees. \"Nowhere isolated.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "a648f634efc24a44a38a547f4bff1a60_M",
+        "_value": "\"There's no room,\" <$NPC2_Farmer:Firstname> disagrees. \"Nowhere isolated.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "a648f634efc24a44a38a547f4bff1a60_F",
+        "_value": "\"There's no room,\" <$NPC2_Farmer:Firstname> disagrees. \"Nowhere isolated.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "a648f634efc24a44a38a547f4bff1a60_N",
+        "_value": "\"There's no room,\" <$NPC2_Farmer:Firstname> disagrees. \"Nowhere isolated.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f665fdccbbe46da956965970c819d93",
+        "_value": "<$NPC1_Dreamer:Firstname> smiles. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f665fdccbbe46da956965970c819d93_M",
+        "_value": "<$NPC1_Dreamer:Firstname> smiles. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f665fdccbbe46da956965970c819d93_F",
+        "_value": "<$NPC1_Dreamer:Firstname> smiles. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f665fdccbbe46da956965970c819d93_N",
+        "_value": "<$NPC1_Dreamer:Firstname> smiles. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "961b1db7490440da8c1a56e445ff0ad5",
+        "_value": "<$NPC2_Farmer:Firstname> nods in agreement, crestfallen. <$NPC1_Dreamer:Firstname> shakes <$NPC1_Dreamer:PronounPossAdj> head and sighs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "961b1db7490440da8c1a56e445ff0ad5_MM",
+        "_value": "<$NPC2_Farmer:Firstname> nods in agreement, crestfallen. <$NPC1_Dreamer:Firstname> shakes his head and sighs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "961b1db7490440da8c1a56e445ff0ad5_FM",
+        "_value": "<$NPC2_Farmer:Firstname> nods in agreement, crestfallen. <$NPC1_Dreamer:Firstname> shakes his head and sighs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "961b1db7490440da8c1a56e445ff0ad5_NM",
+        "_value": "<$NPC2_Farmer:Firstname> nods in agreement, crestfallen. <$NPC1_Dreamer:Firstname> shakes his head and sighs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "961b1db7490440da8c1a56e445ff0ad5_MF",
+        "_value": "<$NPC2_Farmer:Firstname> nods in agreement, crestfallen. <$NPC1_Dreamer:Firstname> shakes her head and sighs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "961b1db7490440da8c1a56e445ff0ad5_FF",
+        "_value": "<$NPC2_Farmer:Firstname> nods in agreement, crestfallen. <$NPC1_Dreamer:Firstname> shakes her head and sighs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "961b1db7490440da8c1a56e445ff0ad5_NF",
+        "_value": "<$NPC2_Farmer:Firstname> nods in agreement, crestfallen. <$NPC1_Dreamer:Firstname> shakes her head and sighs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "961b1db7490440da8c1a56e445ff0ad5_MN",
+        "_value": "<$NPC2_Farmer:Firstname> nods in agreement, crestfallen. <$NPC1_Dreamer:Firstname> shakes their head and sighs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "961b1db7490440da8c1a56e445ff0ad5_FN",
+        "_value": "<$NPC2_Farmer:Firstname> nods in agreement, crestfallen. <$NPC1_Dreamer:Firstname> shakes their head and sighs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "961b1db7490440da8c1a56e445ff0ad5_NN",
+        "_value": "<$NPC2_Farmer:Firstname> nods in agreement, crestfallen. <$NPC1_Dreamer:Firstname> shakes their head and sighs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "925d84dce3a14bdebd5165513b7aaee0",
+        "_value": "This is the best outcome, you assure them, even if no one is happy about it. "
+      }
+    ]
+  }
+}

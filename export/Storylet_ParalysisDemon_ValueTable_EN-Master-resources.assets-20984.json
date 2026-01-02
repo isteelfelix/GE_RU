@@ -1,0 +1,717 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_ParalysisDemon_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "ae13f52b735541a0b14e8088562a37aa",
+        "_value": "Nightly rounds, prioritized by Buddy, have taken you to find <$NPC1:Fullname> at <$NPC1:PronounPossAdj> work. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae13f52b735541a0b14e8088562a37aa_M",
+        "_value": "Nightly rounds, prioritized by Buddy, have taken you to find <$NPC1:Fullname> at his work. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae13f52b735541a0b14e8088562a37aa_F",
+        "_value": "Nightly rounds, prioritized by Buddy, have taken you to find <$NPC1:Fullname> at her work. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae13f52b735541a0b14e8088562a37aa_N",
+        "_value": "Nightly rounds, prioritized by Buddy, have taken you to find <$NPC1:Fullname> at their work. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0000ba048f5847e9a360d5ce0a6903cf",
+        "_value": "<$NPC1:Firstname> is relieved to see you. \"There's some kind of security breach or…well, I don't know what it is. Before I say more, just know that me and the others already got ourselves checked out by medical and there's nothing obviously wrong.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0000ba048f5847e9a360d5ce0a6903cf_M",
+        "_value": "<$NPC1:Firstname> is relieved to see you. \"There's some kind of security breach or…well, I don't know what it is. Before I say more, just know that me and the others already got ourselves checked out by medical and there's nothing obviously wrong.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0000ba048f5847e9a360d5ce0a6903cf_F",
+        "_value": "<$NPC1:Firstname> is relieved to see you. \"There's some kind of security breach or…well, I don't know what it is. Before I say more, just know that me and the others already got ourselves checked out by medical and there's nothing obviously wrong.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0000ba048f5847e9a360d5ce0a6903cf_N",
+        "_value": "<$NPC1:Firstname> is relieved to see you. \"There's some kind of security breach or…well, I don't know what it is. Before I say more, just know that me and the others already got ourselves checked out by medical and there's nothing obviously wrong.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd9870233516486fae3e85b3c6a2f8fb",
+        "_value": "\"Something is showing up in our rooms at night. I can't make out a face, and I never see it come in. I just wake up and it's right there. In the corner. It has kind of this child-like, mischievous energy.\" <$NPC1:PronounSubjectCap> shakes <$NPC1:PronounPossAdj> head.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd9870233516486fae3e85b3c6a2f8fb_M",
+        "_value": "\"Something is showing up in our rooms at night. I can't make out a face, and I never see it come in. I just wake up and it's right there. In the corner. It has kind of this child-like, mischievous energy.\" He shakes his head.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd9870233516486fae3e85b3c6a2f8fb_F",
+        "_value": "\"Something is showing up in our rooms at night. I can't make out a face, and I never see it come in. I just wake up and it's right there. In the corner. It has kind of this child-like, mischievous energy.\" She shakes her head.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bd9870233516486fae3e85b3c6a2f8fb_N",
+        "_value": "\"Something is showing up in our rooms at night. I can't make out a face, and I never see it come in. I just wake up and it's right there. In the corner. It has kind of this child-like, mischievous energy.\" They shake their head.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdcbe9b371ae456bb1c51a5fb6f6b958",
+        "_value": "\"<$NPC2:Fullname> and <$NPC3:Fullname> are the others who've seen it too, they'll want to talk to you.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdcbe9b371ae456bb1c51a5fb6f6b958_MM",
+        "_value": "\"<$NPC2:Fullname> and <$NPC3:Fullname> are the others who've seen it too, they'll want to talk to you.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdcbe9b371ae456bb1c51a5fb6f6b958_FM",
+        "_value": "\"<$NPC2:Fullname> and <$NPC3:Fullname> are the others who've seen it too, they'll want to talk to you.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdcbe9b371ae456bb1c51a5fb6f6b958_NM",
+        "_value": "\"<$NPC2:Fullname> and <$NPC3:Fullname> are the others who've seen it too, they'll want to talk to you.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdcbe9b371ae456bb1c51a5fb6f6b958_MF",
+        "_value": "\"<$NPC2:Fullname> and <$NPC3:Fullname> are the others who've seen it too, they'll want to talk to you.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdcbe9b371ae456bb1c51a5fb6f6b958_FF",
+        "_value": "\"<$NPC2:Fullname> and <$NPC3:Fullname> are the others who've seen it too, they'll want to talk to you.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdcbe9b371ae456bb1c51a5fb6f6b958_NF",
+        "_value": "\"<$NPC2:Fullname> and <$NPC3:Fullname> are the others who've seen it too, they'll want to talk to you.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdcbe9b371ae456bb1c51a5fb6f6b958_MN",
+        "_value": "\"<$NPC2:Fullname> and <$NPC3:Fullname> are the others who've seen it too, they'll want to talk to you.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdcbe9b371ae456bb1c51a5fb6f6b958_FN",
+        "_value": "\"<$NPC2:Fullname> and <$NPC3:Fullname> are the others who've seen it too, they'll want to talk to you.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cdcbe9b371ae456bb1c51a5fb6f6b958_NN",
+        "_value": "\"<$NPC2:Fullname> and <$NPC3:Fullname> are the others who've seen it too, they'll want to talk to you.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8ab7c30404244a53955e01986d99aa74",
+        "_value": "You tell Buddy to locate <$NPC2:Firstname> and lead the way. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8ab7c30404244a53955e01986d99aa74_M",
+        "_value": "You tell Buddy to locate <$NPC2:Firstname> and lead the way. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8ab7c30404244a53955e01986d99aa74_F",
+        "_value": "You tell Buddy to locate <$NPC2:Firstname> and lead the way. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8ab7c30404244a53955e01986d99aa74_N",
+        "_value": "You tell Buddy to locate <$NPC2:Firstname> and lead the way. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8994b9769858418f9c2d530fe6db5a88",
+        "_value": "You catch <$NPC2:Firstname> working hard in the lab. \"Interview about the freaky shadow, or is this about that huge nutrient agar order?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8994b9769858418f9c2d530fe6db5a88_M",
+        "_value": "You catch <$NPC2:Firstname> working hard in the lab. \"Interview about the freaky shadow, or is this about that huge nutrient agar order?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8994b9769858418f9c2d530fe6db5a88_F",
+        "_value": "You catch <$NPC2:Firstname> working hard in the lab. \"Interview about the freaky shadow, or is this about that huge nutrient agar order?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8994b9769858418f9c2d530fe6db5a88_N",
+        "_value": "You catch <$NPC2:Firstname> working hard in the lab. \"Interview about the freaky shadow, or is this about that huge nutrient agar order?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f88e7818bf8e4b7d89f5fdaf7d501efe",
+        "_value": "\"Freaky shadow,\" Buddy confirms."
+      },
+      {
+        "_displayName": "",
+        "_guid": "85dee86653504e75900835d42c4d50c0",
+        "_value": "\"Great,\" <$NPC2:PronounSubject> says. \"It's really ruining my sleep. Hence the agar thing—I messed up my order forms because I was exhausted.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85dee86653504e75900835d42c4d50c0_M",
+        "_value": "\"Great,\" he says. \"It's really ruining my sleep. Hence the agar thing—I messed up my order forms because I was exhausted.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85dee86653504e75900835d42c4d50c0_F",
+        "_value": "\"Great,\" she says. \"It's really ruining my sleep. Hence the agar thing—I messed up my order forms because I was exhausted.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "85dee86653504e75900835d42c4d50c0_N",
+        "_value": "\"Great,\" they say. \"It's really ruining my sleep. Hence the agar thing—I messed up my order forms because I was exhausted.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e392dfd18f6344baa3d2984f7006c885",
+        "_value": "\"I don't know what it is or how it does it, but it gives me such a feeling of dread I just can't get back to sleep. Did you talk to <$NPC1:Fullname> already? Did <$NPC1:PronounSubject> tell you we went to medical first thing? Good, good.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e392dfd18f6344baa3d2984f7006c885_M",
+        "_value": "\"I don't know what it is or how it does it, but it gives me such a feeling of dread I just can't get back to sleep. Did you talk to <$NPC1:Fullname> already? Did he tell you we went to medical first thing? Good, good.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e392dfd18f6344baa3d2984f7006c885_F",
+        "_value": "\"I don't know what it is or how it does it, but it gives me such a feeling of dread I just can't get back to sleep. Did you talk to <$NPC1:Fullname> already? Did she tell you we went to medical first thing? Good, good.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e392dfd18f6344baa3d2984f7006c885_N",
+        "_value": "\"I don't know what it is or how it does it, but it gives me such a feeling of dread I just can't get back to sleep. Did you talk to <$NPC1:Fullname> already? Did they tell you we went to medical first thing? Good, good.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "887090dd7f4442d4a9b2ab923386fba9",
+        "_value": "\"I don't have any more information. Wish I could study it, but,\" <$NPC2:PronounSubject> shrugs. \"Now if you'll excuse me, these yeasts won't dehydrate themselves.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "887090dd7f4442d4a9b2ab923386fba9_M",
+        "_value": "\"I don't have any more information. Wish I could study it, but,\" he shrugs. \"Now if you'll excuse me, these yeasts won't dehydrate themselves.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "887090dd7f4442d4a9b2ab923386fba9_F",
+        "_value": "\"I don't have any more information. Wish I could study it, but,\" she shrugs. \"Now if you'll excuse me, these yeasts won't dehydrate themselves.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "887090dd7f4442d4a9b2ab923386fba9_N",
+        "_value": "\"I don't have any more information. Wish I could study it, but,\" they shrug. \"Now if you'll excuse me, these yeasts won't dehydrate themselves.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ddcefbd97c041418e43dc1d56b3e294",
+        "_value": "You find <$NPC3:Firstname> just as <$NPC3:PronounSubject> is taking <$NPC3:PronounPossAdj> lunch break.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ddcefbd97c041418e43dc1d56b3e294_M",
+        "_value": "You find <$NPC3:Firstname> just as he is taking his lunch break.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ddcefbd97c041418e43dc1d56b3e294_F",
+        "_value": "You find <$NPC3:Firstname> just as she is taking her lunch break.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ddcefbd97c041418e43dc1d56b3e294_N",
+        "_value": "You find <$NPC3:Firstname> just as they are taking their lunch break.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "385f6a2366c345d698a695066342a9d2",
+        "_value": "<$NPC3:PronounSubjectCap> tiredly listens to you explain what the others have shared. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "385f6a2366c345d698a695066342a9d2_M",
+        "_value": "He tiredly listens to you explain what the others have shared. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "385f6a2366c345d698a695066342a9d2_F",
+        "_value": "She tiredly listens to you explain what the others have shared. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "385f6a2366c345d698a695066342a9d2_N",
+        "_value": "They tiredly listen to you explain what the others have shared. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "eee73df777a04546a9d8ad99ca665250",
+        "_value": "\"It's the same for me. Shows up randomly, wakes me up. I can't move at all. It just lurks there in the corner of the room until I pass out again.\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "99e53f5fe4e54890b5400cbb80c6dc20",
+        "_value": "\"It's so… menacing. It's always looking right at me. It never even blinks,\" <$NPC3:PronounSubject> shivers."
+      },
+      {
+        "_displayName": "",
+        "_guid": "99e53f5fe4e54890b5400cbb80c6dc20_M",
+        "_value": "\"It's so… menacing. It's always looking right at me. It never even blinks,\" he shivers."
+      },
+      {
+        "_displayName": "",
+        "_guid": "99e53f5fe4e54890b5400cbb80c6dc20_F",
+        "_value": "\"It's so… menacing. It's always looking right at me. It never even blinks,\" she shivers."
+      },
+      {
+        "_displayName": "",
+        "_guid": "99e53f5fe4e54890b5400cbb80c6dc20_N",
+        "_value": "\"It's so… menacing. It's always looking right at me. It never even blinks,\" they shiver."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cd5eac442a9243a6a29e3772a1b2b257",
+        "_value": "\"I think it's real, though. And if it's real, it can be dealt with. Please figure something out. I don't want to see that thing again, ever.\"  \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7534d3e9312848c29aae6d63a09613bd",
+        "_value": "Maybe these three folks should have some time off soon. You also send a request out for their living quarters to get checked over for anything environmental — carbon monoxide? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7575a0395487489e9e713187662fdc5d",
+        "_value": "Content with your efforts, you go to bed."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fbdb349e7b2f43b2b231766fd08bd574",
+        "_value": "You fall asleep quickly. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "496a96a330c0493b9bdf965a4ec6011f",
+        "_value": "But your own pounding pulse wakes you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab72f06145294277856361f0b9c6e33e",
+        "_value": "You open your eyes, disoriented."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c7d54bbeb7f749b9b6fee748d4015076",
+        "_value": "Everything is normal. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ed06e15a035a47768d9062c200589712",
+        "_value": "Wait…"
+      },
+      {
+        "_displayName": "",
+        "_guid": "56fb5e6a85074b5c95095c8106243abe",
+        "_value": "(There it is.)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9a1985c2dca34d1eb6a8b3a4d0374029",
+        "_value": "You feel like you have to do something. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "04a7fc9cba064ba38fb8854a946fbe52",
+        "_value": "Your instincts cry out to either try to communicate, hide, or attack. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "94aaaa74f7794d09884f15bade6f3699",
+        "_value": "(Continue: Talk to the shadow)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c6515aebd9684721adee2acf7e983ae0",
+        "_value": "You try to communicate with the figure, but it does not answer. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9c7a702a52f540d3be9c5d2321e67d56",
+        "_value": "At some point you fell asleep, but the following morning you can't remember when, or how. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d310572c747144c580cc0ac5a9af0105",
+        "_value": "Not long after, you call the other three witnesses to talk. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "57da048fd2cf47438038df3fb5cf20e2",
+        "_value": "All three of them saw it again. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f4f0f9cb8e3141d0a131eeccfc92389e",
+        "_value": "The same night that you saw it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6238f337b3f945e8a95b47892eaf767e",
+        "_value": "\"I feel like it was trying to say something,\" <$NPC1:Firstname> suggests. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6238f337b3f945e8a95b47892eaf767e_M",
+        "_value": "\"I feel like it was trying to say something,\" <$NPC1:Firstname> suggests. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6238f337b3f945e8a95b47892eaf767e_F",
+        "_value": "\"I feel like it was trying to say something,\" <$NPC1:Firstname> suggests. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6238f337b3f945e8a95b47892eaf767e_N",
+        "_value": "\"I feel like it was trying to say something,\" <$NPC1:Firstname> suggests. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e92773d350b47de8e43083effe156b9",
+        "_value": "<$NPC2:Firstname> and <$NPC3:Firstname> agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e92773d350b47de8e43083effe156b9_MM",
+        "_value": "<$NPC2:Firstname> and <$NPC3:Firstname> agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e92773d350b47de8e43083effe156b9_FM",
+        "_value": "<$NPC2:Firstname> and <$NPC3:Firstname> agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e92773d350b47de8e43083effe156b9_NM",
+        "_value": "<$NPC2:Firstname> and <$NPC3:Firstname> agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e92773d350b47de8e43083effe156b9_MF",
+        "_value": "<$NPC2:Firstname> and <$NPC3:Firstname> agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e92773d350b47de8e43083effe156b9_FF",
+        "_value": "<$NPC2:Firstname> and <$NPC3:Firstname> agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e92773d350b47de8e43083effe156b9_NF",
+        "_value": "<$NPC2:Firstname> and <$NPC3:Firstname> agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e92773d350b47de8e43083effe156b9_MN",
+        "_value": "<$NPC2:Firstname> and <$NPC3:Firstname> agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e92773d350b47de8e43083effe156b9_FN",
+        "_value": "<$NPC2:Firstname> and <$NPC3:Firstname> agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e92773d350b47de8e43083effe156b9_NN",
+        "_value": "<$NPC2:Firstname> and <$NPC3:Firstname> agree. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a9745d81095a4316949e74e2e850f9a1",
+        "_value": "\"It was worse than before. This sense that it really wanted to speak, but couldn't…\" <$NPC3:Firstname> shivers. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a9745d81095a4316949e74e2e850f9a1_M",
+        "_value": "\"It was worse than before. This sense that it really wanted to speak, but couldn't…\" <$NPC3:Firstname> shivers. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a9745d81095a4316949e74e2e850f9a1_F",
+        "_value": "\"It was worse than before. This sense that it really wanted to speak, but couldn't…\" <$NPC3:Firstname> shivers. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a9745d81095a4316949e74e2e850f9a1_N",
+        "_value": "\"It was worse than before. This sense that it really wanted to speak, but couldn't…\" <$NPC3:Firstname> shivers. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "121758a1df53404d98ea133c32c7c9fa",
+        "_value": "\"I swear I heard it make sounds,\" <$NPC2:Firstname> says. \"Almost language, but not quite.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "121758a1df53404d98ea133c32c7c9fa_M",
+        "_value": "\"I swear I heard it make sounds,\" <$NPC2:Firstname> says. \"Almost language, but not quite.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "121758a1df53404d98ea133c32c7c9fa_F",
+        "_value": "\"I swear I heard it make sounds,\" <$NPC2:Firstname> says. \"Almost language, but not quite.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "121758a1df53404d98ea133c32c7c9fa_N",
+        "_value": "\"I swear I heard it make sounds,\" <$NPC2:Firstname> says. \"Almost language, but not quite.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "58531e77e571420c9c6236cb3ac7f802",
+        "_value": "The trio are clearly left feeling deeply unnerved."
+      },
+      {
+        "_displayName": "",
+        "_guid": "463b179a9afb401e8c6558cfe262c3fe",
+        "_value": "All four of you are silent for a few moments. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "036b763f1be14a0db7b46690b998851a",
+        "_value": "You promise to let them know if you learn anything more. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b551afffca1b4628afff726ca2757d41",
+        "_value": "(Continue: Throw something at the shadow)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6f625fae105f47fd8441811b10ce6a2f",
+        "_value": "You grab a book and throw it at the figure. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ed82094ac604738893dca3353a72093",
+        "_value": "Something flies toward your face and impacts it, hard. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a0271280f981415bb74bc72dbf2cb6b7",
+        "_value": "You wake up the next morning unsure how you fell asleep. You may have been knocked unconscious. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "eb70de13a4984f01ba1cb8b70d590e86",
+        "_value": "Not long after, you call the other three witnesses to talk. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f66a3bb2524a4d4a8d48c1d7b542d52a",
+        "_value": "All three of them saw it again. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c403cdb7e72e459ab417a66b5b0332cb",
+        "_value": "The same night that you saw it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "22c3d4f1c51548068f2a29d20e38a530",
+        "_value": "\"It threw something at me,\" <$NPC3:Firstname> says. <$NPC3:PronounPossAdjCap> tone is dull with fear. \"I couldn't move, so it hit my face.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "22c3d4f1c51548068f2a29d20e38a530_M",
+        "_value": "\"It threw something at me,\" <$NPC3:Firstname> says. His tone is dull with fear. \"I couldn't move, so it hit my face.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "22c3d4f1c51548068f2a29d20e38a530_F",
+        "_value": "\"It threw something at me,\" <$NPC3:Firstname> says. Her tone is dull with fear. \"I couldn't move, so it hit my face.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "22c3d4f1c51548068f2a29d20e38a530_N",
+        "_value": "\"It threw something at me,\" <$NPC3:Firstname> says. Their tone is dull with fear. \"I couldn't move, so it hit my face.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbd3fefad4764d6490bec53a696c1b5c",
+        "_value": "\"That confirms it's real, then, right?\" <$NPC2:Firstname> theorizes. \"It threw a binder at me, hard.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbd3fefad4764d6490bec53a696c1b5c_M",
+        "_value": "\"That confirms it's real, then, right?\" <$NPC2:Firstname> theorizes. \"It threw a binder at me, hard.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbd3fefad4764d6490bec53a696c1b5c_F",
+        "_value": "\"That confirms it's real, then, right?\" <$NPC2:Firstname> theorizes. \"It threw a binder at me, hard.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "dbd3fefad4764d6490bec53a696c1b5c_N",
+        "_value": "\"That confirms it's real, then, right?\" <$NPC2:Firstname> theorizes. \"It threw a binder at me, hard.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "c8edc454b73a4874a9b2efc59a5e7c2d",
+        "_value": "\"Clocked me with a mug,\" <$NPC1:Firstname> confirms. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c8edc454b73a4874a9b2efc59a5e7c2d_M",
+        "_value": "\"Clocked me with a mug,\" <$NPC1:Firstname> confirms. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c8edc454b73a4874a9b2efc59a5e7c2d_F",
+        "_value": "\"Clocked me with a mug,\" <$NPC1:Firstname> confirms. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c8edc454b73a4874a9b2efc59a5e7c2d_N",
+        "_value": "\"Clocked me with a mug,\" <$NPC1:Firstname> confirms. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "00201d15872e43359fbb349893ad3aef",
+        "_value": "All four of you are silent for a few moments. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "256a686fbeb34ce29a4d2ac0a8dab10d",
+        "_value": "You promise to let them know if you learn anything more. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "66b6623083864387a8f6caee0480163b",
+        "_value": "(Continue: Hide under the covers)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ff003f8d54bf473a8876336e083606fa",
+        "_value": "You pull the covers over your head and pretend that the figure isn't there."
+      },
+      {
+        "_displayName": "",
+        "_guid": "93da0d353bdc44d4893bf00bb8fe5efa",
+        "_value": "Your pounding heart eventually slows, exhausted. You fall asleep, even though you could've sworn you heard breathing just beyond the shield of your covers. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "678acc89276947b1a13c765885a12ee0",
+        "_value": "Not long after, you call the other three witnesses to talk.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "004513db977c4668bf56acc9bf8d0a53",
+        "_value": "All three of them saw it again. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6c80d86987e546638e9782e9614ecfc1",
+        "_value": "The same night that you saw it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ecd0dcef5bb4a6cb1b944ca04d1ef8b",
+        "_value": "\"It crawled right into bed with me this time, and I couldn't move a muscle,\" <$NPC3:Firstname> half whispers. <$NPC3:PronounPossAdjCap> eyes have a faraway, traumatized look."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ecd0dcef5bb4a6cb1b944ca04d1ef8b_M",
+        "_value": "\"It crawled right into bed with me this time, and I couldn't move a muscle,\" <$NPC3:Firstname> half whispers. His eyes have a faraway, traumatized look."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ecd0dcef5bb4a6cb1b944ca04d1ef8b_F",
+        "_value": "\"It crawled right into bed with me this time, and I couldn't move a muscle,\" <$NPC3:Firstname> half whispers. Her eyes have a faraway, traumatized look."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ecd0dcef5bb4a6cb1b944ca04d1ef8b_N",
+        "_value": "\"It crawled right into bed with me this time, and I couldn't move a muscle,\" <$NPC3:Firstname> half whispers. Their eyes have a faraway, traumatized look."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f470a554d074b3d81d1ee3ee40d1577",
+        "_value": "The other two nod and mumble—it happened to them, too. All three of them have dark circles etched under their eyes. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "91042ca7a24242ed9e9576df7a1da483",
+        "_value": "\"Stayed until I passed out, right there next to me,\" <$NPC1:Firstname> whispers."
+      },
+      {
+        "_displayName": "",
+        "_guid": "91042ca7a24242ed9e9576df7a1da483_M",
+        "_value": "\"Stayed until I passed out, right there next to me,\" <$NPC1:Firstname> whispers."
+      },
+      {
+        "_displayName": "",
+        "_guid": "91042ca7a24242ed9e9576df7a1da483_F",
+        "_value": "\"Stayed until I passed out, right there next to me,\" <$NPC1:Firstname> whispers."
+      },
+      {
+        "_displayName": "",
+        "_guid": "91042ca7a24242ed9e9576df7a1da483_N",
+        "_value": "\"Stayed until I passed out, right there next to me,\" <$NPC1:Firstname> whispers."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c8dbdc088a6745c8bcda92677a491fef",
+        "_value": "You suspect all three will have difficulty sleeping soundly for the rest of their lives."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cd30f8396d9044ab8a6fb2c759d21fad",
+        "_value": "All four of you are silent for a few moments. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5bcea1256d2843ef86637e622f99c46b",
+        "_value": "You promise to let them know if you learn anything more. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6a6455540ee148d18b1027bd7e9f8755",
+        "_value": "No one reports a return visit for the next night, or the night after. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "86f2728c66f0456d8cbc0f756c10559c",
+        "_value": "You find a little comfort in this. But the occasional disquieting thought of its indistinct face, its hunched and compressed posture, keeps occurring to you unbidden. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c78e5ba7dd78407b96dc1fa38955c5c3",
+        "_value": "You try to keep from thinking about it."
+      }
+    ]
+  }
+}

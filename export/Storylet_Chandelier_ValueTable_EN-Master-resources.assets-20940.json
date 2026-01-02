@@ -1,0 +1,277 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_Chandelier_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "8a27c5ab10674380ae247d19fd631927",
+        "_guid": "8a27c5ab10674380ae247d19fd631927",
+        "_value": "Your eyes open.\t"
+      },
+      {
+        "_displayName": "dffe82e38bce48beb51e138a6bbb4143",
+        "_guid": "dffe82e38bce48beb51e138a6bbb4143",
+        "_value": "The ship is quiet around you.\t "
+      },
+      {
+        "_displayName": "68b4aaebb64340f5a1f5f6932cdd51f7",
+        "_guid": "68b4aaebb64340f5a1f5f6932cdd51f7",
+        "_value": "Well. As quiet as it ever is.  "
+      },
+      {
+        "_displayName": "ebc1508fb80342e08f0be6ab4483c8ad",
+        "_guid": "ebc1508fb80342e08f0be6ab4483c8ad",
+        "_value": "Existence itself, the myriad little functions of life support systems, has its cumulative sound. A thrumming, you'd call it."
+      },
+      {
+        "_displayName": "20a2abac98da4aa9b523b46f7d8c5ae1",
+        "_guid": "20a2abac98da4aa9b523b46f7d8c5ae1",
+        "_value": "It's just you and that thrumming right now. The whole ship feels asleep.\t"
+      },
+      {
+        "_displayName": "73ab7d7c825349e6a151bbbf0ce78c7b",
+        "_guid": "73ab7d7c825349e6a151bbbf0ce78c7b",
+        "_value": "Except -- no. No, there is something.\t"
+      },
+      {
+        "_displayName": "5ac35d55728547a5b4d09d225b90d0cc",
+        "_guid": "5ac35d55728547a5b4d09d225b90d0cc",
+        "_value": "A feeling of expectation. Of something waiting for you.\t"
+      },
+      {
+        "_displayName": "44f4db5178614328b074049d46326fdd",
+        "_guid": "44f4db5178614328b074049d46326fdd",
+        "_value": "Out there, somewhere in the biome.\t"
+      },
+      {
+        "_displayName": "c8ac15e467aa47afb8781ad48f401ec6",
+        "_guid": "c8ac15e467aa47afb8781ad48f401ec6",
+        "_value": "[Obey: Obey the urge to get up and go.]\t"
+      },
+      {
+        "_displayName": "98aa7d996c0d4862850fb67ad2732c3a",
+        "_guid": "98aa7d996c0d4862850fb67ad2732c3a",
+        "_value": "[Rest: Stay in bed.]"
+      },
+      {
+        "_displayName": "0a079a60b6a743dbab1c2324716812e5",
+        "_guid": "0a079a60b6a743dbab1c2324716812e5",
+        "_value": "You get up.\t"
+      },
+      {
+        "_displayName": "80075820e9a541d1a93cf0d420a2fad9",
+        "_guid": "80075820e9a541d1a93cf0d420a2fad9",
+        "_value": "A pleasant night walk and a little sheepishness at your own misplaced intuition is surely the worst that can happen."
+      },
+      {
+        "_displayName": "a59f1cb18c3b4a6fa24549c9f7ad1e05",
+        "_guid": "a59f1cb18c3b4a6fa24549c9f7ad1e05",
+        "_value": "You stay in bed and close your eyes.\t"
+      },
+      {
+        "_displayName": "4a92a331166b47cd9899d1797d842af4",
+        "_guid": "4a92a331166b47cd9899d1797d842af4",
+        "_value": "There's plenty to do tomorrow, you can't be chasing a whim to run out and take a walk in the middle of the night."
+      },
+      {
+        "_displayName": "89d8e6ca345c487cab2b6cb8d83c3e05",
+        "_guid": "89d8e6ca345c487cab2b6cb8d83c3e05",
+        "_value": "A minute passes.\t"
+      },
+      {
+        "_displayName": "dfecfb2ebf3a4269a15761b1566680b1",
+        "_guid": "dfecfb2ebf3a4269a15761b1566680b1",
+        "_value": "Another."
+      },
+      {
+        "_displayName": "82380e773668468abaebffb4b6f00b00",
+        "_guid": "82380e773668468abaebffb4b6f00b00",
+        "_value": "Sleep is slipping away from the realm of possibility.\t"
+      },
+      {
+        "_displayName": "e059b45d2a414c3caaa0ef5dc34c8d7e",
+        "_guid": "e059b45d2a414c3caaa0ef5dc34c8d7e",
+        "_value": "More than that, that feeling of Something Waiting has increased.\t"
+      },
+      {
+        "_displayName": "d2e9b83ceb83448d9e53c4a974b6089f",
+        "_guid": "d2e9b83ceb83448d9e53c4a974b6089f",
+        "_value": "You'd better go.\t"
+      },
+      {
+        "_displayName": "65c18e35c8834d5a8c6b24699311776b",
+        "_guid": "65c18e35c8834d5a8c6b24699311776b",
+        "_value": "A soft beep pipes up from behind you."
+      },
+      {
+        "_displayName": "443e41b0934041f681526cd5af5dedca",
+        "_guid": "443e41b0934041f681526cd5af5dedca",
+        "_value": "\"Wait for me!\" Buddy says.\t"
+      },
+      {
+        "_displayName": "2c3ac78206d94be4a5a6a163dfcd45a4",
+        "_guid": "2c3ac78206d94be4a5a6a163dfcd45a4",
+        "_value": "It must have detected your movement and decoupled from its charging station to come along."
+      },
+      {
+        "_displayName": "d4d1815c969b4eac97527d479127969f",
+        "_guid": "d4d1815c969b4eac97527d479127969f",
+        "_value": "\"Are we going on an adventure?\" It asks cheerfully, rolling to a stop at your heel.\t"
+      },
+      {
+        "_displayName": "110cce5c3e2747caae7507ebdc0cae1d",
+        "_guid": "110cce5c3e2747caae7507ebdc0cae1d",
+        "_value": "\"Something like that,\" you say.\t"
+      },
+      {
+        "_displayName": "60c2cdcec4de42849ba1959bf5379416",
+        "_guid": "60c2cdcec4de42849ba1959bf5379416",
+        "_value": "With uncanny sureness, you navigate through the biome with Buddy wheeling at your side. You know where you're going, even though the biome is largely unfamiliar to you.\t"
+      },
+      {
+        "_displayName": "045fefe661ee4261ae9da5ead6424452",
+        "_guid": "045fefe661ee4261ae9da5ead6424452",
+        "_value": "Looking up, you see the illusion of moving stars on the ceiling. That \"sky\" is actually the concave inner surface of the habitat ring. If it were transparent, you wouldn't see the stars going past, but the other biomes of the habitat ring arching above you."
+      },
+      {
+        "_displayName": "9441626f3f2643948bf1a2976ae55b06",
+        "_guid": "9441626f3f2643948bf1a2976ae55b06",
+        "_value": "The feeling, like something is waiting for you, and you specifically, pulls at you. \t"
+      },
+      {
+        "_displayName": "c3b07f544f7c4ac1a6578f4ae1390cdc",
+        "_guid": "c3b07f544f7c4ac1a6578f4ae1390cdc",
+        "_value": "You find yourself at the mouth of a cave.\t"
+      },
+      {
+        "_displayName": "a7ab815ff6d94ee5ab1711fb7db70847",
+        "_guid": "a7ab815ff6d94ee5ab1711fb7db70847",
+        "_value": "You guess it stands to reason that the engineers decided caves are an environment worth replicating aboard."
+      },
+      {
+        "_displayName": "9ecd41216ada4cd48ca0f432b486dcb3",
+        "_guid": "9ecd41216ada4cd48ca0f432b486dcb3",
+        "_value": "You enter.\t"
+      },
+      {
+        "_displayName": "215f1d6a255a4bb2a63e0bb555488b8a",
+        "_guid": "215f1d6a255a4bb2a63e0bb555488b8a",
+        "_value": "Cool, fresh air washes over you as your breath is stolen away.\t"
+      },
+      {
+        "_displayName": "cce7f14403ae4c318130653cd116af59",
+        "_guid": "cce7f14403ae4c318130653cd116af59",
+        "_value": "You behold a wonder. Light — soft and yellow-white — has filled the air, emanating from something hanging from the revealed peak of the antechamber ceiling.\t"
+      },
+      {
+        "_displayName": "1b0eb2ad66ba4aacb11c0ee098f8d51c",
+        "_guid": "1b0eb2ad66ba4aacb11c0ee098f8d51c",
+        "_value": "Tendrils pearled with glowing globules descend from a central cluster and rise again in soft curves to anchor elsewhere in the ceiling.\t"
+      },
+      {
+        "_displayName": "e6a604fbfe6240afa69c3cb0f0515de9",
+        "_guid": "e6a604fbfe6240afa69c3cb0f0515de9",
+        "_value": "This.\t  "
+      },
+      {
+        "_displayName": "efd48f9c9f5f40d48c06f91ee1a8a106",
+        "_guid": "efd48f9c9f5f40d48c06f91ee1a8a106",
+        "_value": "This was what was waiting for you."
+      },
+      {
+        "_displayName": "2b76aee0247348e9a09e7451039e228e",
+        "_guid": "2b76aee0247348e9a09e7451039e228e",
+        "_value": "You almost feel like something has deliberately made an effort to delight you.\t"
+      },
+      {
+        "_displayName": "a7d92772545c47819d8f6e8930bb3680",
+        "_guid": "a7d92772545c47819d8f6e8930bb3680",
+        "_value": "This bioluminescent phenomenon…\t"
+      },
+      {
+        "_displayName": "d87f7d198c23421ca2e6c12a53c73642",
+        "_guid": "d87f7d198c23421ca2e6c12a53c73642",
+        "_value": "The feeling that brought you here persists, you realize.\t"
+      },
+      {
+        "_displayName": "400ebd97394047ad967373eba08dcfa3",
+        "_guid": "400ebd97394047ad967373eba08dcfa3",
+        "_value": "You look at this chandelier more closely, straining your eyes into the dark corners of its furthest tendrils."
+      },
+      {
+        "_displayName": "2f5e70eb235b435996ac47b93b93dc2a",
+        "_guid": "2f5e70eb235b435996ac47b93b93dc2a",
+        "_value": "There's something else to be seen here, you can't leave until you see it.\t"
+      },
+      {
+        "_displayName": "c42610e098dd4f1da81a7ac576b2a4fc",
+        "_guid": "c42610e098dd4f1da81a7ac576b2a4fc",
+        "_value": "\"Wow!\" Buddy exclaims."
+      },
+      {
+        "_displayName": "8d20053845fc432387c1214f8afdc7b6",
+        "_guid": "8d20053845fc432387c1214f8afdc7b6",
+        "_value": "You look at it, and it points at...\t"
+      },
+      {
+        "_displayName": "8baee73b810f4af5aa5379517f605fc3",
+        "_guid": "8baee73b810f4af5aa5379517f605fc3",
+        "_value": "You.\t "
+      },
+      {
+        "_displayName": "057d5f3ed17f42c89133956d7542ed99",
+        "_guid": "057d5f3ed17f42c89133956d7542ed99",
+        "_value": "Your hands. Your veins are glowing, soft white just like the chandelier, illumination pushing up through your skin in rivulets."
+      },
+      {
+        "_displayName": "b64c3ccb49524345ba75ea54ae4349fd",
+        "_guid": "b64c3ccb49524345ba75ea54ae4349fd",
+        "_value": "[Feeling: You focus on the way you feel.]\t"
+      },
+      {
+        "_displayName": "3c67605f4b7c4168a7eefcd80d1860f5",
+        "_guid": "3c67605f4b7c4168a7eefcd80d1860f5",
+        "_value": "[View: You focus on the sight of it.]\t"
+      },
+      {
+        "_displayName": "c9fdcb5d677a4342bedeadcf022866a8",
+        "_guid": "c9fdcb5d677a4342bedeadcf022866a8",
+        "_value": "[Meaning: You focus on what this might mean.]\t"
+      },
+      {
+        "_displayName": "ee1548f2c60041b785304627653addd1",
+        "_guid": "ee1548f2c60041b785304627653addd1",
+        "_value": "It feels familiar, somehow, like holding a warm coffee mug. Your cells are taking up this glow.  \t"
+      },
+      {
+        "_displayName": "5d0347e239304991bd9f309836076cc2",
+        "_guid": "5d0347e239304991bd9f309836076cc2",
+        "_value": "You try to see what’s happening to you. You try to brush the glow off of your hands, but its persistence just confirms the glow is coming from beneath your skin, within your blood.\t"
+      },
+      {
+        "_displayName": "3717508160f449409839aa43fc317cbb",
+        "_guid": "3717508160f449409839aa43fc317cbb",
+        "_value": "You turn your thoughts inward. It's as if this thing is telling you you're somehow the same. Connected, at least. That has to be it, right?  "
+      },
+      {
+        "_displayName": "730362ec2fe64141bef7a0e56404d15d",
+        "_guid": "730362ec2fe64141bef7a0e56404d15d",
+        "_value": "No sooner have you had that thought then the light in your veins and the light draped throughout the cave fade."
+      },
+      {
+        "_displayName": "f63282e6e3434672a723759984ab07c1",
+        "_guid": "f63282e6e3434672a723759984ab07c1",
+        "_value": "You are left in darkness."
+      }
+    ]
+  }
+}

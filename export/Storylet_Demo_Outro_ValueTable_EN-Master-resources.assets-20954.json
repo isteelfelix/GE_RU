@@ -1,0 +1,67 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_Demo_Outro_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "375a58d3b2bb4197ace4bcdc4aeed0d6",
+        "_guid": "375a58d3b2bb4197ace4bcdc4aeed0d6",
+        "_value": "You are summoned to an unfamiliar area of the ship."
+      },
+      {
+        "_displayName": "41c0921426e746c3bc169db6d6e04be5",
+        "_guid": "41c0921426e746c3bc169db6d6e04be5",
+        "_value": "The excitement in the voices of your team members was obvious, even over comms. "
+      },
+      {
+        "_displayName": "98931f3632a341c5afbf733b516dcd4e",
+        "_guid": "98931f3632a341c5afbf733b516dcd4e",
+        "_value": "\"We did it, we found a way into one of the access tunnels. Finally!\" <$NPC1:Firstname> exulted. "
+      },
+      {
+        "_displayName": "98931f3632a341c5afbf733b516dcd4e_M",
+        "_guid": "98931f3632a341c5afbf733b516dcd4e_M",
+        "_value": "\"We did it, we found a way into one of the access tunnels. Finally!\" <$NPC1:Firstname> exulted. "
+      },
+      {
+        "_displayName": "98931f3632a341c5afbf733b516dcd4e_F",
+        "_guid": "98931f3632a341c5afbf733b516dcd4e_F",
+        "_value": "\"We did it, we found a way into one of the access tunnels. Finally!\" <$NPC1:Firstname> exulted. "
+      },
+      {
+        "_displayName": "98931f3632a341c5afbf733b516dcd4e_N",
+        "_guid": "98931f3632a341c5afbf733b516dcd4e_N",
+        "_value": "\"We did it, we found a way into one of the access tunnels. Finally!\" <$NPC1:Firstname> exulted. "
+      },
+      {
+        "_displayName": "c7219353fd0a447b9eed7170aa75c85d",
+        "_guid": "c7219353fd0a447b9eed7170aa75c85d",
+        "_value": "You follow in their footsteps along a long, long tunnel, shushing Buddy every time it repeats \"Local coordinate data not found! Locational triangulation system inoperative!\""
+      },
+      {
+        "_displayName": "c4920339772b46dca2968479033180a4",
+        "_guid": "c4920339772b46dca2968479033180a4",
+        "_value": "You hear hints of human activity ahead, and you perceive a vast open space long before you enter it. "
+      },
+      {
+        "_displayName": "88dc5333f578405bacf4375d54f47426",
+        "_guid": "88dc5333f578405bacf4375d54f47426",
+        "_value": "Many are here before you, all turned toward a flat wall, ready. "
+      },
+      {
+        "_displayName": "7aff164e27254d4ca550eff4f8824e71",
+        "_guid": "7aff164e27254d4ca550eff4f8824e71",
+        "_value": "No, a door. "
+      }
+    ]
+  }
+}

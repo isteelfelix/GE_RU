@@ -1,0 +1,372 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "OnboardingMessages_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "55e233565d5683b439ce40bb62fc3ccd",
+        "_guid": "55e233565d5683b439ce40bb62fc3ccd",
+        "_value": "Investigating The Trees"
+      },
+      {
+        "_displayName": "6d9fccd92feacc348b276522aeb41be8",
+        "_guid": "6d9fccd92feacc348b276522aeb41be8",
+        "_value": "Everyone is housed, fed, watered and warmed. Attention should now be turned toward what is happening in the forested areas."
+      },
+      {
+        "_displayName": "d4c877bebe6f74344a83b547db3618a2",
+        "_guid": "d4c877bebe6f74344a83b547db3618a2",
+        "_value": "Ecological Studies"
+      },
+      {
+        "_displayName": "f935d61887c92c14899dd1b799b1f6c8",
+        "_guid": "f935d61887c92c14899dd1b799b1f6c8",
+        "_value": "These trees seem to be in a state of standing decay, but the cause is not immediately obvious.\r\nWe’ll need proper facilities and capable personnel to conduct a detailed investigation!"
+      },
+      {
+        "_displayName": "7afa6c653830c204ca39817642312e0c",
+        "_guid": "7afa6c653830c204ca39817642312e0c",
+        "_value": "A <style=\"B2\">Research Center</style> built as an extension of the Hub will serve as our nerve center for ecological studies. It will need trained <style=\"B2\">Ecologists</style> to operate it."
+      },
+      {
+        "_displayName": "79ef0d6fac065dd479d54d38ba952642",
+        "_guid": "79ef0d6fac065dd479d54d38ba952642",
+        "_value": "Research Expeditions"
+      },
+      {
+        "_displayName": "1912e4b4ad799584891065c4094b88c6",
+        "_guid": "1912e4b4ad799584891065c4094b88c6",
+        "_value": "Our new <style=\"B2\">Research Center</style> enables us to conduct an initial <style=\"B2\">Research Expedition</style>.\nI am unable to doubt this will foster understanding of the troubles besetting this biome!"
+      },
+      {
+        "_displayName": "5e6fb5c92e9a6394fa4bfb8b34ce52a9",
+        "_guid": "5e6fb5c92e9a6394fa4bfb8b34ce52a9",
+        "_value": "Survey Complete"
+      },
+      {
+        "_displayName": "5fda2daf50768d44c9c48158d8b2a225",
+        "_guid": "5fda2daf50768d44c9c48158d8b2a225",
+        "_value": "The initial <style=\"B2\">Research Expedition</style> is complete! The ecologists will continue analyzing the results.\nIn the intermediary, let's ensure everyone here still has everything they need to be warm and alive."
+      },
+      {
+        "_displayName": "edcd915782b2ea040a0474becd9715a0",
+        "_guid": "edcd915782b2ea040a0474becd9715a0",
+        "_value": "Bugs In The System"
+      },
+      {
+        "_displayName": "135493dd62fa04545a1f60dee72b589a",
+        "_guid": "135493dd62fa04545a1f60dee72b589a",
+        "_value": "The research data analysis is complete! Trees in this biome are being ravaged by legions of truly insatiable pine beetles. This could be much better!"
+      },
+      {
+        "_displayName": "e431891a4957102499199e302aabbb7f",
+        "_guid": "e431891a4957102499199e302aabbb7f",
+        "_value": "How or why is unknown, but these critters are causing catastrophic calamity to the biome's forests. \nNeedless to say, without them, the biome itself will fail. The loss of an entire biome would almost certainly doom us!"
+      },
+      {
+        "_displayName": "baad705bbfaa3104da6a694f31d7a864",
+        "_guid": "baad705bbfaa3104da6a694f31d7a864",
+        "_value": "Further <style=\"B2\">Research Expeditions</style> will provide crucial data toward devising methods to contain the swarm. I believe in human resilience!"
+      },
+      {
+        "_displayName": "4d06e8882ac63c640a986e530f6ad1a7",
+        "_guid": "4d06e8882ac63c640a986e530f6ad1a7",
+        "_value": "Slowing The Swarm"
+      },
+      {
+        "_displayName": "f2b40cc8742e0a44c89877e999b52500",
+        "_guid": "f2b40cc8742e0a44c89877e999b52500",
+        "_value": "We should begin development of a <style=\"B2\">Resonance Relay</style> right away. \r\nThe <style=\"B2\">Research Center</style> can greenlight that <style=\"B2\">Research Project</style>. "
+      },
+      {
+        "_displayName": "e79a3acaa21d1d64295c6996ba8a28cf",
+        "_guid": "e79a3acaa21d1d64295c6996ba8a28cf",
+        "_value": "Resonance Relays"
+      },
+      {
+        "_displayName": "cfce905196bfe30489c6cb269dcd2491",
+        "_guid": "cfce905196bfe30489c6cb269dcd2491",
+        "_value": "After rigorous analysis, Ecologists have identified a measure to <i>temporarily</i> alter the swarm’s movements."
+      },
+      {
+        "_displayName": "823727b26c0c13248a59fe099ac53d21",
+        "_guid": "823727b26c0c13248a59fe099ac53d21",
+        "_value": "Research And Development"
+      },
+      {
+        "_displayName": "e2cfc738d48d62b468677513814c614a",
+        "_guid": "e2cfc738d48d62b468677513814c614a",
+        "_value": "I have good news! Our ecologists have a \"hunch\" - whatever that means! And so, they're requesting that we allocate resources to the Research Center for investigation into the \"post-decay\" biology of the forests."
+      },
+      {
+        "_displayName": "d29334edd9cf5184e9652373fc98fa6e",
+        "_guid": "d29334edd9cf5184e9652373fc98fa6e",
+        "_value": "Further investigation will also need to take place on the forests still unaffected by the swarms. "
+      },
+      {
+        "_displayName": "95f094c0988e46547ac292828f7abd27",
+        "_guid": "95f094c0988e46547ac292828f7abd27",
+        "_value": "As you might have noticed, the cold is  afflicting our workers quite badly. \nIt would seem your human-flesh wasn't built for the extreme weather in this biome."
+      },
+      {
+        "_displayName": "32d33367089099c4791ee6c98111f162",
+        "_guid": "32d33367089099c4791ee6c98111f162",
+        "_value": "An <style=\"B2\">Ecology Lab</style> will train crew into <style=\"H2\">Ecologists</style>. They will also require <style=\"B2\">Supplies</style>. ."
+      },
+      {
+        "_displayName": "cfb80beb8508a1446a2c81f1c3f87831",
+        "_guid": "cfb80beb8508a1446a2c81f1c3f87831",
+        "_value": "Infestation!"
+      },
+      {
+        "_displayName": "1cdac0f1535108c4ab18d2b6c9e2be1d",
+        "_guid": "1cdac0f1535108c4ab18d2b6c9e2be1d",
+        "_value": "A swarm of those tree-eating beetles has moved into this structure- my thesis is that they’re reproducing in there, frenetically!\r\nMost importantly, the structure is non-functional. We must remove them and restore operations."
+      },
+      {
+        "_displayName": "710b971a540df324786cdbf071e20458",
+        "_guid": "710b971a540df324786cdbf071e20458",
+        "_value": "Expanding Our Knowledge"
+      },
+      {
+        "_displayName": "2460cccab48400141839c55518c9c3a4",
+        "_guid": "2460cccab48400141839c55518c9c3a4",
+        "_value": "We’re making progress! More <style=\"B2\">Ecologists</style> and data from <style=\"B2\">Research Expeditions</style> will hasten our understanding of these swarms."
+      },
+      {
+        "_displayName": "536586f508171314fa5833921ab3500b",
+        "_guid": "536586f508171314fa5833921ab3500b",
+        "_value": "Research Pheromone Traps"
+      },
+      {
+        "_displayName": "e695a3fdae1436d4ebb1210f8cb01bc5",
+        "_guid": "e695a3fdae1436d4ebb1210f8cb01bc5",
+        "_value": "A breakthrough! Some clever humans at the <style=\"B2\">Research Center</style> have just presented promising findings on the efficacy of <style=\"B2\">Pheromone Traps</style>."
+      },
+      {
+        "_displayName": "115d24b39e684ca4ba456248fab31243",
+        "_guid": "115d24b39e684ca4ba456248fab31243",
+        "_value": "<style=\"B2\">Pheromone Traps</style> would allow us to lure the swarm to designated areas, perfect for capturing offending beetles!\nPreparations can begin once we greenlight the <style=\"B2\">Research Project</style> at the <style=\"B2\">Research Center</style>"
+      },
+      {
+        "_displayName": "e1edc2e30741b8343814c4b9f9ee2902",
+        "_guid": "e1edc2e30741b8343814c4b9f9ee2902",
+        "_value": "Placing Traps"
+      },
+      {
+        "_displayName": "c05303e07de427641bcf7602b9cb0e9b",
+        "_guid": "c05303e07de427641bcf7602b9cb0e9b",
+        "_value": "Our Ecologists have finished designing the schematics for <style=\"B2\">Pheromone Traps</style>!"
+      },
+      {
+        "_displayName": "77f778056d5203f4c9ca1f24f22d3be9",
+        "_guid": "77f778056d5203f4c9ca1f24f22d3be9",
+        "_value": "Once placed in a forested area, the <style=\"B2\">Pheromone Traps</style> will attract a nearby swarm. \r\nLured swarms should stay occupied and stationary long enough for us to contain them."
+      },
+      {
+        "_displayName": "49fe5220935e08348bdef8f1c92437c9",
+        "_guid": "49fe5220935e08348bdef8f1c92437c9",
+        "_value": "Containing Bugs"
+      },
+      {
+        "_displayName": "4539f314b2ab12b4eb181de1bc59f2f3",
+        "_guid": "4539f314b2ab12b4eb181de1bc59f2f3",
+        "_value": "We're ready to contain these insatiable beetles!"
+      },
+      {
+        "_displayName": "ebef132df18ad20438441951630c0467",
+        "_guid": "ebef132df18ad20438441951630c0467",
+        "_value": "Entomological ingenuity has devised means of containing the beetles within our pre-built <style=\"B2\">Pheromone Traps</style>. Each trap has containment capacity for three swarm masses. \nWhat <i>won't</i> a borderline fetishistic obsession with insects produce?"
+      },
+      {
+        "_displayName": "45cabcc86d453f3459aa3016f39cd480",
+        "_guid": "45cabcc86d453f3459aa3016f39cd480",
+        "_value": "Reaching The Grasslands"
+      },
+      {
+        "_displayName": "3929a4bb0e34f004aaa172b39c7673d7",
+        "_guid": "3929a4bb0e34f004aaa172b39c7673d7",
+        "_value": "I have recovered a piece of the earlier broadcast, and can confirm it originated from the Hub in the Grasslands!\nIt appears they attempted to send schematics for a project to restore inter-biome connectivity."
+      },
+      {
+        "_displayName": "97e3a732346e3f14895167ab6f9af590",
+        "_guid": "97e3a732346e3f14895167ab6f9af590",
+        "_value": "The message’s corruption prevents me from completing a true rebuild of these schematics. However, I was able to replicate the design for a structure that <i>should</i> function similarly!"
+      },
+      {
+        "_displayName": "3ced7cc536a08ce4ba86d059ad36488e",
+        "_guid": "3ced7cc536a08ce4ba86d059ad36488e",
+        "_value": "We have recovered schematics for the <style=\"B2\">Biome Bridge</style>. \r\nAgainst all odds, our stranded crew has resisted hypothermia and being suffocated by beetles. Restoring contact will probably begin the process of healing from these rather traumatic events!"
+      },
+      {
+        "_displayName": "331c043620b57c5459b74169b7157086",
+        "_guid": "331c043620b57c5459b74169b7157086",
+        "_value": "Going The Distance"
+      },
+      {
+        "_displayName": "9ded8fd48ef0b6547bf93a873f04c5a8",
+        "_guid": "9ded8fd48ef0b6547bf93a873f04c5a8",
+        "_value": "Crew in the Grasslands have been busy while you were... wherever you were. They managed to finish the bridge project between both biomes!"
+      },
+      {
+        "_displayName": "0e6cfd2416f4342478e89d56a3fef413",
+        "_guid": "0e6cfd2416f4342478e89d56a3fef413",
+        "_value": "And just in time, it looks like! There's nothing left for them to build with here, so they'll need to rely on the <style=\"h1\">Prefabs</style> sourced from the folks working over in the <style=\"h1\">Taiga</style>."
+      },
+      {
+        "_displayName": "4792021150610694c9e75bba0338c5fe",
+        "_guid": "4792021150610694c9e75bba0338c5fe",
+        "_value": "Let's <style=\"b1\">Activate</style> the <style=\"b1\">Transfer Hub</style> and initiate the exciting adventures of inter-biome trade!"
+      },
+      {
+        "_displayName": "ba10735638c4ad14886809fc6d1ba23e",
+        "_guid": "ba10735638c4ad14886809fc6d1ba23e",
+        "_value": "Changing Biomes"
+      },
+      {
+        "_displayName": "1862c081c3ed6584db1f9b94b21fce64",
+        "_guid": "1862c081c3ed6584db1f9b94b21fce64",
+        "_value": "Can you feel that? It's the sweet sound of inter-biome trade! The Grasslands are now recieveing Prefabs from the crews working in the Taiga."
+      },
+      {
+        "_displayName": "df2bc33be00adb94ca450770cb26b20c",
+        "_guid": "df2bc33be00adb94ca450770cb26b20c",
+        "_value": "It also means that we can now move freely between both biomes! "
+      },
+      {
+        "_displayName": "213f749aa9658ca4eb4bfe20c531cb46",
+        "_guid": "213f749aa9658ca4eb4bfe20c531cb46",
+        "_value": "Waste Separator"
+      },
+      {
+        "_displayName": "2f767f12d4330694a949cf572c8f5819",
+        "_guid": "2f767f12d4330694a949cf572c8f5819",
+        "_value": "Accumulating waste by this means was not intended to be a sustainable solution, it is time to make amends and process our waste products."
+      },
+      {
+        "_displayName": "2c2b9b8a6fc4c764ea6f237342a099d6",
+        "_guid": "2c2b9b8a6fc4c764ea6f237342a099d6",
+        "_value": "We can use a <style=\"B1>Waste Separator</style> to process stored <style=\"B1>Organic Waste</style> out into <style=\"B1\">Waste Water</style> and <style=\"B1\">Waste Solids</style>."
+      },
+      {
+        "_displayName": "b30d8325d03268149bb8b6121639d626",
+        "_guid": "b30d8325d03268149bb8b6121639d626",
+        "_value": "As you might have noticed, <style=\"B1\">Organic Waste</style> has become something of a problem since you've been away."
+      },
+      {
+        "_displayName": "298772cfccfd7d9498918fd3c0824d4f",
+        "_guid": "298772cfccfd7d9498918fd3c0824d4f",
+        "_value": "Unfortunately it's too cold in the Taiga biome to function properly, so we'll only be able to construct them in the Grasslands."
+      },
+      {
+        "_displayName": "2073d589e4758844da36b7af0bbdae82",
+        "_guid": "2073d589e4758844da36b7af0bbdae82",
+        "_value": "Transferring Waste"
+      },
+      {
+        "_displayName": "731ab36b07df20e4484e9e423bd30f96",
+        "_guid": "731ab36b07df20e4484e9e423bd30f96",
+        "_value": "With our <style=\"B1\">Waste Separator</style> now sucessfully processing <style=\"B1\">Organic waste</style>, we can begin transferring the stored waste from the Taiga biome."
+      },
+      {
+        "_displayName": "09bb7ca461ecfea4599e670f16910cb4",
+        "_guid": "09bb7ca461ecfea4599e670f16910cb4",
+        "_value": "We'll need to instruct the <style=\"B1\">Transfer Station</style> to Import or Export waste in each respective biome. "
+      },
+      {
+        "_displayName": "cb927b847a438f847b98804b19035fa8",
+        "_guid": "cb927b847a438f847b98804b19035fa8",
+        "_value": "Once activated, the Transfer station will begin to collect organic waste from, or distribute to, any Organic Waste Storage structure with the <style=\"H1><i>Allow Transfers</i></style> setting active."
+      },
+      {
+        "_displayName": "535d5667fb93ef140825be63ef26df24",
+        "_guid": "535d5667fb93ef140825be63ef26df24",
+        "_value": "Entertaining the Masses"
+      },
+      {
+        "_displayName": "7f4408880120e06458ba0c36613d8096",
+        "_guid": "7f4408880120e06458ba0c36613d8096",
+        "_value": "Some crew find the limited ‘daylight’ and activities in this biome depressing! The emails are quite insistent.\r\nYou’ll need to provide <style=\"B2\">Entertainment</style> to maintain morale in these harsh conditions!"
+      },
+      {
+        "_displayName": "67f1dc0f57f393b40907a5b8e821d42d",
+        "_guid": "67f1dc0f57f393b40907a5b8e821d42d",
+        "_value": "The <style=\"B2\">Resonance Relay</style> development project is complete! \r\nNot a moment too soon, since each female beetle can lay 100 eggs at a time! "
+      },
+      {
+        "_displayName": "9b582b5f3a41c324d91e657fe3981bd2",
+        "_guid": "9b582b5f3a41c324d91e657fe3981bd2",
+        "_value": "We’re now able to construct a <style=\"B2\">Resonance Relay</style> beside our <style=\"B2\">Research Center</style>. "
+      },
+      {
+        "_displayName": "6c59381edf666524d97b552edae1c020",
+        "_guid": "6c59381edf666524d97b552edae1c020",
+        "_value": "The <style=\"B2\">Research Center</style> has unlocked <style=\"B2\">Research Expedition</style> actions on certain tiles!"
+      },
+      {
+        "_displayName": "28557ff85afa4e84dbec9b6c59ebec97",
+        "_guid": "28557ff85afa4e84dbec9b6c59ebec97",
+        "_value": "You need more <style=\"B1\">Technicians</style> to operate your structures!\nRemember, satisfied <style=\"B1\">Crew</style> from habitats can be trained into <style=\"B1\">Technicians</style> at a local <style=\"B1\">Technicians' Depot</style>. They'll then be available to operate any structure in your settlement!"
+      },
+      {
+        "_displayName": "f67d124d698cb764eaa9d33be5303733",
+        "_guid": "f67d124d698cb764eaa9d33be5303733",
+        "_value": "Training Technicians"
+      },
+      {
+        "_displayName": "5945a1cdb2cf2394f99f56731ba23df1",
+        "_guid": "5945a1cdb2cf2394f99f56731ba23df1",
+        "_value": "With these mass timber <style=\"B2\">Prefabs</style>, we'll be able to set up a viable community here.\nYou'll probably live long enough to reestablish contact with the Grasslands!"
+      },
+      {
+        "_displayName": "a374af95ff7670744848d6e933918385",
+        "_guid": "a374af95ff7670744848d6e933918385",
+        "_value": "Sparsely covered human skin is ill-suited for this biome’s extreme cold.\nThankfully for your furless flesh, schematics for a <style=\"B2\">Community Heat Pump</style> were stored in this biome’s hub. It uses quite a bit of <style=\"Sprite\">power</style> <style=\"B2\">Power</style>, a small price to pay for the health and safety of your crew!"
+      },
+      {
+        "_displayName": "3c117b6cd99f9f94d9630bfa80f6c226",
+        "_guid": "3c117b6cd99f9f94d9630bfa80f6c226",
+        "_value": "Out of the Cold"
+      },
+      {
+        "_displayName": "8e3dda5a2febf7a47a55b2fb42f7a9af",
+        "_guid": "8e3dda5a2febf7a47a55b2fb42f7a9af",
+        "_value": "These massive <style=\"B1\">Scrubbers</style> currently prevent us from ecological collapse, but siphon all available <style=\"B1\">Power</style>. \nYou'll need to reclaim some<style=\"Sprite\">power</style><style=\"B1\">Power</style> to operate more advanced structures."
+      },
+      {
+        "_displayName": "e760a7a84f884c5468d141f6facf0623",
+        "_guid": "e760a7a84f884c5468d141f6facf0623",
+        "_value": "We can construct a <style=\"B1\">Power Recycler</style> in one of the remaining <style=\"B1\">Hub Sockets</style>. \nThat will allow us to optimize <style=\"B1\">Power</style> use throughout the ship, and channel it to this biome. "
+      },
+      {
+        "_displayName": "1bcd4e1b19b434e43913a7a087a8d687",
+        "_guid": "1bcd4e1b19b434e43913a7a087a8d687",
+        "_value": "We now have enough <style=\"b1\">Technicians</style> to operate the <style=\"b1\">Cricket Farm</style>. A highly nutritious yet extremely divisive source of protein is almost within reach!\n<style=\"h1\">[Enable the cricket farm using the toggle]</style>"
+      },
+      {
+        "_displayName": "0fdd70620c50c824193ca85610e76899",
+        "_guid": "0fdd70620c50c824193ca85610e76899",
+        "_value": "Removing Rubble"
+      },
+      {
+        "_displayName": "21a60a3f37959e44b84ac7830245948a",
+        "_guid": "21a60a3f37959e44b84ac7830245948a",
+        "_value": "Lingering <style=\"b1\">Rubble</style> can be quite the eyesore!\nA <style=\"b1\">Material Waste Storage</style> structure would enable you to remove it. Your crew would likely appreciate that."
+      },
+      {
+        "_displayName": "78786c7f40957b848a4bc3b243b61a1d",
+        "_guid": "78786c7f40957b848a4bc3b243b61a1d",
+        "_value": "Text"
+      }
+    ]
+  }
+}

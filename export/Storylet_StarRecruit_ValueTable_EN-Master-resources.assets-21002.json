@@ -1,0 +1,747 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_StarRecruit_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "e5cea35425154bbd96d97677820b3d20",
+        "_value": "A warning beep interrupts your concentration. Cheerfully but ominously, Buddy says, \"prepare for a visitor.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5363a32beb0e4e4ab36c04e0c80d13de",
+        "_value": "You don't ask, knowing Buddy will explain."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f17edd197cf44798154cbe06eed5ae1",
+        "_value": "\"In the past 48 hours you've received 78 non-automated emails with similar content from the same person. I took the liberty of categorizing them as spam! However, the device of origin is now rapidly approaching.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8678e56f22b54a07bf537fab20e894dc",
+        "_value": "[What: Ask why it waited to tell you.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e298cb8a23b8454eaa96a4e0d3306127",
+        "_value": "[Danger: Ask if you're in danger.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7d38205ff34d40549bcec2291749d4f4",
+        "_value": "[Want: Ask what this person wants.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fdb01f9a02fa48cbbc0f6f20a9857c9f",
+        "_value": "Your cheerful little secretary's decision matrices may need some fine tuning. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "77aa4f463aae4e62a1f996408fc4bfa1",
+        "_value": "Buddy holds up its metal hands. \"The emails matched my standard spam detection algorithm with only a small risk of escalation!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "583341a5473e4cd68d16dc56e93bde57",
+        "_value": "Could they be looking for a fight? \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "94e04511aa7f46088052fcb8269ee291",
+        "_value": "Buddy is silent for two seconds longer than you would have liked."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fbe344ce46fc401d93adc9b64f3c287f",
+        "_value": "\"It seems unlikely,\" it says. \"But not impossible!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cd32d5ab7b124d4c88b062cc2dd7532d",
+        "_value": "With seventy-eight emails in two days, you'd think the author would state their issue clearly.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ebad3c7f2284630b720c68c08efb173",
+        "_value": "\"<$NPC1:PronounSubjectCap> has stated repeatedly that <$NPC1:PronounSubject> wishes to meet to discuss a very exciting opportunity for you!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ebad3c7f2284630b720c68c08efb173_M",
+        "_value": "\"He has stated repeatedly that he wishes to meet to discuss a very exciting opportunity for you!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ebad3c7f2284630b720c68c08efb173_F",
+        "_value": "\"She has stated repeatedly that she wishes to meet to discuss a very exciting opportunity for you!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6ebad3c7f2284630b720c68c08efb173_N",
+        "_value": "\"They have stated repeatedly that they wish to meet to discuss a very exciting opportunity for you!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bec284e9d73d44f5bc43c9a6611371e3",
+        "_value": "You ask if Buddy did a textual tone analysis."
+      },
+      {
+        "_displayName": "",
+        "_guid": "903130a337de417cb10424c1548660ab",
+        "_value": "\"I could only detect primary urgency but no secondary emotion or motive,\" Buddy says. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb659e11ffcc47e0b82dc97621fce634",
+        "_value": "Before you can formulate a concrete plan of action, there's a knock at your door."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7729b0a493034a1b87ec43d0bfe89087",
+        "_value": "And before you can say anything, Buddy opens it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9b449865cd9848d4b0802a15d45a34b6",
+        "_value": "\"Hello! This is the Caretaker's quarters!\" Buddy says happily."
+      },
+      {
+        "_displayName": "",
+        "_guid": "822a65b0b711438fbc208f85599475ce",
+        "_value": "<$NPC1:Fullname> appears silhouetted in your doorway. <$NPC1:PronounSubjectCap> immediately looks you dead in the eyes."
+      },
+      {
+        "_displayName": "",
+        "_guid": "822a65b0b711438fbc208f85599475ce_M",
+        "_value": "<$NPC1:Fullname> appears silhouetted in your doorway. He immediately looks you dead in the eyes."
+      },
+      {
+        "_displayName": "",
+        "_guid": "822a65b0b711438fbc208f85599475ce_F",
+        "_value": "<$NPC1:Fullname> appears silhouetted in your doorway. She immediately looks you dead in the eyes."
+      },
+      {
+        "_displayName": "",
+        "_guid": "822a65b0b711438fbc208f85599475ce_N",
+        "_value": "<$NPC1:Fullname> appears silhouetted in your doorway. They immediately look you dead in the eyes."
+      },
+      {
+        "_displayName": "",
+        "_guid": "daf5d7e4fa094424a22405358c2b4d84",
+        "_value": "\"Remember me, don't you?\" <$NPC1:PronounSubject> says.  \"It's <$NPC1:Firstname>, in case you somehow forgot.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "daf5d7e4fa094424a22405358c2b4d84_M",
+        "_value": "\"Remember me, don't you?\" he says. \"It's <$NPC1:Firstname>, in case you somehow forgot.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "daf5d7e4fa094424a22405358c2b4d84_F",
+        "_value": "\"Remember me, don't you?\" she says. \"It's <$NPC1:Firstname>, in case you somehow forgot.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "daf5d7e4fa094424a22405358c2b4d84_N",
+        "_value": "\"Remember me, don't you?\" they say. \"It's <$NPC1:Firstname>, in case you somehow forgot.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "47fad0868adb43e8a37bf635160911f1",
+        "_value": "\"You <i>really</i> should be returning my emails,\" <$NPC1:PronounSubject> says. \"I'm <$NPC1:Firstname>. Remember that.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "47fad0868adb43e8a37bf635160911f1_M",
+        "_value": "\"You <i>really</i> should be returning my emails,\" he says. \"I'm <$NPC1:Firstname>. Remember that.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "47fad0868adb43e8a37bf635160911f1_F",
+        "_value": "\"You <i>really</i> should be returning my emails,\" she says. \"I'm <$NPC1:Firstname>. Remember that.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "47fad0868adb43e8a37bf635160911f1_N",
+        "_value": "\"You <i>really</i> should be returning my emails,\" they say. \"I'm <$NPC1:Firstname>. Remember that.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "dca20f80f8d143b98bde33cd76a848ec",
+        "_value": "<$NPC1:PronounSubjectCap> is draped in a veritable cloak of self-importance—but no hostility, to your relief."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dca20f80f8d143b98bde33cd76a848ec_M",
+        "_value": "He is draped in a veritable cloak of self-importance—but no hostility, to your relief."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dca20f80f8d143b98bde33cd76a848ec_F",
+        "_value": "She is draped in a veritable cloak of self-importance—but no hostility, to your relief."
+      },
+      {
+        "_displayName": "",
+        "_guid": "dca20f80f8d143b98bde33cd76a848ec_N",
+        "_value": "They are draped in a veritable cloak of self-importance—but no hostility, to your relief."
+      },
+      {
+        "_displayName": "",
+        "_guid": "95a7ab852a5d4de2995ddb12b3bf4ae3",
+        "_value": "\"I have a proposition for you,\" <$NPC1:PronounSubject> says. \"But first, let me set the stage.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "95a7ab852a5d4de2995ddb12b3bf4ae3_M",
+        "_value": "\"I have a proposition for you,\" he says. \"But first, let me set the stage.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "95a7ab852a5d4de2995ddb12b3bf4ae3_F",
+        "_value": "\"I have a proposition for you,\" she says. \"But first, let me set the stage.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "95a7ab852a5d4de2995ddb12b3bf4ae3_N",
+        "_value": "\"I have a proposition for you,\" they say. \"But first, let me set the stage.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e13f990c75d441619d8c57c302de78c2",
+        "_value": "<$NPC1:PronounSubjectCap> looks you up and down. \"You don't exactly look like you kept up with trends,\" <$NPC1:PronounSubject> chuckles."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e13f990c75d441619d8c57c302de78c2_M",
+        "_value": "He looks you up and down. \"You don't exactly look like you kept up with trends,\" he chuckles."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e13f990c75d441619d8c57c302de78c2_F",
+        "_value": "She looks you up and down. \"You don't exactly look like you kept up with trends,\" she chuckles."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e13f990c75d441619d8c57c302de78c2_N",
+        "_value": "They look you up and down. \"You don't exactly look like you kept up with trends,\" they chuckle."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f4ba151e00ff44b0bf235b33f08ffe6c",
+        "_value": "[Hey: Hey, you resent that remark.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6effb881c094456c9a697d8e60b5b15d",
+        "_value": "[Notwrong: The truth stings a little.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c85f50f64d7846799c678ec99cf398d2",
+        "_value": "<$NPC1:PronounSubjectCap> makes a skeptical little <i>tch</i> sound.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c85f50f64d7846799c678ec99cf398d2_M",
+        "_value": "He makes a skeptical little <i>tch</i> sound.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c85f50f64d7846799c678ec99cf398d2_F",
+        "_value": "She makes a skeptical little <i>tch</i> sound.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c85f50f64d7846799c678ec99cf398d2_N",
+        "_value": "They make a skeptical little <i>tch</i> sound.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6667c0615be547a6a382054102bf7260",
+        "_value": "<$NPC1:PronounSubjectCap>'s not wrong, and <$NPC1:PronounPossAdj> smirk shows <$NPC1:PronounSubject> knows it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6667c0615be547a6a382054102bf7260_M",
+        "_value": "He's not wrong, and his smirk shows he knows it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6667c0615be547a6a382054102bf7260_F",
+        "_value": "She's not wrong, and her smirk shows she knows it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6667c0615be547a6a382054102bf7260_N",
+        "_value": "They're not wrong, and their smirk shows they know it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2988c0ea64546529b4046a0560f7cdf",
+        "_value": "\"Before I joined the stars in the sky, I was a star on earth,\" <$NPC1:PronounSubject> says, voice suddenly whispery. \"You probably only knew me by my stage name…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2988c0ea64546529b4046a0560f7cdf_M",
+        "_value": "\"Before I joined the stars in the sky, I was a star on earth,\" he says, voice suddenly whispery. \"You probably only knew me by my stage name…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2988c0ea64546529b4046a0560f7cdf_F",
+        "_value": "\"Before I joined the stars in the sky, I was a star on earth,\" she says, voice suddenly whispery. \"You probably only knew me by my stage name…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2988c0ea64546529b4046a0560f7cdf_N",
+        "_value": "\"Before I joined the stars in the sky, I was a star on earth,\" they say, voice suddenly whispery. \"You probably only knew me by my stage name…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b4f4987e36994209ae67240a9c86ec78",
+        "_value": "\"HELLEBORE.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "d29f3d846f3f4cb5b5fa453c9f2f3590",
+        "_value": "<$NPC1:PronounSubjectCap> opens one eye, expectant."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d29f3d846f3f4cb5b5fa453c9f2f3590_M",
+        "_value": "He opens one eye, expectant."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d29f3d846f3f4cb5b5fa453c9f2f3590_F",
+        "_value": "She opens one eye, expectant."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d29f3d846f3f4cb5b5fa453c9f2f3590_N",
+        "_value": "They open one eye, expectant."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f171108447984694903afb2adb278e03",
+        "_value": "Buddy pipes up. \"Hellebore was a singer-songwriter who went megaviral with <$NPC1:PronounPossAdj> basement-produced single titled <i>Nectar</i>.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f171108447984694903afb2adb278e03_M",
+        "_value": "Buddy pipes up. \"Hellebore was a singer-songwriter who went megaviral with his basement-produced single titled <i>Nectar</i>.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f171108447984694903afb2adb278e03_F",
+        "_value": "Buddy pipes up. \"Hellebore was a singer-songwriter who went megaviral with her basement-produced single titled <i>Nectar</i>.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f171108447984694903afb2adb278e03_N",
+        "_value": "Buddy pipes up. \"Hellebore was a singer-songwriter who went megaviral with their basement-produced single titled <i>Nectar</i>.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f373d0763064d10ab9fc6456f57f9bf",
+        "_value": "\"In an age of AI idols I shone with my authentic voice,\" <$NPC1:PronounSubject> singsongs."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f373d0763064d10ab9fc6456f57f9bf_M",
+        "_value": "\"In an age of AI idols I shone with my authentic voice,\" he singsongs."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f373d0763064d10ab9fc6456f57f9bf_F",
+        "_value": "\"In an age of AI idols I shone with my authentic voice,\" she singsongs."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f373d0763064d10ab9fc6456f57f9bf_N",
+        "_value": "\"In an age of AI idols I shone with my authentic voice,\" they singsong."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b010468d7513480987e84b4cc5cbbe5a",
+        "_value": "Buddy continues. \"However, early on in <$NPC1:PronounPossAdj> press tour, <$NPC1:PronounSubject> disappeared after <$NPC1:PronounPossAdj> team publicly alleged <$NPC1:PronounSubject> emotionally abu — \""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b010468d7513480987e84b4cc5cbbe5a_M",
+        "_value": "Buddy continues. \"However, early on in his press tour, he disappeared after his team publicly alleged he emotionally abu — \""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b010468d7513480987e84b4cc5cbbe5a_F",
+        "_value": "Buddy continues. \"However, early on in her press tour, she disappeared after her team publicly alleged she emotionally abu — \""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b010468d7513480987e84b4cc5cbbe5a_N",
+        "_value": "Buddy continues. \"However, early on in their press tour, they disappeared after their team publicly alleged they emotionally abu — \""
+      },
+      {
+        "_displayName": "",
+        "_guid": "178bb6d5e7d247368833c7bcb62e67c2",
+        "_value": "\"That's enough of that, little robot,\" <$NPC1:PronounSubject> says. \"Now, you're surely wondering why the talented <$NPC1:Nickname> is here. Well, you see, I've been put on sanitation service.\" <$NPC1:PronounSubjectCap> scowls. \"I know you keep a little group you give the most interesting work to, and I want in. Recruit me. You won't regret it. I'm <i>inspirational</i>.\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "178bb6d5e7d247368833c7bcb62e67c2_M",
+        "_value": "\"That's enough of that, little robot,\" he says. \"Now, you're surely wondering why the talented <$NPC1:Nickname> is here. Well, you see, I've been put on sanitation service.\" He scowls. \"I know you keep a little group you give the most interesting work to, and I want in. Recruit me. You won't regret it. I'm <i>inspirational</i>.\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "178bb6d5e7d247368833c7bcb62e67c2_F",
+        "_value": "\"That's enough of that, little robot,\" she says. \"Now, you're surely wondering why the talented <$NPC1:Nickname> is here. Well, you see, I've been put on sanitation service.\" She scowls. \"I know you keep a little group you give the most interesting work to, and I want in. Recruit me. You won't regret it. I'm <i>inspirational</i>.\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "178bb6d5e7d247368833c7bcb62e67c2_N",
+        "_value": "\"That's enough of that, little robot,\" they say. \"Now, you're surely wondering why the talented <$NPC1:Nickname> is here. Well, you see, I've been put on sanitation service.\" They scowl. \"I know you keep a little group you give the most interesting work to, and I want in. Recruit me. You won't regret it. I'm <i>inspirational</i>.\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "df9bef2cdc5e4731a0166c8a4b8f7ec8",
+        "_value": "You could entertain the idea and check <$NPC1:PronounPossAdj> credentials in <$NPC1:PronounPossAdj> profile. You can also try to refuse <$NPC1:PronounObject>."
+      },
+      {
+        "_displayName": "",
+        "_guid": "df9bef2cdc5e4731a0166c8a4b8f7ec8_M",
+        "_value": "You could entertain the idea and check his credentials in his profile. You can also try to refuse him."
+      },
+      {
+        "_displayName": "",
+        "_guid": "df9bef2cdc5e4731a0166c8a4b8f7ec8_F",
+        "_value": "You could entertain the idea and check her credentials in her profile. You can also try to refuse her."
+      },
+      {
+        "_displayName": "",
+        "_guid": "df9bef2cdc5e4731a0166c8a4b8f7ec8_N",
+        "_value": "You could entertain the idea and check their credentials in their profile. You can also try to refuse them."
+      },
+      {
+        "_displayName": "",
+        "_guid": "062a41e06a3d440d94f7b482ffc76eb3",
+        "_value": "[Accept: Invite <$NPC1:PronounObject> onto your team.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "062a41e06a3d440d94f7b482ffc76eb3_M",
+        "_value": "[Accept: Invite him onto your team.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "062a41e06a3d440d94f7b482ffc76eb3_F",
+        "_value": "[Accept: Invite her onto your team.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "062a41e06a3d440d94f7b482ffc76eb3_N",
+        "_value": "[Accept: Invite them onto your team.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "87380034cd6f421ab46b12dfe4b4794a",
+        "_value": "[Reject: Refuse <$NPC1:PronounPossAdj> 'offer.']"
+      },
+      {
+        "_displayName": "",
+        "_guid": "87380034cd6f421ab46b12dfe4b4794a_M",
+        "_value": "[Reject: Refuse his 'offer.']"
+      },
+      {
+        "_displayName": "",
+        "_guid": "87380034cd6f421ab46b12dfe4b4794a_F",
+        "_value": "[Reject: Refuse her 'offer.']"
+      },
+      {
+        "_displayName": "",
+        "_guid": "87380034cd6f421ab46b12dfe4b4794a_N",
+        "_value": "[Reject: Refuse their 'offer.']"
+      },
+      {
+        "_displayName": "",
+        "_guid": "091bd17d0bbb41a0b75695213187ec6c",
+        "_value": "You want <$NPC1:PronounObject> on your team. But is there room? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "091bd17d0bbb41a0b75695213187ec6c_M",
+        "_value": "You want him on your team. But is there room? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "091bd17d0bbb41a0b75695213187ec6c_F",
+        "_value": "You want her on your team. But is there room? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "091bd17d0bbb41a0b75695213187ec6c_N",
+        "_value": "You want them on your team. But is there room? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "856158ede6814811bcd0c7589d7aa009",
+        "_value": "\"I'm sorry, what?\" <$NPC1:Nickname>'s smile becomes brittle. \"You… won't? Accept a powerhouse of a pop star onto your team?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "856158ede6814811bcd0c7589d7aa009_M",
+        "_value": "\"I'm sorry, what?\" <$NPC1:Nickname>'s smile becomes brittle. \"You… won't? Accept a powerhouse of a pop star onto your team?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "856158ede6814811bcd0c7589d7aa009_F",
+        "_value": "\"I'm sorry, what?\" <$NPC1:Nickname>'s smile becomes brittle. \"You… won't? Accept a powerhouse of a pop star onto your team?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "856158ede6814811bcd0c7589d7aa009_N",
+        "_value": "\"I'm sorry, what?\" <$NPC1:Nickname>'s smile becomes brittle. \"You… won't? Accept a powerhouse of a pop star onto your team?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1e188e9fa2af4ae0a4b018b9071be86a",
+        "_value": "<$NPC1:PronounSubjectCap> blinks rapidly. \"Well, I guess there's no accounting for taste.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1e188e9fa2af4ae0a4b018b9071be86a_M",
+        "_value": "He blinks rapidly. \"Well, I guess there's no accounting for taste.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1e188e9fa2af4ae0a4b018b9071be86a_F",
+        "_value": "She blinks rapidly. \"Well, I guess there's no accounting for taste.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1e188e9fa2af4ae0a4b018b9071be86a_N",
+        "_value": "They blink rapidly. \"Well, I guess there's no accounting for taste.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b5f887aaf8e44f20b9945be119ff7b51",
+        "_value": "<$NPC1:PronounSubjectCap> looks down at Buddy. \"You'll get a formal complaint about this so-called <i>leader</i> later.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b5f887aaf8e44f20b9945be119ff7b51_M",
+        "_value": "He looks down at Buddy. \"You'll get a formal complaint about this so-called <i>leader</i> later.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b5f887aaf8e44f20b9945be119ff7b51_F",
+        "_value": "She looks down at Buddy. \"You'll get a formal complaint about this so-called <i>leader</i> later.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "b5f887aaf8e44f20b9945be119ff7b51_N",
+        "_value": "They look down at Buddy. \"You'll get a formal complaint about this so-called <i>leader</i> later.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "42f72aa19c8344bf986951360f11f08b",
+        "_value": "<$NPC1:PronounSubjectCap> turns and stomps off down the hall. You have a feeling that's not the last of <$NPC1:PronounObject>."
+      },
+      {
+        "_displayName": "",
+        "_guid": "42f72aa19c8344bf986951360f11f08b_M",
+        "_value": "He turns and stomps off down the hall. You have a feeling that's not the last of him."
+      },
+      {
+        "_displayName": "",
+        "_guid": "42f72aa19c8344bf986951360f11f08b_F",
+        "_value": "She turns and stomps off down the hall. You have a feeling that's not the last of her."
+      },
+      {
+        "_displayName": "",
+        "_guid": "42f72aa19c8344bf986951360f11f08b_N",
+        "_value": "They turn and stomp off down the hall. You have a feeling that's not the last of them."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2232f71764c8489aac0472860e1e155a",
+        "_value": "There's an open position. That's perfect. <$NPC1:PronounSubjectCap> can start immediately."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2232f71764c8489aac0472860e1e155a_M",
+        "_value": "There's an open position. That's perfect. He can start immediately."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2232f71764c8489aac0472860e1e155a_F",
+        "_value": "There's an open position. That's perfect. She can start immediately."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2232f71764c8489aac0472860e1e155a_N",
+        "_value": "There's an open position. That's perfect. They can start immediately."
+      },
+      {
+        "_displayName": "",
+        "_guid": "767a62b2c70c4830b904b09b553cc1df",
+        "_value": "There are no open positions. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b03f075b570d4278a757a315b46b3987",
+        "_value": "Pick one of your team members to replace. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d30a5a3d980148629536c1223355e0c9",
+        "_value": "[NPC2: Remove <$NPC2:Fullname> in favor of HELLEBORE.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d30a5a3d980148629536c1223355e0c9_M",
+        "_value": "[NPC2: Remove <$NPC2:Fullname> in favor of HELLEBORE.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d30a5a3d980148629536c1223355e0c9_F",
+        "_value": "[NPC2: Remove <$NPC2:Fullname> in favor of HELLEBORE.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d30a5a3d980148629536c1223355e0c9_N",
+        "_value": "[NPC2: Remove <$NPC2:Fullname> in favor of HELLEBORE.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "352d70b940c0479e90e84a3996c4f48e",
+        "_value": "[Back: Pick someone else to swap out.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8dedbc7e888845dfa9a8fa6da34ae752",
+        "_value": "[NeverMind: Never mind, HELLEBORE can't join.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8933427c264c4a998c83ddc18ef75662",
+        "_value": "<$NPC1:Nickname> is in, <$NPC2:Fullname> is out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8933427c264c4a998c83ddc18ef75662_MM",
+        "_value": "<$NPC1:Nickname> is in, <$NPC2:Fullname> is out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8933427c264c4a998c83ddc18ef75662_FM",
+        "_value": "<$NPC1:Nickname> is in, <$NPC2:Fullname> is out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8933427c264c4a998c83ddc18ef75662_NM",
+        "_value": "<$NPC1:Nickname> is in, <$NPC2:Fullname> is out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8933427c264c4a998c83ddc18ef75662_MF",
+        "_value": "<$NPC1:Nickname> is in, <$NPC2:Fullname> is out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8933427c264c4a998c83ddc18ef75662_FF",
+        "_value": "<$NPC1:Nickname> is in, <$NPC2:Fullname> is out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8933427c264c4a998c83ddc18ef75662_NF",
+        "_value": "<$NPC1:Nickname> is in, <$NPC2:Fullname> is out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8933427c264c4a998c83ddc18ef75662_MN",
+        "_value": "<$NPC1:Nickname> is in, <$NPC2:Fullname> is out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8933427c264c4a998c83ddc18ef75662_FN",
+        "_value": "<$NPC1:Nickname> is in, <$NPC2:Fullname> is out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8933427c264c4a998c83ddc18ef75662_NN",
+        "_value": "<$NPC1:Nickname> is in, <$NPC2:Fullname> is out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b6eee43d520c44afa4016430430f9aae",
+        "_value": "Maybe someone else."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e029d5aa5aee4087a3018bc5528bade3",
+        "_value": "The team should stay the same."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4e70f1c4c65641b3aedb4995aaa3e567",
+        "_value": "Rock on.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a06d1ad64d3949b68ee0f6467c0a717f",
+        "_value": "<$NPC1:Nickname>'s eyes light up. \"You've made the right choice,\" <$NPC1:PronounSubject> says. \"It's comeback time, baby.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "a06d1ad64d3949b68ee0f6467c0a717f_M",
+        "_value": "<$NPC1:Nickname>'s eyes light up. \"You've made the right choice,\" he says. \"It's comeback time, baby.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "a06d1ad64d3949b68ee0f6467c0a717f_F",
+        "_value": "<$NPC1:Nickname>'s eyes light up. \"You've made the right choice,\" she says. \"It's comeback time, baby.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "a06d1ad64d3949b68ee0f6467c0a717f_N",
+        "_value": "<$NPC1:Nickname>'s eyes light up. \"You've made the right choice,\" they say. \"It's comeback time, baby.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f7e73f1a7a044d1badd2b838ca36702",
+        "_value": "<$NPC1:PronounSubjectCap> tosses <$NPC1:PronounPossAdj> head triumphantly, pivots, and saunters out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f7e73f1a7a044d1badd2b838ca36702_M",
+        "_value": "He tosses his head triumphantly, pivots, and saunters out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f7e73f1a7a044d1badd2b838ca36702_F",
+        "_value": "She tosses her head triumphantly, pivots, and saunters out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f7e73f1a7a044d1badd2b838ca36702_N",
+        "_value": "They toss their head triumphantly, pivot, and saunter out."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d71ba7be2d9fa34ca55e8109586cd9c",
+        "_value": "HELLEBORE"
+      }
+    ]
+  }
+}

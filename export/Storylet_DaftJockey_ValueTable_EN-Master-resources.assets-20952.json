@@ -1,0 +1,597 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_DaftJockey_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "03ce9a9f7e7c43d19fb359f6cb6d249f",
+        "_value": "You're working late one evening when you hear something loud. You jump, thinking it might be an emergency alarm. But Buddy is quick to correct you: what you are hearing is booming dance music, through the habitat's PA system. The robot attempts to turn the music off, but the playback seems to be bypassing standard commands for broadcasts.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f1b5cd70cb94aa2a7f9a87a942ca4d8",
+        "_value": "Buddy has yet to find a workaround several hours later when <$NPC_AngryTTM:Fullname> bursts into your room, furious. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f1b5cd70cb94aa2a7f9a87a942ca4d8_M",
+        "_value": "Buddy has yet to find a workaround several hours later when <$NPC_AngryTTM:Fullname> bursts into your room, furious. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f1b5cd70cb94aa2a7f9a87a942ca4d8_F",
+        "_value": "Buddy has yet to find a workaround several hours later when <$NPC_AngryTTM:Fullname> bursts into your room, furious. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2f1b5cd70cb94aa2a7f9a87a942ca4d8_N",
+        "_value": "Buddy has yet to find a workaround several hours later when <$NPC_AngryTTM:Fullname> bursts into your room, furious. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b050cfdffd764661a17d695e773f8d11",
+        "_value": "\"What the hell is going on?! This is outrageous! I can't possibly sleep like this!\" <$NPC_AngryTTM:PronounSubject> shouts, in lieu of greeting. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b050cfdffd764661a17d695e773f8d11_M",
+        "_value": "\"What the hell is going on?! This is outrageous! I can't possibly sleep like this!\" he shouts, in lieu of greeting. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b050cfdffd764661a17d695e773f8d11_F",
+        "_value": "\"What the hell is going on?! This is outrageous! I can't possibly sleep like this!\" she shouts, in lieu of greeting. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b050cfdffd764661a17d695e773f8d11_N",
+        "_value": "\"What the hell is going on?! This is outrageous! I can't possibly sleep like this!\" they shout, in lieu of greeting. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "be155df708aa4df99ed3a00495e88625",
+        "_value": "<$NPC_AngryTTM:PronounSubjectCap> insists that you do something about this disruption immediately."
+      },
+      {
+        "_displayName": "",
+        "_guid": "be155df708aa4df99ed3a00495e88625_M",
+        "_value": "He insists that you do something about this disruption immediately."
+      },
+      {
+        "_displayName": "",
+        "_guid": "be155df708aa4df99ed3a00495e88625_F",
+        "_value": "She insists that you do something about this disruption immediately."
+      },
+      {
+        "_displayName": "",
+        "_guid": "be155df708aa4df99ed3a00495e88625_N",
+        "_value": "They insist that you do something about this disruption immediately."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c29ceb60bf4943828949b1b2223eb3b3",
+        "_value": "[Support:Tell <$NPC_AngryTTM:PronounObject> to get used to the music.] "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c29ceb60bf4943828949b1b2223eb3b3_M",
+        "_value": "[Support:Tell him to get used to the music.] "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c29ceb60bf4943828949b1b2223eb3b3_F",
+        "_value": "[Support:Tell her to get used to the music.] "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c29ceb60bf4943828949b1b2223eb3b3_N",
+        "_value": "[Support:Tell them to get used to the music.] "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ba4f486353704bccb2207df6bb1c9d89",
+        "_value": "[Message:Publicly ask whoever is playing the music to stop.] "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d8db6e7ac0e24572956fc9bfc76111a2",
+        "_value": "[Investigate:Investigate who's behind this.]\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d26a29b03814407bb49804ab71ce4a97",
+        "_value": "You tell <$NPC_AngryTTM:Firstname> that, honestly, you don't really mind the music. It's catchy. Buddy is working to stop it, but in the meantime, <$NPC_AngryTTM:PronounSubject> should just embrace it and enjoy.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d26a29b03814407bb49804ab71ce4a97_M",
+        "_value": "You tell <$NPC_AngryTTM:Firstname> that, honestly, you don't really mind the music. It's catchy. Buddy is working to stop it, but in the meantime, he should just embrace it and enjoy.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d26a29b03814407bb49804ab71ce4a97_F",
+        "_value": "You tell <$NPC_AngryTTM:Firstname> that, honestly, you don't really mind the music. It's catchy. Buddy is working to stop it, but in the meantime, she should just embrace it and enjoy.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d26a29b03814407bb49804ab71ce4a97_N",
+        "_value": "You tell <$NPC_AngryTTM:Firstname> that, honestly, you don't really mind the music. It's catchy. Buddy is working to stop it, but in the meantime, they should just embrace it and enjoy.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "272e7cc511714979b558dd8af931e1b4",
+        "_value": "You send a ship-wide message to thank the DJ, whoever they are, for the uplifting tunes. The music plays every night afterward; Buddy is unable to find a way to end it. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d46c5993c824e72b7d3d9d1a9f98ee5",
+        "_value": "<$NPC_AngryTTM:Firstname> is angry at you and stressed by the lack of sleep. A number of workers who make their home in this habitat building switch their hours to a night shift so that they can sleep when it's quiet. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d46c5993c824e72b7d3d9d1a9f98ee5_M",
+        "_value": "<$NPC_AngryTTM:Firstname> is angry at you and stressed by the lack of sleep. A number of workers who make their home in this habitat building switch their hours to a night shift so that they can sleep when it's quiet. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d46c5993c824e72b7d3d9d1a9f98ee5_F",
+        "_value": "<$NPC_AngryTTM:Firstname> is angry at you and stressed by the lack of sleep. A number of workers who make their home in this habitat building switch their hours to a night shift so that they can sleep when it's quiet. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d46c5993c824e72b7d3d9d1a9f98ee5_N",
+        "_value": "<$NPC_AngryTTM:Firstname> is angry at you and stressed by the lack of sleep. A number of workers who make their home in this habitat building switch their hours to a night shift so that they can sleep when it's quiet. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "597e78fdc3c0410aaeb1f6ea64ba8537",
+        "_value": "You say you'll fix this. <$NPC_AngryTTM:Firstname> thanks you and leaves. You send a ship-wide message requesting the DJ to stop the music.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "597e78fdc3c0410aaeb1f6ea64ba8537_M",
+        "_value": "You say you'll fix this. <$NPC_AngryTTM:Firstname> thanks you and leaves. You send a ship-wide message requesting the DJ to stop the music.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "597e78fdc3c0410aaeb1f6ea64ba8537_F",
+        "_value": "You say you'll fix this. <$NPC_AngryTTM:Firstname> thanks you and leaves. You send a ship-wide message requesting the DJ to stop the music.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "597e78fdc3c0410aaeb1f6ea64ba8537_N",
+        "_value": "You say you'll fix this. <$NPC_AngryTTM:Firstname> thanks you and leaves. You send a ship-wide message requesting the DJ to stop the music.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "df999054727104f4c936e604dd9ffc09",
+        "_value": "No one replies to claim responsibility, but after a few hours the music stops. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc14c7a32c0947b6b7338dfd22a363f7",
+        "_value": "The next evening…\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "7472fea7c273470aa5f63ebb66f575bd",
+        "_value": "Lo and behold, the beat starts up again and <$NPC_AngryTTM:Firstname> bursts back into your quarters, angrier than the night before. \"You have to actually stop this!\" <$NPC_AngryTTM:PronounSubject> sputters, <$NPC_AngryTTM:PronounPossAdj> eyes wide with indignation.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7472fea7c273470aa5f63ebb66f575bd_M",
+        "_value": "Lo and behold, the beat starts up again and <$NPC_AngryTTM:Firstname> bursts back into your quarters, angrier than the night before. \"You have to actually stop this!\" he sputters, his eyes wide with indignation.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7472fea7c273470aa5f63ebb66f575bd_F",
+        "_value": "Lo and behold, the beat starts up again and <$NPC_AngryTTM:Firstname> bursts back into your quarters, angrier than the night before. \"You have to actually stop this!\" she sputters, her eyes wide with indignation.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7472fea7c273470aa5f63ebb66f575bd_N",
+        "_value": "Lo and behold, the beat starts up again and <$NPC_AngryTTM:Firstname> bursts back into your quarters, angrier than the night before. \"You have to actually stop this!\" they sputter, their eyes wide with indignation.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c2e16e19cfb34a95818b945f14bb4f08",
+        "_value": "[MessageGiveUp:Let the music play.]\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a7b1212a74904e03a30dc0f3f857fcb5",
+        "_value": "[MessageAgain:Write a more strongly worded message.] "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b25aa77951e14fab89ca54103aa612ce",
+        "_value": "[MessageInvestigate:Look into the DJ's identity.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d9d1336ffaf46bb92910d9447ad6dc0",
+        "_value": "You ask <$NPC_AngryTTM:Firstname> if <$NPC_AngryTTM:PronounSubject>'s ever heard the phrase \"if you can't beat them, join them.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d9d1336ffaf46bb92910d9447ad6dc0_M",
+        "_value": "You ask <$NPC_AngryTTM:Firstname> if he's ever heard the phrase \"if you can't beat them, join them.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d9d1336ffaf46bb92910d9447ad6dc0_F",
+        "_value": "You ask <$NPC_AngryTTM:Firstname> if she's ever heard the phrase \"if you can't beat them, join them.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d9d1336ffaf46bb92910d9447ad6dc0_N",
+        "_value": "You ask <$NPC_AngryTTM:Firstname> if they've ever heard the phrase \"if you can't beat them, join them.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "379901d17e1046dbaa7b71d2c56836d7",
+        "_value": "<$NPC_AngryTTM:PronounPossAdjCap> eyes narrow and <$NPC_AngryTTM:PronounSubject> sighs, exasperated. <$NPC_AngryTTM:PronounSubjectCap> storms off. Your inaction ensures continuing insomnia for <$NPC_AngryTTM:PronounObject>, and an ongoing nocturnal soundtrack for everyone.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "379901d17e1046dbaa7b71d2c56836d7_M",
+        "_value": "His eyes narrow and he sighs, exasperated. He storms off. Your inaction ensures continuing insomnia for him, and an ongoing nocturnal soundtrack for everyone.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "379901d17e1046dbaa7b71d2c56836d7_F",
+        "_value": "Her eyes narrow and she sighs, exasperated. She storms off. Your inaction ensures continuing insomnia for her, and an ongoing nocturnal soundtrack for everyone.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "379901d17e1046dbaa7b71d2c56836d7_N",
+        "_value": "Their eyes narrow and they sigh, exasperated. They storm off. Your inaction ensures continuing insomnia for them, and an ongoing nocturnal soundtrack for everyone.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cfe77e2a4ec3425fafb95e954363c14e",
+        "_value": "You'll write another message, you promise. More strongly worded, this time. <$NPC_AngryTTM:PronounSubjectCap> leaves, muttering darkly.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cfe77e2a4ec3425fafb95e954363c14e_M",
+        "_value": "You'll write another message, you promise. More strongly worded, this time. He leaves, muttering darkly.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cfe77e2a4ec3425fafb95e954363c14e_F",
+        "_value": "You'll write another message, you promise. More strongly worded, this time. She leaves, muttering darkly.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cfe77e2a4ec3425fafb95e954363c14e_N",
+        "_value": "You'll write another message, you promise. More strongly worded, this time. They leave, muttering darkly.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "98bd9a467b5f4a6f87fa2a83a6a0553c",
+        "_value": "You decide to get serious – you need to ferret out the DJ's identity. You usher <$NPC_AngryTTM:Firstname> out and get to work.\t "
+      },
+      {
+        "_displayName": "",
+        "_guid": "98bd9a467b5f4a6f87fa2a83a6a0553c_M",
+        "_value": "You decide to get serious – you need to ferret out the DJ's identity. You usher <$NPC_AngryTTM:Firstname> out and get to work.\t "
+      },
+      {
+        "_displayName": "",
+        "_guid": "98bd9a467b5f4a6f87fa2a83a6a0553c_F",
+        "_value": "You decide to get serious – you need to ferret out the DJ's identity. You usher <$NPC_AngryTTM:Firstname> out and get to work.\t "
+      },
+      {
+        "_displayName": "",
+        "_guid": "98bd9a467b5f4a6f87fa2a83a6a0553c_N",
+        "_value": "You decide to get serious – you need to ferret out the DJ's identity. You usher <$NPC_AngryTTM:Firstname> out and get to work.\t "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dfd193734a6144c39898f406e1db07b1",
+        "_value": "You discover what you believe to be the DJ's alias — \"STARPUMPER\" — but nothing about their true identity. A desperate attempt to hard reset the broadcast system results in the system rebooting every time the track finishes… which causes the music to restart. It won't stop. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6a512d670cfc4d0ca95695450f794b55",
+        "_value": "The music plays day and night, unceasing. <$NPC_AngryTTM:Firstname> finds no escape from <$NPC_AngryTTM:PronounPossAdj> insomnia. The habitat is forever noisy. The PA system is rendered unusable by the constant racket, so any local emergency broadcasts or alarms will go unheard. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6a512d670cfc4d0ca95695450f794b55_M",
+        "_value": "The music plays day and night, unceasing. <$NPC_AngryTTM:Firstname> finds no escape from his insomnia. The habitat is forever noisy. The PA system is rendered unusable by the constant racket, so any local emergency broadcasts or alarms will go unheard. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6a512d670cfc4d0ca95695450f794b55_F",
+        "_value": "The music plays day and night, unceasing. <$NPC_AngryTTM:Firstname> finds no escape from her insomnia. The habitat is forever noisy. The PA system is rendered unusable by the constant racket, so any local emergency broadcasts or alarms will go unheard. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6a512d670cfc4d0ca95695450f794b55_N",
+        "_value": "The music plays day and night, unceasing. <$NPC_AngryTTM:Firstname> finds no escape from their insomnia. The habitat is forever noisy. The PA system is rendered unusable by the constant racket, so any local emergency broadcasts or alarms will go unheard. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "eb1083bb174e496eb9c37089b56fc722",
+        "_value": "After much sifting through data, you discover the DJ's identity, and it's not something you would have ever imagined. The 'DJ' isn't a person at all, but an automated playlist that belonged to <$DJ_DeadGuy:Fullname>, a crewmember who died during the Incident. You are able to use <$DJ_DeadGuy:PronounPossAdj> login details to make changes to the playlist, including disabling it completely.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "eb1083bb174e496eb9c37089b56fc722_M",
+        "_value": "After much sifting through data, you discover the DJ's identity, and it's not something you would have ever imagined. The 'DJ' isn't a person at all, but an automated playlist that belonged to <$DJ_DeadGuy:Fullname>, a crewmember who died during the Incident. You are able to use his login details to make changes to the playlist, including disabling it completely.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "eb1083bb174e496eb9c37089b56fc722_F",
+        "_value": "After much sifting through data, you discover the DJ's identity, and it's not something you would have ever imagined. The 'DJ' isn't a person at all, but an automated playlist that belonged to <$DJ_DeadGuy:Fullname>, a crewmember who died during the Incident. You are able to use her login details to make changes to the playlist, including disabling it completely.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "eb1083bb174e496eb9c37089b56fc722_N",
+        "_value": "After much sifting through data, you discover the DJ's identity, and it's not something you would have ever imagined. The 'DJ' isn't a person at all, but an automated playlist that belonged to <$DJ_DeadGuy:Fullname>, a crewmember who died during the Incident. You are able to use their login details to make changes to the playlist, including disabling it completely.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a69793d003b4853a0657b3fd9554352",
+        "_value": "You relay what you've found to <$NPC_AngryTTM:Firstname>. <$NPC_AngryTTM:PronounPossAdjCap> reply surprises you: <$NPC_AngryTTM:PronounSubject>'s now not sure if <$NPC_AngryTTM:PronounSubject> wants the music to stop. It is a weird sort of memorial, after all. Perhaps there's a compromise? \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a69793d003b4853a0657b3fd9554352_M",
+        "_value": "You relay what you've found to <$NPC_AngryTTM:Firstname>. His reply surprises you: he's now not sure if he wants the music to stop. It is a weird sort of memorial, after all. Perhaps there's a compromise? \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a69793d003b4853a0657b3fd9554352_F",
+        "_value": "You relay what you've found to <$NPC_AngryTTM:Firstname>. Her reply surprises you: she's now not sure if she wants the music to stop. It is a weird sort of memorial, after all. Perhaps there's a compromise? \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a69793d003b4853a0657b3fd9554352_N",
+        "_value": "You relay what you've found to <$NPC_AngryTTM:Firstname>. Their reply surprises you: they're now not sure if they want the music to stop. It is a weird sort of memorial, after all. Perhaps there's a compromise? \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae79357b47c146d2bef131d8418ff7f7",
+        "_value": "[LowerFrequency:Reduce how often the music plays.]  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "70f35b008f554e188abe870367017af0",
+        "_value": "[LeaveAlone:Leave the program as-is.]  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1332f6d08790484196700cbad29548ba",
+        "_value": "[Delete:Delete the playlist.]\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "73b9998b5d574cfead1f96b7cb5cae6b",
+        "_value": "You set the program to operate only once weekly. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "800e24ce25ac447a86b0754c13ec082c",
+        "_value": "<$NPC_AngryTTM:Firstname> is happy with this compromise. And many people in the habitat tell you they look forward to the tunes every week.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "800e24ce25ac447a86b0754c13ec082c_M",
+        "_value": "<$NPC_AngryTTM:Firstname> is happy with this compromise. And many people in the habitat tell you they look forward to the tunes every week.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "800e24ce25ac447a86b0754c13ec082c_F",
+        "_value": "<$NPC_AngryTTM:Firstname> is happy with this compromise. And many people in the habitat tell you they look forward to the tunes every week.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "800e24ce25ac447a86b0754c13ec082c_N",
+        "_value": "<$NPC_AngryTTM:Firstname> is happy with this compromise. And many people in the habitat tell you they look forward to the tunes every week.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "642bc4719c3a4eaf90ba805f9eeabd15",
+        "_value": "You leave the program to play the music nightly. It's what STARPUMPER would have wanted. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5a8532fdad844851845b67b22bf2fdf9",
+        "_value": "<$NPC_AngryTTM:Firstname> doesn't sleep well, but <$NPC_AngryTTM:PronounSubject> doesn't seem upset about it. <$NPC_AngryTTM:PronounSubjectCap> understands. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5a8532fdad844851845b67b22bf2fdf9_M",
+        "_value": "<$NPC_AngryTTM:Firstname> doesn't sleep well, but he doesn't seem upset about it. He understands."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5a8532fdad844851845b67b22bf2fdf9_F",
+        "_value": "<$NPC_AngryTTM:Firstname> doesn't sleep well, but she doesn't seem upset about it. She understands."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5a8532fdad844851845b67b22bf2fdf9_N",
+        "_value": "<$NPC_AngryTTM:Firstname> doesn't sleep well, but they don't seem upset about it. They understand."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d4cebecfc1ba4ae18977d40cc0965282",
+        "_value": "Still, the habitat building is noisy. Some people switch to the night shift so that they can benefit from the energizing tunes during working hours.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8f28d910d2844fc9b4a64afa9f79cf77",
+        "_value": "You remove the playlist altogether. The music will no longer play. STARPUMPER will no longer inhabit everyone's thoughts. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "91f8b4c455274721a903a4950415c20d",
+        "_value": "<$NPC_AngryTTM:Firstname> is relieved, if a little melancholy. You reflect that there's something slightly hollow about this outcome, even though you solved the problem.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "91f8b4c455274721a903a4950415c20d_M",
+        "_value": "<$NPC_AngryTTM:Firstname> is relieved, if a little melancholy. You reflect that there's something slightly hollow about this outcome, even though you solved the problem.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "91f8b4c455274721a903a4950415c20d_F",
+        "_value": "<$NPC_AngryTTM:Firstname> is relieved, if a little melancholy. You reflect that there's something slightly hollow about this outcome, even though you solved the problem.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "91f8b4c455274721a903a4950415c20d_N",
+        "_value": "<$NPC_AngryTTM:Firstname> is relieved, if a little melancholy. You reflect that there's something slightly hollow about this outcome, even though you solved the problem.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f71759554e04dcb9eb84f48722ae807",
+        "_value": "You write a message that could convince water to flow upstream, Earth to stop spinning, Hell to turn on the air conditioning. <$NPC_AngryTTM:Firstname> is impressed. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f71759554e04dcb9eb84f48722ae807_M",
+        "_value": "You write a message that could convince water to flow upstream, Earth to stop spinning, Hell to turn on the air conditioning. <$NPC_AngryTTM:Firstname> is impressed. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f71759554e04dcb9eb84f48722ae807_F",
+        "_value": "You write a message that could convince water to flow upstream, Earth to stop spinning, Hell to turn on the air conditioning. <$NPC_AngryTTM:Firstname> is impressed. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9f71759554e04dcb9eb84f48722ae807_N",
+        "_value": "You write a message that could convince water to flow upstream, Earth to stop spinning, Hell to turn on the air conditioning. <$NPC_AngryTTM:Firstname> is impressed. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e55d5f9a65a449b7af271ab1d27032cd",
+        "_value": "You pour yourself into this message, hoping that your heartfelt plea will be well-received. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6b263d3b0d1b4b0f91adc791064ba712",
+        "_value": "<$NPC_AngryTTM:Firstname> watches, increasingly awkwardly, as you continue to type. Your request for civility expands into a treatise. It's crucially important that this matter is taken seriously, after all."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6b263d3b0d1b4b0f91adc791064ba712_M",
+        "_value": "<$NPC_AngryTTM:Firstname> watches, increasingly awkwardly, as you continue to type. Your request for civility expands into a treatise. It's crucially important that this matter is taken seriously, after all."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6b263d3b0d1b4b0f91adc791064ba712_F",
+        "_value": "<$NPC_AngryTTM:Firstname> watches, increasingly awkwardly, as you continue to type. Your request for civility expands into a treatise. It's crucially important that this matter is taken seriously, after all."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6b263d3b0d1b4b0f91adc791064ba712_N",
+        "_value": "<$NPC_AngryTTM:Firstname> watches, increasingly awkwardly, as you continue to type. Your request for civility expands into a treatise. It's crucially important that this matter is taken seriously, after all."
+      },
+      {
+        "_displayName": "",
+        "_guid": "a8a1223e54bf4480a37acc170986dd6f",
+        "_value": "The next evening, the music starts just as it has on previous evenings. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09ef96e0503c4980b75127f2181c60e7",
+        "_value": "<$NPC_AngryTTM:Firstname> is back in your room immediately. <$NPC_AngryTTM:PronounSubjectCap>'s at the end of <$NPC_AngryTTM:PronounPossAdj> rope. <$NPC_AngryTTM:PronounSubjectCap> demands that you disable the PA system entirely, since it seems that convincing the DJ to tone it down is beyond your abilities.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09ef96e0503c4980b75127f2181c60e7_M",
+        "_value": "<$NPC_AngryTTM:Firstname> is back in your room immediately. He's at the end of his rope. He demands that you disable the PA system entirely, since it seems that convincing the DJ to tone it down is beyond your abilities.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09ef96e0503c4980b75127f2181c60e7_F",
+        "_value": "<$NPC_AngryTTM:Firstname> is back in your room immediately. She's at the end of her rope. She demands that you disable the PA system entirely, since it seems that convincing the DJ to tone it down is beyond your abilities.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09ef96e0503c4980b75127f2181c60e7_N",
+        "_value": "<$NPC_AngryTTM:Firstname> is back in your room immediately. They're at the end of their rope. They demand that you disable the PA system entirely, since it seems that convincing the DJ to tone it down is beyond your abilities.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1ca41909130548dda111b23d1e4c83c7",
+        "_value": "[DisableSystem:Disable the PA system to stop the music.] "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6b32332a57614739a7e7af51bca5e7ec",
+        "_value": "[GiveUp:Give up, may as well let it play.]\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "734bced1deb2409a9ea21bf4e36303a5",
+        "_value": "You direct the maintenance team to disable the habitat's broadcast speakers. The music stops for good, but at the cost of the local PA system. If there are any emergencies in the future, it will be much more difficult to get the word out.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5dc5970162474af5b84dc89e1339c883",
+        "_value": "<$NPC_AngryTTM:Firstname> is relieved. Finally, a good night's sleep. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5dc5970162474af5b84dc89e1339c883_M",
+        "_value": "<$NPC_AngryTTM:Firstname> is relieved. Finally, a good night's sleep. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5dc5970162474af5b84dc89e1339c883_F",
+        "_value": "<$NPC_AngryTTM:Firstname> is relieved. Finally, a good night's sleep. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5dc5970162474af5b84dc89e1339c883_N",
+        "_value": "<$NPC_AngryTTM:Firstname> is relieved. Finally, a good night's sleep. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3e084e35e27e4633a999f2142a9df327",
+        "_value": "You've done everything you can do. If the DJ wants to play their music, it seems pretty clear they're going to do it.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8daef802061e41cfa6247f5e6909c8a8",
+        "_value": "<$NPC_AngryTTM:Firstname> throws up <$NPC_AngryTTM:PronounPossAdj> hands. \"If I pass out from exhaustion at work and my forklift runs someone over, that's on you,\" <$NPC_AngryTTM:PronounSubject> says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8daef802061e41cfa6247f5e6909c8a8_M",
+        "_value": "<$NPC_AngryTTM:Firstname> throws up his hands. \"If I pass out from exhaustion at work and my forklift runs someone over, that's on you,\" he says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8daef802061e41cfa6247f5e6909c8a8_F",
+        "_value": "<$NPC_AngryTTM:Firstname> throws up her hands. \"If I pass out from exhaustion at work and my forklift runs someone over, that's on you,\" she says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8daef802061e41cfa6247f5e6909c8a8_N",
+        "_value": "<$NPC_AngryTTM:Firstname> throws up their hands. \"If I pass out from exhaustion at work and my forklift runs someone over, that's on you,\" they say. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2428e8bb84614507ad4918c6facaf55e",
+        "_value": "You instruct Buddy to make sure everyone in the building has earplugs."
+      }
+    ]
+  }
+}

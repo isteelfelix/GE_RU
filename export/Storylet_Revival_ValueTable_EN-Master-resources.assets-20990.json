@@ -1,0 +1,1707 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_Revival_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "d189029d8f9e47f19798046b8c79ee3e",
+        "_value": "\"Flagging a priority invitation!\" Buddy says. You check your email. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. <$NPC_Sage:PronounPossAdjCap> words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_MMM",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. His words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_FMM",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. His words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_NMM",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. His words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_MFM",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Her words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_FFM",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Her words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_NFM",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Her words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_MNM",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Their words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_FNM",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Their words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_NNM",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Their words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_MMF",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. His words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_FMF",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. His words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_NMF",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. His words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_MFF",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Her words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_FFF",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Her words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_NFF",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Her words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_MNF",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Their words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_FNF",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Their words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_NNF",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Their words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_MMN",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. His words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_FMN",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. His words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_NMN",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. His words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_MFN",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Her words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_FFN",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Her words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_NFN",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Her words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_MNN",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Their words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_FNN",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Their words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c9a3f316bc0c40b3b92c07245fb27e95_NNN",
+        "_value": "Dear <$Player:Firstname>,\n\nHave you ever found yourself paralyzed by a sense of powerlessness?\n\nI did. Until I started going to Fearless sessions.\n\nOur most respected speaker, <$NPC_Sage:Fullname>, will be taking center stage tomorrow for a public lecture. Their words are always so illuminating. You won't want to miss this.\n\nYours in the yielding, <$NPC_Inviter:Firstname>  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c7ccddc2c648431094e0eab7cb54838f",
+        "_value": "\"Records indicate this group is new,\" Buddy says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f182877abc964a1b86112c2ebecdaa1d",
+        "_value": "Yielding? Fearless? This meeting sounds like it's worth a look.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "43a79acfc0464dcebcfa268f32e2f7b8",
+        "_value": "You're noticed the moment you arrive. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7a4bbeecad24ebca1caea10eead77a9",
+        "_value": "Several of the gathered crowd turn to look at you, and <$NPC_Sage:Lastname>'s gaze meets yours for a moment. You see <$NPC_Sage:PronounObject> blink and lose <$NPC_Sage:PronounPossAdj> train of thought. Your presence has clearly surprised <$NPC_Sage:PronounObject>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7a4bbeecad24ebca1caea10eead77a9_M",
+        "_value": "Several of the gathered crowd turn to look at you, and <$NPC_Sage:Lastname>'s gaze meets yours for a moment. You see him blink and lose his train of thought. Your presence has clearly surprised him. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7a4bbeecad24ebca1caea10eead77a9_F",
+        "_value": "Several of the gathered crowd turn to look at you, and <$NPC_Sage:Lastname>'s gaze meets yours for a moment. You see her blink and lose her train of thought. Your presence has clearly surprised her. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7a4bbeecad24ebca1caea10eead77a9_N",
+        "_value": "Several of the gathered crowd turn to look at you, and <$NPC_Sage:Lastname>'s gaze meets yours for a moment. You see them blink and lose their train of thought. Your presence has clearly surprised them. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e0b2f085ac454a77986d86e3be71de79",
+        "_value": "At that moment, <$NPC_Inviter:Firstname> finds you in the crowd."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e0b2f085ac454a77986d86e3be71de79_M",
+        "_value": "At that moment, <$NPC_Inviter:Firstname> finds you in the crowd."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e0b2f085ac454a77986d86e3be71de79_F",
+        "_value": "At that moment, <$NPC_Inviter:Firstname> finds you in the crowd."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e0b2f085ac454a77986d86e3be71de79_N",
+        "_value": "At that moment, <$NPC_Inviter:Firstname> finds you in the crowd."
+      },
+      {
+        "_displayName": "",
+        "_guid": "73ee16e266724879a25599f16dcc8e0c",
+        "_value": "\"Thanks for coming,\" <$NPC_Inviter:PronounSubject> whispers. \"It's our first big public meeting. Isn't this exciting?!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "73ee16e266724879a25599f16dcc8e0c_M",
+        "_value": "\"Thanks for coming,\" he whispers. \"It's our first big public meeting. Isn't this exciting?!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "73ee16e266724879a25599f16dcc8e0c_F",
+        "_value": "\"Thanks for coming,\" she whispers. \"It's our first big public meeting. Isn't this exciting?!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "73ee16e266724879a25599f16dcc8e0c_N",
+        "_value": "\"Thanks for coming,\" they whisper. \"It's our first big public meeting. Isn't this exciting?!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "08d62398b75946959fa8200f06972738",
+        "_value": "<$NPC_Sage:Lastname> continues <$NPC_Sage:PronounPossAdj> address. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "08d62398b75946959fa8200f06972738_M",
+        "_value": "<$NPC_Sage:Lastname> continues his address. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "08d62398b75946959fa8200f06972738_F",
+        "_value": "<$NPC_Sage:Lastname> continues her address. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "08d62398b75946959fa8200f06972738_N",
+        "_value": "<$NPC_Sage:Lastname> continues their address. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "90185d8dbe2145d887eca6be76d2c0f8",
+        "_value": "\"Right. Yes. As I was saying! Lots of you have been talking about what's next. What does life look like, after letting go? I think we should find out. Together.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "cedae7dcadb74a6ba4d078b96de03f50",
+        "_value": "\"That's why, today, I've prepared a demonstration. I want you all to experience the perfect freedom that can only come from fearing no outcome— not even death.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5be10ad216f94376a252bc21228d343f",
+        "_value": "<$NPC_Sage:Lastname> looks at you again.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5be10ad216f94376a252bc21228d343f_M",
+        "_value": "<$NPC_Sage:Lastname> looks at you again.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5be10ad216f94376a252bc21228d343f_F",
+        "_value": "<$NPC_Sage:Lastname> looks at you again.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5be10ad216f94376a252bc21228d343f_N",
+        "_value": "<$NPC_Sage:Lastname> looks at you again.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "50e4f3ee94624ecfac0945c295b295c3",
+        "_value": "\"Come up here, <$Player:Firstname>,\" <$NPC_Sage:PronounSubject> says. \"As a Caretaker, <$Player:Firstname> knows well that the real decisions are in the hands of the universe.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "50e4f3ee94624ecfac0945c295b295c3_MM",
+        "_value": "\"Come up here, <$Player:Firstname>,\" he says. \"As a Caretaker, <$Player:Firstname> knows well that the real decisions are in the hands of the universe.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "50e4f3ee94624ecfac0945c295b295c3_FM",
+        "_value": "\"Come up here, <$Player:Firstname>,\" he says. \"As a Caretaker, <$Player:Firstname> knows well that the real decisions are in the hands of the universe.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "50e4f3ee94624ecfac0945c295b295c3_NM",
+        "_value": "\"Come up here, <$Player:Firstname>,\" he says. \"As a Caretaker, <$Player:Firstname> knows well that the real decisions are in the hands of the universe.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "50e4f3ee94624ecfac0945c295b295c3_MF",
+        "_value": "\"Come up here, <$Player:Firstname>,\" she says. \"As a Caretaker, <$Player:Firstname> knows well that the real decisions are in the hands of the universe.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "50e4f3ee94624ecfac0945c295b295c3_FF",
+        "_value": "\"Come up here, <$Player:Firstname>,\" she says. \"As a Caretaker, <$Player:Firstname> knows well that the real decisions are in the hands of the universe.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "50e4f3ee94624ecfac0945c295b295c3_NF",
+        "_value": "\"Come up here, <$Player:Firstname>,\" she says. \"As a Caretaker, <$Player:Firstname> knows well that the real decisions are in the hands of the universe.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "50e4f3ee94624ecfac0945c295b295c3_MN",
+        "_value": "\"Come up here, <$Player:Firstname>,\" they say. \"As a Caretaker, <$Player:Firstname> knows well that the real decisions are in the hands of the universe.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "50e4f3ee94624ecfac0945c295b295c3_FN",
+        "_value": "\"Come up here, <$Player:Firstname>,\" they say. \"As a Caretaker, <$Player:Firstname> knows well that the real decisions are in the hands of the universe.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "50e4f3ee94624ecfac0945c295b295c3_NN",
+        "_value": "\"Come up here, <$Player:Firstname>,\" they say. \"As a Caretaker, <$Player:Firstname> knows well that the real decisions are in the hands of the universe.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5a7a5dcc64404f008fbca4a9233d3f81",
+        "_value": "The gathered crewmembers look on curiously as you take the stage. A few whisper. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "67616b6b9efb4b089747da66c508853f",
+        "_value": "\"This button has been wired directly into the ship's main power controls,\" <$NPC_Sage:Lastname> explains. \"With one press, it will initiate a full ship-wide core power cycle.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "67616b6b9efb4b089747da66c508853f_M",
+        "_value": "\"This button has been wired directly into the ship's main power controls,\" <$NPC_Sage:Lastname> explains. \"With one press, it will initiate a full ship-wide core power cycle.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "67616b6b9efb4b089747da66c508853f_F",
+        "_value": "\"This button has been wired directly into the ship's main power controls,\" <$NPC_Sage:Lastname> explains. \"With one press, it will initiate a full ship-wide core power cycle.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "67616b6b9efb4b089747da66c508853f_N",
+        "_value": "\"This button has been wired directly into the ship's main power controls,\" <$NPC_Sage:Lastname> explains. \"With one press, it will initiate a full ship-wide core power cycle.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "32f7d7fd15d243f482c8d3edfff8f41e",
+        "_value": "\"Power cycling the ship is inadvisable except in extreme emergency,\" Buddy says. \"There is a possibility of short-circuiting electrical systems crucial to life.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "47685a6fdc8c41f1a65bf45f662cd7b0",
+        "_value": "The crowd murmurs. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3d4fe7e908d64419b140dbc4c94b8d2c",
+        "_value": "\"And there is a possibility of liberation!\" <$NPC_Sage:Lastname> declares giddily. \"Come, <$Player:Firstname>! Show us true freedom! Show us the meaninglessness of fear! Push the button!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3d4fe7e908d64419b140dbc4c94b8d2c_MM",
+        "_value": "\"And there is a possibility of liberation!\" <$NPC_Sage:Lastname> declares giddily. \"Come, <$Player:Firstname>! Show us true freedom! Show us the meaninglessness of fear! Push the button!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3d4fe7e908d64419b140dbc4c94b8d2c_FM",
+        "_value": "\"And there is a possibility of liberation!\" <$NPC_Sage:Lastname> declares giddily. \"Come, <$Player:Firstname>! Show us true freedom! Show us the meaninglessness of fear! Push the button!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3d4fe7e908d64419b140dbc4c94b8d2c_NM",
+        "_value": "\"And there is a possibility of liberation!\" <$NPC_Sage:Lastname> declares giddily. \"Come, <$Player:Firstname>! Show us true freedom! Show us the meaninglessness of fear! Push the button!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3d4fe7e908d64419b140dbc4c94b8d2c_MF",
+        "_value": "\"And there is a possibility of liberation!\" <$NPC_Sage:Lastname> declares giddily. \"Come, <$Player:Firstname>! Show us true freedom! Show us the meaninglessness of fear! Push the button!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3d4fe7e908d64419b140dbc4c94b8d2c_FF",
+        "_value": "\"And there is a possibility of liberation!\" <$NPC_Sage:Lastname> declares giddily. \"Come, <$Player:Firstname>! Show us true freedom! Show us the meaninglessness of fear! Push the button!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3d4fe7e908d64419b140dbc4c94b8d2c_NF",
+        "_value": "\"And there is a possibility of liberation!\" <$NPC_Sage:Lastname> declares giddily. \"Come, <$Player:Firstname>! Show us true freedom! Show us the meaninglessness of fear! Push the button!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3d4fe7e908d64419b140dbc4c94b8d2c_MN",
+        "_value": "\"And there is a possibility of liberation!\" <$NPC_Sage:Lastname> declares giddily. \"Come, <$Player:Firstname>! Show us true freedom! Show us the meaninglessness of fear! Push the button!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3d4fe7e908d64419b140dbc4c94b8d2c_FN",
+        "_value": "\"And there is a possibility of liberation!\" <$NPC_Sage:Lastname> declares giddily. \"Come, <$Player:Firstname>! Show us true freedom! Show us the meaninglessness of fear! Push the button!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3d4fe7e908d64419b140dbc4c94b8d2c_NN",
+        "_value": "\"And there is a possibility of liberation!\" <$NPC_Sage:Lastname> declares giddily. \"Come, <$Player:Firstname>! Show us true freedom! Show us the meaninglessness of fear! Push the button!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "835750e701164fdaa3abedac5793193c",
+        "_value": "[Refuse: Refuse to press the button and renounce the Fearless.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "c38d7b3f3b1f4a06aa2155b9ac099dbd",
+        "_value": "[Lights: Covertly turn off only the biome lighting.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4468b67be9dc4984bc6696ae13bf0e88",
+        "_value": "[Cycle: Press the button and power cycle the ship.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "602a29512d5241b4a35b236eb628e485",
+        "_value": "[Reason: Negotiate for a different approach.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "5f2a6a3bf4d3453f871686a6c3d0cea7",
+        "_value": "You tell <$NPC_Sage:Lastname> that this stops here. <$NPC_Sage:PronounSubjectCap> cannot endanger the entire ship on a whim. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5f2a6a3bf4d3453f871686a6c3d0cea7_M",
+        "_value": "You tell <$NPC_Sage:Lastname> that this stops here. He cannot endanger the entire ship on a whim. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5f2a6a3bf4d3453f871686a6c3d0cea7_F",
+        "_value": "You tell <$NPC_Sage:Lastname> that this stops here. She cannot endanger the entire ship on a whim. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5f2a6a3bf4d3453f871686a6c3d0cea7_N",
+        "_value": "You tell <$NPC_Sage:Lastname> that this stops here. They cannot endanger the entire ship on a whim. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0288beda11574baab7bdffa4cb9a67b6",
+        "_value": "\"Ship power core access permissions on lockdown,\" Buddy says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "718e57f5c496431da2166336572e163c",
+        "_value": "You tell <$NPC_Sage:Lastname> that you'll press the button. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "718e57f5c496431da2166336572e163c_M",
+        "_value": "You tell <$NPC_Sage:Lastname> that you'll press the button. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "718e57f5c496431da2166336572e163c_F",
+        "_value": "You tell <$NPC_Sage:Lastname> that you'll press the button. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "718e57f5c496431da2166336572e163c_N",
+        "_value": "You tell <$NPC_Sage:Lastname> that you'll press the button. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "64997b20fec740dfa44a64f6ca056b16",
+        "_value": "<$NPC_Sage:Lastname>'s eyes light up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "64997b20fec740dfa44a64f6ca056b16_M",
+        "_value": "<$NPC_Sage:Lastname>'s eyes light up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "64997b20fec740dfa44a64f6ca056b16_F",
+        "_value": "<$NPC_Sage:Lastname>'s eyes light up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "64997b20fec740dfa44a64f6ca056b16_N",
+        "_value": "<$NPC_Sage:Lastname>'s eyes light up."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e3d5bacf952743a582a7522b4feba534",
+        "_value": "You press the button. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7bd8d5aab39e42e2b44afa7910244072",
+        "_value": "There has to be a different way to meet <$NPC_Sage:Lastname>'s objective that doesn't involve jeopardizing the ship. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7bd8d5aab39e42e2b44afa7910244072_M",
+        "_value": "There has to be a different way to meet <$NPC_Sage:Lastname>'s objective that doesn't involve jeopardizing the ship. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7bd8d5aab39e42e2b44afa7910244072_F",
+        "_value": "There has to be a different way to meet <$NPC_Sage:Lastname>'s objective that doesn't involve jeopardizing the ship. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7bd8d5aab39e42e2b44afa7910244072_N",
+        "_value": "There has to be a different way to meet <$NPC_Sage:Lastname>'s objective that doesn't involve jeopardizing the ship. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "192035d37b2e46649013c335b6ce1e93",
+        "_value": "<$NPC_Sage:Lastname> scowls in disbelief. A second later <$NPC_Sage:PronounSubject> gathers <$NPC_Sage:PronounPossAdj> wits."
+      },
+      {
+        "_displayName": "",
+        "_guid": "192035d37b2e46649013c335b6ce1e93_M",
+        "_value": "<$NPC_Sage:Lastname> scowls in disbelief. A second later he gathers his wits."
+      },
+      {
+        "_displayName": "",
+        "_guid": "192035d37b2e46649013c335b6ce1e93_F",
+        "_value": "<$NPC_Sage:Lastname> scowls in disbelief. A second later she gathers her wits."
+      },
+      {
+        "_displayName": "",
+        "_guid": "192035d37b2e46649013c335b6ce1e93_N",
+        "_value": "<$NPC_Sage:Lastname> scowls in disbelief. A second later they gather their wits."
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf516ef88b8346f4b3aa202b2bbb53a5",
+        "_value": "<$NPC_Sage:Lastname> turns to the crowd and laughs dryly. \"So this is our fate. A leader still controlled by fear. How will we know freedom?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf516ef88b8346f4b3aa202b2bbb53a5_M",
+        "_value": "<$NPC_Sage:Lastname> turns to the crowd and laughs dryly. \"So this is our fate. A leader still controlled by fear. How will we know freedom?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf516ef88b8346f4b3aa202b2bbb53a5_F",
+        "_value": "<$NPC_Sage:Lastname> turns to the crowd and laughs dryly. \"So this is our fate. A leader still controlled by fear. How will we know freedom?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf516ef88b8346f4b3aa202b2bbb53a5_N",
+        "_value": "<$NPC_Sage:Lastname> turns to the crowd and laughs dryly. \"So this is our fate. A leader still controlled by fear. How will we know freedom?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "41edb22eb96a43f48acd7413832bed31",
+        "_value": "The mood has soured. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6fca9d54be2d47c584f514ce01793cd5",
+        "_value": "The crowd shifts uneasily, their captivation broken."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2945cfd8df4a45faa96dfc50ee117f80",
+        "_value": "While <$NPC_Sage:Lastname> tries and fails to spin the moment into wisdom, you take the opportunity to slip away. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2945cfd8df4a45faa96dfc50ee117f80_M",
+        "_value": "While <$NPC_Sage:Lastname> tries and fails to spin the moment into wisdom, you take the opportunity to slip away. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2945cfd8df4a45faa96dfc50ee117f80_F",
+        "_value": "While <$NPC_Sage:Lastname> tries and fails to spin the moment into wisdom, you take the opportunity to slip away. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2945cfd8df4a45faa96dfc50ee117f80_N",
+        "_value": "While <$NPC_Sage:Lastname> tries and fails to spin the moment into wisdom, you take the opportunity to slip away. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7eda051837274d6c8967d328dd9ba407",
+        "_value": "<$NPC_Inviter:Firstname>'s eyes track your departure with an expression of resentment."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7eda051837274d6c8967d328dd9ba407_M",
+        "_value": "<$NPC_Inviter:Firstname>'s eyes track your departure with an expression of resentment."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7eda051837274d6c8967d328dd9ba407_F",
+        "_value": "<$NPC_Inviter:Firstname>'s eyes track your departure with an expression of resentment."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7eda051837274d6c8967d328dd9ba407_N",
+        "_value": "<$NPC_Inviter:Firstname>'s eyes track your departure with an expression of resentment."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fbf00c27ab5c486890f6db8f306ca40e",
+        "_value": "As you reach for the button, you glance at Buddy. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "971b7f27c1b643bd93627bd3f5c944de",
+        "_value": "You whisper and hope the hidden comms mic at your collar picks up what you say: \"lights only.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "99bd62b22b4e48479de4a1540ef47398",
+        "_value": "You press the button. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d8a4abe9e707473a92a8bcc6f7aac404",
+        "_value": "The lights throughout the biome suddenly power off. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "339c9d4d68a74c52ade941594b1536cc",
+        "_value": "A few in the crowd gasp in fear.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "03585a8b78f34f16943ac98c473d72a2",
+        "_value": "<$NPC_Sage:Lastname> squints in the darkness.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "03585a8b78f34f16943ac98c473d72a2_M",
+        "_value": "<$NPC_Sage:Lastname> squints in the darkness.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "03585a8b78f34f16943ac98c473d72a2_F",
+        "_value": "<$NPC_Sage:Lastname> squints in the darkness.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "03585a8b78f34f16943ac98c473d72a2_N",
+        "_value": "<$NPC_Sage:Lastname> squints in the darkness.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "733467fb80de45e3b4a48e084abbcde7",
+        "_value": "A few fearful whispers float up from the crowd as the ship seems to remain powered down."
+      },
+      {
+        "_displayName": "",
+        "_guid": "362d04a05113489198d1534e9e3d0ab8",
+        "_value": "You notice <$NPC_Sage:Lastname> scrutinizing the situation, studying you in particular, as best <$NPC_Sage:PronounSubject> can in the dark. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "362d04a05113489198d1534e9e3d0ab8_M",
+        "_value": "You notice <$NPC_Sage:Lastname> scrutinizing the situation, studying you in particular, as best he can in the dark. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "362d04a05113489198d1534e9e3d0ab8_F",
+        "_value": "You notice <$NPC_Sage:Lastname> scrutinizing the situation, studying you in particular, as best she can in the dark. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "362d04a05113489198d1534e9e3d0ab8_N",
+        "_value": "You notice <$NPC_Sage:Lastname> scrutinizing the situation, studying you in particular, as best they can in the dark. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9c88847f276f4d119b01ede7b9565b08",
+        "_value": "\"I feel a breeze,\" <$NPC_Sage:Lastname> says. <$NPC_Sage:PronounSubjectCap> focuses on you. \"The oxygen cyclers still have power.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9c88847f276f4d119b01ede7b9565b08_M",
+        "_value": "\"I feel a breeze,\" <$NPC_Sage:Lastname> says. He focuses on you. \"The oxygen cyclers still have power.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9c88847f276f4d119b01ede7b9565b08_F",
+        "_value": "\"I feel a breeze,\" <$NPC_Sage:Lastname> says. She focuses on you. \"The oxygen cyclers still have power.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "9c88847f276f4d119b01ede7b9565b08_N",
+        "_value": "\"I feel a breeze,\" <$NPC_Sage:Lastname> says. They focus on you. \"The oxygen cyclers still have power.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "28d496956a544cb3a26d295603f8fde2",
+        "_value": "\"I thought I heard you whisper something. You just turned the lights off, didn't you.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "820b4179301940c08fa42bfd0da949e7",
+        "_value": "\"Yes!\" Buddy says cheerfully. The lights return.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2f4a3abb01f4cbba13839461ec0c3ab",
+        "_value": "\"Look on <$Player:Fullname> and know <$Player:PronounSubject> panders to fear!\" <$NPC_Sage:Lastname> raises <$NPC_Sage:PronounPossAdj> voice. \"Like a coyote that dies in a trap because it won't even chew off its own leg!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2f4a3abb01f4cbba13839461ec0c3ab_MM",
+        "_value": "\"Look on <$Player:Fullname> and know he panders to fear!\" <$NPC_Sage:Lastname> raises his voice. \"Like a coyote that dies in a trap because it won't even chew off its own leg!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2f4a3abb01f4cbba13839461ec0c3ab_FM",
+        "_value": "\"Look on <$Player:Fullname> and know she panders to fear!\" <$NPC_Sage:Lastname> raises his voice. \"Like a coyote that dies in a trap because it won't even chew off its own leg!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2f4a3abb01f4cbba13839461ec0c3ab_NM",
+        "_value": "\"Look on <$Player:Fullname> and know they pander to fear!\" <$NPC_Sage:Lastname> raises his voice. \"Like a coyote that dies in a trap because it won't even chew off its own leg!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2f4a3abb01f4cbba13839461ec0c3ab_MF",
+        "_value": "\"Look on <$Player:Fullname> and know he panders to fear!\" <$NPC_Sage:Lastname> raises her voice. \"Like a coyote that dies in a trap because it won't even chew off its own leg!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2f4a3abb01f4cbba13839461ec0c3ab_FF",
+        "_value": "\"Look on <$Player:Fullname> and know she panders to fear!\" <$NPC_Sage:Lastname> raises her voice. \"Like a coyote that dies in a trap because it won't even chew off its own leg!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2f4a3abb01f4cbba13839461ec0c3ab_NF",
+        "_value": "\"Look on <$Player:Fullname> and know they pander to fear!\" <$NPC_Sage:Lastname> raises her voice. \"Like a coyote that dies in a trap because it won't even chew off its own leg!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2f4a3abb01f4cbba13839461ec0c3ab_MN",
+        "_value": "\"Look on <$Player:Fullname> and know he panders to fear!\" <$NPC_Sage:Lastname> raises their voice. \"Like a coyote that dies in a trap because it won't even chew off its own leg!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2f4a3abb01f4cbba13839461ec0c3ab_FN",
+        "_value": "\"Look on <$Player:Fullname> and know she panders to fear!\" <$NPC_Sage:Lastname> raises their voice. \"Like a coyote that dies in a trap because it won't even chew off its own leg!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d2f4a3abb01f4cbba13839461ec0c3ab_NN",
+        "_value": "\"Look on <$Player:Fullname> and know they pander to fear!\" <$NPC_Sage:Lastname> raises their voice. \"Like a coyote that dies in a trap because it won't even chew off its own leg!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "196f0b9150544e02be0b2bb6af9283ba",
+        "_value": "That's your cue to leave."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9fbb420d7fc6407ea0a74faa754507eb",
+        "_value": "You make brief eye contact with <$NPC_Inviter:Firstname> as you slip away from the increasingly inflamed crowd. <$NPC_Inviter:PronounSubjectCap> shakes <$NPC_Inviter:PronounPossAdj> head, lips pressed taut."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9fbb420d7fc6407ea0a74faa754507eb_M",
+        "_value": "You make brief eye contact with <$NPC_Inviter:Firstname> as you slip away from the increasingly inflamed crowd. He shakes his head, lips pressed taut."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9fbb420d7fc6407ea0a74faa754507eb_F",
+        "_value": "You make brief eye contact with <$NPC_Inviter:Firstname> as you slip away from the increasingly inflamed crowd. She shakes her head, lips pressed taut."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9fbb420d7fc6407ea0a74faa754507eb_N",
+        "_value": "You make brief eye contact with <$NPC_Inviter:Firstname> as you slip away from the increasingly inflamed crowd. They shake their head, lips pressed taut."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1285998e58e94e6ca7f271a01e29912b",
+        "_value": "Alone in your quarters that evening, there's no doubt in your mind that you saved the ship from disaster. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2e73fc88a9fe4d49ad9a8ec7fa153b14",
+        "_value": "There's also no doubt in your mind that instead of gratitude, everyone in that tent now resents you for turning a moment of transcendence into one of deceit."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d148d9f490ca4cff96e99244d64dc006",
+        "_value": "\"It's quiet,\" <$NPC_Sage:PronounSubject> whispers. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d148d9f490ca4cff96e99244d64dc006_M",
+        "_value": "\"It's quiet,\" he whispers. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d148d9f490ca4cff96e99244d64dc006_F",
+        "_value": "\"It's quiet,\" she whispers. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d148d9f490ca4cff96e99244d64dc006_N",
+        "_value": "\"It's quiet,\" they whisper. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "88afed613e6a44c2a26441b9f5d3d014",
+        "_value": "\"Think about all the times you worried about a moment just like this. Why did you waste that time? That energy?\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "542ea08cd21f4604a995af2b225fe6a2",
+        "_value": "<$NPC_Sage:PronounSubjectCap> gestures at you, smile broad. \"<$Player:Firstname> truly understands what it is to be a Fearless. Welcome our newest member!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "542ea08cd21f4604a995af2b225fe6a2_MM",
+        "_value": "He gestures at you, smile broad. \"<$Player:Firstname> truly understands what it is to be a Fearless. Welcome our newest member!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "542ea08cd21f4604a995af2b225fe6a2_FM",
+        "_value": "She gestures at you, smile broad. \"<$Player:Firstname> truly understands what it is to be a Fearless. Welcome our newest member!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "542ea08cd21f4604a995af2b225fe6a2_NM",
+        "_value": "They gesture at you, smile broad. \"<$Player:Firstname> truly understands what it is to be a Fearless. Welcome our newest member!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "542ea08cd21f4604a995af2b225fe6a2_MF",
+        "_value": "He gestures at you, smile broad. \"<$Player:Firstname> truly understands what it is to be a Fearless. Welcome our newest member!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "542ea08cd21f4604a995af2b225fe6a2_FF",
+        "_value": "She gestures at you, smile broad. \"<$Player:Firstname> truly understands what it is to be a Fearless. Welcome our newest member!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "542ea08cd21f4604a995af2b225fe6a2_NF",
+        "_value": "They gesture at you, smile broad. \"<$Player:Firstname> truly understands what it is to be a Fearless. Welcome our newest member!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "542ea08cd21f4604a995af2b225fe6a2_MN",
+        "_value": "He gestures at you, smile broad. \"<$Player:Firstname> truly understands what it is to be a Fearless. Welcome our newest member!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "542ea08cd21f4604a995af2b225fe6a2_FN",
+        "_value": "She gestures at you, smile broad. \"<$Player:Firstname> truly understands what it is to be a Fearless. Welcome our newest member!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "542ea08cd21f4604a995af2b225fe6a2_NN",
+        "_value": "They gesture at you, smile broad. \"<$Player:Firstname> truly understands what it is to be a Fearless. Welcome our newest member!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "76fb9deec32e496198435dd9d0a81b58",
+        "_value": "<$NPC_Sage:PronounSubjectCap> leads the crowd in applause. Many people sincerely join in, but you notice a handful of skeptical expressions. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "76fb9deec32e496198435dd9d0a81b58_M",
+        "_value": "He leads the crowd in applause. Many people sincerely join in, but you notice a handful of skeptical expressions. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "76fb9deec32e496198435dd9d0a81b58_F",
+        "_value": "She leads the crowd in applause. Many people sincerely join in, but you notice a handful of skeptical expressions. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "76fb9deec32e496198435dd9d0a81b58_N",
+        "_value": "They lead the crowd in applause. Many people sincerely join in, but you notice a handful of skeptical expressions. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a16d571579d405e83367d0b35b3ac49",
+        "_value": "<$NPC_Sage:Lastname> may not have noticed your deception, but some people in the audience have.  The lights return."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a16d571579d405e83367d0b35b3ac49_M",
+        "_value": "<$NPC_Sage:Lastname> may not have noticed your deception, but some people in the audience have.  The lights return."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a16d571579d405e83367d0b35b3ac49_F",
+        "_value": "<$NPC_Sage:Lastname> may not have noticed your deception, but some people in the audience have.  The lights return."
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a16d571579d405e83367d0b35b3ac49_N",
+        "_value": "<$NPC_Sage:Lastname> may not have noticed your deception, but some people in the audience have.  The lights return."
+      },
+      {
+        "_displayName": "",
+        "_guid": "999edd4910c941419024b057cecc9de6",
+        "_value": "\"Come! Let us celebrate our new beginnings.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "37dc6ba1c5d447fd900fb3f6315e068c",
+        "_value": "A few of the skeptics wander out of the tent, shaking their heads. <$NPC_Sage:Lastname> pays them no mind, and everyone else gathers together. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "37dc6ba1c5d447fd900fb3f6315e068c_M",
+        "_value": "A few of the skeptics wander out of the tent, shaking their heads. <$NPC_Sage:Lastname> pays them no mind, and everyone else gathers together. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "37dc6ba1c5d447fd900fb3f6315e068c_F",
+        "_value": "A few of the skeptics wander out of the tent, shaking their heads. <$NPC_Sage:Lastname> pays them no mind, and everyone else gathers together. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "37dc6ba1c5d447fd900fb3f6315e068c_N",
+        "_value": "A few of the skeptics wander out of the tent, shaking their heads. <$NPC_Sage:Lastname> pays them no mind, and everyone else gathers together. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b86058a528a4005b3d14202dee1826b",
+        "_value": "<$NPC_Inviter:Firstname>'s grin is bright. \"I knew you'd get it.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b86058a528a4005b3d14202dee1826b_M",
+        "_value": "<$NPC_Inviter:Firstname>'s grin is bright. \"I knew you'd get it.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b86058a528a4005b3d14202dee1826b_F",
+        "_value": "<$NPC_Inviter:Firstname>'s grin is bright. \"I knew you'd get it.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b86058a528a4005b3d14202dee1826b_N",
+        "_value": "<$NPC_Inviter:Firstname>'s grin is bright. \"I knew you'd get it.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "488623f212a24405920e46254ac5e891",
+        "_value": "Your deception goes unnoticed for the rest of the evening. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8218887a37ba4dbe8527aaa7f5a292d1",
+        "_value": "You're kept at the tent for hours to socialize, not only a Caretaker but a hero amongst the Fearless. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "fb433643e2a24a5e806e2c8e4080b3de",
+        "_value": "The lights turn off."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5de38e3714a240a8aa200c955c799848",
+        "_value": "Everything turns off. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c3cedc49d4d489abbc94a5a18eee0f0",
+        "_value": "The ubiquitous thrum of air cyclers, the subtler pulsing of piped water and electricity underfoot—all of it. Silenced, for the first time since the ship launched. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "64d37bf85c9c492aa4d72b4bd34694ae",
+        "_value": "The moment has barely registered when <$NPC_Sage:Lastname> nearly chokes on <$NPC_Sage:PronounPossAdj> excitement in <$NPC_Sage:PronounPossAdj> rush to preach meaning to the crowd. \"See! See! Notice the absence of catastrophe! Why have you wasted your precious time fearing anything?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "64d37bf85c9c492aa4d72b4bd34694ae_M",
+        "_value": "The moment has barely registered when <$NPC_Sage:Lastname> nearly chokes on his excitement in his rush to preach meaning to the crowd. \"See! See! Notice the absence of catastrophe! Why have you wasted your precious time fearing anything?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "64d37bf85c9c492aa4d72b4bd34694ae_F",
+        "_value": "The moment has barely registered when <$NPC_Sage:Lastname> nearly chokes on her excitement in her rush to preach meaning to the crowd. \"See! See! Notice the absence of catastrophe! Why have you wasted your precious time fearing anything?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "64d37bf85c9c492aa4d72b4bd34694ae_N",
+        "_value": "The moment has barely registered when <$NPC_Sage:Lastname> nearly chokes on their excitement in their rush to preach meaning to the crowd. \"See! See! Notice the absence of catastrophe! Why have you wasted your precious time fearing anything?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7ed3cadd90ae4c6eac6b071c1e16d07e",
+        "_value": "A concerning sound emanates from the ground beneath your feet. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e92731214ccc4bac83fe89460b4f833c",
+        "_value": "A few people begin to nervously look away from <$NPC_Sage:Lastname> and toward you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e92731214ccc4bac83fe89460b4f833c_M",
+        "_value": "A few people begin to nervously look away from <$NPC_Sage:Lastname> and toward you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e92731214ccc4bac83fe89460b4f833c_F",
+        "_value": "A few people begin to nervously look away from <$NPC_Sage:Lastname> and toward you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e92731214ccc4bac83fe89460b4f833c_N",
+        "_value": "A few people begin to nervously look away from <$NPC_Sage:Lastname> and toward you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "baaf671d51d942799def13cde8e626ec",
+        "_value": "\"System Error,\" Buddy pipes from your comms device."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b681d3ba14d4703a7dc91a63861ba7d",
+        "_value": "The power restart sequence is failing to initiate, and it requires human approval to make critical rerouting decisions. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8291800f19af40c6b2c3f05c42ab200c",
+        "_value": "After a moment of thinking, you tell Buddy where to spend its computational power, what alerts to ignore and which to prioritize. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8a4d313f2d3f43f7b4940b407e6eb136",
+        "_value": "\"Roger!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b2842ee189d74dfb9dad23d6a0593bbb",
+        "_value": "A few moments later, <$NPC_Sage:Lastname>'s increasingly passionate speech is interrupted by the power surging back on.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b2842ee189d74dfb9dad23d6a0593bbb_M",
+        "_value": "A few moments later, <$NPC_Sage:Lastname>'s increasingly passionate speech is interrupted by the power surging back on.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b2842ee189d74dfb9dad23d6a0593bbb_F",
+        "_value": "A few moments later, <$NPC_Sage:Lastname>'s increasingly passionate speech is interrupted by the power surging back on.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b2842ee189d74dfb9dad23d6a0593bbb_N",
+        "_value": "A few moments later, <$NPC_Sage:Lastname>'s increasingly passionate speech is interrupted by the power surging back on.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "19142df1600247ecbf2a402813264f90",
+        "_value": "\"Systems check passed! No areas of concern,\" Buddy says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d8e0fbb68574c7e83c77da9ba31f327",
+        "_value": "\"Just as I said,\" <$NPC_Sage:Lastname> cries. \"We are in the universe's hands! They'll cradle or crush us on a whim, and the sooner we accept that the sooner we can live free from fear!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d8e0fbb68574c7e83c77da9ba31f327_M",
+        "_value": "\"Just as I said,\" <$NPC_Sage:Lastname> cries. \"We are in the universe's hands! They'll cradle or crush us on a whim, and the sooner we accept that the sooner we can live free from fear!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d8e0fbb68574c7e83c77da9ba31f327_F",
+        "_value": "\"Just as I said,\" <$NPC_Sage:Lastname> cries. \"We are in the universe's hands! They'll cradle or crush us on a whim, and the sooner we accept that the sooner we can live free from fear!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1d8e0fbb68574c7e83c77da9ba31f327_N",
+        "_value": "\"Just as I said,\" <$NPC_Sage:Lastname> cries. \"We are in the universe's hands! They'll cradle or crush us on a whim, and the sooner we accept that the sooner we can live free from fear!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ed956afb1104338ad8c9242fa812b7f",
+        "_value": "You're kept at the tent for hours to socialize, not only a Caretaker but a hero amongst the Fearless. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5a56cdaa7c3a4effa4d32a5c45874f6f",
+        "_value": "\"Systems check passed. Minor issue identified,\" Buddy says. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d964b3429aa47d98a1ade7b02b66d5e",
+        "_value": "While <$NPC_Sage:Lastname> tries to solidify the crowd's beliefs with their speech, Buddy explains the trouble. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d964b3429aa47d98a1ade7b02b66d5e_M",
+        "_value": "While <$NPC_Sage:Lastname> tries to solidify the crowd's beliefs with their speech, Buddy explains the trouble. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d964b3429aa47d98a1ade7b02b66d5e_F",
+        "_value": "While <$NPC_Sage:Lastname> tries to solidify the crowd's beliefs with their speech, Buddy explains the trouble. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9d964b3429aa47d98a1ade7b02b66d5e_N",
+        "_value": "While <$NPC_Sage:Lastname> tries to solidify the crowd's beliefs with their speech, Buddy explains the trouble. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c420ac4ae99f48db81fb6a75fca66ea0",
+        "_value": "A power surge blew the electrical supply to a cold food storage facility. You might be able to save the food if you have the materials to repair it quickly enough. Otherwise, you'll have to let the freezers fail and trust that the food shortfall can be solved some other way. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a62916a821f4898bdaf958a645c8b10",
+        "_value": "[Sacrifice:  Abandon the freezers and trust food shortfalls can be mitigated.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "859f88bb33e64406a9b1e9446cb5f7c7",
+        "_value": "[<$Materials:True>: Fix the freezer immediately at the cost of other materials.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c0aa4ea7e6449c0a11c5b424dae44d5",
+        "_value": "You tell Buddy to throw whatever's needed into fixing the freezers quickly. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf6db54cf3d9497f9bf5b6d6fa567086",
+        "_value": "It dispatches a team with a license to use materials unreservedly. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3b4eac606a384704abb0b8d6b6b5c771",
+        "_value": "The food will just have to spoil, unfortunately."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f912943affe43889a3c9cfcd2cca7a2",
+        "_value": "You tell Buddy to instruct anyone on-site to just deal with the spoilage. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "66b65f965d56416584918873c8a578eb",
+        "_value": "You also tell it to send out a notice inviting all creative and scientific minds aboard to come up with solutions for the food shortfall. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "81189fe34ab54e398dc79cde8f3f38b3",
+        "_value": "After solving that problem, you look up and happen to meet <$NPC_Inviter:Firstname>'s eyes. <$NPC_Inviter:PronounPossAdjCap> expression is pensive; the ship's unnerving reboot sounds and your urgent comms whispering have clearly unnerved <$NPC_Inviter:PronounObject>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "81189fe34ab54e398dc79cde8f3f38b3_M",
+        "_value": "After solving that problem, you look up and happen to meet <$NPC_Inviter:Firstname>'s eyes. His expression is pensive; the ship's unnerving reboot sounds and your urgent comms whispering have clearly unnerved him. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "81189fe34ab54e398dc79cde8f3f38b3_F",
+        "_value": "After solving that problem, you look up and happen to meet <$NPC_Inviter:Firstname>'s eyes. Her expression is pensive; the ship's unnerving reboot sounds and your urgent comms whispering have clearly unnerved her. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "81189fe34ab54e398dc79cde8f3f38b3_N",
+        "_value": "After solving that problem, you look up and happen to meet <$NPC_Inviter:Firstname>'s eyes. Their expression is pensive; the ship's unnerving reboot sounds and your urgent comms whispering have clearly unnerved them. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c565618c3c44b09bf804a39b4609ebb",
+        "_value": "<$NPC_Sage:Lastname>'s loud voice snaps you back to the moment. \"<$Player:Firstname> truly grasps the ethos of our movement! Welcome, newest member of the Fearless!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c565618c3c44b09bf804a39b4609ebb_MM",
+        "_value": "<$NPC_Sage:Lastname>'s loud voice snaps you back to the moment. \"<$Player:Firstname> truly grasps the ethos of our movement! Welcome, newest member of the Fearless!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c565618c3c44b09bf804a39b4609ebb_FM",
+        "_value": "<$NPC_Sage:Lastname>'s loud voice snaps you back to the moment. \"<$Player:Firstname> truly grasps the ethos of our movement! Welcome, newest member of the Fearless!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c565618c3c44b09bf804a39b4609ebb_NM",
+        "_value": "<$NPC_Sage:Lastname>'s loud voice snaps you back to the moment. \"<$Player:Firstname> truly grasps the ethos of our movement! Welcome, newest member of the Fearless!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c565618c3c44b09bf804a39b4609ebb_MF",
+        "_value": "<$NPC_Sage:Lastname>'s loud voice snaps you back to the moment. \"<$Player:Firstname> truly grasps the ethos of our movement! Welcome, newest member of the Fearless!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c565618c3c44b09bf804a39b4609ebb_FF",
+        "_value": "<$NPC_Sage:Lastname>'s loud voice snaps you back to the moment. \"<$Player:Firstname> truly grasps the ethos of our movement! Welcome, newest member of the Fearless!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c565618c3c44b09bf804a39b4609ebb_NF",
+        "_value": "<$NPC_Sage:Lastname>'s loud voice snaps you back to the moment. \"<$Player:Firstname> truly grasps the ethos of our movement! Welcome, newest member of the Fearless!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c565618c3c44b09bf804a39b4609ebb_MN",
+        "_value": "<$NPC_Sage:Lastname>'s loud voice snaps you back to the moment. \"<$Player:Firstname> truly grasps the ethos of our movement! Welcome, newest member of the Fearless!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c565618c3c44b09bf804a39b4609ebb_FN",
+        "_value": "<$NPC_Sage:Lastname>'s loud voice snaps you back to the moment. \"<$Player:Firstname> truly grasps the ethos of our movement! Welcome, newest member of the Fearless!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1c565618c3c44b09bf804a39b4609ebb_NN",
+        "_value": "<$NPC_Sage:Lastname>'s loud voice snaps you back to the moment. \"<$Player:Firstname> truly grasps the ethos of our movement! Welcome, newest member of the Fearless!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "51ea5bd30479493c9289c74943676cb9",
+        "_value": "The Fearless keep you at the tent far longer than you want to stay, your mind on the food supply issue, but they won't let go of their new idol so easily."
+      },
+      {
+        "_displayName": "",
+        "_guid": "981dd0593eda40259fdd7ddba44dafa9",
+        "_value": "At one point, you look for <$NPC_Inviter:Firstname>, but <$NPC_Inviter:PronounSubject>'s already gone. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "981dd0593eda40259fdd7ddba44dafa9_M",
+        "_value": "At one point, you look for <$NPC_Inviter:Firstname>, but he's already gone. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "981dd0593eda40259fdd7ddba44dafa9_F",
+        "_value": "At one point, you look for <$NPC_Inviter:Firstname>, but she's already gone. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "981dd0593eda40259fdd7ddba44dafa9_N",
+        "_value": "At one point, you look for <$NPC_Inviter:Firstname>, but they're already gone. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bb9c495aadc44180896bc83f156b9dbc",
+        "_value": "Before you finally get back to your cabin, Buddy informs you that the prolonged outage had caused a wave of panic across the ship. People had taken this event to be a full breakdown of this fragile bubble in space, the arrival of their deaths and the end of humanity.   "
+      },
+      {
+        "_displayName": "",
+        "_guid": "222b509c56a34f4fa9946d3144cda546",
+        "_value": "You look into <$NPC_Sage:Lastname>'s eyes. There's a fervor there that can't be reasoned away, but which can possibly be connected with."
+      },
+      {
+        "_displayName": "",
+        "_guid": "222b509c56a34f4fa9946d3144cda546_M",
+        "_value": "You look into <$NPC_Sage:Lastname>'s eyes. There's a fervor there that can't be reasoned away, but which can possibly be connected with."
+      },
+      {
+        "_displayName": "",
+        "_guid": "222b509c56a34f4fa9946d3144cda546_F",
+        "_value": "You look into <$NPC_Sage:Lastname>'s eyes. There's a fervor there that can't be reasoned away, but which can possibly be connected with."
+      },
+      {
+        "_displayName": "",
+        "_guid": "222b509c56a34f4fa9946d3144cda546_N",
+        "_value": "You look into <$NPC_Sage:Lastname>'s eyes. There's a fervor there that can't be reasoned away, but which can possibly be connected with."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2521983a788b429b8dfe2cbe51be0908",
+        "_value": "However you feel about <$NPC_Sage:Lastname> and <$NPC_Sage:PronounPossAdj> philosophy, you acknowledge <$NPC_Sage:PronounSubject> was right to try to help people overcome fear.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2521983a788b429b8dfe2cbe51be0908_M",
+        "_value": "However you feel about <$NPC_Sage:Lastname> and his philosophy, you acknowledge he was right to try to help people overcome fear.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2521983a788b429b8dfe2cbe51be0908_F",
+        "_value": "However you feel about <$NPC_Sage:Lastname> and her philosophy, you acknowledge she was right to try to help people overcome fear.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2521983a788b429b8dfe2cbe51be0908_N",
+        "_value": "However you feel about <$NPC_Sage:Lastname> and their philosophy, you acknowledge they were right to try to help people overcome fear.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "02f19d10542948739f6df3178ea9102f",
+        "_value": "<$NPC_Sage:PronounSubjectCap> looks smugly vindicated. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "02f19d10542948739f6df3178ea9102f_M",
+        "_value": "He looks smugly vindicated. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "02f19d10542948739f6df3178ea9102f_F",
+        "_value": "She looks smugly vindicated. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "02f19d10542948739f6df3178ea9102f_N",
+        "_value": "They look smugly vindicated. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ef16cb7df9c24aaa86efe48d453a5e37",
+        "_value": "But. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6d61295dfb44e4589afcf5e3905c701",
+        "_value": "You have to ask <$NPC_Sage:PronounObject>: Is <$NPC_Sage:PronounSubject> truly unafraid of risk? Of fate? Of death? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6d61295dfb44e4589afcf5e3905c701_M",
+        "_value": "You have to ask him: Is he truly unafraid of risk? Of fate? Of death? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6d61295dfb44e4589afcf5e3905c701_F",
+        "_value": "You have to ask her: Is she truly unafraid of risk? Of fate? Of death? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6d61295dfb44e4589afcf5e3905c701_N",
+        "_value": "You have to ask them: Are they truly unafraid of risk? Of fate? Of death? "
+      },
+      {
+        "_displayName": "",
+        "_guid": "132a81ed2c5d44a79477b45120d6e396",
+        "_value": "Or is <$NPC_Sage:PronounSubject> so afraid of it that it <$NPC_Sage:PronounSubject> needed to try and force its hand, all to regain some semblance of control?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "132a81ed2c5d44a79477b45120d6e396_M",
+        "_value": "Or is he so afraid of it that it he needed to try and force its hand, all to regain some semblance of control?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "132a81ed2c5d44a79477b45120d6e396_F",
+        "_value": "Or is she so afraid of it that it she needed to try and force its hand, all to regain some semblance of control?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "132a81ed2c5d44a79477b45120d6e396_N",
+        "_value": "Or are they so afraid of it that it they needed to try and force its hand, all to regain some semblance of control?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e75a32810258435ea6e176923bc6c12a",
+        "_value": "<$NPC_Sage:PronounSubjectCap> looks shocked. You've struck truth.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e75a32810258435ea6e176923bc6c12a_M",
+        "_value": "He looks shocked. You've struck truth.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e75a32810258435ea6e176923bc6c12a_F",
+        "_value": "She looks shocked. You've struck truth.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e75a32810258435ea6e176923bc6c12a_N",
+        "_value": "They look shocked. You've struck truth.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "00d3f0f46220472fb0517736b28490c3",
+        "_value": "The crowd's begun to get restless as you whisper with <$NPC_Sage:Lastname> onstage. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "00d3f0f46220472fb0517736b28490c3_M",
+        "_value": "The crowd's begun to get restless as you whisper with <$NPC_Sage:Lastname> onstage. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "00d3f0f46220472fb0517736b28490c3_F",
+        "_value": "The crowd's begun to get restless as you whisper with <$NPC_Sage:Lastname> onstage. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "00d3f0f46220472fb0517736b28490c3_N",
+        "_value": "The crowd's begun to get restless as you whisper with <$NPC_Sage:Lastname> onstage. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "28e5987247054be19b0c98e07672c8a5",
+        "_value": "You tell <$NPC_Sage:PronounObject> <$NPC_Sage:PronounSubject>'s not alone. Humanity has struggled with its mortality for as long as it's had the capacity for emotion. But this drive for control is a dead end.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "28e5987247054be19b0c98e07672c8a5_M",
+        "_value": "You tell him he's not alone. Humanity has struggled with its mortality for as long as it's had the capacity for emotion. But this drive for control is a dead end.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "28e5987247054be19b0c98e07672c8a5_F",
+        "_value": "You tell her she's not alone. Humanity has struggled with its mortality for as long as it's had the capacity for emotion. But this drive for control is a dead end.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "28e5987247054be19b0c98e07672c8a5_N",
+        "_value": "You tell them they're not alone. Humanity has struggled with its mortality for as long as it's had the capacity for emotion. But this drive for control is a dead end.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b0d96b78322b43578db4e1e849505935",
+        "_value": "You name a few great thinkers with something to say on this subject, and suggest <$NPC_Sage:PronounSubject> might use some of their wise words to inform a better future.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b0d96b78322b43578db4e1e849505935_M",
+        "_value": "You name a few great thinkers with something to say on this subject, and suggest he might use some of their wise words to inform a better future.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b0d96b78322b43578db4e1e849505935_F",
+        "_value": "You name a few great thinkers with something to say on this subject, and suggest she might use some of their wise words to inform a better future.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b0d96b78322b43578db4e1e849505935_N",
+        "_value": "You name a few great thinkers with something to say on this subject, and suggest they might use some of their wise words to inform a better future.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3261745ff9664efdb52ac9d0a3c4ba0f",
+        "_value": "A forced power core reboot isn't the only available source of a breakthrough. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1cebf99aa30149d3875b7b884df096b5",
+        "_value": "<$NPC_Sage:PronounSubjectCap> looks at you with interest. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1cebf99aa30149d3875b7b884df096b5_M",
+        "_value": "He looks at you with interest. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1cebf99aa30149d3875b7b884df096b5_F",
+        "_value": "She looks at you with interest. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1cebf99aa30149d3875b7b884df096b5_N",
+        "_value": "They look at you with interest. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ccd1e43a3bbf4e4badf42d94f76bb9db",
+        "_value": "\"Fearless Ones,\" <$NPC_Sage:PronounSubject> cries. \"<$Player:Firstname> has pointed me to some great footsteps we might follow.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ccd1e43a3bbf4e4badf42d94f76bb9db_MM",
+        "_value": "\"Fearless Ones,\" he cries. \"<$Player:Firstname> has pointed me to some great footsteps we might follow.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ccd1e43a3bbf4e4badf42d94f76bb9db_FM",
+        "_value": "\"Fearless Ones,\" she cries. \"<$Player:Firstname> has pointed me to some great footsteps we might follow.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ccd1e43a3bbf4e4badf42d94f76bb9db_NM",
+        "_value": "\"Fearless Ones,\" they cry. \"<$Player:Firstname> has pointed me to some great footsteps we might follow.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ccd1e43a3bbf4e4badf42d94f76bb9db_MF",
+        "_value": "\"Fearless Ones,\" he cries. \"<$Player:Firstname> has pointed me to some great footsteps we might follow.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ccd1e43a3bbf4e4badf42d94f76bb9db_FF",
+        "_value": "\"Fearless Ones,\" she cries. \"<$Player:Firstname> has pointed me to some great footsteps we might follow.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ccd1e43a3bbf4e4badf42d94f76bb9db_NF",
+        "_value": "\"Fearless Ones,\" they cry. \"<$Player:Firstname> has pointed me to some great footsteps we might follow.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ccd1e43a3bbf4e4badf42d94f76bb9db_MN",
+        "_value": "\"Fearless Ones,\" he cries. \"<$Player:Firstname> has pointed me to some great footsteps we might follow.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ccd1e43a3bbf4e4badf42d94f76bb9db_FN",
+        "_value": "\"Fearless Ones,\" she cries. \"<$Player:Firstname> has pointed me to some great footsteps we might follow.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ccd1e43a3bbf4e4badf42d94f76bb9db_NN",
+        "_value": "\"Fearless Ones,\" they cry. \"<$Player:Firstname> has pointed me to some great footsteps we might follow.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "2d9039dc16b94fe8819942b10d5e11fb",
+        "_value": "\"Today, we celebrate. Tomorrow? I distribute some new reading lists, and we can look forward to some new inspiration.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ab66ef288d7540be8c4031666f9af108",
+        "_value": "The fervent believers in the crowd clap with excitement. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e0015bb270f4e45a46749cfe7b792d7",
+        "_value": "The less fervent in the crowd glance at each other, frowning. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0b9a146e5022433dac005bd7a4c4d0c3",
+        "_value": "You catch <$NPC_Inviter:Firstname> grinning at you, proud they brought a genius like you into the fold. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0b9a146e5022433dac005bd7a4c4d0c3_M",
+        "_value": "You catch <$NPC_Inviter:Firstname> grinning at you, proud they brought a genius like you into the fold. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0b9a146e5022433dac005bd7a4c4d0c3_F",
+        "_value": "You catch <$NPC_Inviter:Firstname> grinning at you, proud they brought a genius like you into the fold. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0b9a146e5022433dac005bd7a4c4d0c3_N",
+        "_value": "You catch <$NPC_Inviter:Firstname> grinning at you, proud they brought a genius like you into the fold. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "001f05ecdef4489d9d7fd2add543676e",
+        "_value": "You're kept at the tent for hours to socialize, not only a Caretaker but a hero amongst the Fearless. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d89ef4293a24c88adf52ca5c4c82c94",
+        "_value": "Though, admittedly, it's difficult to connect with someone who's put the ship at risk for such a half-baked philosophy. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8bbc302ab6244ef6bf33a798a36ce0ce",
+        "_value": "Despite your best efforts, the undercurrent of mistrust is detectable in your tone, body language, words—everything. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9fd2503fa12846aca695b8b4ba488b7e",
+        "_value": "<$NPC_Sage:PronounSubjectCap> interrupts you as you're suggesting <$NPC_Sage:PronounSubject> call off the demonstration."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9fd2503fa12846aca695b8b4ba488b7e_M",
+        "_value": "He interrupts you as you're suggesting he call off the demonstration."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9fd2503fa12846aca695b8b4ba488b7e_F",
+        "_value": "She interrupts you as you're suggesting she call off the demonstration."
+      },
+      {
+        "_displayName": "",
+        "_guid": "9fd2503fa12846aca695b8b4ba488b7e_N",
+        "_value": "They interrupt you as you're suggesting they call off the demonstration."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ffe3a0d8d864dada4848123d1328238",
+        "_value": "\"This event is over. <$Player:Firstname> and the little robot will say I've been too extreme, that we're <i>endangering</i> those we're liberating. But the only danger is complacency!\" <$NPC_Sage:PronounSubjectCap> frowns."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ffe3a0d8d864dada4848123d1328238_MM",
+        "_value": "\"This event is over. <$Player:Firstname> and the little robot will say I've been too extreme, that we're <i>endangering</i> those we're liberating. But the only danger is complacency!\" He frowns."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ffe3a0d8d864dada4848123d1328238_FM",
+        "_value": "\"This event is over. <$Player:Firstname> and the little robot will say I've been too extreme, that we're <i>endangering</i> those we're liberating. But the only danger is complacency!\" He frowns."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ffe3a0d8d864dada4848123d1328238_NM",
+        "_value": "\"This event is over. <$Player:Firstname> and the little robot will say I've been too extreme, that we're <i>endangering</i> those we're liberating. But the only danger is complacency!\" He frowns."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ffe3a0d8d864dada4848123d1328238_MF",
+        "_value": "\"This event is over. <$Player:Firstname> and the little robot will say I've been too extreme, that we're <i>endangering</i> those we're liberating. But the only danger is complacency!\" She frowns."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ffe3a0d8d864dada4848123d1328238_FF",
+        "_value": "\"This event is over. <$Player:Firstname> and the little robot will say I've been too extreme, that we're <i>endangering</i> those we're liberating. But the only danger is complacency!\" She frowns."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ffe3a0d8d864dada4848123d1328238_NF",
+        "_value": "\"This event is over. <$Player:Firstname> and the little robot will say I've been too extreme, that we're <i>endangering</i> those we're liberating. But the only danger is complacency!\" She frowns."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ffe3a0d8d864dada4848123d1328238_MN",
+        "_value": "\"This event is over. <$Player:Firstname> and the little robot will say I've been too extreme, that we're <i>endangering</i> those we're liberating. But the only danger is complacency!\" They frown."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ffe3a0d8d864dada4848123d1328238_FN",
+        "_value": "\"This event is over. <$Player:Firstname> and the little robot will say I've been too extreme, that we're <i>endangering</i> those we're liberating. But the only danger is complacency!\" They frown."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3ffe3a0d8d864dada4848123d1328238_NN",
+        "_value": "\"This event is over. <$Player:Firstname> and the little robot will say I've been too extreme, that we're <i>endangering</i> those we're liberating. But the only danger is complacency!\" They frown."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e4bac4516f384e6fbcb736bce2719a48",
+        "_value": "\"We'll have other meetings, away from their clouded eyes.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "eea7a40790a047f8bee6c3a367a248a8",
+        "_value": "The true believers and <$NPC_Sage:Lastname> leave the tent quickly."
+      },
+      {
+        "_displayName": "",
+        "_guid": "eea7a40790a047f8bee6c3a367a248a8_M",
+        "_value": "The true believers and <$NPC_Sage:Lastname> leave the tent quickly."
+      },
+      {
+        "_displayName": "",
+        "_guid": "eea7a40790a047f8bee6c3a367a248a8_F",
+        "_value": "The true believers and <$NPC_Sage:Lastname> leave the tent quickly."
+      },
+      {
+        "_displayName": "",
+        "_guid": "eea7a40790a047f8bee6c3a367a248a8_N",
+        "_value": "The true believers and <$NPC_Sage:Lastname> leave the tent quickly."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5bfab5828b024cc8b9af5f9e7bc19462",
+        "_value": "<$NPC_Inviter:Firstname> shoots you a disappointed look over <$NPC_Inviter:PronounPossAdj> shoulder as <$NPC_Inviter:PronounSubject> leaves."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5bfab5828b024cc8b9af5f9e7bc19462_M",
+        "_value": "<$NPC_Inviter:Firstname> shoots you a disappointed look over his shoulder as he leaves."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5bfab5828b024cc8b9af5f9e7bc19462_F",
+        "_value": "<$NPC_Inviter:Firstname> shoots you a disappointed look over her shoulder as she leaves."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5bfab5828b024cc8b9af5f9e7bc19462_N",
+        "_value": "<$NPC_Inviter:Firstname> shoots you a disappointed look over their shoulder as they leave."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3eea5f11866045e8919c3fec0bd487ad",
+        "_value": "A few people remain, discussing the bizarreness of what just happened. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf3e3b270761420ea80c3ba71e3daa81",
+        "_value": "Once you've ensured the button is fully deactivated, you slip away."
+      }
+    ]
+  }
+}

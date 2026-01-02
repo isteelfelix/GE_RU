@@ -1,0 +1,447 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_MonkeyPaw_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "96b80c6b376540a19074382631c09867",
+        "_guid": "96b80c6b376540a19074382631c09867",
+        "_value": "You hike alongside the biome wall, your breath steaming in the early morning chill. The area is unfamiliar, only recently mapped by your survey team."
+      },
+      {
+        "_displayName": "65c8fd49590f459cbc7fd245a53e70c4",
+        "_guid": "65c8fd49590f459cbc7fd245a53e70c4",
+        "_value": "Through eyes aching for sleep, you spot one of those surveyors — presumably, the one who sent you a message marked <i>URGENT!!!</i> at 2 a.m. — waiting for you at the edge of a trampled field."
+      },
+      {
+        "_displayName": "7241cc32a9aa4121a6acb3d7ca9c9f84",
+        "_guid": "7241cc32a9aa4121a6acb3d7ca9c9f84",
+        "_value": "\"I'm <$NPC1:FullName>,\" <$NPC1:PronounSubject> introduces <$NPC1:PronounReflex>. \"Sorry for the late hour — or is it early?\""
+      },
+      {
+        "_displayName": "7241cc32a9aa4121a6acb3d7ca9c9f84_M",
+        "_guid": "7241cc32a9aa4121a6acb3d7ca9c9f84_M",
+        "_value": "\"I'm <$NPC1:FullName>,\" he introduces himself. \"Sorry for the late hour — or is it early?\""
+      },
+      {
+        "_displayName": "7241cc32a9aa4121a6acb3d7ca9c9f84_F",
+        "_guid": "7241cc32a9aa4121a6acb3d7ca9c9f84_F",
+        "_value": "\"I'm <$NPC1:FullName>,\" she introduces herself. \"Sorry for the late hour — or is it early?\""
+      },
+      {
+        "_displayName": "7241cc32a9aa4121a6acb3d7ca9c9f84_N",
+        "_guid": "7241cc32a9aa4121a6acb3d7ca9c9f84_N",
+        "_value": "\"I'm <$NPC1:FullName>,\" they introduces themself. \"Sorry for the late hour — or is it early?\""
+      },
+      {
+        "_displayName": "e70003cf39dc42cda2c61a4e05f7e6d5",
+        "_guid": "e70003cf39dc42cda2c61a4e05f7e6d5",
+        "_value": "\"<$NPC1:FirstName>,\" you greet <$NPC1:PronounObject>, yawning."
+      },
+      {
+        "_displayName": "e70003cf39dc42cda2c61a4e05f7e6d5_M",
+        "_guid": "e70003cf39dc42cda2c61a4e05f7e6d5_M",
+        "_value": "\"<$NPC1:FirstName>,\" you greet him, yawning."
+      },
+      {
+        "_displayName": "e70003cf39dc42cda2c61a4e05f7e6d5_F",
+        "_guid": "e70003cf39dc42cda2c61a4e05f7e6d5_F",
+        "_value": "\"<$NPC1:FirstName>,\" you greet her, yawning."
+      },
+      {
+        "_displayName": "e70003cf39dc42cda2c61a4e05f7e6d5_N",
+        "_guid": "e70003cf39dc42cda2c61a4e05f7e6d5_N",
+        "_value": "\"<$NPC1:FirstName>,\" you greet them, yawning."
+      },
+      {
+        "_displayName": "ae99598a8fc0434aa9b20b75a6374c88",
+        "_guid": "ae99598a8fc0434aa9b20b75a6374c88",
+        "_value": "\"Sorry for the late hour,\" <$NPC1:PronounSubject> says. \"Or is it early?\""
+      },
+      {
+        "_displayName": "ae99598a8fc0434aa9b20b75a6374c88_M",
+        "_guid": "ae99598a8fc0434aa9b20b75a6374c88_M",
+        "_value": "\"Sorry for the late hour,\" he says. \"Or is it early?\""
+      },
+      {
+        "_displayName": "ae99598a8fc0434aa9b20b75a6374c88_F",
+        "_guid": "ae99598a8fc0434aa9b20b75a6374c88_F",
+        "_value": "\"Sorry for the late hour,\" she says. \"Or is it early?\""
+      },
+      {
+        "_displayName": "ae99598a8fc0434aa9b20b75a6374c88_N",
+        "_guid": "ae99598a8fc0434aa9b20b75a6374c88_N",
+        "_value": "\"Sorry for the late hour,\" they says. \"Or is it early?\""
+      },
+      {
+        "_displayName": "a744d729432e480d83918e1cbb6bb1e2",
+        "_guid": "a744d729432e480d83918e1cbb6bb1e2",
+        "_value": "\"Early,\" you answer. \"You had something urgent to show me?\""
+      },
+      {
+        "_displayName": "e33d5c0d403443ae9ec201d375c2d817",
+        "_guid": "e33d5c0d403443ae9ec201d375c2d817",
+        "_value": "<$NPC1:FirstName> nods toward the heavily trodden field. \"You’re looking at it,\" <$NPC1:PronounSubject> explains. \"The vegetation has been flattened by two dozen pairs of standard-issue boots.\""
+      },
+      {
+        "_displayName": "e33d5c0d403443ae9ec201d375c2d817_M",
+        "_guid": "e33d5c0d403443ae9ec201d375c2d817_M",
+        "_value": "<$NPC1:FirstName> nods toward the heavily trodden field. \"You’re looking at it,\" he explains. \"The vegetation has been flattened by two dozen pairs of standard-issue boots.\""
+      },
+      {
+        "_displayName": "e33d5c0d403443ae9ec201d375c2d817_F",
+        "_guid": "e33d5c0d403443ae9ec201d375c2d817_F",
+        "_value": "<$NPC1:FirstName> nods toward the heavily trodden field. \"You’re looking at it,\" she explains. \"The vegetation has been flattened by two dozen pairs of standard-issue boots.\""
+      },
+      {
+        "_displayName": "e33d5c0d403443ae9ec201d375c2d817_N",
+        "_guid": "e33d5c0d403443ae9ec201d375c2d817_N",
+        "_value": "<$NPC1:FirstName> nods toward the heavily trodden field. \"You’re looking at it,\" they explains. \"The vegetation has been flattened by two dozen pairs of standard-issue boots.\""
+      },
+      {
+        "_displayName": "3d07103735c0493d8004541e366ff617",
+        "_guid": "3d07103735c0493d8004541e366ff617",
+        "_value": "You inspect one of the bootprints. It appears fresh, the tread clearly imprinted on the soil."
+      },
+      {
+        "_displayName": "27226c85547c4d0c8216ed8875076e91",
+        "_guid": "27226c85547c4d0c8216ed8875076e91",
+        "_value": "\"Not as new as it looks,\" <$NPC1:FirstName> says. \"They were made during the Incident. Archived biome surveillance footage from just after everything came back online confirms it.\""
+      },
+      {
+        "_displayName": "27226c85547c4d0c8216ed8875076e91_M",
+        "_guid": "27226c85547c4d0c8216ed8875076e91_M",
+        "_value": "\"Not as new as it looks,\" <$NPC1:FirstName> says. \"They were made during the Incident. Archived biome surveillance footage from just after everything came back online confirms it.\""
+      },
+      {
+        "_displayName": "27226c85547c4d0c8216ed8875076e91_F",
+        "_guid": "27226c85547c4d0c8216ed8875076e91_F",
+        "_value": "\"Not as new as it looks,\" <$NPC1:FirstName> says. \"They were made during the Incident. Archived biome surveillance footage from just after everything came back online confirms it.\""
+      },
+      {
+        "_displayName": "27226c85547c4d0c8216ed8875076e91_N",
+        "_guid": "27226c85547c4d0c8216ed8875076e91_N",
+        "_value": "\"Not as new as it looks,\" <$NPC1:FirstName> says. \"They were made during the Incident. Archived biome surveillance footage from just after everything came back online confirms it.\""
+      },
+      {
+        "_displayName": "0a063ed0159f4d64a25cfac184a0c608",
+        "_guid": "0a063ed0159f4d64a25cfac184a0c608",
+        "_value": "You are not sleepy anymore."
+      },
+      {
+        "_displayName": "f1a4facc9bda40d3924f92fcfc27a0a2",
+        "_guid": "f1a4facc9bda40d3924f92fcfc27a0a2",
+        "_value": "\"I’m taking a closer look,\" you tell <$NPC1:PronounObject>."
+      },
+      {
+        "_displayName": "f1a4facc9bda40d3924f92fcfc27a0a2_M",
+        "_guid": "f1a4facc9bda40d3924f92fcfc27a0a2_M",
+        "_value": "\"I’m taking a closer look,\" you tell him."
+      },
+      {
+        "_displayName": "f1a4facc9bda40d3924f92fcfc27a0a2_F",
+        "_guid": "f1a4facc9bda40d3924f92fcfc27a0a2_F",
+        "_value": "\"I’m taking a closer look,\" you tell her."
+      },
+      {
+        "_displayName": "f1a4facc9bda40d3924f92fcfc27a0a2_N",
+        "_guid": "f1a4facc9bda40d3924f92fcfc27a0a2_N",
+        "_value": "\"I’m taking a closer look,\" you tell them."
+      },
+      {
+        "_displayName": "88becc27623b4772bca2b65b1f1b57d4",
+        "_guid": "88becc27623b4772bca2b65b1f1b57d4",
+        "_value": "You follow the bootprints’ stampeding path toward one of the vents in the biome wall. Shallow scratches mark the vent's seams and bolts."
+      },
+      {
+        "_displayName": "5083fd5744cd4016a0875255fd391124",
+        "_guid": "5083fd5744cd4016a0875255fd391124",
+        "_value": "Fingernails."
+      },
+      {
+        "_displayName": "af30a0f098e14a6280209b9c3943199f",
+        "_guid": "af30a0f098e14a6280209b9c3943199f",
+        "_value": "The tracks’ owners fled toward the wall, where they tried — and failed — to force their way inside. But what were they running from?"
+      },
+      {
+        "_displayName": "764b24ce19094bd6bb09d4665b7b16fd",
+        "_guid": "764b24ce19094bd6bb09d4665b7b16fd",
+        "_value": "As if to answer, something taps against the toe of your left shoe. You look down to see a plant, though not like any you’ve seen before."
+      },
+      {
+        "_displayName": "1309a2476f054d94b124413e9478d91d",
+        "_guid": "1309a2476f054d94b124413e9478d91d",
+        "_value": "Nine purple stalks, each four to six inches in length, grow in a tight cluster by your foot. The stems are shaped remarkably like human fingers, complete with chitinous ridges at their tips."
+      },
+      {
+        "_displayName": "0295a5eb72764a318774ff673dff8d22",
+        "_guid": "0295a5eb72764a318774ff673dff8d22",
+        "_value": "Just like fingernails."
+      },
+      {
+        "_displayName": "1c44ab4bb996467bae0613657f78270e",
+        "_guid": "1c44ab4bb996467bae0613657f78270e",
+        "_value": "[Take: Take the plant.]"
+      },
+      {
+        "_displayName": "80f3030122ef46b9aa2410a1e3ed8104",
+        "_guid": "80f3030122ef46b9aa2410a1e3ed8104",
+        "_value": "[Destroy: Destroy the plant.]"
+      },
+      {
+        "_displayName": "6a291122f920491da8e0dbe3ff69922b",
+        "_guid": "6a291122f920491da8e0dbe3ff69922b",
+        "_value": "[Leave: Leave the plant where it is.]"
+      },
+      {
+        "_displayName": "8ce1b2bd0f1a4c5eaf0c4df12998f8c9",
+        "_guid": "8ce1b2bd0f1a4c5eaf0c4df12998f8c9",
+        "_value": "You take hold of the fingers, and they grip you back. With a quick jerk, you uproot the plant and lower it into your bag. The plant releases its nine-fingered handshake and falls inside, where its appendages move like jointed anemone."
+      },
+      {
+        "_displayName": "a357d6d63fa54c1d87d30d33575b136b",
+        "_guid": "a357d6d63fa54c1d87d30d33575b136b",
+        "_value": "You bring your heel down on the plant."
+      },
+      {
+        "_displayName": "796f363007bb42a98de9a2d7ffacc60b",
+        "_guid": "796f363007bb42a98de9a2d7ffacc60b",
+        "_value": "Then you do it again."
+      },
+      {
+        "_displayName": "62718e0887aa4681b45a581f1ee17770",
+        "_guid": "62718e0887aa4681b45a581f1ee17770",
+        "_value": "And again."
+      },
+      {
+        "_displayName": "b4b1edbb85a64fd4b0bafe8c73f6df78",
+        "_guid": "b4b1edbb85a64fd4b0bafe8c73f6df78",
+        "_value": "Each time, you hear the dry snap of bone beneath your shoe."
+      },
+      {
+        "_displayName": "1ae070c8985c4c9cb85449dd5bff53c2",
+        "_guid": "1ae070c8985c4c9cb85449dd5bff53c2",
+        "_value": "When you are done, the plant lies broken and spasming in the earth."
+      },
+      {
+        "_displayName": "4f9499ae1636480faf76fc987bff5349",
+        "_guid": "4f9499ae1636480faf76fc987bff5349",
+        "_value": "You close your eyes, a peculiar certainty settling in your chest. You’re tired. Hallucinating. <i>The plant isn’t real.</i>"
+      },
+      {
+        "_displayName": "96aa8dd88957471bb94bc240e9274d29",
+        "_guid": "96aa8dd88957471bb94bc240e9274d29",
+        "_value": "You open your eyes and, for a moment, you see nothing on the ground. But then you spot a single finger poking out of the dirt, bending to and fro in a jerky farewell."
+      },
+      {
+        "_displayName": "17157a04e24547839dc6a1352ff272ec",
+        "_guid": "17157a04e24547839dc6a1352ff272ec",
+        "_value": "The finger descends beneath the soil, leaving no trace behind."
+      },
+      {
+        "_displayName": "245cb21e40c64d1fb0ec4fc4fb087bb5",
+        "_guid": "245cb21e40c64d1fb0ec4fc4fb087bb5",
+        "_value": "There’s nothing else to see here."
+      },
+      {
+        "_displayName": "6807e647d0a14d598a7811fcfd51e88d",
+        "_guid": "6807e647d0a14d598a7811fcfd51e88d",
+        "_value": "You return to <$NPC1:FirstName>."
+      },
+      {
+        "_displayName": "6807e647d0a14d598a7811fcfd51e88d_M",
+        "_guid": "6807e647d0a14d598a7811fcfd51e88d_M",
+        "_value": "You return to <$NPC1:FirstName>."
+      },
+      {
+        "_displayName": "6807e647d0a14d598a7811fcfd51e88d_F",
+        "_guid": "6807e647d0a14d598a7811fcfd51e88d_F",
+        "_value": "You return to <$NPC1:FirstName>."
+      },
+      {
+        "_displayName": "6807e647d0a14d598a7811fcfd51e88d_N",
+        "_guid": "6807e647d0a14d598a7811fcfd51e88d_N",
+        "_value": "You return to <$NPC1:FirstName>."
+      },
+      {
+        "_displayName": "6fd93377cd7f403cbb932ede1ef56613",
+        "_guid": "6fd93377cd7f403cbb932ede1ef56613",
+        "_value": "\"The tracks end at the wall,\" you tell <$NPC1:PronounObject>, omitting any mention of the plant. \"They were running away from something.\""
+      },
+      {
+        "_displayName": "6fd93377cd7f403cbb932ede1ef56613_M",
+        "_guid": "6fd93377cd7f403cbb932ede1ef56613_M",
+        "_value": "\"The tracks end at the wall,\" you tell him, omitting any mention of the plant. \"They were running away from something.\""
+      },
+      {
+        "_displayName": "6fd93377cd7f403cbb932ede1ef56613_F",
+        "_guid": "6fd93377cd7f403cbb932ede1ef56613_F",
+        "_value": "\"The tracks end at the wall,\" you tell her, omitting any mention of the plant. \"They were running away from something.\""
+      },
+      {
+        "_displayName": "6fd93377cd7f403cbb932ede1ef56613_N",
+        "_guid": "6fd93377cd7f403cbb932ede1ef56613_N",
+        "_value": "\"The tracks end at the wall,\" you tell them, omitting any mention of the plant. \"They were running away from something.\""
+      },
+      {
+        "_displayName": "0dbed4d2bacc4a5985bb9714c801bfa4",
+        "_guid": "0dbed4d2bacc4a5985bb9714c801bfa4",
+        "_value": "\"Did they escape?\" <$NPC1:PronounSubjectCap> asks."
+      },
+      {
+        "_displayName": "0dbed4d2bacc4a5985bb9714c801bfa4_M",
+        "_guid": "0dbed4d2bacc4a5985bb9714c801bfa4_M",
+        "_value": "\"Did they escape?\" He asks."
+      },
+      {
+        "_displayName": "0dbed4d2bacc4a5985bb9714c801bfa4_F",
+        "_guid": "0dbed4d2bacc4a5985bb9714c801bfa4_F",
+        "_value": "\"Did they escape?\" She asks."
+      },
+      {
+        "_displayName": "0dbed4d2bacc4a5985bb9714c801bfa4_N",
+        "_guid": "0dbed4d2bacc4a5985bb9714c801bfa4_N",
+        "_value": "\"Did they escape?\" They asks."
+      },
+      {
+        "_displayName": "c2bbdf74f32e4c36910456eb99c9f2cb",
+        "_guid": "c2bbdf74f32e4c36910456eb99c9f2cb",
+        "_value": "You shake your head. \"I don’t think so.\""
+      },
+      {
+        "_displayName": "ad05b8738ee2434aa5e970cb3e134f5c",
+        "_guid": "ad05b8738ee2434aa5e970cb3e134f5c",
+        "_value": "Both of you stand quietly for a while. The droning hum of the biome fans makes your eyelids heavy again."
+      },
+      {
+        "_displayName": "dbb346fa5095420da0776a5c019fd456",
+        "_guid": "dbb346fa5095420da0776a5c019fd456",
+        "_value": "\"What do we do?\" <$NPC1:FirstName> asks, pulling you out from your near-doze. \"Everyone’s stressed enough without…\" <$NPC1:PronounSubjectCap> waves a hand toward the field. \"Without whatever this is.\""
+      },
+      {
+        "_displayName": "dbb346fa5095420da0776a5c019fd456_M",
+        "_guid": "dbb346fa5095420da0776a5c019fd456_M",
+        "_value": "\"What do we do?\" <$NPC1:FirstName> asks, pulling you out from your near-doze. \"Everyone’s stressed enough without…\" He waves a hand toward the field. \"Without whatever this is.\""
+      },
+      {
+        "_displayName": "dbb346fa5095420da0776a5c019fd456_F",
+        "_guid": "dbb346fa5095420da0776a5c019fd456_F",
+        "_value": "\"What do we do?\" <$NPC1:FirstName> asks, pulling you out from your near-doze. \"Everyone’s stressed enough without…\" She waves a hand toward the field. \"Without whatever this is.\""
+      },
+      {
+        "_displayName": "dbb346fa5095420da0776a5c019fd456_N",
+        "_guid": "dbb346fa5095420da0776a5c019fd456_N",
+        "_value": "\"What do we do?\" <$NPC1:FirstName> asks, pulling you out from your near-doze. \"Everyone’s stressed enough without…\" They waves a hand toward the field. \"Without whatever this is.\""
+      },
+      {
+        "_displayName": "e271cd2ced2c4f76b0b19c8766a3980f",
+        "_guid": "e271cd2ced2c4f76b0b19c8766a3980f",
+        "_value": "[Research: \"We should research the area.\"]"
+      },
+      {
+        "_displayName": "e769c33817d4417bbe6da9bd63ef5456",
+        "_guid": "e769c33817d4417bbe6da9bd63ef5456",
+        "_value": "[Memorial: \"These people deserve a memorial.\"]"
+      },
+      {
+        "_displayName": "17c055c8cab1429b8b456b64cfe52136",
+        "_guid": "17c055c8cab1429b8b456b64cfe52136",
+        "_value": "[Clear: \"Bulldoze everything.\"]"
+      },
+      {
+        "_displayName": "03632670db334a38aac4c67c5490f22b",
+        "_guid": "03632670db334a38aac4c67c5490f22b",
+        "_value": "\"We should research the area,\" you decide. \"Anything we learn could help us prevent a repeat of the Incident.\""
+      },
+      {
+        "_displayName": "931ff0b9a93a40d29f40c9c18b4bb2db",
+        "_guid": "931ff0b9a93a40d29f40c9c18b4bb2db",
+        "_value": "\"Whoever was here deserves a memorial,\" you tell <$NPC1:PronounObject>. \"If it causes a panic, you can blame me.\""
+      },
+      {
+        "_displayName": "931ff0b9a93a40d29f40c9c18b4bb2db_M",
+        "_guid": "931ff0b9a93a40d29f40c9c18b4bb2db_M",
+        "_value": "\"Whoever was here deserves a memorial,\" you tell him. \"If it causes a panic, you can blame me.\""
+      },
+      {
+        "_displayName": "931ff0b9a93a40d29f40c9c18b4bb2db_F",
+        "_guid": "931ff0b9a93a40d29f40c9c18b4bb2db_F",
+        "_value": "\"Whoever was here deserves a memorial,\" you tell her. \"If it causes a panic, you can blame me.\""
+      },
+      {
+        "_displayName": "931ff0b9a93a40d29f40c9c18b4bb2db_N",
+        "_guid": "931ff0b9a93a40d29f40c9c18b4bb2db_N",
+        "_value": "\"Whoever was here deserves a memorial,\" you tell them. \"If it causes a panic, you can blame me.\""
+      },
+      {
+        "_displayName": "33ec29bd265d475a9e658430655dd28f",
+        "_guid": "33ec29bd265d475a9e658430655dd28f",
+        "_value": "\"We bulldoze everything,\" you tell <$NPC1:PronounObject>. \"You’re right: people can't handle this. I'm not even sure I can handle it.\""
+      },
+      {
+        "_displayName": "33ec29bd265d475a9e658430655dd28f_M",
+        "_guid": "33ec29bd265d475a9e658430655dd28f_M",
+        "_value": "\"We bulldoze everything,\" you tell him. \"You’re right: people can't handle this. I'm not even sure I can handle it.\""
+      },
+      {
+        "_displayName": "33ec29bd265d475a9e658430655dd28f_F",
+        "_guid": "33ec29bd265d475a9e658430655dd28f_F",
+        "_value": "\"We bulldoze everything,\" you tell her. \"You’re right: people can't handle this. I'm not even sure I can handle it.\""
+      },
+      {
+        "_displayName": "33ec29bd265d475a9e658430655dd28f_N",
+        "_guid": "33ec29bd265d475a9e658430655dd28f_N",
+        "_value": "\"We bulldoze everything,\" you tell them. \"You’re right: people can't handle this. I'm not even sure I can handle it.\""
+      },
+      {
+        "_displayName": "9644877b56704be0b5f241c889798675",
+        "_guid": "9644877b56704be0b5f241c889798675",
+        "_value": "<$NPC1:FirstName> gives you a look you can’t quite place — something between sadness and fear — and wanders out into the field, head lowered solemnly."
+      },
+      {
+        "_displayName": "9644877b56704be0b5f241c889798675_M",
+        "_guid": "9644877b56704be0b5f241c889798675_M",
+        "_value": "<$NPC1:FirstName> gives you a look you can’t quite place — something between sadness and fear — and wanders out into the field, head lowered solemnly."
+      },
+      {
+        "_displayName": "9644877b56704be0b5f241c889798675_F",
+        "_guid": "9644877b56704be0b5f241c889798675_F",
+        "_value": "<$NPC1:FirstName> gives you a look you can’t quite place — something between sadness and fear — and wanders out into the field, head lowered solemnly."
+      },
+      {
+        "_displayName": "9644877b56704be0b5f241c889798675_N",
+        "_guid": "9644877b56704be0b5f241c889798675_N",
+        "_value": "<$NPC1:FirstName> gives you a look you can’t quite place — something between sadness and fear — and wanders out into the field, head lowered solemnly."
+      },
+      {
+        "_displayName": "86dc93611619445ba732de4390e33cc2",
+        "_guid": "86dc93611619445ba732de4390e33cc2",
+        "_value": "Time to go home."
+      },
+      {
+        "_displayName": "35f389e5ee7540c2ae033ddf3314d083",
+        "_guid": "35f389e5ee7540c2ae033ddf3314d083",
+        "_value": "As you take your leave, you feel the plant squirm within your bag. You'll have to find a place for it. Somewhere out of sight."
+      },
+      {
+        "_displayName": "acbbaa7f7a0c4554ba847df0553db1d5",
+        "_guid": "acbbaa7f7a0c4554ba847df0553db1d5",
+        "_value": "As you take your leave, your mind returns to the plant, its fingers laying broken in the dirt. You hope it was the only one of its kind."
+      },
+      {
+        "_displayName": "57327154a68c4b36acb4f3f8fddafbd9",
+        "_guid": "57327154a68c4b36acb4f3f8fddafbd9",
+        "_value": "As you take your leave, your mind returns to the plant, its fingers squirming deep beneath the dirt. You wonder again if it was even real, or a trick of the Scales."
+      }
+    ]
+  }
+}

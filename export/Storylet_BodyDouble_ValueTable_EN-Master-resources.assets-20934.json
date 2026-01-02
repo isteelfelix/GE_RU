@@ -1,0 +1,1107 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_BodyDouble_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "3e64dcfb953b4a499081da101aea665f",
+        "_value": "You're working as remote night shift supervisor from the comfort of your quarters.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5a6300b9de6445279b44cf4764f28c5f",
+        "_value": "You check in directly with <$NPC1:Fullname>, on train maintenance. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5a6300b9de6445279b44cf4764f28c5f_M",
+        "_value": "You check in directly with <$NPC1:Fullname>, on train maintenance. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5a6300b9de6445279b44cf4764f28c5f_F",
+        "_value": "You check in directly with <$NPC1:Fullname>, on train maintenance. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5a6300b9de6445279b44cf4764f28c5f_N",
+        "_value": "You check in directly with <$NPC1:Fullname>, on train maintenance. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "13acef6bef554a4daf6e299ff71c0341",
+        "_value": "\"A couple more cars to look over,\" <$NPC1:PronounSubject> says. \"Give me twenty.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "13acef6bef554a4daf6e299ff71c0341_M",
+        "_value": "\"A couple more cars to look over,\" he says. \"Give me twenty.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "13acef6bef554a4daf6e299ff71c0341_F",
+        "_value": "\"A couple more cars to look over,\" she says. \"Give me twenty.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "13acef6bef554a4daf6e299ff71c0341_N",
+        "_value": "\"A couple more cars to look over,\" they say. \"Give me twenty.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b9544ad84a6479f882c61bce6cdba04",
+        "_value": "There's only ten minutes until the first train has to depart."
+      },
+      {
+        "_displayName": "",
+        "_guid": "811170dbb8a746fc82bf936c268e0728",
+        "_value": "<$NPC1:PronounSubjectCap> sucks in a breath. \"I'll hurry.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "811170dbb8a746fc82bf936c268e0728_M",
+        "_value": "He sucks in a breath. \"I'll hurry.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "811170dbb8a746fc82bf936c268e0728_F",
+        "_value": "She sucks in a breath. \"I'll hurry.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "811170dbb8a746fc82bf936c268e0728_N",
+        "_value": "They suck in a breath. \"I'll hurry.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "180129fb8609417aa1d514e93bdb7f91",
+        "_value": "You can get to the trains in five minutes. For the basic mechanical checks, you have just enough time. You tell <$NPC1:PronounObject> you're on your way. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "180129fb8609417aa1d514e93bdb7f91_M",
+        "_value": "You can get to the trains in five minutes. For the basic mechanical checks, you have just enough time. You tell him you're on your way. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "180129fb8609417aa1d514e93bdb7f91_F",
+        "_value": "You can get to the trains in five minutes. For the basic mechanical checks, you have just enough time. You tell her you're on your way. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "180129fb8609417aa1d514e93bdb7f91_N",
+        "_value": "You can get to the trains in five minutes. For the basic mechanical checks, you have just enough time. You tell them you're on your way. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5bd0a3ba832b486285e66ef0d6ac31ab",
+        "_value": "You leave Buddy charging and head out into the ship alone. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0c654c8a07d7433c9bc8478a33e639d2",
+        "_value": "You find the train parked at the platform, and glimpse <$NPC1:Firstname> inside. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0c654c8a07d7433c9bc8478a33e639d2_M",
+        "_value": "You find the train parked at the platform, and glimpse <$NPC1:Firstname> inside. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0c654c8a07d7433c9bc8478a33e639d2_F",
+        "_value": "You find the train parked at the platform, and glimpse <$NPC1:Firstname> inside. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0c654c8a07d7433c9bc8478a33e639d2_N",
+        "_value": "You find the train parked at the platform, and glimpse <$NPC1:Firstname> inside. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e1c505d881634ec39e23f8379185a3e1",
+        "_value": "<$NPC1:PronounSubjectCap>'s facing away from the open doors, looking down at something. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e1c505d881634ec39e23f8379185a3e1_M",
+        "_value": "He's facing away from the open doors, looking down at something. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e1c505d881634ec39e23f8379185a3e1_F",
+        "_value": "She's facing away from the open doors, looking down at something. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e1c505d881634ec39e23f8379185a3e1_N",
+        "_value": "They's facing away from the open doors, looking down at something. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8cb5160ecfd2427f9894a15d71410b34",
+        "_value": "When <$NPC1:PronounSubject> turns to you, <$NPC1:PronounSubject> gasps in surprise. You immediately see why. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8cb5160ecfd2427f9894a15d71410b34_M",
+        "_value": "When he turns to you, he gasps in surprise. You immediately see why. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8cb5160ecfd2427f9894a15d71410b34_F",
+        "_value": "When she turns to you, she gasps in surprise. You immediately see why. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8cb5160ecfd2427f9894a15d71410b34_N",
+        "_value": "When they turn to you, they gasp in surprise. You immediately see why. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "defa14e5d0804daf8582bae0b18727a7",
+        "_value": "It's you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1242bd8c7e05414596d8535836d5064b",
+        "_value": "Motionless on the floor. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "01536e051ea34c1a97bcf78de88d317d",
+        "_value": "<$NPC1:Firstname>'s eyes dart between you both — the you on the floor and the you standing in front of <$NPC1:PronounObject>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "01536e051ea34c1a97bcf78de88d317d_M",
+        "_value": "<$NPC1:Firstname>'s eyes dart between you both — the you on the floor and the you standing in front of him. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "01536e051ea34c1a97bcf78de88d317d_F",
+        "_value": "<$NPC1:Firstname>'s eyes dart between you both — the you on the floor and the you standing in front of her. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "01536e051ea34c1a97bcf78de88d317d_N",
+        "_value": "<$NPC1:Firstname>'s eyes dart between you both — the you on the floor and the you standing in front of them. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ec2b3e4657a24749ae9f88598feb88ac",
+        "_value": "When you try and look more closely at the impossible thing, your eyes seem to twitch away from it. Each attempt to refocus on its form deepens the pool of dread in your guts. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b4c7d2ebb91a402ab53b4c80588e164a",
+        "_value": "<$NPC1:Firstname>'s shoulders curl inward. <$NPC1:PronounSubjectCap> abruptly gets up and moves to the far end of the car, away from it. And you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b4c7d2ebb91a402ab53b4c80588e164a_M",
+        "_value": "<$NPC1:Firstname>'s shoulders curl inward. He abruptly gets up and moves to the far end of the car, away from it. And you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b4c7d2ebb91a402ab53b4c80588e164a_F",
+        "_value": "<$NPC1:Firstname>'s shoulders curl inward. She abruptly gets up and moves to the far end of the car, away from it. And you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b4c7d2ebb91a402ab53b4c80588e164a_N",
+        "_value": "<$NPC1:Firstname>'s shoulders curl inward. They abruptly get up and move to the far end of the car, away from it. And you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7d63824f968d4bc39c38f7462184ccfb",
+        "_value": "The doors close. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3977da50fca04a759fce6c54c04575f8",
+        "_value": "The train begins to move. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "194f30e6475d4f1a8ccbd5a9f40a4d13",
+        "_value": "You move toward <$NPC1:Firstname>, but <$NPC1:PronounSubject> shrinks back, eyes wide as they fix on you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "194f30e6475d4f1a8ccbd5a9f40a4d13_M",
+        "_value": "You move toward <$NPC1:Firstname>, but he shrinks back, eyes wide as they fix on you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "194f30e6475d4f1a8ccbd5a9f40a4d13_F",
+        "_value": "You move toward <$NPC1:Firstname>, but she shrinks back, eyes wide as they fix on you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "194f30e6475d4f1a8ccbd5a9f40a4d13_N",
+        "_value": "You move toward <$NPC1:Firstname>, but they shrink back, eyes wide as they fix on you."
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2f72900bdba4a85b11ed099f9a033e5",
+        "_value": "The early morning commuters will be trickling into the train system any minute. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "dcfbbd143eb046f4850e42dd63305847",
+        "_value": "You have to decide what to do."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b28be6c642434e478cf83e79bb777ef6",
+        "_value": "[Throw: Throw the thing off the train.]\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "933e52aca11d4f87947a869277d3ee2d",
+        "_value": "[Connect: Ask them to help you investigate this in secret.]\t "
+      },
+      {
+        "_displayName": "",
+        "_guid": "05444e9ab62047f69f01cc7c0b5cd0e0",
+        "_value": "[Voyage: Ask your teammate for a plan.]\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f20d0882043420ca041a03abd960264",
+        "_value": "You move decisively. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a469bfa63169498eb7019d4581076bed",
+        "_value": "<$NPC1:Firstname> gasps as you grab the thing by the ankle. You have to be quick: <$NPC1:PronounSubject> might do something, or your own lunch might come up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a469bfa63169498eb7019d4581076bed_M",
+        "_value": "<$NPC1:Firstname> gasps as you grab the thing by the ankle. You have to be quick: he might do something, or your own lunch might come up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a469bfa63169498eb7019d4581076bed_F",
+        "_value": "<$NPC1:Firstname> gasps as you grab the thing by the ankle. You have to be quick: she might do something, or your own lunch might come up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a469bfa63169498eb7019d4581076bed_N",
+        "_value": "<$NPC1:Firstname> gasps as you grab the thing by the ankle. You have to be quick: they might do something, or your own lunch might come up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "976cf210957145ba93ac3ddbce4a46f4",
+        "_value": "You drag it toward the door of the moving train. It's lighter than expected. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c3aa6d4ccdc84ccd8e3cf1b7bc47ef01",
+        "_value": "You override the door lock in a second."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fe13fdc4534948378229126d77612848",
+        "_value": "\"Wait, what are you doing?!\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "62b0b1271ab84f2ebfd1c4172d70ea81",
+        "_value": "With a shove, you roll the thing out of the moving train car. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ce642678a4ee4314989029e9ad1b9348",
+        "_value": "You hear a dull thud and a wet squelch. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0894dd3288de4c57ba67d8bb2be1a2d7",
+        "_value": "You keep your body language and tone carefully nonthreatening. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "70cb95256973408d920526760c768282",
+        "_value": "You ask <$NPC1:PronounObject> what <$NPC1:PronounSubject> thinks you should do.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "70cb95256973408d920526760c768282_M",
+        "_value": "You ask him what he thinks you should do.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "70cb95256973408d920526760c768282_F",
+        "_value": "You ask her what she thinks you should do.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "70cb95256973408d920526760c768282_N",
+        "_value": "You ask them what they think you should do.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f7d61e0ac934a7c938107784cb08fbe",
+        "_value": "<$NPC1:Firstname> stares at you, mouth open."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f7d61e0ac934a7c938107784cb08fbe_M",
+        "_value": "<$NPC1:Firstname> stares at you, mouth open."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f7d61e0ac934a7c938107784cb08fbe_F",
+        "_value": "<$NPC1:Firstname> stares at you, mouth open."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f7d61e0ac934a7c938107784cb08fbe_N",
+        "_value": "<$NPC1:Firstname> stares at you, mouth open."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f45377bef1c9403190fe58054ecaa434",
+        "_value": "\"Why did you do that?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa0fa4f131864655aa2278e1613165ef",
+        "_value": "[Absurd: You weren't about to entertain absurd ideas like being an impostor.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "b14f35a9d74f45c9b8282b00b1613635",
+        "_value": "[Unknown: You admit you aren't totally sure.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "228042c5494b46f6bc78ee6b593185fe",
+        "_value": "[Urge: You had the urge to destroy it because it felt threatening.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "764a1902830d47a18b981019088f57a6",
+        "_value": "You just talked to <$NPC1:PronounObject> before arriving to help, you remind <$NPC1:PronounObject>. That thing was already on the floor, before you could have possibly reached the station. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "764a1902830d47a18b981019088f57a6_M",
+        "_value": "You just talked to him before arriving to help, you remind him. That thing was already on the floor, before you could have possibly reached the station. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "764a1902830d47a18b981019088f57a6_F",
+        "_value": "You just talked to her before arriving to help, you remind her. That thing was already on the floor, before you could have possibly reached the station. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "764a1902830d47a18b981019088f57a6_N",
+        "_value": "You just talked to them before arriving to help, you remind them. That thing was already on the floor, before you could have possibly reached the station. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7db20cd53cab4cda89e5414844d0803f",
+        "_value": "You know you're you. It had to go."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c90bf472425f4e3eb7d20c612cf25d7a",
+        "_value": "<$NPC1:PronounSubjectCap> shrinks back in <$NPC1:PronounPossAdj> seat in silence, arms folded."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c90bf472425f4e3eb7d20c612cf25d7a_M",
+        "_value": "He shrinks back in his seat in silence, arms folded."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c90bf472425f4e3eb7d20c612cf25d7a_F",
+        "_value": "She shrinks back in her seat in silence, arms folded."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c90bf472425f4e3eb7d20c612cf25d7a_N",
+        "_value": "They shrink back in their seat in silence, arms folded."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9bb821a5a9e44d38a59624713cb9892",
+        "_value": "<$NPC1:PronounSubjectCap> blinks incredulously. \"You… didn't think that through? At all?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9bb821a5a9e44d38a59624713cb9892_M",
+        "_value": "He blinks incredulously. \"You… didn't think that through? At all?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9bb821a5a9e44d38a59624713cb9892_F",
+        "_value": "She blinks incredulously. \"You… didn't think that through? At all?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f9bb821a5a9e44d38a59624713cb9892_N",
+        "_value": "They blink incredulously. \"You… didn't think that through? At all?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "21e200077e44466ab7c71b4013d44abb",
+        "_value": "<$NPC1:PronounSubjectCap> laughs dryly, and <$NPC1:PronounPossAdj> face settles into a wary grin."
+      },
+      {
+        "_displayName": "",
+        "_guid": "21e200077e44466ab7c71b4013d44abb_M",
+        "_value": "He laughs dryly, and his face settles into a wary grin."
+      },
+      {
+        "_displayName": "",
+        "_guid": "21e200077e44466ab7c71b4013d44abb_F",
+        "_value": "She laughs dryly, and her face settles into a wary grin."
+      },
+      {
+        "_displayName": "",
+        "_guid": "21e200077e44466ab7c71b4013d44abb_N",
+        "_value": "They laugh dryly, and their face settles into a wary grin."
+      },
+      {
+        "_displayName": "",
+        "_guid": "386d6e8d9dbe4b92b65dbf45fa3018f3",
+        "_value": "But <$NPC1:PronounSubject> doesn't take <$NPC1:PronounPossAdj> eyes off you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "386d6e8d9dbe4b92b65dbf45fa3018f3_M",
+        "_value": "But he doesn't take his eyes off you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "386d6e8d9dbe4b92b65dbf45fa3018f3_F",
+        "_value": "But she doesn't take her eyes off you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "386d6e8d9dbe4b92b65dbf45fa3018f3_N",
+        "_value": "But they don't take their eyes off you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c47f107e90446d6baa3087b01f0b9cc",
+        "_value": "\"It did, didn't it.\" <$NPC1:PronounPossAdjCap> tone is flat."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c47f107e90446d6baa3087b01f0b9cc_M",
+        "_value": "\"It did, didn't it.\" His tone is flat."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c47f107e90446d6baa3087b01f0b9cc_F",
+        "_value": "\"It did, didn't it.\" Her tone is flat."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c47f107e90446d6baa3087b01f0b9cc_N",
+        "_value": "\"It did, didn't it.\" Their tone is flat."
+      },
+      {
+        "_displayName": "",
+        "_guid": "40fbdd7be41a40cfb58936a8d21a1788",
+        "_value": "Dissociative. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6754657103c14c77b1adc41fd4d68a2b",
+        "_value": "<$NPC1:PronounPossAdjCap> gaze follows to wherever <$NPC1:PronounPossAdj> voice went, far away."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6754657103c14c77b1adc41fd4d68a2b_M",
+        "_value": "His gaze follows to wherever his voice went, far away."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6754657103c14c77b1adc41fd4d68a2b_F",
+        "_value": "Her gaze follows to wherever her voice went, far away."
+      },
+      {
+        "_displayName": "",
+        "_guid": "6754657103c14c77b1adc41fd4d68a2b_N",
+        "_value": "Their gaze follows to wherever their voice went, far away."
+      },
+      {
+        "_displayName": "",
+        "_guid": "eac179632dc74c5a9df2c36415e7818e",
+        "_value": "The train pulls into the next station. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2a81d5fff1a4807a9c638a4bc0672c1",
+        "_value": "<$NPC1:Firstname> exits quickly, before you can say anything to <$NPC1:PronounObject>. You watch <$NPC1:PronounObject> all but run for the exit. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2a81d5fff1a4807a9c638a4bc0672c1_M",
+        "_value": "<$NPC1:Firstname> exits quickly, before you can say anything to him. You watch him all but run for the exit. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2a81d5fff1a4807a9c638a4bc0672c1_F",
+        "_value": "<$NPC1:Firstname> exits quickly, before you can say anything to her. You watch her all but run for the exit. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e2a81d5fff1a4807a9c638a4bc0672c1_N",
+        "_value": "<$NPC1:Firstname> exits quickly, before you can say anything to them. You watch them all but run for the exit. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e972b19ba964532ae19b9f8964bae12",
+        "_value": "<$NPC1:PronounPossAdjCap> team resignation email is in your inbox the next morning. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e972b19ba964532ae19b9f8964bae12_M",
+        "_value": "His team resignation email is in your inbox the next morning. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e972b19ba964532ae19b9f8964bae12_F",
+        "_value": "Her team resignation email is in your inbox the next morning. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7e972b19ba964532ae19b9f8964bae12_N",
+        "_value": "Their team resignation email is in your inbox the next morning. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0878730478464b5a978319e979e0395f",
+        "_value": "You learn some time later that following <$NPC1:PronounPossAdj> resignation, <$NPC1:PronounSubject> tried to tell others what happened, but with no proof to support such a story, even <$NPC1:PronounPossAdj> friends weren't interested in hearing about it for long.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0878730478464b5a978319e979e0395f_M",
+        "_value": "You learn some time later that following his resignation, he tried to tell others what happened, but with no proof to support such a story, even his friends weren't interested in hearing about it for long.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0878730478464b5a978319e979e0395f_F",
+        "_value": "You learn some time later that following her resignation, she tried to tell others what happened, but with no proof to support such a story, even her friends weren't interested in hearing about it for long.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0878730478464b5a978319e979e0395f_N",
+        "_value": "You learn some time later that following their resignation, they tried to tell others what happened, but with no proof to support such a story, even their friends weren't interested in hearing about it for long.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6528210b288d4dd6b85dcfd1be79d76d",
+        "_value": "You tell <$NPC1:PronounObject> you understand. Of course this situation seems scary and unknowable. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6528210b288d4dd6b85dcfd1be79d76d_M",
+        "_value": "You tell him you understand. Of course this situation seems scary and unknowable. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6528210b288d4dd6b85dcfd1be79d76d_F",
+        "_value": "You tell her you understand. Of course this situation seems scary and unknowable. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6528210b288d4dd6b85dcfd1be79d76d_N",
+        "_value": "You tell them you understand. Of course this situation seems scary and unknowable. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "527f11ce4f804436a22bab210fe9cb97",
+        "_value": "You can't even prove to <$NPC1:PronounObject> you're you! Who could? You don't like this either. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "527f11ce4f804436a22bab210fe9cb97_M",
+        "_value": "You can't even prove to him you're you! Who could? You don't like this either. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "527f11ce4f804436a22bab210fe9cb97_F",
+        "_value": "You can't even prove to her you're you! Who could? You don't like this either. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "527f11ce4f804436a22bab210fe9cb97_N",
+        "_value": "You can't even prove to them you're you! Who could? You don't like this either. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6a1cfd812de1452f89170ddadcf64efe",
+        "_value": "But the path forward is simpler than it looks — it just needs investigation. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "68ba59c3185746bf890ef9ffd97f61dc",
+        "_value": "You ask for <$NPC1:PronounPossAdj> trust — just for now, just until we find out more. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "68ba59c3185746bf890ef9ffd97f61dc_M",
+        "_value": "You ask for his trust — just for now, just until we find out more. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "68ba59c3185746bf890ef9ffd97f61dc_F",
+        "_value": "You ask for her trust — just for now, just until we find out more. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "68ba59c3185746bf890ef9ffd97f61dc_N",
+        "_value": "You ask for their trust — just for now, just until we find out more. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7c71cab84e0247dcbeb8933418213a1c",
+        "_value": "<$NPC1:PronounSubjectCap> shakes <$NPC1:PronounPossAdj> head.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7c71cab84e0247dcbeb8933418213a1c_M",
+        "_value": "He shakes his head.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7c71cab84e0247dcbeb8933418213a1c_F",
+        "_value": "She shakes her head.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7c71cab84e0247dcbeb8933418213a1c_N",
+        "_value": "They shake their head.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "289ab1d31c3e4aebad1f8c441f330df2",
+        "_value": "\"Of course you want that. It'd suit you just fine if I kept my mouth shut forever, whoever you are. Well. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0049df131a71428a94bf0fc2b3f2f73e",
+        "_value": "You want my trust? We'll see if I have any to give. <i>You're</i> going to help <i>me</i> move this thing somewhere more secure."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b55f0bc128ef49a0a8fce8e06be88ab6",
+        "_value": "You're not going to leave my sight. Then I'll determine where we go from there.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6008ce83b1f4a58931026f1ee92ab97",
+        "_value": "Slowly, <$NPC1:Firstname> starts nodding along with you.\t "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6008ce83b1f4a58931026f1ee92ab97_M",
+        "_value": "Slowly, <$NPC1:Firstname> starts nodding along with you.\t "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6008ce83b1f4a58931026f1ee92ab97_F",
+        "_value": "Slowly, <$NPC1:Firstname> starts nodding along with you.\t "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e6008ce83b1f4a58931026f1ee92ab97_N",
+        "_value": "Slowly, <$NPC1:Firstname> starts nodding along with you.\t "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f4cf9632e132479b9e17211d279f2e14",
+        "_value": "\"Yeah. Okay. I think I can do that much at least.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae8d6ad099984f8a8b8a9097cc2a341a",
+        "_value": "<$NPC1:PronounSubjectCap> blinks. Slowly, <$NPC1:PronounPossAdj> tensed shoulders lower. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae8d6ad099984f8a8b8a9097cc2a341a_M",
+        "_value": "He blinks. Slowly, his tensed shoulders lower. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae8d6ad099984f8a8b8a9097cc2a341a_F",
+        "_value": "She blinks. Slowly, her tensed shoulders lower. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae8d6ad099984f8a8b8a9097cc2a341a_N",
+        "_value": "They blink. Slowly, their tensed shoulders lower. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "403de27236db4304ba90c3589b6b7f7d",
+        "_value": "\"I think we need to destroy it. Incinerate it. It's so… wrong.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1389010091b84e008b9b7f4642583bf9",
+        "_value": "You try, and fail, to take a good look at the thing on the car floor again."
+      },
+      {
+        "_displayName": "",
+        "_guid": "028619feaa514c039fd532a19881f021",
+        "_value": "You nod. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5c38e14a66084a90a5d8d9675a0c8c58",
+        "_value": "Incineration it is. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e75f3ff9bd6649fba6f3e96cf715403d",
+        "_value": "\"I'll cover it, before anyone can see it.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4134d7225a724b25b88c6e261986615d",
+        "_value": "<$NPC1:PronounSubjectCap> pulls a tarp from an emergency supply kit under a floor panel and shrouds the thing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4134d7225a724b25b88c6e261986615d_M",
+        "_value": "He pulls a tarp from an emergency supply kit under a floor panel and shrouds the thing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4134d7225a724b25b88c6e261986615d_F",
+        "_value": "She pulls a tarp from an emergency supply kit under a floor panel and shrouds the thing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "4134d7225a724b25b88c6e261986615d_N",
+        "_value": "They pull a tarp from an emergency supply kit under a floor panel and shrouds the thing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8284f2db84b14e6e8b26bd3c58182898",
+        "_value": "<$NPC1:PronounSubjectCap>'s ready when the train pulls into the next stop. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8284f2db84b14e6e8b26bd3c58182898_M",
+        "_value": "He's ready when the train pulls into the next stop. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8284f2db84b14e6e8b26bd3c58182898_F",
+        "_value": "She's ready when the train pulls into the next stop. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8284f2db84b14e6e8b26bd3c58182898_N",
+        "_value": "They're ready when the train pulls into the next stop. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d9c30441f8c943ed9cd5fe7059469ef0",
+        "_value": "<$NPC1:PronounSubjectCap> presses the button to halt the train. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d9c30441f8c943ed9cd5fe7059469ef0_M",
+        "_value": "He presses the button to halt the train. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d9c30441f8c943ed9cd5fe7059469ef0_F",
+        "_value": "She presses the button to halt the train. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d9c30441f8c943ed9cd5fe7059469ef0_N",
+        "_value": "They presses the button to halt the train. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6430dcab21045beb13c9107d223d5b4",
+        "_value": "\"We need to get a push dolly to wheel it out of here,\" <$NPC1:PronounSubject> says, already heading out the door. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6430dcab21045beb13c9107d223d5b4_M",
+        "_value": "\"We need to get a push dolly to wheel it out of here,\" he says, already heading out the door. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6430dcab21045beb13c9107d223d5b4_F",
+        "_value": "\"We need to get a push dolly to wheel it out of here,\" she says, already heading out the door. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d6430dcab21045beb13c9107d223d5b4_N",
+        "_value": "\"We need to get a push dolly to wheel it out of here,\" they say, already heading out the door. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "7aba8d354b2c495ebf3618fd8767c614",
+        "_value": "The two of you hurry to the platform's utility closet and retrieve a push dolly. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "451c74bfdf344701bf2b5573523c02c4",
+        "_value": "You watch <$NPC1:Firstname>'s grim, determined expression as <$NPC1:PronounSubject> pushes the dolly ahead of her.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "451c74bfdf344701bf2b5573523c02c4_M",
+        "_value": "You watch <$NPC1:Firstname>'s grim, determined expression as he pushes the dolly ahead of her.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "451c74bfdf344701bf2b5573523c02c4_F",
+        "_value": "You watch <$NPC1:Firstname>'s grim, determined expression as she pushes the dolly ahead of her.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "451c74bfdf344701bf2b5573523c02c4_N",
+        "_value": "You watch <$NPC1:Firstname>'s grim, determined expression as they push the dolly ahead of her.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "75d3d5bdbe3c4e7bbbba325ca8d085a7",
+        "_value": "Heart pounding, you notice a small mercy as you return to the train — the few commuters that have arrived are entering other cars. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6db8dd3e8770427eb5646a7d62ba6777",
+        "_value": "You help <$NPC1:Firstname> manhandle the dolly up the ramp. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6db8dd3e8770427eb5646a7d62ba6777_M",
+        "_value": "You help <$NPC1:Firstname> manhandle the dolly up the ramp. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6db8dd3e8770427eb5646a7d62ba6777_F",
+        "_value": "You help <$NPC1:Firstname> manhandle the dolly up the ramp. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6db8dd3e8770427eb5646a7d62ba6777_N",
+        "_value": "You help <$NPC1:Firstname> manhandle the dolly up the ramp. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1bf141b5405d45bbb974f4900d8c725b",
+        "_value": "But the thing is gone. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8839825d90844f37b9f52946335f9caa",
+        "_value": "With an edge of panic, you scan the adjacent cars — did you return to the wrong one?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "1193e945b4be420991d20bd3c3ff9f04",
+        "_value": "But there's no denying it."
+      },
+      {
+        "_displayName": "",
+        "_guid": "214651d710a948e3874dbbc99ad96b60",
+        "_value": "It's gone.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f5dabd3843804a01815a9599016e350b",
+        "_value": "The morning crew commute swirls around the both of you. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6dc3dfeb7be147e485ba15fc89591216",
+        "_value": "You end up silently parting ways, shaking your heads, shocked. You return home half on autopilot.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c1a613889204609b52be133f8dff834",
+        "_value": "You're going to be watching your back for some time. So, you imagine, will <$NPC1:Firstname>.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c1a613889204609b52be133f8dff834_M",
+        "_value": "You're going to be watching your back for some time. So, you imagine, will <$NPC1:Firstname>.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c1a613889204609b52be133f8dff834_F",
+        "_value": "You're going to be watching your back for some time. So, you imagine, will <$NPC1:Firstname>.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "3c1a613889204609b52be133f8dff834_N",
+        "_value": "You're going to be watching your back for some time. So, you imagine, will <$NPC1:Firstname>.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "02693518965643559ddd3a208443f9af",
+        "_value": "[Throw: Throw the thing off the train.]\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "4ae0be2011b0495ab7a370fd3207dc3f",
+        "_value": "[Sway: Make it clear to your team member that this must be investigated in secret.]\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "397006dbc0164c2699d1deb1f0384695",
+        "_value": "[Voyage: Ask your teammate for a plan.]\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "328396b1d03c468794d259b1dbf44516",
+        "_value": "temp for duping; delete after\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e4d3211c51240a1b67754ad8e627e51",
+        "_value": "<$NPC1:PronounSubjectCap> needs to follow your plan or things could get very bad very quickly. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e4d3211c51240a1b67754ad8e627e51_M",
+        "_value": "He needs to follow your plan or things could get very bad very quickly. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e4d3211c51240a1b67754ad8e627e51_F",
+        "_value": "She needs to follow your plan or things could get very bad very quickly. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "6e4d3211c51240a1b67754ad8e627e51_N",
+        "_value": "They need to follow your plan or things could get very bad very quickly. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "03cb5959a0ac4f8194964cbae4b572aa",
+        "_value": "Temp for duping; delete after\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "521fde2d656f411ebdafe64670be27a6",
+        "_value": "Slow down, slow down, you advise. Let's think this out. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "beb126fa3e4d416cb8782c9c60f87b73",
+        "_value": "All of this could get out of hand so easily. We can't make this the crew's problem. We'll have to do better than that. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "53c4809cdd394db5b169ba842172b92d",
+        "_value": "You pause, expelling a breath heavy with the weight of your office. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ae692fac31304b37b4931223a2ad84ca",
+        "_value": "We'll have to keep this quiet. That much is obvious."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d0bf58672eb4d5cbb0fc6fc3a564115",
+        "_value": "<$NPC1:PronounSubjectCap> looks frankly disgusted with you. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d0bf58672eb4d5cbb0fc6fc3a564115_M",
+        "_value": "He looks frankly disgusted with you. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d0bf58672eb4d5cbb0fc6fc3a564115_F",
+        "_value": "She looks frankly disgusted with you. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0d0bf58672eb4d5cbb0fc6fc3a564115_N",
+        "_value": "They look frankly disgusted with you. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "f04844b90f124a0082e8607e8e36b871",
+        "_value": "<$NPC1:PronounSubjectCap> eyes you, contempt overtaking attentiveness in <$NPC1:PronounPossAdj> expression. \"For now, at any rate,\" <$NPC1:PronounSubject> mutters."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f04844b90f124a0082e8607e8e36b871_M",
+        "_value": "He eyes you, contempt overtaking attentiveness in his expression. \"For now, at any rate,\" he mutters."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f04844b90f124a0082e8607e8e36b871_F",
+        "_value": "She eyes you, contempt overtaking attentiveness in her expression. \"For now, at any rate,\" she mutters."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f04844b90f124a0082e8607e8e36b871_N",
+        "_value": "They eye you, contempt overtaking attentiveness in their expression. \"For now, at any rate,\" they mutter."
+      },
+      {
+        "_displayName": "",
+        "_guid": "43e56ddb8180432081c286e1d073db35",
+        "_value": "<$NPC1:PronounPossAdjCap> mouth opens and closes, but nothing comes out.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "43e56ddb8180432081c286e1d073db35_M",
+        "_value": "His mouth opens and closes, but nothing comes out.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "43e56ddb8180432081c286e1d073db35_F",
+        "_value": "Her mouth opens and closes, but nothing comes out.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "43e56ddb8180432081c286e1d073db35_N",
+        "_value": "Their mouth opens and closes, but nothing comes out.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "20807ee0c07342628d001a445f014e45",
+        "_value": "Finally, <$NPC1:PronounSubject> curses under <$NPC1:PronounPossAdj> breath. <$NPC1:PronounSubjectCap> seems to agree with you enough not to make trouble. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "20807ee0c07342628d001a445f014e45_M",
+        "_value": "Finally, he curses under his breath. He seems to agree with you enough not to make trouble. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "20807ee0c07342628d001a445f014e45_F",
+        "_value": "Finally, she curses under her breath. She seems to agree with you enough not to make trouble. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "20807ee0c07342628d001a445f014e45_N",
+        "_value": "Finally, they curse under their breath. They seem to agree with you enough not to make trouble. "
+      }
+    ]
+  }
+}

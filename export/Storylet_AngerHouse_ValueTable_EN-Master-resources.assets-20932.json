@@ -1,0 +1,627 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_AngerHouse_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "657b2a4013a74a16b1432d66c831215d",
+        "_value": "The unexpected is, by now, part of your routine. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2529b14aab46445ca7165d70a10f8d49",
+        "_value": "Tonight, <$NPC1:Fullname> has asked you to show up at a storage room at 2:00 AM. <$NPC1:PronounSubjectCap> also refused to give you any details over comms, but insisted it was worth your time and attention. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2529b14aab46445ca7165d70a10f8d49_M",
+        "_value": "Tonight, <$NPC1:Fullname> has asked you to show up at a storage room at 2:00 AM. He also refused to give you any details over comms, but insisted it was worth your time and attention. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2529b14aab46445ca7165d70a10f8d49_F",
+        "_value": "Tonight, <$NPC1:Fullname> has asked you to show up at a storage room at 2:00 AM. She also refused to give you any details over comms, but insisted it was worth your time and attention. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "2529b14aab46445ca7165d70a10f8d49_N",
+        "_value": "Tonight, <$NPC1:Fullname> has asked you to show up at a storage room at 2:00 AM. They also refused to give you any details over comms, but insisted it was worth your time and attention. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9813119673c4cb0b472502510fccb7a",
+        "_value": "You enter the storage room. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "0a1ad1e411ad4951a2d73708cc9c9317",
+        "_value": "You see a pile of destroyed objects. It looks like you've been called to help with some kind of forklift accident.  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "36c1fc9d4eac4f34a70bb4742b4b8e98",
+        "_value": "\"Welcome to the Anger House!\" <$NPC1:Firstname> greets you, <$NPC1:PronounPossAdj> voice wavering a little.  \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "36c1fc9d4eac4f34a70bb4742b4b8e98_M",
+        "_value": "\"Welcome to the Anger House!\" <$NPC1:Firstname> greets you, his voice wavering a little.  \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "36c1fc9d4eac4f34a70bb4742b4b8e98_F",
+        "_value": "\"Welcome to the Anger House!\" <$NPC1:Firstname> greets you, her voice wavering a little.  \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "36c1fc9d4eac4f34a70bb4742b4b8e98_N",
+        "_value": "\"Welcome to the Anger House!\" <$NPC1:Firstname> greets you, their voice wavering a little.  \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8a9fd8d030db49a39a7031f1095bcf5d",
+        "_value": "No accident, then."
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a467615d66249af9d397498bf8beac4",
+        "_value": "<$NPC1:PronounSubjectCap> stiffly flings out <$NPC1:PronounPossAdj> arms. \"This is where we smash away the stress of the day.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a467615d66249af9d397498bf8beac4_M",
+        "_value": "He stiffly flings out his arms. \"This is where we smash away the stress of the day.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a467615d66249af9d397498bf8beac4_F",
+        "_value": "She stiffly flings out her arms. \"This is where we smash away the stress of the day.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2a467615d66249af9d397498bf8beac4_N",
+        "_value": "They stiffly fling out their arms. \"This is where we smash away the stress of the day.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5a1dae41a2ac4ecaabe472d38a58a280",
+        "_value": "\"We found a bunch of unused stuff in boxes, some bats, and, well, here we are.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ce4c58229b434fb2a0926b7ecd794160",
+        "_value": "\"It's been our Friday night thing for a while now.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "83f8ba353df6479ba6e7405e38084ed1",
+        "_value": "\"I figured… you might want to give it a try?\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b4e01b24ae74af5a3be784ed1e8079b",
+        "_value": "You look more closely at what's already been destroyed, and what's next in line."
+      },
+      {
+        "_displayName": "",
+        "_guid": "04318230c84ce614996f658669a678d8",
+        "_value": "A baseball bat, for smashing."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d4ab167c109bcc9499b20a9508f59528",
+        "_value": "A bipa, a Korean lute. Probably irreplaceable. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4f0d909206ef7a146a489f1aab95fcb9",
+        "_value": "A ceramic guardian lion, beautifully sculpted. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4e3744f947525fe43a42157f28327994",
+        "_value": "Mostly water jars and plates. Defective, you hope."
+      },
+      {
+        "_displayName": "",
+        "_guid": "69e02b4c144f50d499dfe7c7de06bd0b",
+        "_value": "A portable computer. There's only so many of them to go around."
+      },
+      {
+        "_displayName": "",
+        "_guid": "7ae50115776b76447ad9fd8fb4e3093d",
+        "_value": "Shards of jars and electronics parts. The team's been busy."
+      },
+      {
+        "_displayName": "",
+        "_guid": "fd63bfb504c92824bac4a3059957f6ec",
+        "_value": "(Continue: Turn to <$NPC1:Firstname>.)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fd63bfb504c92824bac4a3059957f6ec_M",
+        "_value": "(Continue: Turn to <$NPC1:Firstname>.)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fd63bfb504c92824bac4a3059957f6ec_F",
+        "_value": "(Continue: Turn to <$NPC1:Firstname>.)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "fd63bfb504c92824bac4a3059957f6ec_N",
+        "_value": "(Continue: Turn to <$NPC1:Firstname>.)"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac9517a59f570e042976d8c4d2cf2000",
+        "_value": "<$NPC1:Firstname> laughs nervously."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac9517a59f570e042976d8c4d2cf2000_M",
+        "_value": "<$NPC1:Firstname> laughs nervously."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac9517a59f570e042976d8c4d2cf2000_F",
+        "_value": "<$NPC1:Firstname> laughs nervously."
+      },
+      {
+        "_displayName": "",
+        "_guid": "ac9517a59f570e042976d8c4d2cf2000_N",
+        "_value": "<$NPC1:Firstname> laughs nervously."
+      },
+      {
+        "_displayName": "",
+        "_guid": "94990b2e49794c4c9c7eff42ea2a2455",
+        "_value": "[Shutdown: This stops now.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cebf2f7429f44295b04fb58ae4691168",
+        "_value": "[Skillcheck: Convince <$NPC1:PronounObject> to wean the team off of Anger House.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cebf2f7429f44295b04fb58ae4691168_M",
+        "_value": "[Skillcheck: Convince him to wean the team off of Anger House.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cebf2f7429f44295b04fb58ae4691168_F",
+        "_value": "[Skillcheck: Convince her to wean the team off of Anger House.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "cebf2f7429f44295b04fb58ae4691168_N",
+        "_value": "[Skillcheck: Convince them to wean the team off of Anger House.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a6ecb8f2d61d4e3293326b7644fb48fc",
+        "_value": "[Join: This rules. Grab a bat.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5727969ae1c4032970748056d988b76",
+        "_value": "<$NPC1:Firstname>'s shoulders droop. You hear <$NPC1:PronounObject> curse to <$NPC1:PronounReflex>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5727969ae1c4032970748056d988b76_M",
+        "_value": "<$NPC1:Firstname>'s shoulders droop. You hear him curse to himself. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5727969ae1c4032970748056d988b76_F",
+        "_value": "<$NPC1:Firstname>'s shoulders droop. You hear her curse to herself. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a5727969ae1c4032970748056d988b76_N",
+        "_value": "<$NPC1:Firstname>'s shoulders droop. You hear them curse to themself. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "360d77a75f7c4a2ca13b6c5a4f54f414",
+        "_value": "If you intervene directly, the team might blame <$NPC1:Firstname> for ruining a good thing by informing you. But you can't let this just continue. So stopping it has to be <$NPC1:PronounPossAdj> idea. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "360d77a75f7c4a2ca13b6c5a4f54f414_M",
+        "_value": "If you intervene directly, the team might blame <$NPC1:Firstname> for ruining a good thing by informing you. But you can't let this just continue. So stopping it has to be his idea. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "360d77a75f7c4a2ca13b6c5a4f54f414_F",
+        "_value": "If you intervene directly, the team might blame <$NPC1:Firstname> for ruining a good thing by informing you. But you can't let this just continue. So stopping it has to be her idea. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "360d77a75f7c4a2ca13b6c5a4f54f414_N",
+        "_value": "If you intervene directly, the team might blame <$NPC1:Firstname> for ruining a good thing by informing you. But you can't let this just continue. So stopping it has to be their idea. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "65ce67e793974d0d965a4c078a0967db",
+        "_value": "You reach for a bat. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc8e7d4e564547eabbd884407c46c533",
+        "_value": "<$NPC1:Firstname> blinks, then laughs, in delighted surprise.   \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc8e7d4e564547eabbd884407c46c533_M",
+        "_value": "<$NPC1:Firstname> blinks, then laughs, in delighted surprise.   \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc8e7d4e564547eabbd884407c46c533_F",
+        "_value": "<$NPC1:Firstname> blinks, then laughs, in delighted surprise.   \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "bc8e7d4e564547eabbd884407c46c533_N",
+        "_value": "<$NPC1:Firstname> blinks, then laughs, in delighted surprise.   \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "93af03ea1f7141a6a5cecf11f700ba91",
+        "_value": "\"They're going to blame me, you know,\" <$NPC1:PronounSubject> mutters. \"For telling you.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "93af03ea1f7141a6a5cecf11f700ba91_M",
+        "_value": "\"They're going to blame me, you know,\" he mutters. \"For telling you.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "93af03ea1f7141a6a5cecf11f700ba91_F",
+        "_value": "\"They're going to blame me, you know,\" she mutters. \"For telling you.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "93af03ea1f7141a6a5cecf11f700ba91_N",
+        "_value": "\"They're going to blame me, you know,\" they mutter. \"For telling you.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cbd1e90e9204824881ecfdcc2a3451e",
+        "_value": "\"Stupid to think you'd see it our way.\" <$NPC1:PronounSubjectCap> shakes <$NPC1:PronounPossAdj> head in disappointment. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cbd1e90e9204824881ecfdcc2a3451e_M",
+        "_value": "\"Stupid to think you'd see it our way.\" He shakes his head in disappointment. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cbd1e90e9204824881ecfdcc2a3451e_F",
+        "_value": "\"Stupid to think you'd see it our way.\" She shakes her head in disappointment. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9cbd1e90e9204824881ecfdcc2a3451e_N",
+        "_value": "\"Stupid to think you'd see it our way.\" They shake their head in disappointment. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "de8fc0aea3e94aa3a073d7b79d3d612c",
+        "_value": "<$NPC1:PronounSubjectCap> walks stiffly past, leaving you to clean up the shattered pieces and safely store the priceless Earth objects you've prioritized over your team's stress relief."
+      },
+      {
+        "_displayName": "",
+        "_guid": "de8fc0aea3e94aa3a073d7b79d3d612c_M",
+        "_value": "He walks stiffly past, leaving you to clean up the shattered pieces and safely store the priceless Earth objects you've prioritized over your team's stress relief."
+      },
+      {
+        "_displayName": "",
+        "_guid": "de8fc0aea3e94aa3a073d7b79d3d612c_F",
+        "_value": "She walks stiffly past, leaving you to clean up the shattered pieces and safely store the priceless Earth objects you've prioritized over your team's stress relief."
+      },
+      {
+        "_displayName": "",
+        "_guid": "de8fc0aea3e94aa3a073d7b79d3d612c_N",
+        "_value": "They walk stiffly past, leaving you to clean up the shattered pieces and safely store the priceless Earth objects you've prioritized over your team's stress relief."
+      },
+      {
+        "_displayName": "",
+        "_guid": "382ca2512b414add90940e074f2601a9",
+        "_value": "You just have to persuade <$NPC1:Firstname> to get the team to stop shattering things before they obliterate a priceless Earth heirloom or an essential life support component."
+      },
+      {
+        "_displayName": "",
+        "_guid": "382ca2512b414add90940e074f2601a9_M",
+        "_value": "You just have to persuade <$NPC1:Firstname> to get the team to stop shattering things before they obliterate a priceless Earth heirloom or an essential life support component."
+      },
+      {
+        "_displayName": "",
+        "_guid": "382ca2512b414add90940e074f2601a9_F",
+        "_value": "You just have to persuade <$NPC1:Firstname> to get the team to stop shattering things before they obliterate a priceless Earth heirloom or an essential life support component."
+      },
+      {
+        "_displayName": "",
+        "_guid": "382ca2512b414add90940e074f2601a9_N",
+        "_value": "You just have to persuade <$NPC1:Firstname> to get the team to stop shattering things before they obliterate a priceless Earth heirloom or an essential life support component."
+      },
+      {
+        "_displayName": "",
+        "_guid": "c6aa292043ee475797ad3dc3167f3670",
+        "_value": "You congratulate <$NPC1:Firstname> and the team for initiative and ingenuity. It's great they've found a way to de-stress. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c6aa292043ee475797ad3dc3167f3670_M",
+        "_value": "You congratulate <$NPC1:Firstname> and the team for initiative and ingenuity. It's great they've found a way to de-stress. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c6aa292043ee475797ad3dc3167f3670_F",
+        "_value": "You congratulate <$NPC1:Firstname> and the team for initiative and ingenuity. It's great they've found a way to de-stress. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c6aa292043ee475797ad3dc3167f3670_N",
+        "_value": "You congratulate <$NPC1:Firstname> and the team for initiative and ingenuity. It's great they've found a way to de-stress. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d3dd3f98e7144cb6870d08a63ce542d4",
+        "_value": "Before <$NPC1:Firstname>'s grin gets too big, you mention—casually—that there really ought to be a better outlet for their stress than a cramped storage room they have to keep restocking and cleaning."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d3dd3f98e7144cb6870d08a63ce542d4_M",
+        "_value": "Before <$NPC1:Firstname>'s grin gets too big, you mention—casually—that there really ought to be a better outlet for their stress than a cramped storage room they have to keep restocking and cleaning."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d3dd3f98e7144cb6870d08a63ce542d4_F",
+        "_value": "Before <$NPC1:Firstname>'s grin gets too big, you mention—casually—that there really ought to be a better outlet for their stress than a cramped storage room they have to keep restocking and cleaning."
+      },
+      {
+        "_displayName": "",
+        "_guid": "d3dd3f98e7144cb6870d08a63ce542d4_N",
+        "_value": "Before <$NPC1:Firstname>'s grin gets too big, you mention—casually—that there really ought to be a better outlet for their stress than a cramped storage room they have to keep restocking and cleaning."
+      },
+      {
+        "_displayName": "",
+        "_guid": "466c3bdd19ec43f5a075ece0fa3535a7",
+        "_value": "You say you're exhausted just thinking about lugging all that stuff around. \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "07714246e7484d0fa470672e90c55547",
+        "_value": "<$NPC1:Firstname>'s grin fades. <$NPC1:PronounSubjectCap> furrows <$NPC1:PronounPossAdj> brow in thought."
+      },
+      {
+        "_displayName": "",
+        "_guid": "07714246e7484d0fa470672e90c55547_M",
+        "_value": "<$NPC1:Firstname>'s grin fades. He furrows his brow in thought."
+      },
+      {
+        "_displayName": "",
+        "_guid": "07714246e7484d0fa470672e90c55547_F",
+        "_value": "<$NPC1:Firstname>'s grin fades. She furrows her brow in thought."
+      },
+      {
+        "_displayName": "",
+        "_guid": "07714246e7484d0fa470672e90c55547_N",
+        "_value": "<$NPC1:Firstname>'s grin fades. They furrow their brow in thought."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f54e7544fbc9408f968eab6dbc9ddc64",
+        "_value": "\"You're right. This has been fun, but the logistics are already a drag.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c891cf83c994c3bbf85351afc8ffcad",
+        "_value": "\"…I should probably go to the team and see what else we can do, huh.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "dfd394a456aa4f47b4b08a0d8a5e8c5e",
+        "_value": "You produce the most innocent shrug you can manage."
+      },
+      {
+        "_displayName": "",
+        "_guid": "cf0721ae867246a596f775a3e188794c",
+        "_value": "\"Yeah. Okay. Maybe by the time we get through those plates we'll figure something else out.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a67a310d1a54c1f9f332356b1a83526",
+        "_value": "You help <$NPC1:Firstname> return some items to their storage boxes, taking special care with the Earth artifacts. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a67a310d1a54c1f9f332356b1a83526_M",
+        "_value": "You help <$NPC1:Firstname> return some items to their storage boxes, taking special care with the Earth artifacts. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a67a310d1a54c1f9f332356b1a83526_F",
+        "_value": "You help <$NPC1:Firstname> return some items to their storage boxes, taking special care with the Earth artifacts. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1a67a310d1a54c1f9f332356b1a83526_N",
+        "_value": "You help <$NPC1:Firstname> return some items to their storage boxes, taking special care with the Earth artifacts. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "407763cc940647f894200a0c964cfe44",
+        "_value": "You finally return to bed just before dawn. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5ae2fae6bbf44597a43ab11b4806ca41",
+        "_value": "You mention, as casually as you can, that the team's going to get bored eventually. Smashing objects has to be a hobby with diminishing returns, right?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "32804b83d7224b3c973cd4d0802e012c",
+        "_value": "They'll probably be wanting to smash more things, bigger things, more valuable things, just to feel a high like smashing that first plate. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5011f3480ef9465a94ebe11ab108ad75",
+        "_value": "It won't be long until someone notices, or something precious is missed, and that won't look good for you…"
+      },
+      {
+        "_displayName": "",
+        "_guid": "8558d5da0ec64dbca697ea20711cf840",
+        "_value": "You look up to see <$NPC1:Firstname> frowning at you uneasily. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8558d5da0ec64dbca697ea20711cf840_M",
+        "_value": "You look up to see <$NPC1:Firstname> frowning at you uneasily. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8558d5da0ec64dbca697ea20711cf840_F",
+        "_value": "You look up to see <$NPC1:Firstname> frowning at you uneasily. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8558d5da0ec64dbca697ea20711cf840_N",
+        "_value": "You look up to see <$NPC1:Firstname> frowning at you uneasily. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e7d1195e265349a3909cfb6c161519cd",
+        "_value": "\"Are you… threatening us?\"\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "0671afaf0e2c41b0a6fcb32585314b46",
+        "_value": "Of course not. You're just talking about how things <i>could</i> go.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "39b48009891245afa8b5f2c23374cc52",
+        "_value": "\"Alright. Message received.\" <$NPC1:PronounSubjectCap> gestures at you sharply, waving you off. <$NPC1:PronounPossAdjCap> jaw is set. \"I'll clean up.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "39b48009891245afa8b5f2c23374cc52_M",
+        "_value": "\"Alright. Message received.\" He gestures at you sharply, waving you off. His jaw is set. \"I'll clean up.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "39b48009891245afa8b5f2c23374cc52_F",
+        "_value": "\"Alright. Message received.\" She gestures at you sharply, waving you off. Her jaw is set. \"I'll clean up.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "39b48009891245afa8b5f2c23374cc52_N",
+        "_value": "\"Alright. Message received.\" They gesture at you sharply, waving you off. Their jaw is set. \"I'll clean up.\" \t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "a0e5a4a1155a40c59ca17d2a16e69253",
+        "_value": "\"Oh, and Caretaker? Good luck trying to figure out a better way for us to blow off steam than this.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ca99d2e6091947aaa37a542f21f7fcb3",
+        "_value": "You cut loose. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4564894b132d41049398f921fde4bd64",
+        "_value": "The arc of the aluminum bat may as well be the arc of fate—you let it connect where it may,  meeting precious and common objects alike. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9e7b6b0dc93c4cd8b6c218b4da19ee97",
+        "_value": "A giddy truth rises up in you: you might be the one to truly snip the last thread of continuity between the now and an old, dead dynasty. You might be the one to finally wipe the slate clean for new beginnings. To obliterate the slate. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d48495e37e4c41809e695032c1d679ab",
+        "_value": "Smash."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8c39d648419c4f14ba3d9c9015a3108e",
+        "_value": "Smash."
+      },
+      {
+        "_displayName": "",
+        "_guid": "28dd165b880547fc8d7154dff8d6a6d7",
+        "_value": "Smash."
+      },
+      {
+        "_displayName": "",
+        "_guid": "036d6e05f9b4415eb0167279162aa80e",
+        "_value": "Let fun reign."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b09a296a11e340e1a97c4709f0886f15",
+        "_value": "<$NPC1:Firstname>'s laughter mixes with the sound of cracking and shattering. Time passes in a blur. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b09a296a11e340e1a97c4709f0886f15_M",
+        "_value": "<$NPC1:Firstname>'s laughter mixes with the sound of cracking and shattering. Time passes in a blur. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b09a296a11e340e1a97c4709f0886f15_F",
+        "_value": "<$NPC1:Firstname>'s laughter mixes with the sound of cracking and shattering. Time passes in a blur. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b09a296a11e340e1a97c4709f0886f15_N",
+        "_value": "<$NPC1:Firstname>'s laughter mixes with the sound of cracking and shattering. Time passes in a blur. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1ed4f57ddbcd4148bd718c0e2aa28f2e",
+        "_value": "You're left panting at the center of a ring of debris. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8a2f699470024522bd67fe18a1ac2854",
+        "_value": "\"Hell yeah.\" <$NPC1:Firstname> grins at you like you're the ruler of the universe. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8a2f699470024522bd67fe18a1ac2854_M",
+        "_value": "\"Hell yeah.\" <$NPC1:Firstname> grins at you like you're the ruler of the universe. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8a2f699470024522bd67fe18a1ac2854_F",
+        "_value": "\"Hell yeah.\" <$NPC1:Firstname> grins at you like you're the ruler of the universe. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8a2f699470024522bd67fe18a1ac2854_N",
+        "_value": "\"Hell yeah.\" <$NPC1:Firstname> grins at you like you're the ruler of the universe. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3697b386ac284a2c92ff0f0e31872160",
+        "_value": "Anger House lives on.  "
+      }
+    ]
+  }
+}

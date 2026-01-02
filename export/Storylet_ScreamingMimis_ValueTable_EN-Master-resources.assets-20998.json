@@ -1,0 +1,1397 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_ScreamingMimis_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "",
+        "_guid": "6e81b443f7924e0dbcf4a4978a912fb1",
+        "_value": "Your day starts with a high-priority summons to the infirmary."
+      },
+      {
+        "_displayName": "",
+        "_guid": "3d1ddf772987481ca50a61b85bd35915",
+        "_value": "\"A novel condition has appeared among the crew,\" Buddy tells you on the way. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "147b7193e35746e5a216715a699345f2",
+        "_value": "\"<$NPC3_LeadDoc:Fullname> is handling the response and wants your advice.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "147b7193e35746e5a216715a699345f2_M",
+        "_value": "\"<$NPC3_LeadDoc:Fullname> is handling the response and wants your advice.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "147b7193e35746e5a216715a699345f2_F",
+        "_value": "\"<$NPC3_LeadDoc:Fullname> is handling the response and wants your advice.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "147b7193e35746e5a216715a699345f2_N",
+        "_value": "\"<$NPC3_LeadDoc:Fullname> is handling the response and wants your advice.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e285557fd2e349218b80444db7ebcbbe",
+        "_value": "\"<$NPC3_LeadDoc:PronounSubjectCap> thinks it's spreading, and fast.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e285557fd2e349218b80444db7ebcbbe_M",
+        "_value": "\"He thinks it's spreading, and fast.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e285557fd2e349218b80444db7ebcbbe_F",
+        "_value": "\"She thinks it's spreading, and fast.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "e285557fd2e349218b80444db7ebcbbe_N",
+        "_value": "\"They think it's spreading, and fast.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8a36110df641409088fee7de7898af81",
+        "_value": "You step through the infirmary door, and immediately your consciousness is battered by full-throated screams. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "20d2294f5b8e4dcfa639933f1c4ebe33",
+        "_value": "How painful this 'novel condition' must be! Or is it the treatment?"
+      },
+      {
+        "_displayName": "",
+        "_guid": "519f1e8d06ca40318568ae66fd98e876",
+        "_value": "Several crewmembers are laid out on the infirmary beds. They don't have any obvious wounds to make them scream — the pain must be internal. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_MMM",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_FMM",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_NMM",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_MFM",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_FFM",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_NFM",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_MNM",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_FNM",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_NNM",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_MMF",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_FMF",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_NMF",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_MFF",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_FFF",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_NFF",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_MNF",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_FNF",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_NNF",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_MMN",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_FMN",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_NMN",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_MFN",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_FFN",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_NFN",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_MNN",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_FNN",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "e9828c888b254208adc633a9dd49890d_NNN",
+        "_value": "You recognize one of them. It's <$NPC1_Scream1:Fullname>. <$NPC3_LeadDoc:Lastname> points out <$NPC2_Scream2:Fullname>, lying nearby. The screaming swallows up any other names <$NPC3_LeadDoc:Lastname> says.\t"
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_MMM",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_FMM",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_NMM",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_MFM",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_FFM",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_NFM",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_MNM",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_FNM",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_NNM",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_MMF",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_FMF",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_NMF",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_MFF",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_FFF",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_NFF",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_MNF",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_FNF",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_NNF",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_MMN",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_FMN",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_NMN",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_MFN",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_FFN",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_NFN",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_MNN",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_FNN",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "84b09dcd857f4fc395e936444dccb654_NNN",
+        "_value": "<$NPC3_LeadDoc:Lastname> tells you some of their names. Over the screaming, you catch <$NPC1_Scream1:Fullname> and <$NPC2_Scream2:Fullname>. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4714f0d37b8b4fcdbaa182a5830bb5ac",
+        "_value": "\"Thanks for coming. I wanted you to see this firsthand,\" <$NPC3_LeadDoc:Firstname> says. \"Their bodies are responsive to stimuli like light and pressure, but make no mistake, they're comatose.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4714f0d37b8b4fcdbaa182a5830bb5ac_M",
+        "_value": "\"Thanks for coming. I wanted you to see this firsthand,\" <$NPC3_LeadDoc:Firstname> says. \"Their bodies are responsive to stimuli like light and pressure, but make no mistake, they're comatose.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4714f0d37b8b4fcdbaa182a5830bb5ac_F",
+        "_value": "\"Thanks for coming. I wanted you to see this firsthand,\" <$NPC3_LeadDoc:Firstname> says. \"Their bodies are responsive to stimuli like light and pressure, but make no mistake, they're comatose.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4714f0d37b8b4fcdbaa182a5830bb5ac_N",
+        "_value": "\"Thanks for coming. I wanted you to see this firsthand,\" <$NPC3_LeadDoc:Firstname> says. \"Their bodies are responsive to stimuli like light and pressure, but make no mistake, they're comatose.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b5c3b3fd0e754a06a8c33d90786a7170",
+        "_value": "\"We can't find anything wrong with them, certainly no nerve damage or systemic dysfunction. And they don't display any other signs of being in actual pain. But no matter what we do, they just lie stock still and scream.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b17861390004445b757c4eab3ac590b",
+        "_value": "<$NPC3_LeadDoc:PronounSubjectCap> winces. \"It's impossible to have a conversation in here. Let's finish this briefing in the lab.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b17861390004445b757c4eab3ac590b_M",
+        "_value": "He winces. \"It's impossible to have a conversation in here. Let's finish this briefing in the lab.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b17861390004445b757c4eab3ac590b_F",
+        "_value": "She winces. \"It's impossible to have a conversation in here. Let's finish this briefing in the lab.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5b17861390004445b757c4eab3ac590b_N",
+        "_value": "They wince. \"It's impossible to have a conversation in here. Let's finish this briefing in the lab.\"  "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. <$NPC3_LeadDoc:PronounSubjectCap> nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_MMM",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. He nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_FMM",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. She nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_NMM",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. They nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_MFM",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. He nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_FFM",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. She nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_NFM",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. They nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_MNM",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. He nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_FNM",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. She nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_NNM",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. They nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_MMF",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. He nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_FMF",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. She nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_NMF",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. They nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_MFF",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. He nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_FFF",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. She nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_NFF",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. They nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_MNF",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. He nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_FNF",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. She nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_NNF",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. They nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_MMN",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. He nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_FMN",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. She nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_NMN",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. They nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_MFN",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. He nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_FFN",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. She nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_NFN",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. They nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_MNN",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. He nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_FNN",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. She nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "d00a3a3fa65042ea99e01c73f16e6e79_NNN",
+        "_value": "You settle in at <$NPC3_LeadDoc:Firstname>'s lab station. They nods at <$NPC4_LabTech1:Fullname> and <$NPC5_LabTech2:Fullname> as you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "9fe4ef914b7c4dda9af9f4c6c92cf2e5",
+        "_value": "They nod wearily back. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "52ab85411e154bf7aa1bf80760e22a66",
+        "_value": "The lab lighting reveals dark circles under <$NPC3_LeadDoc:Lastname>'s eyes. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "52ab85411e154bf7aa1bf80760e22a66_M",
+        "_value": "The lab lighting reveals dark circles under <$NPC3_LeadDoc:Lastname>'s eyes. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "52ab85411e154bf7aa1bf80760e22a66_F",
+        "_value": "The lab lighting reveals dark circles under <$NPC3_LeadDoc:Lastname>'s eyes. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "52ab85411e154bf7aa1bf80760e22a66_N",
+        "_value": "The lab lighting reveals dark circles under <$NPC3_LeadDoc:Lastname>'s eyes. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "55a9b36c9af44ddc9c4176e5551b702a",
+        "_value": "\"It's spreading fast, but we haven't been able to pin down <i>how</i> it's spreading. People just suddenly turn up, screaming.\" <$NPC3_LeadDoc:PronounSubjectCap> rubs <$NPC3_LeadDoc:PronounPossAdj> face. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "55a9b36c9af44ddc9c4176e5551b702a_M",
+        "_value": "\"It's spreading fast, but we haven't been able to pin down <i>how</i> it's spreading. People just suddenly turn up, screaming.\" He rubs his face. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "55a9b36c9af44ddc9c4176e5551b702a_F",
+        "_value": "\"It's spreading fast, but we haven't been able to pin down <i>how</i> it's spreading. People just suddenly turn up, screaming.\" She rubs her face. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "55a9b36c9af44ddc9c4176e5551b702a_N",
+        "_value": "\"It's spreading fast, but we haven't been able to pin down <i>how</i> it's spreading. People just suddenly turn up, screaming.\" They rub their face. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "919e8618fe364cc2ae9132eda97046fa",
+        "_value": "\"There's dozens of them now. It hasn't even been three days, the epi curve makes no sense. Without a plan, we can expect the population to be 50% screamer in two months.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ba62c626478d4821b4070165170b18eb",
+        "_value": "<$NPC3_LeadDoc:PronounSubjectCap> looks up at you. \"We're at a fork in the road here. I don't think we'll get a chance to pivot, so we have to choose carefully.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ba62c626478d4821b4070165170b18eb_M",
+        "_value": "He looks up at you. \"We're at a fork in the road here. I don't think we'll get a chance to pivot, so we have to choose carefully.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ba62c626478d4821b4070165170b18eb_F",
+        "_value": "She looks up at you. \"We're at a fork in the road here. I don't think we'll get a chance to pivot, so we have to choose carefully.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ba62c626478d4821b4070165170b18eb_N",
+        "_value": "They look up at you. \"We're at a fork in the road here. I don't think we'll get a chance to pivot, so we have to choose carefully.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f7271182a9044f49a46746c4fee83d9",
+        "_value": "After describing the approaches to you, <$NPC3_LeadDoc:PronounSubject> waits for your opinion."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f7271182a9044f49a46746c4fee83d9_M",
+        "_value": "After describing the approaches to you, he waits for your opinion."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f7271182a9044f49a46746c4fee83d9_F",
+        "_value": "After describing the approaches to you, she waits for your opinion."
+      },
+      {
+        "_displayName": "",
+        "_guid": "0f7271182a9044f49a46746c4fee83d9_N",
+        "_value": "After describing the approaches to you, they wait for your opinion."
+      },
+      {
+        "_displayName": "",
+        "_guid": "235a3a018f7747e094ddc66cc1714b5d",
+        "_value": "[Methodical: Research a cure methodically.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "93b00463fb7643289c7a24c9c532b48c",
+        "_value": "[Quickly: Try out unconventional cure ideas quickly.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "00404169eb3248199e9b52ee1e5ee32d",
+        "_value": "[Quarantine: Focus on quarantine first.]"
+      },
+      {
+        "_displayName": "",
+        "_guid": "ef542257e9e4491fb7db3ab01a010284",
+        "_value": "Something unusual like this calls for meticulous investigation. All false avenues must be ruled out, so that we can focus our efforts on those that will bear fruit. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1b8f5cccf7174e3198b66f703f42a66e",
+        "_value": "First, all manpower should be directed to determining how it spreads, and learning what exactly 'it' is, in the process. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4566eab6d28c4728854e5a57d2074690",
+        "_value": "Then, with an understanding of what type of cure is required — antifungal cocktail, gene therapy, dialysis, or something else unknown as of yet — the team can get down to specific research and testing. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1283487141924d1a81ffa3c6a4e298e5",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods. <$NPC3_LeadDoc:PronounSubjectCap> waves at the other two researchers. \"You heard the Caretaker. Let's organize into strike teams, so that we can cross some of these vectors off the list.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1283487141924d1a81ffa3c6a4e298e5_M",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods. He waves at the other two researchers. \"You heard the Caretaker. Let's organize into strike teams, so that we can cross some of these vectors off the list.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1283487141924d1a81ffa3c6a4e298e5_F",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods. She waves at the other two researchers. \"You heard the Caretaker. Let's organize into strike teams, so that we can cross some of these vectors off the list.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "1283487141924d1a81ffa3c6a4e298e5_N",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods. They wave at the other two researchers. \"You heard the Caretaker. Let's organize into strike teams, so that we can cross some of these vectors off the list.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8b4cf9ca932943eba75e16fe9e5ac172",
+        "_value": "There's no time to waste. You should throw anything you can think of at this. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "c0065ffd7b5d48e888e419389d7680ea",
+        "_value": "The last thing you can afford is this screaming disease spreading."
+      },
+      {
+        "_displayName": "",
+        "_guid": "af808346d4de4dbdb2a54a17459dffdb",
+        "_value": "The screaming disease situation has been tense. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "72ee9b05a36a4f0fa671a7104b4dc783",
+        "_value": "There have been moments when you've wondered if you made the right decision, as the number of sufferers seemed to outpace the research. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "80384a80a269455191026ba22650cb62",
+        "_value": "Then, finally, one day <$NPC3_LeadDoc:Lastname> calls you to the infirmary."
+      },
+      {
+        "_displayName": "",
+        "_guid": "80384a80a269455191026ba22650cb62_M",
+        "_value": "Then, finally, one day <$NPC3_LeadDoc:Lastname> calls you to the infirmary."
+      },
+      {
+        "_displayName": "",
+        "_guid": "80384a80a269455191026ba22650cb62_F",
+        "_value": "Then, finally, one day <$NPC3_LeadDoc:Lastname> calls you to the infirmary."
+      },
+      {
+        "_displayName": "",
+        "_guid": "80384a80a269455191026ba22650cb62_N",
+        "_value": "Then, finally, one day <$NPC3_LeadDoc:Lastname> calls you to the infirmary."
+      },
+      {
+        "_displayName": "",
+        "_guid": "82a604851ff0442cbf1836065925b3dc",
+        "_value": "<$NPC3_LeadDoc:Lastname> nearly leaps on you when you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "82a604851ff0442cbf1836065925b3dc_M",
+        "_value": "<$NPC3_LeadDoc:Lastname> nearly leaps on you when you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "82a604851ff0442cbf1836065925b3dc_F",
+        "_value": "<$NPC3_LeadDoc:Lastname> nearly leaps on you when you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "82a604851ff0442cbf1836065925b3dc_N",
+        "_value": "<$NPC3_LeadDoc:Lastname> nearly leaps on you when you enter. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "4b45e7f356b84de5ae49b907b5286319",
+        "_value": "\"Caretaker! Look, look! Even better, <i>listen</i>!\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "f85bae39a343486e80d778ad2740641a",
+        "_value": "No screaming. Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is completely silent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f85bae39a343486e80d778ad2740641a_MM",
+        "_value": "No screaming. Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is completely silent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f85bae39a343486e80d778ad2740641a_FM",
+        "_value": "No screaming. Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is completely silent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f85bae39a343486e80d778ad2740641a_NM",
+        "_value": "No screaming. Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is completely silent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f85bae39a343486e80d778ad2740641a_MF",
+        "_value": "No screaming. Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is completely silent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f85bae39a343486e80d778ad2740641a_FF",
+        "_value": "No screaming. Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is completely silent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f85bae39a343486e80d778ad2740641a_NF",
+        "_value": "No screaming. Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is completely silent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f85bae39a343486e80d778ad2740641a_MN",
+        "_value": "No screaming. Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is completely silent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f85bae39a343486e80d778ad2740641a_FN",
+        "_value": "No screaming. Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is completely silent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f85bae39a343486e80d778ad2740641a_NN",
+        "_value": "No screaming. Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is completely silent. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "e7b2b7d4d0a7444da637c3ef1db83b64",
+        "_value": "They stare at one another, stunned, apparently taking in the visible marks left by their ordeal."
+      },
+      {
+        "_displayName": "",
+        "_guid": "083de73fa8e1436c817aa0784f25d0e9",
+        "_value": "You quietly ask <$NPC3_LeadDoc:Lastname> why they look like that. <$NPC3_LeadDoc:PronounSubjectCap> waves <$NPC3_LeadDoc:PronounPossAdj> hand."
+      },
+      {
+        "_displayName": "",
+        "_guid": "083de73fa8e1436c817aa0784f25d0e9_M",
+        "_value": "You quietly ask <$NPC3_LeadDoc:Lastname> why they look like that. He waves his hand."
+      },
+      {
+        "_displayName": "",
+        "_guid": "083de73fa8e1436c817aa0784f25d0e9_F",
+        "_value": "You quietly ask <$NPC3_LeadDoc:Lastname> why they look like that. She waves her hand."
+      },
+      {
+        "_displayName": "",
+        "_guid": "083de73fa8e1436c817aa0784f25d0e9_N",
+        "_value": "You quietly ask <$NPC3_LeadDoc:Lastname> why they look like that. They wave their hand."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b69c1d7fd494435498946850f14786e4",
+        "_value": "\"We're still looking into that. But for now, they're awake, they're healthy, they're quiet. And we have a cure for this if it shows up again.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "acc985390e794f2ab8e44bffb840dc5b",
+        "_value": "\"Good call, <$Player:Firstname>. Now if you'll excuse me, me and the team need some comas of our own.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "acc985390e794f2ab8e44bffb840dc5b_M",
+        "_value": "\"Good call, <$Player:Firstname>. Now if you'll excuse me, me and the team need some comas of our own.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "acc985390e794f2ab8e44bffb840dc5b_F",
+        "_value": "\"Good call, <$Player:Firstname>. Now if you'll excuse me, me and the team need some comas of our own.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "acc985390e794f2ab8e44bffb840dc5b_N",
+        "_value": "\"Good call, <$Player:Firstname>. Now if you'll excuse me, me and the team need some comas of our own.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "82540492c32d4d0c9b6beebe2ef7ab14",
+        "_value": "<$NPC4_LabTech1:Firstname>'s head snaps up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "82540492c32d4d0c9b6beebe2ef7ab14_M",
+        "_value": "<$NPC4_LabTech1:Firstname>'s head snaps up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "82540492c32d4d0c9b6beebe2ef7ab14_F",
+        "_value": "<$NPC4_LabTech1:Firstname>'s head snaps up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "82540492c32d4d0c9b6beebe2ef7ab14_N",
+        "_value": "<$NPC4_LabTech1:Firstname>'s head snaps up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1107b31f26eb4a38b09dbba7d28b209e",
+        "_value": "\"Those flowers,\" <$NPC4_LabTech1:PronounSubject> says. \"The ones that used to be people. The elderly sleepwalking.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1107b31f26eb4a38b09dbba7d28b209e_M",
+        "_value": "\"Those flowers,\" he says. \"The ones that used to be people. The elderly sleepwalking.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1107b31f26eb4a38b09dbba7d28b209e_F",
+        "_value": "\"Those flowers,\" she says. \"The ones that used to be people. The elderly sleepwalking.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "1107b31f26eb4a38b09dbba7d28b209e_N",
+        "_value": "\"Those flowers,\" they say. \"The ones that used to be people. The elderly sleepwalking.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7dde55bcfb54d68ac30075f5a9ddd53",
+        "_value": "<$NPC5_LabTech2:Firstname> nods at <$NPC5_LabTech2:PronounPossAdj> labmate's tired words. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7dde55bcfb54d68ac30075f5a9ddd53_M",
+        "_value": "<$NPC5_LabTech2:Firstname> nods at his labmate's tired words. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7dde55bcfb54d68ac30075f5a9ddd53_F",
+        "_value": "<$NPC5_LabTech2:Firstname> nods at her labmate's tired words. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "f7dde55bcfb54d68ac30075f5a9ddd53_N",
+        "_value": "<$NPC5_LabTech2:Firstname> nods at their labmate's tired words. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "df4c6d7b8abb47739c9c06ce89793c00",
+        "_value": "\"I see what you're thinking and I like it,\" <$NPC3_LeadDoc:Lastname> says. \"Let's get a collection team. Prep the equipment for botanical extractions and analysis.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "df4c6d7b8abb47739c9c06ce89793c00_M",
+        "_value": "\"I see what you're thinking and I like it,\" <$NPC3_LeadDoc:Lastname> says. \"Let's get a collection team. Prep the equipment for botanical extractions and analysis.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "df4c6d7b8abb47739c9c06ce89793c00_F",
+        "_value": "\"I see what you're thinking and I like it,\" <$NPC3_LeadDoc:Lastname> says. \"Let's get a collection team. Prep the equipment for botanical extractions and analysis.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "df4c6d7b8abb47739c9c06ce89793c00_N",
+        "_value": "\"I see what you're thinking and I like it,\" <$NPC3_LeadDoc:Lastname> says. \"Let's get a collection team. Prep the equipment for botanical extractions and analysis.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "acdc7fea62464ca6ace5477d69b00e7c",
+        "_value": "<$NPC3_LeadDoc:PronounSubjectCap> looks at you. \"We'll take it from here.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "acdc7fea62464ca6ace5477d69b00e7c_M",
+        "_value": "He looks at you. \"We'll take it from here.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "acdc7fea62464ca6ace5477d69b00e7c_F",
+        "_value": "She looks at you. \"We'll take it from here.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "acdc7fea62464ca6ace5477d69b00e7c_N",
+        "_value": "They look at you. \"We'll take it from here.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "b2e523226ec840369697dde977ce596c",
+        "_value": "Days go by."
+      },
+      {
+        "_displayName": "",
+        "_guid": "b1e96334a8b246d9b9367b31535e3a15",
+        "_value": "The screaming disease situation has been tense. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a61d336f9d0743e1bea8f245b15c956f",
+        "_value": "There have been moments when you've wondered if you made the right decision overall, or if <$NPC4_LabTech1:Firstname>'s hunch was off. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a61d336f9d0743e1bea8f245b15c956f_M",
+        "_value": "There have been moments when you've wondered if you made the right decision overall, or if <$NPC4_LabTech1:Firstname>'s hunch was off. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a61d336f9d0743e1bea8f245b15c956f_F",
+        "_value": "There have been moments when you've wondered if you made the right decision overall, or if <$NPC4_LabTech1:Firstname>'s hunch was off. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a61d336f9d0743e1bea8f245b15c956f_N",
+        "_value": "There have been moments when you've wondered if you made the right decision overall, or if <$NPC4_LabTech1:Firstname>'s hunch was off. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "8781cd22eb0d4e22a34241c0b65b3fdb",
+        "_value": "Then, finally, one day <$NPC3_LeadDoc:Lastname> calls you to the infirmary."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8781cd22eb0d4e22a34241c0b65b3fdb_M",
+        "_value": "Then, finally, one day <$NPC3_LeadDoc:Lastname> calls you to the infirmary."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8781cd22eb0d4e22a34241c0b65b3fdb_F",
+        "_value": "Then, finally, one day <$NPC3_LeadDoc:Lastname> calls you to the infirmary."
+      },
+      {
+        "_displayName": "",
+        "_guid": "8781cd22eb0d4e22a34241c0b65b3fdb_N",
+        "_value": "Then, finally, one day <$NPC3_LeadDoc:Lastname> calls you to the infirmary."
+      },
+      {
+        "_displayName": "",
+        "_guid": "5ef17d54d93a44aab783688bc1ea09c1",
+        "_value": "<$NPC4_LabTech1:Firstname>'s head snaps up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5ef17d54d93a44aab783688bc1ea09c1_M",
+        "_value": "<$NPC4_LabTech1:Firstname>'s head snaps up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5ef17d54d93a44aab783688bc1ea09c1_F",
+        "_value": "<$NPC4_LabTech1:Firstname>'s head snaps up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "5ef17d54d93a44aab783688bc1ea09c1_N",
+        "_value": "<$NPC4_LabTech1:Firstname>'s head snaps up. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f6ac9a007314c29b30394c125a66080",
+        "_value": "\"Theriac,\" <$NPC4_LabTech1:PronounSubject> says. \"Old, old remedy from earth with forty-odd botanical ingredients. It's like throwing the whole armory at an illness.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f6ac9a007314c29b30394c125a66080_M",
+        "_value": "\"Theriac,\" he says. \"Old, old remedy from earth with forty-odd botanical ingredients. It's like throwing the whole armory at an illness.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f6ac9a007314c29b30394c125a66080_F",
+        "_value": "\"Theriac,\" she says. \"Old, old remedy from earth with forty-odd botanical ingredients. It's like throwing the whole armory at an illness.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "3f6ac9a007314c29b30394c125a66080_N",
+        "_value": "\"Theriac,\" they say. \"Old, old remedy from earth with forty-odd botanical ingredients. It's like throwing the whole armory at an illness.\" "
+      },
+      {
+        "_displayName": "",
+        "_guid": "ad65a35e59494ae2bf929f1639f1ce69",
+        "_value": "<$NPC5_LabTech2:Firstname> nods at <$NPC5_LabTech2:PronounPossAdj> labmate's explanation. \"We can synthesize whatever we don't already have in hydroponics.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ad65a35e59494ae2bf929f1639f1ce69_M",
+        "_value": "<$NPC5_LabTech2:Firstname> nods at his labmate's explanation. \"We can synthesize whatever we don't already have in hydroponics.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ad65a35e59494ae2bf929f1639f1ce69_F",
+        "_value": "<$NPC5_LabTech2:Firstname> nods at her labmate's explanation. \"We can synthesize whatever we don't already have in hydroponics.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "ad65a35e59494ae2bf929f1639f1ce69_N",
+        "_value": "<$NPC5_LabTech2:Firstname> nods at their labmate's explanation. \"We can synthesize whatever we don't already have in hydroponics.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f293543938f44638be50f114f7d50dd",
+        "_value": "\"I see what you're thinking and I like it,\" <$NPC3_LeadDoc:Lastname> says. \"Full pharmacopoeia assault. Let's get a collection team. Prep the equipment for botanical extraction and batch testing.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f293543938f44638be50f114f7d50dd_M",
+        "_value": "\"I see what you're thinking and I like it,\" <$NPC3_LeadDoc:Lastname> says. \"Full pharmacopoeia assault. Let's get a collection team. Prep the equipment for botanical extraction and batch testing.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f293543938f44638be50f114f7d50dd_F",
+        "_value": "\"I see what you're thinking and I like it,\" <$NPC3_LeadDoc:Lastname> says. \"Full pharmacopoeia assault. Let's get a collection team. Prep the equipment for botanical extraction and batch testing.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "7f293543938f44638be50f114f7d50dd_N",
+        "_value": "\"I see what you're thinking and I like it,\" <$NPC3_LeadDoc:Lastname> says. \"Full pharmacopoeia assault. Let's get a collection team. Prep the equipment for botanical extraction and batch testing.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "671e5fa736034e31ac5d3cff3db9cdce",
+        "_value": "<$NPC3_LeadDoc:PronounSubjectCap> looks at you. \"We'll take it from here.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "671e5fa736034e31ac5d3cff3db9cdce_M",
+        "_value": "He looks at you. \"We'll take it from here.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "671e5fa736034e31ac5d3cff3db9cdce_F",
+        "_value": "She looks at you. \"We'll take it from here.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "671e5fa736034e31ac5d3cff3db9cdce_N",
+        "_value": "They look at you. \"We'll take it from here.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "cc12fe24b0d345c185edc1c1fef10117",
+        "_value": "The quiet strikes you first. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09440484f47b41bb9705270042ebd640",
+        "_value": "Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is motionless in their beds, save for the slow rise and fall of their chests with each breath. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09440484f47b41bb9705270042ebd640_MM",
+        "_value": "Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is motionless in their beds, save for the slow rise and fall of their chests with each breath. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09440484f47b41bb9705270042ebd640_FM",
+        "_value": "Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is motionless in their beds, save for the slow rise and fall of their chests with each breath. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09440484f47b41bb9705270042ebd640_NM",
+        "_value": "Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is motionless in their beds, save for the slow rise and fall of their chests with each breath. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09440484f47b41bb9705270042ebd640_MF",
+        "_value": "Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is motionless in their beds, save for the slow rise and fall of their chests with each breath. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09440484f47b41bb9705270042ebd640_FF",
+        "_value": "Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is motionless in their beds, save for the slow rise and fall of their chests with each breath. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09440484f47b41bb9705270042ebd640_NF",
+        "_value": "Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is motionless in their beds, save for the slow rise and fall of their chests with each breath. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09440484f47b41bb9705270042ebd640_MN",
+        "_value": "Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is motionless in their beds, save for the slow rise and fall of their chests with each breath. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09440484f47b41bb9705270042ebd640_FN",
+        "_value": "Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is motionless in their beds, save for the slow rise and fall of their chests with each breath. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "09440484f47b41bb9705270042ebd640_NN",
+        "_value": "Everyone, including <$NPC1_Scream1:Firstname> and <$NPC2_Scream2:Firstname>, is motionless in their beds, save for the slow rise and fall of their chests with each breath. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a85706468fab40c7b382ae1b83fb6184",
+        "_value": "They seem peaceful at last, blissfully unaware of their own metamorphoses."
+      },
+      {
+        "_displayName": "",
+        "_guid": "f36b4a12ab484d8cbf4899e61f9ab6a6",
+        "_value": "When they wake up — if they wake up — they'll have more than just post-coma reconditioning to face. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2fb87b85e45f4fe3ae6978310dbbea99",
+        "_value": "<$NPC3_LeadDoc:Lastname> greets you with a tired nod. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2fb87b85e45f4fe3ae6978310dbbea99_M",
+        "_value": "<$NPC3_LeadDoc:Lastname> greets you with a tired nod. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2fb87b85e45f4fe3ae6978310dbbea99_F",
+        "_value": "<$NPC3_LeadDoc:Lastname> greets you with a tired nod. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "2fb87b85e45f4fe3ae6978310dbbea99_N",
+        "_value": "<$NPC3_LeadDoc:Lastname> greets you with a tired nod. "
+      },
+      {
+        "_displayName": "",
+        "_guid": "a8ba228fa828463cbe4685c3ef8599d3",
+        "_value": "\"The theriac knocked them out. Well, specifically, the opiates in it. That gives us something to work with, at least. But we're not out of the woods yet.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "51ddb3a44b7346a2be91e81142d7cdeb",
+        "_value": "<$NPC3_LeadDoc:PronounSubjectCap> glances at the comatose crew. \"Best we can do is set up a ward and keep their vitals steady while we keep looking.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "51ddb3a44b7346a2be91e81142d7cdeb_M",
+        "_value": "He glances at the comatose crew. \"Best we can do is set up a ward and keep their vitals steady while we keep looking.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "51ddb3a44b7346a2be91e81142d7cdeb_F",
+        "_value": "She glances at the comatose crew. \"Best we can do is set up a ward and keep their vitals steady while we keep looking.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "51ddb3a44b7346a2be91e81142d7cdeb_N",
+        "_value": "They glance at the comatose crew. \"Best we can do is set up a ward and keep their vitals steady while we keep looking.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_MMM",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_FMM",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_NMM",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_MFM",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_FFM",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_NFM",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_MNM",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_FNM",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_NNM",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_MMF",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_FMF",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_NMF",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_MFF",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_FFF",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_NFF",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_MNF",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_FNF",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_NNF",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_MMN",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_FMN",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_NMN",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_MFN",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_FFN",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_NFN",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_MNN",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_FNN",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "aa9aaaa23685476397349a8c98740b2b_NNN",
+        "_value": "<$NPC3_LeadDoc:Lastname> nods tiredly. \"You're right. <$NPC4_LabTech1:Firstname>? <$NPC5_LabTech2:Firstname>? Let's get ready for a full biohazard isolation ward for upwards of a hundred. Pull some logistics people into figuring out the best place to stage this. We'll need more PPE for any attending staff, HEPA filtration installs, BSL-4 airlocks, biohazard bags and a secure disposal site for all waste outflow…\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5719589da17a450b96898cb5c3c3cb0f",
+        "_value": "<$NPC3_LeadDoc:PronounSubjectCap> snaps out of planning mode just long enough to remember you're still standing there. \"Thanks, Caretaker,\" <$NPC3_LeadDoc:PronounSubject> says. \"We'll keep you updated.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5719589da17a450b96898cb5c3c3cb0f_M",
+        "_value": "He snaps out of planning mode just long enough to remember you're still standing there. \"Thanks, Caretaker,\" he says. \"We'll keep you updated.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5719589da17a450b96898cb5c3c3cb0f_F",
+        "_value": "She snaps out of planning mode just long enough to remember you're still standing there. \"Thanks, Caretaker,\" she says. \"We'll keep you updated.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "5719589da17a450b96898cb5c3c3cb0f_N",
+        "_value": "They snaps out of planning mode just long enough to remember you're still standing there. \"Thanks, Caretaker,\" they says. \"We'll keep you updated.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf581992a94941979e58da13ac9bf75f",
+        "_value": "As you're leaving the lab, you hear <$NPC3_LeadDoc:PronounObject> say, \"we're going to need a lot of earplugs too.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf581992a94941979e58da13ac9bf75f_M",
+        "_value": "As you're leaving the lab, you hear him say, \"we're going to need a lot of earplugs too.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf581992a94941979e58da13ac9bf75f_F",
+        "_value": "As you're leaving the lab, you hear her say, \"we're going to need a lot of earplugs too.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "bf581992a94941979e58da13ac9bf75f_N",
+        "_value": "As you're leaving the lab, you hear them say, \"we're going to need a lot of earplugs too.\""
+      },
+      {
+        "_displayName": "",
+        "_guid": "8a11c336df750ff41b9030311c16f764",
+        "_value": "You nod, at a loss. "
+      }
+    ]
+  }
+}

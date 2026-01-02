@@ -1,0 +1,447 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2436
+  },
+  "m_Name": "Storylet_JournalistReportThyself_ValueTable_EN-Master",
+  "locName": "EN-Master",
+  "_values": {
+    "Array": [
+      {
+        "_displayName": "c43cf858b7214c418c661700e30a338b",
+        "_guid": "c43cf858b7214c418c661700e30a338b",
+        "_value": "|Buddy alerts you to a request from a journalist, <$NPC1:Fullname>. <$NPC1:PronounSubjectCap> wants to interview you about your role as the Caretaker of the ship. <$NPC1:PronounPossAdjCap> message is very cordial and respectful. It concerns the series of events that led to…|"
+      },
+      {
+        "_displayName": "c43cf858b7214c418c661700e30a338b_M",
+        "_guid": "c43cf858b7214c418c661700e30a338b_M",
+        "_value": "|Buddy alerts you to a request from a journalist, <$NPC1:Fullname>. He wants to interview you about your role as the Caretaker of the ship. His message is very cordial and respectful. It concerns the series of events that led to…|"
+      },
+      {
+        "_displayName": "c43cf858b7214c418c661700e30a338b_F",
+        "_guid": "c43cf858b7214c418c661700e30a338b_F",
+        "_value": "|Buddy alerts you to a request from a journalist, <$NPC1:Fullname>. She wants to interview you about your role as the Caretaker of the ship. Her message is very cordial and respectful. It concerns the series of events that led to…|"
+      },
+      {
+        "_displayName": "c43cf858b7214c418c661700e30a338b_N",
+        "_guid": "c43cf858b7214c418c661700e30a338b_N",
+        "_value": "|Buddy alerts you to a request from a journalist, <$NPC1:Fullname>. They wants to interview you about your role as the Caretaker of the ship. Their message is very cordial and respectful. It concerns the series of events that led to…|"
+      },
+      {
+        "_displayName": "d22a3ffefb7a42e1b0d92f112022bd83",
+        "_guid": "d22a3ffefb7a42e1b0d92f112022bd83",
+        "_value": "|…the extinction of on-ship capybaras.|"
+      },
+      {
+        "_displayName": "7cc28e7776d04090a2558aebaaab54d5",
+        "_guid": "7cc28e7776d04090a2558aebaaab54d5",
+        "_value": "|…the destruction of a farm because of experimental potato usage.|"
+      },
+      {
+        "_displayName": "fae8fd0243af419a89544c2c88d85b28",
+        "_guid": "fae8fd0243af419a89544c2c88d85b28",
+        "_value": "|…the death of the scientist <$NPC2:Fullname> by gut potato.|"
+      },
+      {
+        "_displayName": "fae8fd0243af419a89544c2c88d85b28_M",
+        "_guid": "fae8fd0243af419a89544c2c88d85b28_M",
+        "_value": "|…the death of the scientist <$NPC2:Fullname> by gut potato.|"
+      },
+      {
+        "_displayName": "fae8fd0243af419a89544c2c88d85b28_F",
+        "_guid": "fae8fd0243af419a89544c2c88d85b28_F",
+        "_value": "|…the death of the scientist <$NPC2:Fullname> by gut potato.|"
+      },
+      {
+        "_displayName": "fae8fd0243af419a89544c2c88d85b28_N",
+        "_guid": "fae8fd0243af419a89544c2c88d85b28_N",
+        "_value": "|…the death of the scientist <$NPC2:Fullname> by gut potato.|"
+      },
+      {
+        "_displayName": "21423d5a27f04830a3f192e496377ebd",
+        "_guid": "21423d5a27f04830a3f192e496377ebd",
+        "_value": "|…you willingly participating in an on-ship fight club.|"
+      },
+      {
+        "_displayName": "7e58d6a22edd4d5a8a248dbc15770dae",
+        "_guid": "7e58d6a22edd4d5a8a248dbc15770dae",
+        "_value": "|…you punching <$NPC2:Fullname> to death.|"
+      },
+      {
+        "_displayName": "7e58d6a22edd4d5a8a248dbc15770dae_M",
+        "_guid": "7e58d6a22edd4d5a8a248dbc15770dae_M",
+        "_value": "|…you punching <$NPC2:Fullname> to death.|"
+      },
+      {
+        "_displayName": "7e58d6a22edd4d5a8a248dbc15770dae_F",
+        "_guid": "7e58d6a22edd4d5a8a248dbc15770dae_F",
+        "_value": "|…you punching <$NPC2:Fullname> to death.|"
+      },
+      {
+        "_displayName": "7e58d6a22edd4d5a8a248dbc15770dae_N",
+        "_guid": "7e58d6a22edd4d5a8a248dbc15770dae_N",
+        "_value": "|…you punching <$NPC2:Fullname> to death.|"
+      },
+      {
+        "_displayName": "a1ba7e2b2e2c4ddd83f2bd4d767ed8f7",
+        "_guid": "a1ba7e2b2e2c4ddd83f2bd4d767ed8f7",
+        "_value": "|…the tacit endorsement of a fight club on the ship.|"
+      },
+      {
+        "_displayName": "00cd6138a89b4c7ebbdb71e222b92627",
+        "_guid": "00cd6138a89b4c7ebbdb71e222b92627",
+        "_value": "|…<$NPC2:Fullname> chased out of town by an angry mob.|"
+      },
+      {
+        "_displayName": "00cd6138a89b4c7ebbdb71e222b92627_M",
+        "_guid": "00cd6138a89b4c7ebbdb71e222b92627_M",
+        "_value": "|…<$NPC2:Fullname> chased out of town by an angry mob.|"
+      },
+      {
+        "_displayName": "00cd6138a89b4c7ebbdb71e222b92627_F",
+        "_guid": "00cd6138a89b4c7ebbdb71e222b92627_F",
+        "_value": "|…<$NPC2:Fullname> chased out of town by an angry mob.|"
+      },
+      {
+        "_displayName": "00cd6138a89b4c7ebbdb71e222b92627_N",
+        "_guid": "00cd6138a89b4c7ebbdb71e222b92627_N",
+        "_value": "|…<$NPC2:Fullname> chased out of town by an angry mob.|"
+      },
+      {
+        "_displayName": "dea9286c49bf420eb0dc1361bfea362b",
+        "_guid": "dea9286c49bf420eb0dc1361bfea362b",
+        "_value": "|…your decision to exonerate <$NPC2:Fullname>.|"
+      },
+      {
+        "_displayName": "dea9286c49bf420eb0dc1361bfea362b_M",
+        "_guid": "dea9286c49bf420eb0dc1361bfea362b_M",
+        "_value": "|…your decision to exonerate <$NPC2:Fullname>.|"
+      },
+      {
+        "_displayName": "dea9286c49bf420eb0dc1361bfea362b_F",
+        "_guid": "dea9286c49bf420eb0dc1361bfea362b_F",
+        "_value": "|…your decision to exonerate <$NPC2:Fullname>.|"
+      },
+      {
+        "_displayName": "dea9286c49bf420eb0dc1361bfea362b_N",
+        "_guid": "dea9286c49bf420eb0dc1361bfea362b_N",
+        "_value": "|…your decision to exonerate <$NPC2:Fullname>.|"
+      },
+      {
+        "_displayName": "f40dc25264b44d819f6a9f729c62501e",
+        "_guid": "f40dc25264b44d819f6a9f729c62501e",
+        "_value": "|…your decision to sentence <$NPC2:Fullname> to house arrest.|"
+      },
+      {
+        "_displayName": "f40dc25264b44d819f6a9f729c62501e_M",
+        "_guid": "f40dc25264b44d819f6a9f729c62501e_M",
+        "_value": "|…your decision to sentence <$NPC2:Fullname> to house arrest.|"
+      },
+      {
+        "_displayName": "f40dc25264b44d819f6a9f729c62501e_F",
+        "_guid": "f40dc25264b44d819f6a9f729c62501e_F",
+        "_value": "|…your decision to sentence <$NPC2:Fullname> to house arrest.|"
+      },
+      {
+        "_displayName": "f40dc25264b44d819f6a9f729c62501e_N",
+        "_guid": "f40dc25264b44d819f6a9f729c62501e_N",
+        "_value": "|…your decision to sentence <$NPC2:Fullname> to house arrest.|"
+      },
+      {
+        "_displayName": "f6e28ff13564431cb67e149b27a79ca6",
+        "_guid": "f6e28ff13564431cb67e149b27a79ca6",
+        "_value": "|…your decision to force crewmembers to chop up dead people.|"
+      },
+      {
+        "_displayName": "7c7ba0fd75004952ad1894ac102bde18",
+        "_guid": "7c7ba0fd75004952ad1894ac102bde18",
+        "_value": "|…your decision to jettison a bunch of dead people from the airlock.|"
+      },
+      {
+        "_displayName": "939efc7f96e54f9ba765eb22dc6b2ffc",
+        "_guid": "939efc7f96e54f9ba765eb22dc6b2ffc",
+        "_value": "|…your decision to feed a bunch of dead people to the Scales.|"
+      },
+      {
+        "_displayName": "7404362c6aa94e45bb8453431a931470",
+        "_guid": "7404362c6aa94e45bb8453431a931470",
+        "_value": "|…you getting super high on the drugs helmet and acting a fool.|"
+      },
+      {
+        "_displayName": "1b2210da6cb4499a82ac6e50326afb37",
+        "_guid": "1b2210da6cb4499a82ac6e50326afb37",
+        "_value": "|…the mandate to force your Task Team to use the drugs helmet.|"
+      },
+      {
+        "_displayName": "4e47e73652d74ee484bd184fb3fb8306",
+        "_guid": "4e47e73652d74ee484bd184fb3fb8306",
+        "_value": "|…the mental health treatment of <$NPC2:Fullname>.|"
+      },
+      {
+        "_displayName": "4e47e73652d74ee484bd184fb3fb8306_M",
+        "_guid": "4e47e73652d74ee484bd184fb3fb8306_M",
+        "_value": "|…the mental health treatment of <$NPC2:Fullname>.|"
+      },
+      {
+        "_displayName": "4e47e73652d74ee484bd184fb3fb8306_F",
+        "_guid": "4e47e73652d74ee484bd184fb3fb8306_F",
+        "_value": "|…the mental health treatment of <$NPC2:Fullname>.|"
+      },
+      {
+        "_displayName": "4e47e73652d74ee484bd184fb3fb8306_N",
+        "_guid": "4e47e73652d74ee484bd184fb3fb8306_N",
+        "_value": "|…the mental health treatment of <$NPC2:Fullname>.|"
+      },
+      {
+        "_displayName": "d038910bbff04bd8840396916e0ee82e",
+        "_guid": "d038910bbff04bd8840396916e0ee82e",
+        "_value": "|…your decision to provide <$NPC2:Fullname> with resources to construct a communications device.|"
+      },
+      {
+        "_displayName": "d038910bbff04bd8840396916e0ee82e_M",
+        "_guid": "d038910bbff04bd8840396916e0ee82e_M",
+        "_value": "|…your decision to provide <$NPC2:Fullname> with resources to construct a communications device.|"
+      },
+      {
+        "_displayName": "d038910bbff04bd8840396916e0ee82e_F",
+        "_guid": "d038910bbff04bd8840396916e0ee82e_F",
+        "_value": "|…your decision to provide <$NPC2:Fullname> with resources to construct a communications device.|"
+      },
+      {
+        "_displayName": "d038910bbff04bd8840396916e0ee82e_N",
+        "_guid": "d038910bbff04bd8840396916e0ee82e_N",
+        "_value": "|…your decision to provide <$NPC2:Fullname> with resources to construct a communications device.|"
+      },
+      {
+        "_displayName": "946d2fe55f2049a999a1e10b25916375",
+        "_guid": "946d2fe55f2049a999a1e10b25916375",
+        "_value": "|…persistent rumors of extraterrestrial contact aboard the ship.|"
+      },
+      {
+        "_displayName": "94bfec3942fc45e5a245fab60c650ea6",
+        "_guid": "94bfec3942fc45e5a245fab60c650ea6",
+        "_value": "|An interview could help boost your image, if the journalist is willing to provide your side of the story.|"
+      },
+      {
+        "_displayName": "8fce14872a4841039559ebfab7d31e10",
+        "_guid": "8fce14872a4841039559ebfab7d31e10",
+        "_value": "[Accept:|Accept the interview.|]"
+      },
+      {
+        "_displayName": "6786f09b78494c819d2065f82a04e7b7",
+        "_guid": "6786f09b78494c819d2065f82a04e7b7",
+        "_value": "[Decline:|Decline the interview.|]"
+      },
+      {
+        "_displayName": "c453f59fe98d43298631720e7a4a8d60",
+        "_guid": "c453f59fe98d43298631720e7a4a8d60",
+        "_value": "[Buddy:|Make Buddy do the interview.|]"
+      },
+      {
+        "_displayName": "1da81fc9c5824e6d883de4e3c6cfe808",
+        "_guid": "1da81fc9c5824e6d883de4e3c6cfe808",
+        "_value": "|You take the time to answer the journalist’s questions via message.|"
+      },
+      {
+        "_displayName": "3ac7f852048a4d9e954fa229184372ca",
+        "_guid": "3ac7f852048a4d9e954fa229184372ca",
+        "_value": "|You send a message to the journalist declining the interview.|"
+      },
+      {
+        "_displayName": "13d4ab4f961045a6bd9981bc1604221f",
+        "_guid": "13d4ab4f961045a6bd9981bc1604221f",
+        "_value": "|You send Buddy to meet the journalist and answer <$NPC1:PronounPossAdj> questions.|"
+      },
+      {
+        "_displayName": "13d4ab4f961045a6bd9981bc1604221f_M",
+        "_guid": "13d4ab4f961045a6bd9981bc1604221f_M",
+        "_value": "|You send Buddy to meet the journalist and answer his questions.|"
+      },
+      {
+        "_displayName": "13d4ab4f961045a6bd9981bc1604221f_F",
+        "_guid": "13d4ab4f961045a6bd9981bc1604221f_F",
+        "_value": "|You send Buddy to meet the journalist and answer her questions.|"
+      },
+      {
+        "_displayName": "13d4ab4f961045a6bd9981bc1604221f_N",
+        "_guid": "13d4ab4f961045a6bd9981bc1604221f_N",
+        "_value": "|You send Buddy to meet the journalist and answer their questions.|"
+      },
+      {
+        "_displayName": "7902e221137e43c48009be40ef78e4e2",
+        "_guid": "7902e221137e43c48009be40ef78e4e2",
+        "_value": "|One day later…|"
+      },
+      {
+        "_displayName": "560b8b4b32dc46e7ab65bb1a18b8f62f",
+        "_guid": "560b8b4b32dc46e7ab65bb1a18b8f62f",
+        "_value": "|The next morning, you open your computer to a deluge of emails, all of them about the article, some shocked, some horrified, others spouting unhinged vitriol.|"
+      },
+      {
+        "_displayName": "9d28dd2346e54f20bce8348baca9a68a",
+        "_guid": "9d28dd2346e54f20bce8348baca9a68a",
+        "_value": "|You decide you have to take a look at the source of this drama for yourself and open the newsletter.|"
+      },
+      {
+        "_displayName": "41b143c879554e76ab346e6bb667b6d2",
+        "_guid": "41b143c879554e76ab346e6bb667b6d2",
+        "_value": "|The article is uniformly negative. <$NPC1:Fullname> has written a hit piece!|"
+      },
+      {
+        "_displayName": "41b143c879554e76ab346e6bb667b6d2_M",
+        "_guid": "41b143c879554e76ab346e6bb667b6d2_M",
+        "_value": "|The article is uniformly negative. <$NPC1:Fullname> has written a hit piece!|"
+      },
+      {
+        "_displayName": "41b143c879554e76ab346e6bb667b6d2_F",
+        "_guid": "41b143c879554e76ab346e6bb667b6d2_F",
+        "_value": "|The article is uniformly negative. <$NPC1:Fullname> has written a hit piece!|"
+      },
+      {
+        "_displayName": "41b143c879554e76ab346e6bb667b6d2_N",
+        "_guid": "41b143c879554e76ab346e6bb667b6d2_N",
+        "_value": "|The article is uniformly negative. <$NPC1:Fullname> has written a hit piece!|"
+      },
+      {
+        "_displayName": "a271e301ecd0468c8b0db59137464e02",
+        "_guid": "a271e301ecd0468c8b0db59137464e02",
+        "_value": "|You scan the piece for any quotes that came from you. All of them, it seems, have been taken out of context and twisted.|"
+      },
+      {
+        "_displayName": "4d043b61dbf145c08c5bebfbc19336fa",
+        "_guid": "4d043b61dbf145c08c5bebfbc19336fa",
+        "_value": "|\"Our so-called Caretaker refused a request for interview, but one hardly needs <$Player:PronounPossAdj> side of the story when that story is so damning on its face. Events have happened so fast that it’s difficult to recall every mishap, tragedy, and boondoggle…\"|"
+      },
+      {
+        "_displayName": "4d043b61dbf145c08c5bebfbc19336fa_M",
+        "_guid": "4d043b61dbf145c08c5bebfbc19336fa_M",
+        "_value": "|\"Our so-called Caretaker refused a request for interview, but one hardly needs his side of the story when that story is so damning on its face. Events have happened so fast that it’s difficult to recall every mishap, tragedy, and boondoggle…\"|"
+      },
+      {
+        "_displayName": "4d043b61dbf145c08c5bebfbc19336fa_F",
+        "_guid": "4d043b61dbf145c08c5bebfbc19336fa_F",
+        "_value": "|\"Our so-called Caretaker refused a request for interview, but one hardly needs her side of the story when that story is so damning on its face. Events have happened so fast that it’s difficult to recall every mishap, tragedy, and boondoggle…\"|"
+      },
+      {
+        "_displayName": "4d043b61dbf145c08c5bebfbc19336fa_N",
+        "_guid": "4d043b61dbf145c08c5bebfbc19336fa_N",
+        "_value": "|\"Our so-called Caretaker refused a request for interview, but one hardly needs their side of the story when that story is so damning on its face. Events have happened so fast that it’s difficult to recall every mishap, tragedy, and boondoggle…\"|"
+      },
+      {
+        "_displayName": "8390b2a477674d67bf9227a058b8dbf0",
+        "_guid": "8390b2a477674d67bf9227a058b8dbf0",
+        "_value": "|And you aren’t the only target of the article. You feel the color drain from your face as you read the direct quotes from Buddy, which come across as patently unhinged.|"
+      },
+      {
+        "_displayName": "f93dc9a4e5cd41c39683e82ff46b3b30",
+        "_guid": "f93dc9a4e5cd41c39683e82ff46b3b30",
+        "_value": "|You close the article and consider your options.|"
+      },
+      {
+        "_displayName": "2ae02349a17a4369813c183acfd7c21d",
+        "_guid": "2ae02349a17a4369813c183acfd7c21d",
+        "_value": "[Nothing:|Do nothing, and let this blow over.|]"
+      },
+      {
+        "_displayName": "081ab559ca474e4395c711a9676d4afe",
+        "_guid": "081ab559ca474e4395c711a9676d4afe",
+        "_value": "[Purge:|Purge the newsletter from the systems.|]"
+      },
+      {
+        "_displayName": "48f8707047e44a29abef810894dceedb",
+        "_guid": "48f8707047e44a29abef810894dceedb",
+        "_value": "[Connect:|(CONNECT) Reach out to the journalist to seek a retraction.|]"
+      },
+      {
+        "_displayName": "a4bccac34ffc484d91a2a719bc859159",
+        "_guid": "a4bccac34ffc484d91a2a719bc859159",
+        "_value": "[Create:|(CREATE) Write a counter-article.|]"
+      },
+      {
+        "_displayName": "a8e58aa7702e4ed4a884f49b195e2ca9",
+        "_guid": "a8e58aa7702e4ed4a884f49b195e2ca9",
+        "_value": "|Freedom of the press means freedom of the press. You decide to let the article stay up without comment.|"
+      },
+      {
+        "_displayName": "66da386d2a044178a0ff2702636fafcf",
+        "_guid": "66da386d2a044178a0ff2702636fafcf",
+        "_value": "|A decent number of crewmembers gain a minorly negative opinion of you.|"
+      },
+      {
+        "_displayName": "ebcc9032936349a8983f5ab91f8c3bf7",
+        "_guid": "ebcc9032936349a8983f5ab91f8c3bf7",
+        "_value": "|You instruct Buddy to erase the newsletter from the system. This prevents most from reading the interview, but those who did read it think even less of you for removing it.|"
+      },
+      {
+        "_displayName": "cd2fb12b20c84787aec677c19e930099",
+        "_guid": "cd2fb12b20c84787aec677c19e930099",
+        "_value": "|A small number of crewmembers gain a severely negative opinion of you. The journalist gains the most negative opinion of you.|"
+      },
+      {
+        "_displayName": "3eaac4be8c3e4735b890ab4784b72168",
+        "_guid": "3eaac4be8c3e4735b890ab4784b72168",
+        "_value": "|You open up a new draft email and write a message to the journalist.|"
+      },
+      {
+        "_displayName": "237f1ab93f9c45ea9953f680fa000ce8",
+        "_guid": "237f1ab93f9c45ea9953f680fa000ce8",
+        "_value": "|You open up a new text document and begin to write a defense of your decisions.|"
+      },
+      {
+        "_displayName": "9ccb287d7cfc4d438e6786af52e5044a",
+        "_guid": "9ccb287d7cfc4d438e6786af52e5044a",
+        "_value": "|You write a message that even the most salacious-minded hack would have trouble denying. The journalist agrees to revise the article so that it comes across more positive.|"
+      },
+      {
+        "_displayName": "b9486427c91d4388a9874d80f582fcf5",
+        "_guid": "b9486427c91d4388a9874d80f582fcf5",
+        "_value": "|A decent number of crewmembers and the journalist gain positive opinion of you. Any paranoid crewmembers gain a slightly negative opinion of you because you FORCED CENSORSHIP, MAN.|"
+      },
+      {
+        "_displayName": "aa986289364a47459799fb2d0f4bbfe6",
+        "_guid": "aa986289364a47459799fb2d0f4bbfe6",
+        "_value": "|Your message is angry and bitter. The journalist turns around and publishes it word-for-word, resulting in a large number of crewmembers gaining a very negative opinion of you. The journalist hates you even more.|"
+      },
+      {
+        "_displayName": "38e1d7c30bcd403d9242913d6a5be0c9",
+        "_guid": "38e1d7c30bcd403d9242913d6a5be0c9",
+        "_value": "|You compose an article that even Thomas Payne would be proud of and send it to everyone in the ship.|"
+      },
+      {
+        "_displayName": "9508faca5b5b4611844c65d9176baea1",
+        "_guid": "9508faca5b5b4611844c65d9176baea1",
+        "_value": "|A large number of crewmembers gain a positive opinion of you and a negative opinion of the journalist. The journalist loses even more respect for you.|"
+      },
+      {
+        "_displayName": "a01732236bf349d08409e2159ab181fe",
+        "_guid": "a01732236bf349d08409e2159ab181fe",
+        "_value": "|You write an article that needed not just an editor, but divine intervention. It is terrible, though some find it somewhat entertaining.|"
+      },
+      {
+        "_displayName": "4cb2a800e7d747efb64d459fa2a3d2c9",
+        "_guid": "4cb2a800e7d747efb64d459fa2a3d2c9",
+        "_value": "|A moderate number of crewmembers lose opinion of you. The journalist hates you not for your actions, but for your insult to <$NPC1:PronounPossAdj> craft.|"
+      },
+      {
+        "_displayName": "4cb2a800e7d747efb64d459fa2a3d2c9_M",
+        "_guid": "4cb2a800e7d747efb64d459fa2a3d2c9_M",
+        "_value": "|A moderate number of crewmembers lose opinion of you. The journalist hates you not for your actions, but for your insult to his craft.|"
+      },
+      {
+        "_displayName": "4cb2a800e7d747efb64d459fa2a3d2c9_F",
+        "_guid": "4cb2a800e7d747efb64d459fa2a3d2c9_F",
+        "_value": "|A moderate number of crewmembers lose opinion of you. The journalist hates you not for your actions, but for your insult to her craft.|"
+      },
+      {
+        "_displayName": "4cb2a800e7d747efb64d459fa2a3d2c9_N",
+        "_guid": "4cb2a800e7d747efb64d459fa2a3d2c9_N",
+        "_value": "|A moderate number of crewmembers lose opinion of you. The journalist hates you not for your actions, but for your insult to their craft.|"
+      }
+    ]
+  }
+}
