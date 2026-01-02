@@ -8,6 +8,7 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <LangVersion>latest</LangVersion>
     <RootNamespace>GenerationExileRU</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
   </PropertyGroup>
 
   <PropertyGroup>
@@ -19,40 +20,38 @@
   <ItemGroup>
     <!-- MelonLoader -->
     <Reference Include="MelonLoader">
-      <HintPath>$(GameFolder)\MelonLoader\MelonLoader.dll</HintPath>
+      <HintPath>$(GameFolder)\MelonLoader\net35\MelonLoader.dll</HintPath>
       <Private>false</Private>
     </Reference>
     
     <!-- Unity Engine -->
     <Reference Include="UnityEngine">
-      <HintPath>$(GameFolder)\MelonLoader\Managed\UnityEngine.dll</HintPath>
+      <HintPath>$(GameFolder)\GenerationExile_Data\Managed\UnityEngine.dll</HintPath>
       <Private>false</Private>
     </Reference>
     
     <Reference Include="UnityEngine.CoreModule">
-      <HintPath>$(GameFolder)\MelonLoader\Managed\UnityEngine.CoreModule.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    
-    <!-- Unity Localization -->
-    <Reference Include="Unity.Localization">
-      <HintPath>$(GameFolder)\MelonLoader\Managed\Unity.Localization.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    
-    <Reference Include="Unity.ResourceManager">
-      <HintPath>$(GameFolder)\MelonLoader\Managed\Unity.ResourceManager.dll</HintPath>
+      <HintPath>$(GameFolder)\GenerationExile_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
       <Private>false</Private>
     </Reference>
     
     <!-- Harmony для патчинга -->
     <Reference Include="0Harmony">
-      <HintPath>$(GameFolder)\MelonLoader\0Harmony.dll</HintPath>
+      <HintPath>$(GameFolder)\MelonLoader\net35\0Harmony.dll</HintPath>
       <Private>false</Private>
     </Reference>
     
     <!-- Newtonsoft.Json для работы с переводами -->
-    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>$(GameFolder)\MelonLoader\net35\Newtonsoft.Json.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    
+    <!-- Игровые DLL -->
+    <Reference Include="Genship.Runtime">
+      <HintPath>$(GameFolder)\GenerationExile_Data\Managed\Genship.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
   </ItemGroup>
 
   <ItemGroup>

@@ -24,4 +24,4 @@ using MelonLoader;
 
 // MelonLoader мета-информация
 [assembly: MelonInfo(typeof(GenerationExileRU.GenerationExileRUMod), "Generation Exile RU", "0.1.0", "Community")]
-[assembly: MelonGame("Harebrained Schemes", "Generation Exile")]
+[assembly: MelonGame("Sonderlust Studios", "GenerationExile")]

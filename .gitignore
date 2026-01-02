@@ -73,6 +73,15 @@ GenerationExile_Data/
 # Work files (translation in progress)
 work/
 
+# Environment variables and secrets
+.env
+*.env
+!.env.example
+
+# Translation progress and temporary files
+progress.json
+glossary.json
+
 # OS files
 .DS_Store
 Thumbs.db

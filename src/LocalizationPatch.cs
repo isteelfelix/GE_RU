@@ -1,111 +1,48 @@
 using System;
 using HarmonyLib;
 using MelonLoader;
-using UnityEngine.Localization.Tables;
-using UnityEngine.Localization;
 
 namespace GenerationExileRU
 {
     /// <summary>
-    /// Harmony патчи для перехвата Unity Localization System
+    /// Harmony патчи для системы локализации Generation Exile
+    /// Патчит класс Sonderlust.Utilities.LocalizationUtility
     /// </summary>
     [HarmonyPatch]
     public static class LocalizationPatch
     {
         /// <summary>
-        /// Патч для метода GetLocalizedString в StringTable
+        /// Патч для метода LocalizationUtility.GetValue(string guid)
         /// Перехватывает получение локализованной строки и заменяет на русскую
         /// </summary>
-        [HarmonyPatch(typeof(StringTable), "GetEntry", typeof(string))]
-        [HarmonyPostfix]
-        public static void StringTable_GetEntry_Postfix(string key, ref StringTableEntry __result)
+        [HarmonyPatch("Sonderlust.Utilities.LocalizationUtility", "GetValue")]
+        [HarmonyPrefix]
+        public static bool GetValue_Prefix(string guid, ref string __result)
         {
             try
             {
-                if (__result != null && !string.IsNullOrEmpty(__result.Key))
+                // Проверяем, есть ли перевод для этого GUID
+                string translation = GenerationExileRUMod.GetTranslation(guid, null);
+                
+                if (translation != null)
                 {
-                    // Получаем GUID записи
-                    string guid = __result.Key;
+                    // Нашли перевод - возвращаем его и пропускаем оригинальный метод
+                    __result = translation;
                     
-                    // Пытаемся найти перевод
-                    string translation = GenerationExileRUMod.GetTranslation(guid, null);
+                    #if DEBUG
+                    MelonLogger.Msg($"[Патч] {guid} -> {translation}");
+                    #endif
                     
-                    if (translation != null)
-                    {
-                        // Заменяем значение на русский перевод
-                        __result.Value = translation;
-                        
-                        #if DEBUG
-                        MelonLogger.Msg($"[Patch] {guid} -> {translation}");
-                        #endif
-                    }
+                    return false; // Пропускаем оригинальный метод
                 }
             }
             catch (Exception ex)
             {
-                MelonLogger.Warning($"Ошибка в StringTable_GetEntry_Postfix: {ex.Message}");
+                MelonLogger.Warning($"Ошибка в GetValue_Prefix: {ex.Message}");
             }
-        }
-
-        /// <summary>
-        /// Патч для LocalizedString.GetLocalizedString()
-        /// Перехватывает получение локализованной строки напрямую
-        /// </summary>
-        [HarmonyPatch(typeof(LocalizedString), "GetLocalizedString")]
-        [HarmonyPostfix]
-        public static void LocalizedString_GetLocalizedString_Postfix(ref string __result, LocalizedString __instance)
-        {
-            try
-            {
-                if (__instance != null && __instance.TableReference != null)
-                {
-                    // Получаем ключ/GUID из LocalizedString
-                    string key = __instance.TableEntryReference.Key;
-                    
-                    if (!string.IsNullOrEmpty(key))
-                    {
-                        string translation = GenerationExileRUMod.GetTranslation(key, null);
-                        
-                        if (translation != null)
-                        {
-                            __result = translation;
-                            
-                            #if DEBUG
-                            MelonLogger.Msg($"[LocalizedString] {key} -> {translation}");
-                            #endif
-                        }
-                    }
-                }
-            }
-            catch (Exception ex)
-            {
-                MelonLogger.Warning($"Ошибка в LocalizedString_GetLocalizedString_Postfix: {ex.Message}");
-            }
-        }
-
-        /// <summary>
-        /// Патч для получения значения из StringTableEntry
-        /// </summary>
-        [HarmonyPatch(typeof(StringTableEntry), "get_Value")]
-        [HarmonyPostfix]
-        public static void StringTableEntry_Value_Postfix(ref string __result, StringTableEntry __instance)
-        {
-            try
-            {
-                if (__instance != null && !string.IsNullOrEmpty(__instance.Key))
-                {
-                    string translation = GenerationExileRUMod.GetTranslation(__instance.Key, null);
-                    
-                    if (translation != null)
-                    {
-                        __result = translation;
-                    }
-                }
-            }
-            catch (Exception ex)
-            {
-                MelonLogger.Warning($"Ошибка в StringTableEntry_Value_Postfix: {ex.Message}");
-            }
+            
+            // Перевода нет - пропускаем в оригинальный метод игры
+            return true;
         }
     }
 }

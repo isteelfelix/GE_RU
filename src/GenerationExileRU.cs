@@ -4,7 +4,6 @@ using System.IO;
 using System.Reflection;
 using MelonLoader;
 using Newtonsoft.Json;
-using UnityEngine;
 
 namespace GenerationExileRU
 {
@@ -18,21 +17,32 @@ namespace GenerationExileRU
 
         public override void OnInitializeMelon()
         {
-            MelonLogger.Msg("=== Generation Exile RU Localization ===");
-            MelonLogger.Msg("Загрузка русской локализации...");
+            MelonLogger.Msg("===================================");
+            MelonLogger.Msg("Русская локализация Generation Exile");
+            MelonLogger.Msg("===================================");
+            
+            LoadTranslations();
+            ApplyPatches();
+            
+            if (translations != null && translations.Count > 0)
+            {
+                MelonLogger.Msg($"✅ Загружено переводов: {translations.Count}");
+                MelonLogger.Msg("✅ Harmony патчи применены успешно");
+                MelonLogger.Msg("Мод загружен успешно!");
+            }
+            else
+            {
+                MelonLogger.Warning("⚠ Переводы не загружены. Проверьте наличие ru.json в папке Mods.");
+            }
+        }
 
-            try
-            {
-                LoadTranslations();
-                ApplyPatches();
-                
-                MelonLogger.Msg($"Загружено переводов: {translations.Count}");
-                MelonLogger.Msg("Русская локализация успешно инициализирована!");
-            }
-            catch (Exception ex)
-            {
-                MelonLogger.Error($"Ошибка инициализации мода: {ex}");
-            }
+        /// <summary>
+        /// Применяет Harmony патчи для перехвата методов локализации
+        /// </summary>
+        private void ApplyPatches()
+        {
+            MelonLogger.Msg("Применение Harmony патчей...");
+            // Патчи применяются автоматически через атрибут [HarmonyPatch]
         }
 
         /// <summary>
@@ -47,6 +57,8 @@ namespace GenerationExileRU
                 // Путь к ru.json в папке Mods (рядом с DLL мода)
                 string modsFolder = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
                 string translationFile = Path.Combine(modsFolder, "ru.json");
+
+                MelonLogger.Msg($"Поиск файла переводов: {translationFile}");
 
                 if (!File.Exists(translationFile))
                 {
@@ -76,18 +88,9 @@ namespace GenerationExileRU
         }
 
         /// <summary>
-        /// Применяет Harmony патчи для перехвата методов локализации
-        /// </summary>
-        private void ApplyPatches()
-        {
-            // Патчи будут применены через класс LocalizationPatch
-            MelonLogger.Msg("Применение Harmony патчей...");
-        }
-
-        /// <summary>
         /// Получает перевод по GUID
         /// </summary>
-        /// <param name="guid">GUID строки из Unity Localization</param>
+        /// <param name="guid">GUID строки из системы локализации</param>
         /// <param name="fallback">Значение по умолчанию, если перевод не найден</param>
         /// <returns>Русский перевод или fallback</returns>
         public static string GetTranslation(string guid, string fallback = null)
