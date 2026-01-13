@@ -1,48 +1,75 @@
 using System;
 using HarmonyLib;
-using MelonLoader;
+using System.Reflection;
 
 namespace GenerationExileRU
 {
     /// <summary>
     /// Harmony патчи для системы локализации Generation Exile
-    /// Патчит класс Sonderlust.Utilities.LocalizationUtility
+    /// Патчим LocalizedStringValueTable - самый низкий уровень, откуда все компоненты получают строки
     /// </summary>
     [HarmonyPatch]
     public static class LocalizationPatch
     {
         /// <summary>
-        /// Патч для метода LocalizationUtility.GetValue(string guid)
-        /// Перехватывает получение локализованной строки и заменяет на русскую
+        /// Патч для LocalizedStringValueTable.TryGetValue
+        /// Этот метод вызывается всеми UI компонентами для получения локализованного текста
         /// </summary>
-        [HarmonyPatch("Sonderlust.Utilities.LocalizationUtility", "GetValue")]
-        [HarmonyPrefix]
-        public static bool GetValue_Prefix(string guid, ref string __result)
+        [HarmonyPatch]
+        public static class TryGetValuePatch
         {
-            try
+            static MethodBase TargetMethod()
             {
-                // Проверяем, есть ли перевод для этого GUID
-                string translation = GenerationExileRUMod.GetTranslation(guid, null);
-                
+                var type = AccessTools.TypeByName("Sonderlust.Utilities.LocalizedStringValueTable");
+                return AccessTools.Method(type, "TryGetValue", new Type[] { typeof(string), typeof(string).MakeByRefType() });
+            }
+
+            [HarmonyPrefix]
+            static bool Prefix(string guid, ref string value, ref bool __result)
+            {
+                if (string.IsNullOrEmpty(guid))
+                    return true;
+
+                var translation = GenerationExileRUMod.GetTranslation(guid, null);
                 if (translation != null)
                 {
-                    // Нашли перевод - возвращаем его и пропускаем оригинальный метод
-                    __result = translation;
-                    
-                    #if DEBUG
-                    MelonLogger.Msg($"[Патч] {guid} -> {translation}");
-                    #endif
-                    
+                    value = translation;
+                    __result = true;
                     return false; // Пропускаем оригинальный метод
                 }
+
+                return true; // Нет перевода - используем оригинальный метод
             }
-            catch (Exception ex)
+        }
+
+        /// <summary>
+        /// Патч для LocalizedStringValueTable.GetValue
+        /// Альтернативный метод получения строк из таблицы локализации
+        /// </summary>
+        [HarmonyPatch]
+        public static class GetValuePatch
+        {
+            static MethodBase TargetMethod()
             {
-                MelonLogger.Warning($"Ошибка в GetValue_Prefix: {ex.Message}");
+                var type = AccessTools.TypeByName("Sonderlust.Utilities.LocalizedStringValueTable");
+                return AccessTools.Method(type, "GetValue", new Type[] { typeof(string) });
             }
-            
-            // Перевода нет - пропускаем в оригинальный метод игры
-            return true;
+
+            [HarmonyPrefix]
+            static bool Prefix(string guid, ref string __result)
+            {
+                if (string.IsNullOrEmpty(guid))
+                    return true;
+
+                var translation = GenerationExileRUMod.GetTranslation(guid, null);
+                if (translation != null)
+                {
+                    __result = translation;
+                    return false; // Пропускаем оригинальный метод
+                }
+
+                return true; // Нет перевода - используем оригинальный метод
+            }
         }
     }
 }

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Парсер локализации Generation Exile - компактный формат для OpenAI API
-Извлекает все строки из export/*.json без пустых полей
+Парсер локализации Generation Exile - ПЛОСКИЙ формат
+Каждый GUID (включая _MM, _FM, _FF и т.д.) = отдельная запись
 """
 
 import json
@@ -16,22 +16,12 @@ from collections import defaultdict
 class LocalizationEntry:
     """Запись локализации"""
     
-    def __init__(self, guid: str, text: str, source_file: str, 
-                 display_name: str = "", gender: Optional[str] = None):
-        self.guid = guid
-        self.full_guid = guid
+    def __init__(self, guid: str, text: str, source_file: str, display_name: str = ""):
+        self.guid = guid  # Полный GUID со всеми суффиксами
         self.text = text
         self.source_file = source_file
         self.display_name = display_name
-        self.gender = gender
-        self.base_guid = self._extract_base_guid(guid)
         self.has_variables = self._detect_variables(text)
-        
-    def _extract_base_guid(self, guid: str) -> str:
-        """Извлекает базовый GUID без суффикса пола"""
-        if guid.endswith('_M') or guid.endswith('_F') or guid.endswith('_N'):
-            return guid[:-2]
-        return guid
     
     def _detect_variables(self, text: str) -> List[str]:
         """Определяет переменные в тексте типа <$NPC1:Fullname>"""
@@ -42,10 +32,10 @@ class LocalizationEntry:
 class LocalizationParser:
     """Парсер файлов локализации Unity"""
     
-    def __init__(self, export_dir: str = 'export', output_dir: str = 'work'):
+    def __init__(self, export_dir: str = '../export', output_dir: str = '../work'):
         self.export_dir = Path(export_dir)
         self.output_dir = Path(output_dir)
-        self.output_dir.mkdir(exist_ok=True)
+        self.output_dir.mkdir(exist_ok=True, parents=True)
         
         self.entries: List[LocalizationEntry] = []
         self.stats = defaultdict(int)
@@ -69,28 +59,17 @@ class LocalizationParser:
                 if not guid or not text:
                     continue
                 
-                gender = None
-                if guid.endswith('_M'):
-                    gender = 'M'
-                elif guid.endswith('_F'):
-                    gender = 'F'
-                elif guid.endswith('_N'):
-                    gender = 'N'
-                
                 entry = LocalizationEntry(
                     guid=guid,
                     text=text,
                     source_file=source_file,
-                    display_name=display_name,
-                    gender=gender
+                    display_name=display_name
                 )
                 
                 entries.append(entry)
                 self.stats['total_entries'] += 1
                 self.stats[f'source_{source_file}'] += 1
                 
-                if gender:
-                    self.stats[f'gender_{gender}'] += 1
                 if entry.has_variables:
                     self.stats['has_variables'] += 1
                     
@@ -116,13 +95,8 @@ class LocalizationParser:
         print(f"\n✅ Всего обработано: {len(self.entries)} записей из {len(json_files)} файлов")
     
     def group_by_base_guid(self) -> Dict[str, List[LocalizationEntry]]:
-        """Группирует записи по базовому GUID"""
-        grouped = defaultdict(list)
-        
-        for entry in self.entries:
-            grouped[entry.base_guid].append(entry)
-        
-        return grouped
+        """УДАЛЕНО - теперь не группируем, плоский список"""
+        pass
     
     def _categorize_source(self, source_file: str) -> str:
         """Категоризирует файл по типу контента"""
@@ -140,28 +114,23 @@ class LocalizationParser:
             return 'system'
     
     def export_by_category(self) -> None:
-        """Экспортирует данные по категориям (один файл на категорию)"""
-        print(f"\n📂 Создание файлов по категориям...")
+        """Экспортирует данные по категориям - ПЛОСКИЙ формат"""
+        print(f"\n📂 Создание файлов по категориям (плоский формат)...")
         
-        grouped = self.group_by_base_guid()
         by_category = defaultdict(list)
         
-        for base_guid, entries in grouped.items():
-            main_entry = next((e for e in entries if not e.gender), entries[0])
-            category = self._categorize_source(main_entry.source_file)
+        for entry in self.entries:
+            category = self._categorize_source(entry.source_file)
             
+            # Каждый GUID (включая _MM, _FM и т.д.) - отдельная запись
             record = {
-                'guid': main_entry.base_guid,
-                'text': main_entry.text,
+                'guid': entry.guid,  # Полный GUID
+                'text': entry.text,
             }
             
-            # Добавляем только непустые поля
-            gender_variants = {e.gender: e.text for e in entries if e.gender}
-            if gender_variants:
-                record['genders'] = gender_variants
-            
-            if main_entry.has_variables:
-                record['vars'] = main_entry.has_variables
+            # Добавляем переменные только если есть
+            if entry.has_variables:
+                record['vars'] = entry.has_variables
             
             by_category[category].append(record)
         
@@ -179,29 +148,9 @@ class LocalizationParser:
         print("="*60)
         
         print(f"\n📝 Общая информация:")
-        print(f"   Всего записей: {self.stats['total_entries']}")
+        print(f"   Всего записей (включая все гендерные варианты): {self.stats['total_entries']}")
         print(f"   С переменными: {self.stats.get('has_variables', 0)}")
         print(f"   Ошибок: {self.stats.get('errors', 0)}")
-        
-        print(f"\n👥 Гендерные варианты:")
-        print(f"   Мужской (M): {self.stats.get('gender_M', 0)}")
-        print(f"   Женский (F): {self.stats.get('gender_F', 0)}")
-        print(f"   Нейтральный (N): {self.stats.get('gender_N', 0)}")
-        
-        grouped = self.group_by_base_guid()
-        print(f"\n🔤 Уникальные записи:")
-        print(f"   Базовых строк (без гендеров): {len(grouped)}")
-        
-        # Статистика по категориям
-        categories = defaultdict(int)
-        for entries in grouped.values():
-            main_entry = next((e for e in entries if not e.gender), entries[0])
-            category = self._categorize_source(main_entry.source_file)
-            categories[category] += 1
-        
-        print(f"\n📂 По категориям:")
-        for category, count in sorted(categories.items()):
-            print(f"   {category}: {count} записей")
 
 
 def main():

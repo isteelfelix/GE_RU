@@ -38,7 +38,6 @@ GLOSSARY_FILE = Path("glossary.json")
 BATCH_SIZE = 15
 MAX_RETRIES = 3
 RETRY_DELAY = 5
-TEMPERATURE = 0.3
 
 # ============================================================================
 # УТИЛИТЫ
@@ -91,13 +90,15 @@ def update_glossary(glossary: Dict, batch: List[Dict]):
 # ============================================================================
 
 def translate_batch(client: OpenAI, batch: List[Dict], glossary: Dict, category: str) -> Optional[List[Dict]]:
-    """Переводит батч через OpenAI."""
+    """Переводит батч через OpenAI - ПЛОСКИЙ формат (каждый GUID отдельно)."""
     
     items_text = []
     for i, item in enumerate(batch, 1):
+        guid = item["guid"]
         text = item["text"]
         vars_str = ", ".join(item.get("vars", [])) or "нет"
-        items_text.append(f'{i}. GUID: {item["guid"]}\\n   TEXT: "{text}"\\n   VARS: {vars_str}')
+        
+        items_text.append(f'{i}. GUID: {guid}\\n   TEXT: "{text}"\\n   VARS: {vars_str}')
     
     # Глоссарий для промпта
     glossary_lines = [f'  "{k}" → "{v}"' for k, v in list(glossary.items())[-80:]]
@@ -123,6 +124,14 @@ def translate_batch(client: OpenAI, batch: List[Dict], glossary: Dict, category:
 3. Стиль: литературный русский, официальный тон колонии
 4. НФ термины переводи устоявшимися вариантами
 
+ВАЖНО О ГЕНДЕРАХ:
+- Некоторые GUID имеют суффиксы _M, _F, _N, _MM, _FM, _FF и т.д.
+- Переводи каждый GUID НЕЗАВИСИМО, учитывая контекст:
+  - _M, _MM, _FM, _NM = мужской род (он, его, ему)
+  - _F, _MF, _FF, _NF = женский род (она, её, ей)
+  - _N, _MN, _FN, _NN = нейтральный род (они, их, им)
+- Сохраняй согласованность рода во всем предложении
+
 Ответ: JSON {{"translations": [{{"guid": "...", "ru": "..."}}, ...]}}"""
 
     user = f"""Переведи {len(batch)} записей:
@@ -142,8 +151,7 @@ def translate_batch(client: OpenAI, batch: List[Dict], glossary: Dict, category:
                     {"role": "system", "content": system},
                     {"role": "user", "content": user}
                 ],
-                response_format={"type": "json_object"},
-                temperature=TEMPERATURE
+                response_format={"type": "json_object"}
             )
             
             result = json.loads(response.choices[0].message.content or "{}")
@@ -222,7 +230,7 @@ def process_file(client: OpenAI, filepath: Path, progress: Dict, glossary: Dict,
             save_progress(progress)
             raise Exception("Ошибка перевода")
         
-        # Применяем переводы
+        # Применяем переводы - ПЛОСКИЙ формат (каждый GUID отдельно)
         for item, trans in zip(batch, translations):
             guid = item["guid"]
             ru = trans.get("ru", "")
@@ -231,11 +239,8 @@ def process_file(client: OpenAI, filepath: Path, progress: Dict, glossary: Dict,
                 print(f"  ⚠️ Пустой перевод: {guid}")
                 continue
             
+            # Просто сохраняем GUID → перевод (без обработки genders)
             output[guid] = ru
-            
-            # Гендерные варианты
-            for g_key in item.get("genders", {}):
-                output[f"{guid}_{g_key}"] = ru
         
         # Обновляем глоссарий
         update_glossary(glossary, [
