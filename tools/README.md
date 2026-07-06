@@ -1,133 +1,101 @@
 # Инструменты для локализации
 
-Набор Python скриптов для работы с переводом Generation Exile.
+Набор Python-скриптов для работы с русской локализацией Generation Exile.
 
-## 📋 Структура
+## 📋 Скрипты
 
-- **parse_localization.py** - Парсит export/*.json и создает файлы для перевода
-- **build_translations.py** - Собирает ru.json из переведенных файлов
+| Скрипт | Назначение |
+|---|---|
+| `translation_stats.py` | Показывает покрытие `translations/ru.json` относительно `export/*.json` |
+| `check_english.py` | Ищет подозрительные латинские слова в русском переводе |
+| `parse_localization.py` | Парсит `export/*.json` и создаёт рабочие файлы в `work/` |
+| `build_translations.py` | Собирает `translations/ru.json` из рабочих JSON-файлов |
+| `auto_translate.py` / `translate_openai.py` | Опциональная автопереводилка через OpenAI API |
 
-## 🚀 Использование
+## ✅ Текущий статус
+
+`translations/ru.json` уже содержит полный перевод всех уникальных GUID из экспортированных таблиц:
+
+```bash
+python tools/translation_stats.py
+```
+
+Ожидаемый результат: `Missing translations: 0`.
+
+Для проверки качества:
+
+```bash
+python tools/check_english.py
+```
+
+Важно: `check_english.py` — эвристика. Она также находит допустимые латинские фрагменты: имена, технические labels, теги, action labels вида `[Water:...]`.
+
+## 🚀 Рабочий процесс
 
 ### 1. Парсинг исходных файлов
 
-Извлекает все строки из игры и создает файлы для переводчиков:
+Извлекает строки из `export/` и создаёт файлы для переводчиков:
 
 ```bash
 python tools/parse_localization.py
 ```
 
-**Результат:**
-- `work/localization_data.json` - все записи в одном файле
-- `work/ui_translation.json` - интерфейс
-- `work/storylet_translation.json` - сюжетные события
-- `work/onboarding_translation.json` - обучение
-- `work/memories_translation.json` - воспоминания
-- `work/outcomes_translation.json` - результаты действий
-- `work/system_translation.json` - системные строки
+Результат — файлы в `work/`, сгруппированные по категориям:
 
-### 2. Перевод
+- `work/ui.json`
+- `work/storylet.json`
+- `work/onboarding.json`
+- `work/memories.json`
+- `work/outcomes.json`
+- `work/system.json`
 
-Откройте файлы в `work/` и заполните поля:
-- `translation` - основной перевод
-- `gender_translations.M` - мужской вариант (если есть)
-- `gender_translations.F` - женский вариант (если есть)
-- `gender_translations.N` - нейтральный вариант (если есть)
+### 2. Перевод / правка
 
-**Формат записи:**
+Рабочий формат записи:
+
 ```json
 {
   "guid": "657b2a4013a74a16b1432d66c831215d",
-  "source_file": "Storylet_AngerHouse_ValueTable_EN-Master-resources.assets-20932",
-  "category": "storylet",
-  "original_text": "The unexpected is, by now, part of your routine. \t",
-  "translation": "Неожиданное стало частью твоей рутины. \t",
-  "gender_variants": {
-    "M": "He refused to give details...",
-    "F": "She refused to give details...",
-    "N": "They refused to give details..."
-  },
-  "gender_translations": {
-    "M": "Он отказался сообщить детали...",
-    "F": "Она отказалась сообщить детали...",
-    "N": "Они отказались сообщить детали..."
-  },
-  "context": {
-    "has_variables": ["<$NPC1:Fullname>"],
-    "formatting": {
-      "has_tabs": true,
-      "trailing_space": true
-    }
-  },
-  "notes": "Примечания переводчика"
+  "text": "The unexpected is, by now, part of your routine.\t",
+  "ru": "Неожиданное стало частью твоей рутины.\t"
 }
 ```
 
-### 3. Сборка ru.json
+Правила:
 
-Собирает все переводы в финальный ru.json:
+- `guid` не менять.
+- Теги `<$NPC1:Fullname>` и `<style="...">` сохранять.
+- `\t`, переносы и значимые пробелы сохранять.
+- Гендерные варианты и составные суффиксы (`_M`, `_F`, `_N`, `_MM`, `_FM`, `_NN` и т.п.) считать отдельными ключами.
+
+### 3. Сборка `ru.json`
 
 ```bash
 python tools/build_translations.py
 ```
 
-**Результат:**
-- `translations/ru.json` - готовый файл для мода
+Результат:
 
-### 4. Установка
+- `translations/ru.json` — готовый файл для мода.
 
-Скопируйте `ru.json` в папку игры:
-```
+### 4. Установка в игру
+
+Скопируйте в папку `Mods/`:
+
+```text
+D:\Steam\steamapps\common\GenerationExile\Mods\GenerationExileRU.dll
 D:\Steam\steamapps\common\GenerationExile\Mods\ru.json
 ```
-
-## 📝 Важно при переводе
-
-### Переменные
-Сохраняйте теги переменных как есть:
-- `<$NPC1:Fullname>` → `<$NPC1:Fullname>`
-- `<$NPC1:PronounSubjectCap>` → может требовать адаптации под русский
-
-### Форматирование
-- `\t` - табуляция (сохраняйте для отступов)
-- Пробелы в начале/конце строки (сохраняйте если есть)
-- `<style="B2">текст</style>` - стилизация (сохраняйте теги)
-
-### Гендерные варианты
-Если есть варианты _M/_F/_N, переводите все:
-```
-Original M: "He went to the forest"
-Original F: "She went to the forest"
-
-Translation M: "Он пошел в лес"
-Translation F: "Она пошла в лес"
-```
-
-### Длина текста
-⚠️ Русский текст часто длиннее английского. Проверяйте, что перевод поместится в UI.
 
 ## 🔧 Требования
 
 - Python 3.7+
-- Стандартная библиотека (json, pathlib, re)
+- Для базовых скриптов используется только стандартная библиотека.
+- Для автоперевода нужны дополнительные зависимости из соответствующего скрипта и собственный API-ключ.
 
-## 📊 Статистика
+## 💡 Что сейчас полезнее всего
 
-После парсинга вы увидите:
-- Сколько всего строк
-- Распределение по категориям
-- Количество гендерных вариантов
-- Строки с переменными
-
-## 💡 Советы
-
-1. **Начните с onboarding** - там меньше всего текста, это обучение
-2. **Потом UI** - базовый интерфейс
-3. **Затем storylets** - самый большой объем, сюжетные события
-4. **Проверяйте в игре** - переводите понемногу и тестируйте
-
-## 🐛 Проблемы?
-
-- Если парсер выдает ошибки - проверьте структуру JSON в export/
-- Если сборщик не находит переводы - убедитесь что файлы в work/
-- Если мод не работает - проверьте логи MelonLoader в игре
+1. Игровая вычитка полного `ru.json`.
+2. Исправление строк, которые не помещаются в UI.
+3. Унификация терминологии.
+4. Проверка гендерных вариантов и переменных NPC.
