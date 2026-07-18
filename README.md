@@ -2,6 +2,16 @@
 
 MelonLoader-мод для русской локализации **Generation Exile**. Мод загружает `translations/ru.json` и в рантайме заменяет строки Unity Localization System на русский перевод.
 
+## Ссылки
+
+Все мои работы и релизы можно найти здесь:
+
+[![Все мои работы — Patreon](https://img.shields.io/badge/All%20my%20works-Patreon-orange?logo=patreon)](https://www.patreon.com/Chieftain51)
+
+Для связи и новостей:
+
+[![Связь / новости — X](https://img.shields.io/badge/Contact%20%2F%20Updates-X-black?logo=x)](https://x.com/iChieftain51)
+
 ## 🎮 Что переведено
 
 Текущий `translations/ru.json` покрывает все уникальные GUID из экспортированных таблиц локализации.
