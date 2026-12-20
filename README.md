@@ -142,7 +142,7 @@ python tools/build_translations.py
 
 ## 📜 Лицензия
 
-MIT License — см. [LICENSE](LICENSE).
+MIT + NO CLAUDE (MITNC-1.0) — см. [LICENSE](LICENSE).
 
 ## 🙏 Благодарности
 
